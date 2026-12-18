@@ -1,5 +1,6 @@
 import type { ArtifactCounts, SearchEntryKind } from "@aco/schema";
 import { copy as appCopy } from "../../i18n";
+import type { DirectorySortDirection, DirectorySortKey } from "./directoryModel";
 import { formatCount, formatNumber } from "./format";
 
 /**
@@ -41,6 +42,11 @@ export const explorerCopy = {
     show: "Filtros y búsqueda",
     hide: "Ocultar filtros y búsqueda",
     label: "Búsqueda y filtros",
+  },
+  view: {
+    label: "Vista del explorador",
+    graph: "Grafo",
+    directory: "Directorio",
   },
   search: {
     heading: "Búsqueda",
@@ -97,6 +103,61 @@ export const explorerCopy = {
     description:
       "Ningún nodo cumple la combinación de filtros seleccionada. Amplía los tipos de entidad, las familias de relación o la banda de conducta propia.",
   },
+  directory: {
+    regionLabel: "Directorio de personas y organizaciones",
+    tableCaption: "Directorio de personas y organizaciones visibles",
+    cardsLabel: "Directorio de personas y organizaciones visibles",
+    summary: (count: number, sortLabel: string, direction: DirectorySortDirection) =>
+      `${formatCount(count, "nodo visible", "nodos visibles")} · ${
+        count === 1 ? "ordenado" : "ordenados"
+      } por ${sortLabel} (${direction === "asc" ? "ascendente" : "descendente"})`,
+    sortLabels: {
+      name: "nombre",
+      own: "conducta propia",
+      degree: "vínculos",
+      jurisdiction: "jurisdicción",
+    } satisfies Record<DirectorySortKey, string>,
+    columns: {
+      name: "Nombre",
+      kind: "Tipo",
+      jurisdiction: "Jurisdicción",
+      own: "Conducta propia",
+      exposure: "Exposición de entorno",
+      degree: "Vínculos",
+      action: "Ficha",
+    },
+    ownMissingOrganization: "Sin índice propio",
+    ownMissingPerson: "Sin perfil",
+    exposureNotApplicable: "No aplica",
+    selected: "Seleccionado",
+    viewSheet: "Ver ficha",
+    viewSheetLabel: (name: string) => `Ver ficha de ${name}`,
+    sortLabel: "Ordenar por",
+    sortOptionLabels: {
+      name: "Nombre",
+      own: "Conducta propia",
+      degree: "Vínculos",
+      jurisdiction: "Jurisdicción",
+    } satisfies Record<DirectorySortKey, string>,
+    sortDirection: {
+      asc: "Ascendente",
+      desc: "Descendente",
+    } satisfies Record<DirectorySortDirection, string>,
+    toggleDirectionLabel: (current: DirectorySortDirection) =>
+      current === "asc"
+        ? "Orden ascendente. Cambiar a descendente"
+        : "Orden descendente. Cambiar a ascendente",
+    pagination: {
+      label: "Paginación del directorio",
+      previous: "Anterior",
+      next: "Siguiente",
+      range: (from: number, to: number, total: number) =>
+        `Mostrando ${formatNumber(from)}–${formatNumber(to)} de ${formatNumber(total)}`,
+      page: (page: number, pageCount: number) =>
+        `Página ${formatNumber(page)} de ${formatNumber(pageCount)}`,
+    },
+    note: "La conducta propia y la exposición de entorno van de 0 a 100 y no son una probabilidad de corrupción. Las organizaciones no tienen índice propio en esta versión.",
+  },
   graph: {
     regionLabel: "Grafo interactivo de vínculos",
     regionDescription:
@@ -137,6 +198,13 @@ export const explorerCopy = {
       "El color indica la banda de conducta propia; la exposición de entorno no se colorea.",
       "Las organizaciones son cuadrados ocres y no tienen índice propio en esta versión.",
       "«Enfocar red» muestra solo el nodo seleccionado y sus vecinos directos.",
+    ],
+    emptyDirectoryDescription:
+      "Selecciona una fila del directorio o usa el buscador para ver su grado, sus vínculos y el enlace a su ficha completa.",
+    emptyDirectoryTips: [
+      "Ordena por nombre, conducta propia o vínculos; las organizaciones no tienen índice propio.",
+      "La exposición de entorno no se ordena ni se usa como ranking.",
+      "«Enfocar red» cambia a la vista Grafo y muestra solo el nodo seleccionado y sus vecinos.",
     ],
     typePerson: "Persona",
     typeOrganization: "Organización",
