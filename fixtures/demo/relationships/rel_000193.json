@@ -1,0 +1,20 @@
+{
+  "id": "rel_000193",
+  "fromId": "per_000218",
+  "toId": "per_000743",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2018-10-10",
+  "endDate": "2023-01-04",
+  "summary": "Vínculo sintético (cónyuge): Raquel Bonilla Rangel — Javier Tejada Casas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000379",
+    "src_000586"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

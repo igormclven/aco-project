@@ -1,0 +1,19 @@
+{
+  "id": "rel_000637",
+  "fromId": "per_000924",
+  "toId": "per_000499",
+  "type": "child",
+  "status": "active",
+  "startDate": "2024-05-11",
+  "summary": "Vínculo sintético (hijo/a): Sandra Sanjuan Fuentes — Olga Alcázar Enríquez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000362",
+    "src_000528"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

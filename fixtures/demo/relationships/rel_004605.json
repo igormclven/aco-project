@@ -1,0 +1,20 @@
+{
+  "id": "rel_004605",
+  "fromId": "per_000772",
+  "toId": "per_000597",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2015-11-03",
+  "caseId": "ACO-XX-2026-0159",
+  "summary": "Vínculo sintético (familiar): Daniela Serna Belmonte — Vicente Madrid Segovia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000012",
+    "src_000512"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

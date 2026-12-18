@@ -1,0 +1,53 @@
+{
+  "id": "ACO-XX-2026-0216",
+  "title": "Expediente complementario de control en la sierra baja",
+  "caseType": "audit",
+  "jurisdiction": "XX-E",
+  "status": "final_conviction",
+  "statusDate": "2019-01-15",
+  "openedAt": "2016-09-21",
+  "actType": "other",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en la sierra baja. El expediente registra gravedad 4 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000098",
+    "src_000607"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000060",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2019-01-15",
+      "sourceIds": [
+        "src_000052",
+        "src_000677"
+      ]
+    },
+    {
+      "personId": "per_000410",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2019-01-15",
+      "sourceIds": [
+        "src_000372"
+      ]
+    },
+    {
+      "personId": "per_000411",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2019-01-15",
+      "sourceIds": [
+        "src_000368"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

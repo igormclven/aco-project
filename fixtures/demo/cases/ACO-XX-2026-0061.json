@@ -1,0 +1,63 @@
+{
+  "id": "ACO-XX-2026-0061",
+  "title": "Designación de allegados en dirección en la costa sur",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-E",
+  "status": "charges",
+  "statusDate": "2026-07-06",
+  "openedAt": "2023-04-12",
+  "actType": "nepotism",
+  "severity": 2,
+  "summary": "Caso sintético de materia disciplinaria sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en la costa sur. El expediente registra gravedad 2 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000111",
+    "src_000262"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000131",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2026-07-06",
+      "sourceIds": [
+        "src_000026",
+        "src_000530"
+      ]
+    },
+    {
+      "personId": "per_000132",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2026-07-06",
+      "sourceIds": [
+        "src_000368",
+        "src_000486"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000133",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2026-07-06",
+      "sourceIds": [
+        "src_000160"
+      ]
+    },
+    {
+      "personId": "per_000134",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2026-07-06",
+      "sourceIds": [
+        "src_000430"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

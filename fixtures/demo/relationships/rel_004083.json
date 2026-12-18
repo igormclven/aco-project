@@ -1,0 +1,19 @@
+{
+  "id": "rel_004083",
+  "fromId": "per_000383",
+  "toId": "per_000258",
+  "type": "child",
+  "status": "active",
+  "startDate": "2015-12-14",
+  "summary": "Vínculo sintético (hijo/a): Rafael Silva Zapata — Margarita Madrigal Castillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000226",
+    "src_000653"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004966",
+  "fromId": "per_000625",
+  "toId": "per_000600",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2018-12-05",
+  "caseId": "ACO-XX-2026-0003",
+  "summary": "Vínculo sintético (familiar): Gabriela Sáenz Hoyos — Enrique Sandoval Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000396",
+    "src_000518"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

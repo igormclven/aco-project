@@ -1,0 +1,19 @@
+{
+  "id": "rel_004215",
+  "fromId": "per_000383",
+  "toId": "org_033",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-06-10",
+  "summary": "Vínculo sintético (empleado/a): Rafael Silva Zapata — Distribuidora Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000307",
+    "src_000680"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

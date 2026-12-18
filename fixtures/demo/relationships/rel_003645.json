@@ -1,0 +1,20 @@
+{
+  "id": "rel_003645",
+  "fromId": "per_000488",
+  "toId": "per_000713",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2019-02-17",
+  "caseId": "ACO-XX-2026-0130",
+  "summary": "Vínculo sintético (coimputado/a): Adriana Cifuentes Gómez — Mateo Olmedo Falcón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000135",
+    "src_000186"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

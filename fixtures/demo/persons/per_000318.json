@@ -1,0 +1,24 @@
+{
+  "id": "per_000318",
+  "fullName": "Fabián Suárez Grau",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Comisionado de Servicios",
+      "organizationId": "org_141",
+      "organizationName": "Editorial Molino Sociedad Cooperativa",
+      "startYear": 2020
+    }
+  ],
+  "summary": "Fabián Suárez Grau es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Comisionado de Servicios en Editorial Molino Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000380"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

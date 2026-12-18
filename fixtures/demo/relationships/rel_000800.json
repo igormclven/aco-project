@@ -1,0 +1,20 @@
+{
+  "id": "rel_000800",
+  "fromId": "per_000940",
+  "toId": "per_000090",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2020-11-26",
+  "caseId": "ACO-XX-2026-0041",
+  "summary": "Vínculo sintético (hermano/a): Catalina Páez Guerra — Enrique Zamora Urbina. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332",
+    "src_000618"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

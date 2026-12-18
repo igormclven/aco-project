@@ -1,0 +1,19 @@
+{
+  "id": "rel_004051",
+  "fromId": "per_000033",
+  "toId": "per_000158",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2014-09-02",
+  "summary": "Vínculo sintético (hermano/a): Ricardo Chacón Tovar — Rodrigo Rosa Borbón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000315",
+    "src_000432"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

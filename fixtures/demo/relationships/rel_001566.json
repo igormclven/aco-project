@@ -1,0 +1,21 @@
+{
+  "id": "rel_001566",
+  "fromId": "per_000736",
+  "toId": "org_111",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2021-09-15",
+  "endDate": "2025-03-09",
+  "summary": "Vínculo sintético (director/a): Sergio Salinas Reina — Servicios Marisma S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000292",
+    "src_000434",
+    "src_000578"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

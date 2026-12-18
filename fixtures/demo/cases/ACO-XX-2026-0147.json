@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0147",
+  "title": "Pago de contraprestaciones por adjudicaciones en el valle interior",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "investigation",
+  "statusDate": "2025-07-05",
+  "openedAt": "2021-11-20",
+  "actType": "bribery",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el valle interior. El expediente registra gravedad 4 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000139"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000284",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2025-07-05",
+      "sourceIds": [
+        "src_000255",
+        "src_000687"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

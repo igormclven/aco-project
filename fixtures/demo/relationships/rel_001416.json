@@ -1,0 +1,20 @@
+{
+  "id": "rel_001416",
+  "fromId": "per_000973",
+  "toId": "org_053",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2017-01-18",
+  "caseId": "ACO-XX-2026-0009",
+  "summary": "Vínculo sintético (accionista): Florencia Navarro Robledo — Asociación Prado Sol S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000547",
+    "src_000608"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

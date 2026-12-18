@@ -1,0 +1,18 @@
+{
+  "id": "rel_004979",
+  "fromId": "per_000339",
+  "toId": "per_000189",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2013-09-30",
+  "summary": "Vínculo sintético (cónyuge): Esteban Gordillo Paredes — Lorenzo Mejía Ponce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000451"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

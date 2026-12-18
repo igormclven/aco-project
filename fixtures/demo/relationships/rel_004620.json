@@ -1,0 +1,18 @@
+{
+  "id": "rel_004620",
+  "fromId": "per_000508",
+  "toId": "org_058",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Gabriel Vega Almendros — Fundación Molino S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000121",
+    "src_000399"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

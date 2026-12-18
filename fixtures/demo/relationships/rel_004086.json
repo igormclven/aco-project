@@ -1,0 +1,17 @@
+{
+  "id": "rel_004086",
+  "fromId": "per_000096",
+  "toId": "per_000771",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Mario Escudero Madrigal — Silvia Nava Maldonado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000338"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

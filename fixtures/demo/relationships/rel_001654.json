@@ -1,0 +1,18 @@
+{
+  "id": "rel_001654",
+  "fromId": "per_000371",
+  "toId": "org_046",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2017-07-08",
+  "summary": "Vínculo sintético (empleado/a): Beatriz Vásquez Caballero — Logística Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000102"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

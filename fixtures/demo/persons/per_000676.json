@@ -1,0 +1,24 @@
+{
+  "id": "per_000676",
+  "fullName": "Natalia Pedroza Becerra",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Auditor Interno",
+      "organizationId": "org_036",
+      "organizationName": "Fondo Río Sereno de XX-S"
+    }
+  ],
+  "summary": "Natalia Pedroza Becerra es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Auditor Interno en Fondo Río Sereno de XX-S. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000110",
+    "src_000266"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

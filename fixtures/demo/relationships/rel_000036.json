@@ -1,0 +1,19 @@
+{
+  "id": "rel_000036",
+  "fromId": "per_000826",
+  "toId": "per_000036",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2015-06-18",
+  "summary": "Vínculo sintético (familiar): Clara Lara Peralta — Fernanda Jaramillo Isaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000368",
+    "src_000402"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0134",
+  "title": "Interés oculto en sociedad adjudicataria en la región norte",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2024-06-22",
+  "openedAt": "2021-10-04",
+  "actType": "conflict_of_interest",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en la región norte. El expediente registra gravedad 4 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000262"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000041",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2024-06-22",
+      "sourceIds": [
+        "src_000565"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000259",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2024-06-22",
+      "sourceIds": [
+        "src_000572",
+        "src_000666",
+        "src_000744"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

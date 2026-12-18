@@ -1,0 +1,19 @@
+{
+  "id": "rel_003096",
+  "fromId": "per_000993",
+  "toId": "org_048",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2025-05-08",
+  "endDate": "2025-06-17",
+  "summary": "Vínculo sintético (empleado/a): Rosa Sanjuan Rendón — Comercializadora Canal S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000701"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

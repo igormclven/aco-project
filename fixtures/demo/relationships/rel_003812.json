@@ -1,0 +1,19 @@
+{
+  "id": "rel_003812",
+  "fromId": "per_000008",
+  "toId": "per_000254",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2013-04-06",
+  "endDate": "2014-06-22",
+  "summary": "Vínculo sintético (hermano/a): Guillermo Samper Torres — Victoria Saavedra Naranjo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

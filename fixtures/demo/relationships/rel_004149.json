@@ -1,0 +1,19 @@
+{
+  "id": "rel_004149",
+  "fromId": "per_000385",
+  "toId": "per_000935",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2023-08-12",
+  "summary": "Vínculo sintético (socio/a de negocio): Roberto Ocaña Heredia — Hugo Guerra Guerra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000697",
+    "src_000714"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

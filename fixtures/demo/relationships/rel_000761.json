@@ -1,0 +1,19 @@
+{
+  "id": "rel_000761",
+  "fromId": "per_000161",
+  "toId": "per_000661",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2015-03-02",
+  "caseId": "ACO-XX-2026-0078",
+  "sourceIds": [
+    "src_000377",
+    "src_000690"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004074",
+  "fromId": "per_000323",
+  "toId": "org_148",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-11-16",
+  "summary": "Vínculo sintético (empleado/a): Fernando Tapia Rangel — Servicios Valle Norte S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000263",
+    "src_000450",
+    "src_000628"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

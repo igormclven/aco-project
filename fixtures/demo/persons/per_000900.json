@@ -1,0 +1,22 @@
+{
+  "id": "per_000900",
+  "fullName": "Felipe Miralles Lira",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Auditor Interno"
+    }
+  ],
+  "summary": "Felipe Miralles Lira es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Auditor Interno. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000221",
+    "src_000539"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

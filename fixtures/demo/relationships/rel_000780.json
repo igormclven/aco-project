@@ -1,0 +1,17 @@
+{
+  "id": "rel_000780",
+  "fromId": "per_000052",
+  "toId": "per_000702",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Beatriz Calvo Marín — Yolanda Leal Ponce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000291"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

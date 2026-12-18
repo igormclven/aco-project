@@ -1,0 +1,18 @@
+{
+  "id": "rel_001422",
+  "fromId": "per_000084",
+  "toId": "org_109",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2017-12-18",
+  "summary": "Vínculo sintético (accionista): Héctor Díaz Cuadrado — Consultora Fuente Vieja de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000185"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

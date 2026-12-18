@@ -1,0 +1,20 @@
+{
+  "id": "rel_003220",
+  "fromId": "per_000231",
+  "toId": "org_056",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2013-10-29",
+  "endDate": "2014-07-15",
+  "summary": "Vínculo sintético (vínculo documentado): Rafael Ruiz Alarcón — Holding Sierra Verde de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000429",
+    "src_000657"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

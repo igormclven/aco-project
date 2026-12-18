@@ -1,0 +1,18 @@
+{
+  "id": "rel_000213",
+  "fromId": "per_000623",
+  "toId": "per_000323",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Claudia Cervantes Amaya — Fernando Tapia Rangel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000468",
+    "src_000595"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

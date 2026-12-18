@@ -1,0 +1,19 @@
+{
+  "id": "rel_004350",
+  "fromId": "per_000846",
+  "toId": "per_000196",
+  "type": "sibling",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0190",
+  "summary": "Vínculo sintético (hermano/a): Leandro Fontana Plaza — David Galindo Barajas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000220",
+    "src_000660"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

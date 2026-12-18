@@ -1,0 +1,18 @@
+{
+  "id": "rel_004956",
+  "fromId": "per_000194",
+  "toId": "per_000844",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2018-06-07",
+  "summary": "Vínculo sintético (socio/a de negocio): Beatriz Pascual Giraldo — Josefina Esparza Mejía. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000280"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

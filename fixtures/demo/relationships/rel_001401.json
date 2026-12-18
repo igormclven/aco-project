@@ -1,0 +1,18 @@
+{
+  "id": "rel_001401",
+  "fromId": "per_000083",
+  "toId": "org_133",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2021-12-12",
+  "summary": "Vínculo sintético (accionista): Carlos Carvajal Maroto — Asociación Sendero Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000337"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

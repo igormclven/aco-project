@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0157",
+  "title": "Acceso indebido a información reservada en el llano grande",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2025-05-28",
+  "openedAt": "2024-01-02",
+  "actType": "abuse_of_function",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en el llano grande. El expediente registra gravedad 3 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000362"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000301",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2025-05-28",
+      "sourceIds": [
+        "src_000115",
+        "src_000509"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

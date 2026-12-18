@@ -1,0 +1,17 @@
+{
+  "id": "src_000427",
+  "type": "audit",
+  "tier": "A",
+  "title": "Informe de auditoría — src_000427",
+  "publisher": "Contraloría Sintética",
+  "url": "https://example.invalid/audit/src_000427",
+  "publishedAt": "2023-03-17",
+  "retrievedAt": "2023-04-24",
+  "jurisdiction": "XX-N",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000090",
+  "fromId": "per_000880",
+  "toId": "per_000090",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2021-06-27",
+  "summary": "Vínculo sintético (hermano/a): Vicente Losada Flores — Enrique Zamora Urbina. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000481"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

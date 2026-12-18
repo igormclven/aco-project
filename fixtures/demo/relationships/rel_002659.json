@@ -1,0 +1,21 @@
+{
+  "id": "rel_002659",
+  "fromId": "per_000966",
+  "toId": "org_046",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2017-12-25",
+  "endDate": "2020-06-01",
+  "caseId": "ACO-XX-2026-0244",
+  "summary": "Vínculo sintético (cargo designado): Ximena Lerma Porras — Logística Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000272",
+    "src_000665"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

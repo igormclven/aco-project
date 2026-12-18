@@ -1,0 +1,19 @@
+{
+  "id": "rel_003312",
+  "fromId": "org_044",
+  "toId": "org_026",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2022-02-16",
+  "summary": "Vínculo sintético (accionista): Instituto Robledal Ciudadana — Asociación Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000245",
+    "src_000680"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

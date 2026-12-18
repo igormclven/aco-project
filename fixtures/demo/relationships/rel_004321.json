@@ -1,0 +1,18 @@
+{
+  "id": "rel_004321",
+  "fromId": "per_000569",
+  "toId": "per_000794",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2023-10-20",
+  "summary": "Vínculo sintético (progenitor/a): Lorenzo Quintana Esparza — Guillermo Tapia Monroy. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000098"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

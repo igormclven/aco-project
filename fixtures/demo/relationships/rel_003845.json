@@ -1,0 +1,20 @@
+{
+  "id": "rel_003845",
+  "fromId": "per_000653",
+  "toId": "per_000578",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2020-09-02",
+  "endDate": "2021-09-08",
+  "summary": "Vínculo sintético (progenitor/a): Mercedes Iturbe Monge — Gloria Fuentes Mena. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000267",
+    "src_000738"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001040",
+  "fromId": "per_000375",
+  "toId": "per_000050",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Ignacio Colmenares Redondo — Leandro Cervantes Tafur. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000021",
+    "src_000164",
+    "src_000306"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001123",
+  "fromId": "per_000367",
+  "toId": "per_000442",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2022-07-10",
+  "summary": "Vínculo sintético (socio/a de negocio): Rafael Santamaría Gómez — Fernanda Bernal Mejía. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000375"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_004484",
+  "fromId": "per_000861",
+  "toId": "per_000711",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2014-10-04",
+  "summary": "Vínculo sintético (familiar): Teresa Serna Olmedo — Ignacio Haro Alvarado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000395",
+    "src_000592"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

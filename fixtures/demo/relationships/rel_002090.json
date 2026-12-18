@@ -1,0 +1,18 @@
+{
+  "id": "rel_002090",
+  "fromId": "per_000640",
+  "toId": "org_140",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Iván Quintero Iglesias — Grupo Estuario S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000336",
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

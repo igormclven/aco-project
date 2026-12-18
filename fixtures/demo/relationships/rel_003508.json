@@ -1,0 +1,20 @@
+{
+  "id": "rel_003508",
+  "fromId": "per_000990",
+  "toId": "per_000770",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2012-09-06",
+  "summary": "Vínculo sintético (progenitor/a): Iván Salas Ávila — Diego Padilla Aranda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000284",
+    "src_000438",
+    "src_000600"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

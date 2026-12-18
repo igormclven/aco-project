@@ -1,0 +1,19 @@
+{
+  "id": "rel_002617",
+  "fromId": "per_000497",
+  "toId": "per_000622",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2019-11-26",
+  "summary": "Vínculo sintético (equipo de campaña): Virginia Vélez Márquez — Rodrigo Olivares Huerta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000130",
+    "src_000207"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

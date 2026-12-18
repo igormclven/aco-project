@@ -1,0 +1,18 @@
+{
+  "id": "rel_003276",
+  "fromId": "per_000787",
+  "toId": "per_000537",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Teresa Sandoval Terán — Hugo Trujillo León. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000155",
+    "src_000228"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000075",
+  "fromId": "per_000865",
+  "toId": "per_000075",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2024-03-29",
+  "summary": "Vínculo sintético (hermano/a): Ximena Rangel Leal — Manuela Tovar Tobar. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000073",
+    "src_000501"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

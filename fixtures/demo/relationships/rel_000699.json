@@ -1,0 +1,20 @@
+{
+  "id": "rel_000699",
+  "fromId": "per_000010",
+  "toId": "per_000265",
+  "type": "child",
+  "status": "active",
+  "startDate": "2019-12-28",
+  "summary": "Vínculo sintético (hijo/a): Gabriel Gallardo Alfaro — Héctor Garcés Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000212",
+    "src_000292",
+    "src_000647"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

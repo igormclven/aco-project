@@ -1,0 +1,18 @@
+{
+  "id": "rel_004413",
+  "fromId": "per_000967",
+  "toId": "per_000022",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Margarita Barrantes Camacho — Rodrigo Alcázar Ayala. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000295",
+    "src_000421"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004951",
+  "fromId": "per_000670",
+  "toId": "org_020",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2014-03-01",
+  "caseId": "ACO-XX-2026-0012",
+  "summary": "Vínculo sintético (director/a): Paula Cobos Segovia — Cooperativa Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000155",
+    "src_000682"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

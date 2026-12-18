@@ -1,0 +1,20 @@
+{
+  "id": "rel_001161",
+  "fromId": "org_045",
+  "toId": "org_147",
+  "type": "business_partner",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0228",
+  "summary": "Vínculo sintético (socio/a de negocio): Constructora Fuente Vieja Sociedad Cooperativa — Frente Ciudadano Claro (org_147). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000372",
+    "src_000445",
+    "src_000733"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

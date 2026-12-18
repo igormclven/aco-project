@@ -1,0 +1,20 @@
+{
+  "id": "rel_002787",
+  "fromId": "per_000742",
+  "toId": "per_000692",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2025-06-19",
+  "endDate": "2026-05-10",
+  "summary": "Vínculo sintético (coimputado/a): Sergio Salinas Vergara — Jorge Zúñiga Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000533",
+    "src_000559"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

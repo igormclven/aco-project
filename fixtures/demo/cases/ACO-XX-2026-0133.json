@@ -1,0 +1,55 @@
+{
+  "id": "ACO-XX-2026-0133",
+  "title": "Uso de cargo para trámite exprés en la sierra baja",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2024-12-09",
+  "openedAt": "2021-02-11",
+  "actType": "abuse_of_function",
+  "severity": 4,
+  "summary": "Caso sintético de materia disciplinaria sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en la sierra baja. El expediente registra gravedad 4 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000191",
+    "src_000392"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000257",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2024-12-09",
+      "sourceIds": [
+        "src_000307",
+        "src_000675"
+      ]
+    },
+    {
+      "personId": "per_000006",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2024-12-09",
+      "sourceIds": [
+        "src_000057",
+        "src_000389",
+        "src_000673"
+      ]
+    },
+    {
+      "personId": "per_000258",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2024-12-09",
+      "sourceIds": [
+        "src_000240",
+        "src_000726"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

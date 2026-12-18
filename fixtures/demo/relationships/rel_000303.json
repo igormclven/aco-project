@@ -1,0 +1,19 @@
+{
+  "id": "rel_000303",
+  "fromId": "per_000814",
+  "toId": "per_000164",
+  "type": "spouse",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0003",
+  "summary": "Vínculo sintético (cónyuge): Carolina Prieto Ramos — Mario Rojas Nieves. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000317",
+    "src_000719"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

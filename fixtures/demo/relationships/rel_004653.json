@@ -1,0 +1,21 @@
+{
+  "id": "rel_004653",
+  "fromId": "per_000662",
+  "toId": "org_012",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2017-04-07",
+  "endDate": "2021-04-17",
+  "caseId": "ACO-XX-2026-0065",
+  "summary": "Vínculo sintético (accionista): Eva Olivares Cerdán — Comercializadora Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000125",
+    "src_000568"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

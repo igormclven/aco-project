@@ -1,0 +1,18 @@
+{
+  "id": "rel_004977",
+  "fromId": "per_000274",
+  "toId": "org_074",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2016-11-03",
+  "summary": "Vínculo sintético (director/a): Eloísa Otero Figueroa — Inversora Valle Norte Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

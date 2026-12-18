@@ -1,0 +1,55 @@
+{
+  "id": "ACO-XX-2026-0169",
+  "title": "Presión sobre funcionarios de mesa en la sierra baja",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "revoked",
+  "statusDate": "2022-02-08",
+  "openedAt": "2021-07-25",
+  "actType": "influence_peddling",
+  "severity": 2,
+  "summary": "Caso sintético de materia disciplinaria sobre tráfico de influencias: intermediación indebida para obtener decisiones favorables de autoridad en la sierra baja. El expediente registra gravedad 2 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000358",
+    "src_000592"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000046",
+      "role": "organizer",
+      "status": "revoked",
+      "statusDate": "2022-02-08",
+      "sourceIds": [
+        "src_000155"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000321",
+      "role": "perpetrator",
+      "status": "revoked",
+      "statusDate": "2022-02-08",
+      "sourceIds": [
+        "src_000168",
+        "src_000548"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000322",
+      "role": "collaborator",
+      "status": "revoked",
+      "statusDate": "2022-02-08",
+      "sourceIds": [
+        "src_000592",
+        "src_000650"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

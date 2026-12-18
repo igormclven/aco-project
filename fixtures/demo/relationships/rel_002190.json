@@ -1,0 +1,17 @@
+{
+  "id": "rel_002190",
+  "fromId": "per_000782",
+  "toId": "org_107",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Verónica Medina Hernández — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000331"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

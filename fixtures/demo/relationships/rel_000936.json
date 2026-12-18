@@ -1,0 +1,18 @@
+{
+  "id": "rel_000936",
+  "fromId": "per_000298",
+  "toId": "per_000698",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2019-03-16",
+  "summary": "Vínculo sintético (familiar): Fernando Claros Reguera — Emilia Iturbe Redondo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000727"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001118",
+  "fromId": "per_000103",
+  "toId": "per_000453",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2019-10-28",
+  "summary": "Vínculo sintético (socio/a de negocio): Javier Oliva Alvarado — Ricardo Aparicio Garzón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000201",
+    "src_000731"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

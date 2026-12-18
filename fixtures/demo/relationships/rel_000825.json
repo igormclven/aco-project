@@ -1,0 +1,18 @@
+{
+  "id": "rel_000825",
+  "fromId": "per_000122",
+  "toId": "per_000872",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2019-07-20",
+  "summary": "Vínculo sintético (hermano/a): Julia Montalvo Casas — Emilio Prieto Becerra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000555"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

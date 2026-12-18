@@ -1,0 +1,18 @@
+{
+  "id": "rel_003739",
+  "fromId": "per_000790",
+  "toId": "org_065",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2015-01-29",
+  "summary": "Vínculo sintético (empleado/a): Ignacio Montoya Puentes — Editorial Alameda S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000086"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

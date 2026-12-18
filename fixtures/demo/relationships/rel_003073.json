@@ -1,0 +1,21 @@
+{
+  "id": "rel_003073",
+  "fromId": "per_000068",
+  "toId": "org_118",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2013-12-24",
+  "endDate": "2014-02-01",
+  "caseId": "ACO-XX-2026-0235",
+  "summary": "Vínculo sintético (director/a): José Jaramillo Monge — Instituto Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000378",
+    "src_000426"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

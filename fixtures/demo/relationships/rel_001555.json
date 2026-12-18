@@ -1,0 +1,19 @@
+{
+  "id": "rel_001555",
+  "fromId": "per_000767",
+  "toId": "org_067",
+  "type": "director",
+  "status": "active",
+  "startDate": "2017-05-31",
+  "caseId": "ACO-XX-2026-0003",
+  "summary": "Vínculo sintético (director/a): Bruno Díaz Salgado — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000422"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_002504",
+  "fromId": "per_000280",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2014-02-10",
+  "endDate": "2018-05-04",
+  "summary": "Vínculo sintético (militancia política): Estela Monge Quintero — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000079",
+    "src_000244",
+    "src_000339"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

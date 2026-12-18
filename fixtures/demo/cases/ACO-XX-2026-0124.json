@@ -1,0 +1,63 @@
+{
+  "id": "ACO-XX-2026-0124",
+  "title": "Asesoría simultánea a entidad contratista en la región norte",
+  "caseType": "audit",
+  "jurisdiction": "XX-S",
+  "status": "trial",
+  "statusDate": "2026-01-24",
+  "openedAt": "2024-12-23",
+  "actType": "conflict_of_interest",
+  "severity": 5,
+  "summary": "Caso sintético de auditoría sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en la región norte. El expediente registra gravedad 5 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000487",
+    "src_000530"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000240",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2026-01-24",
+      "sourceIds": [
+        "src_000118"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000241",
+      "role": "collaborator",
+      "status": "trial",
+      "statusDate": "2026-01-24",
+      "sourceIds": [
+        "src_000188",
+        "src_000691"
+      ]
+    },
+    {
+      "personId": "per_000242",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2026-01-24",
+      "sourceIds": [
+        "src_000286"
+      ]
+    },
+    {
+      "personId": "per_000243",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2026-01-24",
+      "sourceIds": [
+        "src_000475"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

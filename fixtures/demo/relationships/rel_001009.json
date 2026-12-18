@@ -1,0 +1,19 @@
+{
+  "id": "rel_001009",
+  "fromId": "per_000007",
+  "toId": "per_000289",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2022-08-31",
+  "endDate": "2026-03-02",
+  "summary": "Vínculo sintético (familiar): Nora Parra Carrillo — Estela Mendoza Farías. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000012"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

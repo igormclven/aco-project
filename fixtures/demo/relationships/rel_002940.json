@@ -1,0 +1,19 @@
+{
+  "id": "rel_002940",
+  "fromId": "per_000174",
+  "toId": "per_000774",
+  "type": "other",
+  "status": "disputed",
+  "summary": "Vínculo sintético (vínculo documentado): Eugenia Rosell León — Miguel Vergara Arroyo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000056",
+    "src_000626",
+    "src_000719"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

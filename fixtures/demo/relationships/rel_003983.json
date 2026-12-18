@@ -1,0 +1,19 @@
+{
+  "id": "rel_003983",
+  "fromId": "per_000291",
+  "toId": "org_141",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2018-07-24",
+  "endDate": "2020-06-27",
+  "sourceIds": [
+    "src_000240",
+    "src_000540"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

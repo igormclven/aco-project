@@ -1,0 +1,16 @@
+{
+  "id": "src_000375",
+  "type": "prosecution",
+  "tier": "B",
+  "title": "Requerimiento fiscal — src_000375",
+  "publisher": "Fiscalía Especializada Sintética",
+  "url": "https://example.invalid/prosecution/src_000375",
+  "publishedAt": "2020-02-14",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001351",
+  "fromId": "per_000713",
+  "toId": "org_088",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2018-05-11",
+  "summary": "Vínculo sintético (accionista): Mateo Olmedo Falcón — Instituto Estuario Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000402",
+    "src_000418"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

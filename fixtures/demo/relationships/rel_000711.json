@@ -1,0 +1,18 @@
+{
+  "id": "rel_000711",
+  "fromId": "per_000184",
+  "toId": "per_000784",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2013-11-20",
+  "summary": "Vínculo sintético (hermano/a): Emilia Cifuentes Linares — Sara Moreno Galán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000011"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

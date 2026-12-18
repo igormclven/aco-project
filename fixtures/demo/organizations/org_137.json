@@ -1,0 +1,17 @@
+{
+  "id": "org_137",
+  "name": "Movimiento Vecinal Unido (org_137)",
+  "kind": "political_party",
+  "jurisdiction": "XX-N",
+  "summary": "Organización sintética ficticia (partido político) del ámbito de gestión de residuos con sede en Región Norte de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000632",
+    "src_000679"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003498",
+  "fromId": "per_000137",
+  "toId": "org_062",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2021-01-24",
+  "endDate": "2021-03-13",
+  "summary": "Vínculo sintético (empleado/a): Samuel Torre Macías — Instituto Piedra Alta de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000527"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

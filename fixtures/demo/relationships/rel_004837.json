@@ -1,0 +1,20 @@
+{
+  "id": "rel_004837",
+  "fromId": "per_000046",
+  "toId": "per_000921",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2018-10-12",
+  "endDate": "2020-10-12",
+  "summary": "Vínculo sintético (progenitor/a): Santiago Galindo Cantos — Carmen Rivero Jerez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000225",
+    "src_000606"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_004592",
+  "fromId": "per_000390",
+  "toId": "per_000515",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2018-09-13",
+  "caseId": "ACO-XX-2026-0225",
+  "summary": "Vínculo sintético (socio/a de negocio): Beatriz Bernal Escalante — Graciela Vives Trujillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000479"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003594",
+  "fromId": "per_000043",
+  "toId": "per_000243",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2025-11-14",
+  "summary": "Vínculo sintético (equipo de campaña): Sergio Fajardo Belmonte — Raúl Albornoz Cuadrado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000048",
+    "src_000099"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

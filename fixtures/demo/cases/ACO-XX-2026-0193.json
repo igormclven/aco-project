@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0193",
+  "title": "Transferencias fraccionadas por asesorías en el distrito central",
+  "caseType": "criminal",
+  "jurisdiction": "XX-N",
+  "status": "trial",
+  "statusDate": "2024-09-05",
+  "openedAt": "2022-10-31",
+  "actType": "money_laundering",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000004",
+    "src_000576"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000370",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2024-09-05",
+      "sourceIds": [
+        "src_000690",
+        "src_000707"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

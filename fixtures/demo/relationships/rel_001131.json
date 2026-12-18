@@ -1,0 +1,19 @@
+{
+  "id": "rel_001131",
+  "fromId": "per_000622",
+  "toId": "per_000822",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2025-07-29",
+  "summary": "Vínculo sintético (socio/a de negocio): Rodrigo Olivares Huerta — Adriana Casas Pulido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000059",
+    "src_000458"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

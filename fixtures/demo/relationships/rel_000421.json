@@ -1,0 +1,18 @@
+{
+  "id": "rel_000421",
+  "fromId": "per_000404",
+  "toId": "per_000154",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Inés Verdejo Morales — Arturo Cano Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000296",
+    "src_000675"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

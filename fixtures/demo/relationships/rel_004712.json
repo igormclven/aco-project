@@ -1,0 +1,20 @@
+{
+  "id": "rel_004712",
+  "fromId": "per_000133",
+  "toId": "org_058",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2023-12-02",
+  "caseId": "ACO-XX-2026-0061",
+  "summary": "Vínculo sintético (contratista): Manuela Madrid Mansilla — Fundación Molino S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000560",
+    "src_000749"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

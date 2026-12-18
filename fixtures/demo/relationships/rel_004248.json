@@ -1,0 +1,19 @@
+{
+  "id": "rel_004248",
+  "fromId": "per_000681",
+  "toId": "per_000706",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2012-06-24",
+  "endDate": "2014-05-27",
+  "summary": "Vínculo sintético (socio/a de negocio): Lorena Chacón Sarmiento — Martín Palma Vallejo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000712"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

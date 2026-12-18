@@ -1,0 +1,20 @@
+{
+  "id": "rel_001288",
+  "fromId": "per_000579",
+  "toId": "per_000354",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2020-01-10",
+  "endDate": "2021-10-12",
+  "summary": "Vínculo sintético (socio/a de negocio): Sofía Posada Merino — Gabriela Manrique Rangel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000119",
+    "src_000522"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

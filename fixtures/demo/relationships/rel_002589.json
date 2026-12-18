@@ -1,0 +1,18 @@
+{
+  "id": "rel_002589",
+  "fromId": "per_000714",
+  "toId": "per_000214",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2024-05-12",
+  "summary": "Vínculo sintético (equipo de campaña): Fátima Samper Núñez — Manuela Castellanos Zorrilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000172"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

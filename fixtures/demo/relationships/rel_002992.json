@@ -1,0 +1,19 @@
+{
+  "id": "rel_002992",
+  "fromId": "org_038",
+  "toId": "org_134",
+  "type": "other",
+  "status": "active",
+  "startDate": "2024-01-19",
+  "caseId": "ACO-XX-2026-0136",
+  "summary": "Vínculo sintético (vínculo documentado): Fundación Prado Sol S.C. — Transportes Llano Grande Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000465"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001135",
+  "fromId": "org_140",
+  "toId": "org_055",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2015-05-12",
+  "summary": "Vínculo sintético (socio/a de negocio): Grupo Estuario S.A. — Cooperativa Saltos S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000426"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

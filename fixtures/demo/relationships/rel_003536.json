@@ -1,0 +1,18 @@
+{
+  "id": "rel_003536",
+  "fromId": "per_000917",
+  "toId": "org_017",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2018-02-02",
+  "summary": "Vínculo sintético (empleado/a): Lucía Pérez Nieto — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000287"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003052",
+  "fromId": "per_000001",
+  "toId": "per_000608",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2012-10-29",
+  "summary": "Vínculo sintético (socio/a de negocio): Ramón Zamora Díaz — Ángela Silva Díaz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000061",
+    "src_000308"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

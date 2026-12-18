@@ -1,0 +1,21 @@
+{
+  "id": "rel_000815",
+  "fromId": "per_000327",
+  "toId": "per_000477",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2023-09-23",
+  "caseId": "ACO-XX-2026-0173",
+  "summary": "Vínculo sintético (hermano/a): Gonzalo Cárdenas Camargo — Antonio Osorio Osorio. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000270",
+    "src_000497",
+    "src_000643"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

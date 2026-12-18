@@ -1,0 +1,19 @@
+{
+  "id": "rel_002148",
+  "fromId": "per_000500",
+  "toId": "org_125",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2016-05-26",
+  "endDate": "2019-12-16",
+  "summary": "Vínculo sintético (empleado/a): Nicolás Martínez Fonseca — Instituto Mirador S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000620"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

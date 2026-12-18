@@ -1,0 +1,17 @@
+{
+  "id": "rel_003644",
+  "fromId": "per_000338",
+  "toId": "per_000288",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Leticia Villegas Arias — Rubén Alfaro Cabrera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000688"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

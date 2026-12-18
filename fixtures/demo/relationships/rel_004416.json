@@ -1,0 +1,20 @@
+{
+  "id": "rel_004416",
+  "fromId": "per_000163",
+  "toId": "org_038",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2015-07-25",
+  "endDate": "2017-06-14",
+  "summary": "Vínculo sintético (empleado/a): Alejandro Otero Calderón — Fundación Prado Sol S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000636",
+    "src_000705"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

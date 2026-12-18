@@ -1,0 +1,20 @@
+{
+  "id": "rel_000700",
+  "fromId": "per_000696",
+  "toId": "per_000521",
+  "type": "child",
+  "status": "disputed",
+  "startDate": "2015-06-01",
+  "caseId": "ACO-XX-2026-0195",
+  "summary": "Vínculo sintético (hijo/a): Pablo Torre Arriaga — Cecilia Brenes Villalba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000397",
+    "src_000618"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

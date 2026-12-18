@@ -1,0 +1,20 @@
+{
+  "id": "rel_001896",
+  "fromId": "per_000290",
+  "toId": "org_115",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-03-09",
+  "summary": "Vínculo sintético (empleado/a): Tomás Velasco Sabater — Fondo Puerto Nuevo S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000044",
+    "src_000352",
+    "src_000391"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001495",
+  "fromId": "per_000717",
+  "toId": "org_067",
+  "type": "director",
+  "status": "active",
+  "startDate": "2017-10-03",
+  "summary": "Vínculo sintético (director/a): Alejandro Ospina Gutiérrez — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000206"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

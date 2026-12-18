@@ -1,0 +1,18 @@
+{
+  "id": "rel_003846",
+  "fromId": "per_000878",
+  "toId": "org_103",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Alejandro Cantos Prat — Grupo Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000142",
+    "src_000441"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

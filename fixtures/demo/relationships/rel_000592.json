@@ -1,0 +1,18 @@
+{
+  "id": "rel_000592",
+  "fromId": "per_000351",
+  "toId": "per_000326",
+  "type": "child",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0172",
+  "summary": "Vínculo sintético (hijo/a): Rosario Garcés Henríquez — Lucas Esquivel Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000167"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

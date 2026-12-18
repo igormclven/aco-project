@@ -1,0 +1,17 @@
+{
+  "id": "rel_000812",
+  "fromId": "per_000655",
+  "toId": "per_000430",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Bruno Matos Bermúdez — Daniela Leal Lerma. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000408"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_002435",
+  "fromId": "per_000962",
+  "toId": "org_047",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2014-12-14",
+  "endDate": "2015-06-02",
+  "summary": "Vínculo sintético (militancia política): Ximena Bravo Contreras — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000166",
+    "src_000687"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

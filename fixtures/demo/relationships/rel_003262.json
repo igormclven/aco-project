@@ -1,0 +1,20 @@
+{
+  "id": "rel_003262",
+  "fromId": "per_000063",
+  "toId": "org_038",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2018-04-08",
+  "caseId": "ACO-XX-2026-0060",
+  "summary": "Vínculo sintético (empleado/a): Carlos Fernández Soria — Fundación Prado Sol S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000160",
+    "src_000265"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002050",
+  "fromId": "per_000834",
+  "toId": "org_084",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Verónica Arce Segura — Instituto Sierra Verde Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000426",
+    "src_000476"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000697",
+  "fromId": "per_000475",
+  "toId": "per_000675",
+  "type": "child",
+  "status": "active",
+  "startDate": "2016-07-30",
+  "summary": "Vínculo sintético (hijo/a): Pedro Muñoz Garrido — Rafael Aragón Durán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000462",
+    "src_000741"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

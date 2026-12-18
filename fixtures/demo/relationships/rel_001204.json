@@ -1,0 +1,20 @@
+{
+  "id": "rel_001204",
+  "fromId": "per_000641",
+  "toId": "per_000466",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2014-03-31",
+  "endDate": "2017-01-15",
+  "summary": "Vínculo sintético (socio/a de negocio): Teresa Caballero Calvo — Marta Fontana Ospina. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000252",
+    "src_000508"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

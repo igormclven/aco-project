@@ -1,0 +1,18 @@
+{
+  "id": "rel_002051",
+  "fromId": "per_000803",
+  "toId": "org_128",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Gabriel Báez Nieves — Comercializadora Sierra Verde Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000538",
+    "src_000562"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

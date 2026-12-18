@@ -1,0 +1,20 @@
+{
+  "id": "rel_004333",
+  "fromId": "per_000685",
+  "toId": "per_000010",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2021-09-07",
+  "endDate": "2023-05-17",
+  "summary": "Vínculo sintético (progenitor/a): Ricardo Urbina Grau — Gabriel Gallardo Alfaro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000092",
+    "src_000232"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000247",
+  "fromId": "per_000872",
+  "toId": "per_000647",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2015-01-08",
+  "endDate": "2017-03-11",
+  "summary": "Vínculo sintético (cónyuge): Emilio Prieto Becerra — Sergio Sáenz Duarte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000282"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

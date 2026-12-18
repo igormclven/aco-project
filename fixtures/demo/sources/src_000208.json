@@ -1,0 +1,17 @@
+{
+  "id": "src_000208",
+  "type": "sanction_registry",
+  "tier": "A",
+  "title": "Ficha de registro sancionador — src_000208",
+  "publisher": "Registro Público de Sanciones Ficticio",
+  "url": "https://example.invalid/sanction_registry/src_000208",
+  "publishedAt": "2020-06-19",
+  "retrievedAt": "2020-07-26",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

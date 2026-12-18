@@ -1,0 +1,17 @@
+{
+  "id": "rel_004595",
+  "fromId": "per_000171",
+  "toId": "per_000521",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Raúl Guerrero Gaitán — Cecilia Brenes Villalba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000059"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

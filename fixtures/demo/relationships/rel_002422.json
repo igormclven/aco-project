@@ -1,0 +1,18 @@
+{
+  "id": "rel_002422",
+  "fromId": "per_000188",
+  "toId": "org_057",
+  "type": "political_party",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0095",
+  "sourceIds": [
+    "src_000432",
+    "src_000539"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

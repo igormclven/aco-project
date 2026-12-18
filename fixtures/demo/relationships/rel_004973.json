@@ -1,0 +1,20 @@
+{
+  "id": "rel_004973",
+  "fromId": "per_000915",
+  "toId": "per_000390",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2022-05-29",
+  "endDate": "2023-12-07",
+  "caseId": "ACO-XX-2026-0205",
+  "sourceIds": [
+    "src_000428",
+    "src_000661"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

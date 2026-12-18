@@ -1,0 +1,15 @@
+{
+  "id": "src_000504",
+  "type": "other",
+  "tier": "C",
+  "title": "Documento filtrado sin verificar — src_000504",
+  "publisher": "Archivo Ciudadano Ficticio",
+  "url": "https://example.invalid/other/src_000504",
+  "publishedAt": "2024-10-27",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

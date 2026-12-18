@@ -1,0 +1,16 @@
+{
+  "id": "src_000333",
+  "type": "social_media",
+  "tier": "C",
+  "title": "Comentario difundido — src_000333",
+  "publisher": "Red Social Ficticia",
+  "url": "https://example.invalid/social_media/src_000333",
+  "publishedAt": "2026-11-14",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

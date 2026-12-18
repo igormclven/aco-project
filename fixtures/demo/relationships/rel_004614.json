@@ -1,0 +1,19 @@
+{
+  "id": "rel_004614",
+  "fromId": "per_000886",
+  "toId": "per_000311",
+  "type": "child",
+  "status": "active",
+  "startDate": "2024-10-11",
+  "caseId": "ACO-XX-2026-0162",
+  "summary": "Vínculo sintético (hijo/a): Esteban Saavedra Nieves — Francisco Dávila Gutiérrez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000489"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

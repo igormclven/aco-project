@@ -1,0 +1,19 @@
+{
+  "id": "rel_001799",
+  "fromId": "per_000746",
+  "toId": "org_071",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2021-01-04",
+  "endDate": "2022-04-20",
+  "summary": "Vínculo sintético (empleado/a): Gloria Rivas Porras — Fondo Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000062"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002101",
+  "fromId": "per_000936",
+  "toId": "org_136",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2024-09-12",
+  "summary": "Vínculo sintético (empleado/a): Julián Cordero Martínez — Tecnología Nieve Alta de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000222"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

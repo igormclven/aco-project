@@ -1,0 +1,18 @@
+{
+  "id": "rel_002955",
+  "fromId": "per_000908",
+  "toId": "org_133",
+  "type": "other",
+  "status": "active",
+  "startDate": "2021-06-22",
+  "summary": "Vínculo sintético (vínculo documentado): Ángela Pascual Aragón — Asociación Sendero Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000546"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

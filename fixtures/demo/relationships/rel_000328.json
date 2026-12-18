@@ -1,0 +1,19 @@
+{
+  "id": "rel_000328",
+  "fromId": "per_000872",
+  "toId": "per_000772",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2021-08-19",
+  "summary": "Vínculo sintético (cónyuge): Emilio Prieto Becerra — Daniela Serna Belmonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000308",
+    "src_000647"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

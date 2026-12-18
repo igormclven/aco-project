@@ -1,0 +1,19 @@
+{
+  "id": "rel_003851",
+  "fromId": "per_000297",
+  "toId": "per_000072",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2019-04-03",
+  "endDate": "2020-02-02",
+  "summary": "Vínculo sintético (progenitor/a): Carla Galindo Romo — Sandra Fajardo Losada. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

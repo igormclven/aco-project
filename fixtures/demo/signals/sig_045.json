@@ -1,0 +1,16 @@
+{
+  "id": "sig_045",
+  "targetId": "per_000985",
+  "title": "Comentario viral no contrastado acerca de Ignacio Salgado Nava",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Ignacio Salgado Nava.",
+  "sourceIds": [
+    "src_000254",
+    "src_000503"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

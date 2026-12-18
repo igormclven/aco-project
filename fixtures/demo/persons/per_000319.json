@@ -1,0 +1,26 @@
+{
+  "id": "per_000319",
+  "fullName": "María Castañeda Montoya",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Auditor Interno",
+      "organizationId": "org_109",
+      "organizationName": "Consultora Fuente Vieja de XX",
+      "startYear": 2021,
+      "endYear": 2022
+    }
+  ],
+  "summary": "María Castañeda Montoya es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Auditor Interno en Consultora Fuente Vieja de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000084",
+    "src_000368"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_000571",
+  "fromId": "per_000036",
+  "toId": "per_000111",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Fernanda Jaramillo Isaza — Lucas Salcedo Caballero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000672"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

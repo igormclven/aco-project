@@ -1,0 +1,15 @@
+{
+  "id": "src_000152",
+  "type": "media",
+  "tier": "B",
+  "title": "Reporte regional — src_000152",
+  "publisher": "Noticiero Regional XX",
+  "url": "https://example.invalid/media/src_000152",
+  "publishedAt": "2018-05-22",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

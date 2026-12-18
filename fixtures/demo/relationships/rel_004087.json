@@ -1,0 +1,19 @@
+{
+  "id": "rel_004087",
+  "fromId": "per_000511",
+  "toId": "per_000386",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2017-10-24",
+  "endDate": "2018-04-17",
+  "summary": "Vínculo sintético (progenitor/a): Gabriel Bolaños Lerma — Raúl Rey Arenas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000622"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

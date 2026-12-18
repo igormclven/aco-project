@@ -1,0 +1,18 @@
+{
+  "id": "rel_002063",
+  "fromId": "per_000885",
+  "toId": "org_135",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Guillermo Santa Ponce — Constructora Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000299",
+    "src_000706"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

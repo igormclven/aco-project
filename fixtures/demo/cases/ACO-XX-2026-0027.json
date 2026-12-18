@@ -1,0 +1,70 @@
+{
+  "id": "ACO-XX-2026-0027",
+  "title": "Sociedades interpuestas en el exterior en el puerto viejo",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "investigation",
+  "statusDate": "2026-11-03",
+  "openedAt": "2025-02-04",
+  "actType": "asset_concealment",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el puerto viejo. El expediente registra gravedad 3 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000055",
+    "src_000202"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000064",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2026-11-03",
+      "sourceIds": [
+        "src_000211",
+        "src_000381"
+      ]
+    },
+    {
+      "personId": "per_000065",
+      "role": "organizer",
+      "status": "investigation",
+      "statusDate": "2026-11-03",
+      "sourceIds": [
+        "src_000445"
+      ]
+    },
+    {
+      "personId": "per_000066",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2025-09-14",
+      "sourceIds": [
+        "src_000148"
+      ]
+    },
+    {
+      "personId": "per_000067",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2026-11-03",
+      "sourceIds": [
+        "src_000199"
+      ]
+    },
+    {
+      "personId": "per_000002",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2026-11-03",
+      "sourceIds": [
+        "src_000186"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "ACO-XX-2026-0006",
+  "title": "Contraprestación ilícita en contrato de servicios en el valle interior",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2026-09-14",
+  "openedAt": "2026-02-10",
+  "actType": "bribery",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el valle interior. El expediente registra gravedad 3 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000005",
+    "src_000328",
+    "src_000411"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000016",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2026-09-14",
+      "sourceIds": [
+        "src_000446"
+      ]
+    },
+    {
+      "personId": "per_000017",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2026-09-14",
+      "sourceIds": [
+        "src_000202"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000018",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2026-07-20",
+      "sourceIds": [
+        "src_000230"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000019",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2026-09-14",
+      "sourceIds": [
+        "src_000535",
+        "src_000639"
+      ]
+    },
+    {
+      "personId": "per_000023",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2026-09-14",
+      "sourceIds": [
+        "src_000729"
+      ]
+    },
+    {
+      "personId": "per_000020",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2026-09-14",
+      "sourceIds": [
+        "src_000172",
+        "src_000200"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

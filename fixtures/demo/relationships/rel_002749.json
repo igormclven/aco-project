@@ -1,0 +1,18 @@
+{
+  "id": "rel_002749",
+  "fromId": "per_000131",
+  "toId": "per_000781",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2015-12-17",
+  "summary": "Vínculo sintético (coimputado/a): Bruno Fonseca Velasco — Carla Valero Manrique. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000355"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

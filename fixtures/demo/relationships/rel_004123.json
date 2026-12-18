@@ -1,0 +1,17 @@
+{
+  "id": "rel_004123",
+  "fromId": "per_000734",
+  "toId": "per_000709",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Mateo Arias Rubio — Ramón Madrigal Contreras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000286"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

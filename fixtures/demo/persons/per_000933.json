@@ -1,0 +1,22 @@
+{
+  "id": "per_000933",
+  "fullName": "Florencia Haro Valero",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Director de Contratación",
+      "startYear": 2020
+    }
+  ],
+  "summary": "Florencia Haro Valero es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Director de Contratación. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000331"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

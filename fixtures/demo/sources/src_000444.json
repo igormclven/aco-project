@@ -1,0 +1,17 @@
+{
+  "id": "src_000444",
+  "type": "other",
+  "tier": "C",
+  "title": "Comunicado anónimo — src_000444",
+  "publisher": "Repositorio Documental XX",
+  "url": "https://example.invalid/other/src_000444",
+  "publishedAt": "2022-05-04",
+  "jurisdiction": "XX-S",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

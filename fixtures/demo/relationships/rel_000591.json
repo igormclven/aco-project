@@ -1,0 +1,20 @@
+{
+  "id": "rel_000591",
+  "fromId": "per_000008",
+  "toId": "per_000310",
+  "type": "child",
+  "status": "disputed",
+  "startDate": "2015-09-18",
+  "endDate": "2017-01-31",
+  "summary": "Vínculo sintético (hijo/a): Guillermo Samper Torres — Antonio Ávila Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000366",
+    "src_000468"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

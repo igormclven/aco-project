@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0239",
+  "title": "Contraprestación ilícita en contrato de servicios en el puerto viejo",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-E",
+  "status": "final_conviction",
+  "statusDate": "2026-01-03",
+  "openedAt": "2023-04-23",
+  "actType": "bribery",
+  "severity": 1,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el puerto viejo. El expediente registra gravedad 1 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000350",
+    "src_000402",
+    "src_000630"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000451",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2026-01-03",
+      "sourceIds": [
+        "src_000067",
+        "src_000715"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

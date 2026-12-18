@@ -1,0 +1,17 @@
+{
+  "id": "rel_002976",
+  "fromId": "per_000001",
+  "toId": "per_000301",
+  "type": "other",
+  "status": "disputed",
+  "summary": "Vínculo sintético (vínculo documentado): Ramón Zamora Díaz — Valeria Luna Bonilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000740"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

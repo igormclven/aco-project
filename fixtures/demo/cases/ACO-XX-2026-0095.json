@@ -1,0 +1,64 @@
+{
+  "id": "ACO-XX-2026-0095",
+  "title": "Fondos educativos derivados a cuentas privadas en el llano grande",
+  "caseType": "audit",
+  "jurisdiction": "XX-C",
+  "status": "investigation",
+  "statusDate": "2026-10-10",
+  "openedAt": "2023-05-13",
+  "actType": "embezzlement",
+  "severity": 5,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el llano grande. El expediente registra gravedad 5 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000092",
+    "src_000267"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000187",
+      "role": "organizer",
+      "status": "investigation",
+      "statusDate": "2026-10-10",
+      "sourceIds": [
+        "src_000421"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000188",
+      "role": "perpetrator",
+      "status": "investigation",
+      "statusDate": "2026-10-10",
+      "sourceIds": [
+        "src_000432"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000189",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2026-10-10",
+      "sourceIds": [
+        "src_000575",
+        "src_000679"
+      ]
+    },
+    {
+      "personId": "per_000190",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2023-06-23",
+      "sourceIds": [
+        "src_000438"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

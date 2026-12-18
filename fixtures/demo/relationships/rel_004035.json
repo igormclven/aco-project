@@ -1,0 +1,19 @@
+{
+  "id": "rel_004035",
+  "fromId": "per_000505",
+  "toId": "org_030",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-01-21",
+  "summary": "Vínculo sintético (empleado/a): Óscar Santana Torralba — Logística Sierra Verde Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000350",
+    "src_000610"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

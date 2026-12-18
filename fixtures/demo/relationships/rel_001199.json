@@ -1,0 +1,18 @@
+{
+  "id": "rel_001199",
+  "fromId": "org_016",
+  "toId": "org_013",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2020-07-14",
+  "summary": "Vínculo sintético (socio/a de negocio): Tecnología Marisma de XX — Logística Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000507"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "per_000210",
+  "fullName": "Rubén Molina Martín",
+  "aliases": [
+    "El Consejero"
+  ],
+  "jurisdiction": "XX-E",
+  "publicRoles": [],
+  "summary": "Rubén Molina Martín es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000005",
+    "src_000138"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

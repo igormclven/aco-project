@@ -1,0 +1,20 @@
+{
+  "id": "rel_004241",
+  "fromId": "per_000242",
+  "toId": "org_067",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2020-03-20",
+  "endDate": "2020-09-05",
+  "summary": "Vínculo sintético (empleado/a): Guillermo Ávila Alcázar — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000138",
+    "src_000316"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

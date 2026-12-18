@@ -1,0 +1,21 @@
+{
+  "id": "rel_002437",
+  "fromId": "per_000530",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2023-01-28",
+  "caseId": "ACO-XX-2026-0041",
+  "summary": "Vínculo sintético (militancia política): Laura Olivares Parra — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000045",
+    "src_000593"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

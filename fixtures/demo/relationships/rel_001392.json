@@ -1,0 +1,17 @@
+{
+  "id": "rel_001392",
+  "fromId": "per_000645",
+  "toId": "org_095",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Valentina Belmonte González — Distribuidora Torre del Sur Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000268"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_002723",
+  "fromId": "per_000578",
+  "toId": "per_000378",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2015-07-04",
+  "endDate": "2016-11-18",
+  "caseId": "ACO-XX-2026-0198",
+  "summary": "Vínculo sintético (coimputado/a): Gloria Fuentes Mena — Arturo Madrigal Méndez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000398",
+    "src_000671"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

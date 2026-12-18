@@ -1,0 +1,15 @@
+{
+  "id": "sig_055",
+  "targetId": "per_000995",
+  "title": "Sospecha difundida en redes sobre Arturo Miranda Serrano",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Arturo Miranda Serrano.",
+  "sourceIds": [
+    "src_000334"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

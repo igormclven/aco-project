@@ -1,0 +1,17 @@
+{
+  "id": "rel_002224",
+  "fromId": "per_000447",
+  "toId": "org_047",
+  "type": "contractor",
+  "status": "disputed",
+  "summary": "Vínculo sintético (contratista): Leandro Márquez Losada — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000165"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

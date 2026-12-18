@@ -1,0 +1,18 @@
+{
+  "id": "rel_000714",
+  "fromId": "per_000143",
+  "toId": "per_000468",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Juan Solís Montero — Roberto Redondo Figueroa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000609",
+    "src_000694"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

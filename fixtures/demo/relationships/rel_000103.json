@@ -1,0 +1,18 @@
+{
+  "id": "rel_000103",
+  "fromId": "per_000893",
+  "toId": "per_000103",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2013-03-31",
+  "caseId": "ACO-XX-2026-0047",
+  "sourceIds": [
+    "src_000452"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

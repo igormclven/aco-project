@@ -1,0 +1,20 @@
+{
+  "id": "rel_001933",
+  "fromId": "per_000218",
+  "toId": "org_143",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2018-02-12",
+  "caseId": "ACO-XX-2026-0112",
+  "summary": "Vínculo sintético (empleado/a): Raquel Bonilla Rangel — Instituto Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000170",
+    "src_000419"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

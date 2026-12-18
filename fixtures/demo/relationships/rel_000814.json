@@ -1,0 +1,20 @@
+{
+  "id": "rel_000814",
+  "fromId": "per_000663",
+  "toId": "per_000983",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2022-05-22",
+  "endDate": "2022-07-30",
+  "caseId": "ACO-XX-2026-0081",
+  "summary": "Vínculo sintético (hermano/a): Natalia Terán Barajas — Sofía Barral Rodríguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000315"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

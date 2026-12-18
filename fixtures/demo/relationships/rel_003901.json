@@ -1,0 +1,17 @@
+{
+  "id": "rel_003901",
+  "fromId": "per_000216",
+  "toId": "per_000441",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Ximena Casas Bonilla — Enrique Peralta Sanabria. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000362"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004231",
+  "fromId": "per_000110",
+  "toId": "org_010",
+  "type": "director",
+  "status": "active",
+  "startDate": "2013-04-28",
+  "summary": "Vínculo sintético (director/a): Magdalena Zúñiga Pineda — Ingeniería Campo Real Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000239",
+    "src_000476",
+    "src_000660"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

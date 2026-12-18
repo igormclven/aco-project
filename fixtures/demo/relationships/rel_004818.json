@@ -1,0 +1,18 @@
+{
+  "id": "rel_004818",
+  "fromId": "per_000050",
+  "toId": "per_000500",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Leandro Cervantes Tafur — Nicolás Martínez Fonseca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000677",
+    "src_000708"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

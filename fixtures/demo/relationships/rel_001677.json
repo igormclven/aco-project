@@ -1,0 +1,19 @@
+{
+  "id": "rel_001677",
+  "fromId": "per_000354",
+  "toId": "org_129",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-05-01",
+  "caseId": "ACO-XX-2026-0187",
+  "summary": "Vínculo sintético (empleado/a): Gabriela Manrique Rangel — Cooperativa Prado Sol de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000729"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

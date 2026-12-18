@@ -1,0 +1,21 @@
+{
+  "id": "rel_002447",
+  "fromId": "per_000186",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2016-10-07",
+  "endDate": "2019-07-21",
+  "caseId": "ACO-XX-2026-0094",
+  "summary": "Vínculo sintético (militancia política): Raquel Saavedra Gálvez — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000337",
+    "src_000540"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

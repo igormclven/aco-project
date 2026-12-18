@@ -1,0 +1,18 @@
+{
+  "id": "rel_002700",
+  "fromId": "per_000142",
+  "toId": "org_117",
+  "type": "appointee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0068",
+  "summary": "Vínculo sintético (cargo designado): Luisa Robles Peña — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000625"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

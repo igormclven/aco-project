@@ -1,0 +1,18 @@
+{
+  "id": "rel_000646",
+  "fromId": "per_000109",
+  "toId": "per_000259",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Javier Becerra Solano — Rafael Fonseca Palacios. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000182",
+    "src_000269"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

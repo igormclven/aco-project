@@ -1,0 +1,31 @@
+{
+  "id": "per_000283",
+  "fullName": "Víctor Sanjuan Zorrilla",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Director de Contratación",
+      "startYear": 1999,
+      "endYear": 2017
+    },
+    {
+      "title": "Regidor Municipal",
+      "organizationId": "org_099",
+      "organizationName": "Grupo Bosque de XX",
+      "startYear": 2000,
+      "endYear": 2004
+    }
+  ],
+  "summary": "Víctor Sanjuan Zorrilla es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Director de Contratación. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000052",
+    "src_000138"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_002248",
+  "fromId": "per_000200",
+  "toId": "org_075",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2013-03-16",
+  "endDate": "2013-05-11",
+  "caseId": "ACO-XX-2026-0103",
+  "summary": "Vínculo sintético (contratista): Sofía Estrada Pedraza — Consultora Fuente Vieja S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000585"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "rel_002883",
+  "fromId": "org_077",
+  "toId": "org_090",
+  "type": "other",
+  "status": "active",
+  "sourceIds": [
+    "src_000320"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002245",
+  "fromId": "per_000631",
+  "toId": "org_031",
+  "type": "contractor",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0159",
+  "sourceIds": [
+    "src_000505",
+    "src_000665"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

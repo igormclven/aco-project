@@ -1,0 +1,19 @@
+{
+  "id": "rel_004230",
+  "fromId": "per_000780",
+  "toId": "per_000105",
+  "type": "child",
+  "status": "disputed",
+  "startDate": "2022-03-19",
+  "caseId": "ACO-XX-2026-0050",
+  "summary": "Vínculo sintético (hijo/a): Manuel Salcedo Pizarro — Mónica Carrasco Calvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000486"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

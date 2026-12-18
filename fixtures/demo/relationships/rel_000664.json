@@ -1,0 +1,18 @@
+{
+  "id": "rel_000664",
+  "fromId": "per_000844",
+  "toId": "per_000794",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Josefina Esparza Mejía — Guillermo Tapia Monroy. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000038",
+    "src_000516"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_001342",
+  "fromId": "per_000046",
+  "toId": "org_121",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2024-02-18",
+  "caseId": "ACO-XX-2026-0017",
+  "summary": "Vínculo sintético (accionista): Santiago Galindo Cantos — Energía Canal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000445",
+    "src_000647"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

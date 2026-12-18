@@ -1,0 +1,17 @@
+{
+  "id": "rel_001162",
+  "fromId": "org_015",
+  "toId": "org_099",
+  "type": "business_partner",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0164",
+  "sourceIds": [
+    "src_000557"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

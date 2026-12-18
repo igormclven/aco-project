@@ -1,0 +1,20 @@
+{
+  "id": "rel_001992",
+  "fromId": "per_000665",
+  "toId": "org_040",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2022-12-30",
+  "endDate": "2025-01-18",
+  "summary": "Vínculo sintético (empleado/a): Manuel Sánchez Tobar — Fundación Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000071",
+    "src_000446"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

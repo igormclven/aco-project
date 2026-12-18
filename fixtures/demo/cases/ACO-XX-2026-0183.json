@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0183",
+  "title": "Contraprestación ilícita en contrato de servicios en la sierra baja",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2025-07-11",
+  "openedAt": "2024-07-23",
+  "actType": "bribery",
+  "severity": 2,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en la sierra baja. El expediente registra gravedad 2 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000150",
+    "src_000491",
+    "src_000711"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000346",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2025-07-11",
+      "sourceIds": [
+        "src_000141",
+        "src_000678"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

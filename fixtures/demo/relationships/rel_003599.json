@@ -1,0 +1,19 @@
+{
+  "id": "rel_003599",
+  "fromId": "per_000510",
+  "toId": "org_010",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2015-11-10",
+  "summary": "Vínculo sintético (contratista): Lorena Bonilla Galindo — Ingeniería Campo Real Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000118"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

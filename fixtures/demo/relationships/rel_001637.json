@@ -1,0 +1,21 @@
+{
+  "id": "rel_001637",
+  "fromId": "per_000515",
+  "toId": "org_090",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2017-01-07",
+  "endDate": "2020-06-13",
+  "caseId": "ACO-XX-2026-0127",
+  "summary": "Vínculo sintético (empleado/a): Graciela Vives Trujillo — Constructora Puerto Nuevo Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000179",
+    "src_000215"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

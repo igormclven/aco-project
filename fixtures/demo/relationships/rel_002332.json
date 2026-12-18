@@ -1,0 +1,19 @@
+{
+  "id": "rel_002332",
+  "fromId": "per_000636",
+  "toId": "org_087",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2020-08-23",
+  "endDate": "2024-04-13",
+  "summary": "Vínculo sintético (militancia política): Camila Peña Montero — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000720"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_000261",
+  "fromId": "per_000403",
+  "toId": "per_000153",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Martín Pineda Vergara — Paula Maldonado Paredes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000341"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

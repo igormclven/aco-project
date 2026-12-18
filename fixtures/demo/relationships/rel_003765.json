@@ -1,0 +1,17 @@
+{
+  "id": "rel_003765",
+  "fromId": "per_000828",
+  "toId": "org_078",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Alejandro Fuentes Carrillo — Tecnología Bosque S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000478"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_000603",
+  "fromId": "per_000782",
+  "toId": "per_000107",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Verónica Medina Hernández — Pedro Bolaños Mansilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000748"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

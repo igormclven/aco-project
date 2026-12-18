@@ -1,0 +1,20 @@
+{
+  "id": "rel_003871",
+  "fromId": "per_000001",
+  "toId": "per_000004",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2020-02-18",
+  "caseId": "ACO-XX-2026-0055",
+  "summary": "Vínculo sintético (hermano/a): Ramón Zamora Díaz — Inés Rivas Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000496",
+    "src_000630"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

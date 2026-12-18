@@ -1,0 +1,25 @@
+{
+  "id": "per_000307",
+  "fullName": "Juan Grau Ávila",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Regidor Municipal",
+      "organizationId": "org_015",
+      "organizationName": "Holding Faro S.L.",
+      "startYear": 2018,
+      "endYear": 2025
+    }
+  ],
+  "summary": "Juan Grau Ávila es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Regidor Municipal en Holding Faro S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000037"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

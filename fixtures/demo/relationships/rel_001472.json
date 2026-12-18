@@ -1,0 +1,19 @@
+{
+  "id": "rel_001472",
+  "fromId": "per_000564",
+  "toId": "org_114",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2014-07-23",
+  "endDate": "2017-08-11",
+  "caseId": "ACO-XX-2026-0198",
+  "sourceIds": [
+    "src_000736"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

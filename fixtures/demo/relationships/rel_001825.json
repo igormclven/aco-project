@@ -1,0 +1,20 @@
+{
+  "id": "rel_001825",
+  "fromId": "per_000573",
+  "toId": "org_098",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2019-11-26",
+  "endDate": "2020-02-07",
+  "summary": "Vínculo sintético (empleado/a): Ruth Paz Casas — Comercializadora Horizonte S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000442",
+    "src_000515"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

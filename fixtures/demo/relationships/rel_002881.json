@@ -1,0 +1,19 @@
+{
+  "id": "rel_002881",
+  "fromId": "org_072",
+  "toId": "org_148",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2025-03-07",
+  "endDate": "2026-07-05",
+  "summary": "Vínculo sintético (vínculo documentado): Consultora Costa Azul de XX-S — Servicios Valle Norte S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

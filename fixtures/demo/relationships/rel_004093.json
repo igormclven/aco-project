@@ -1,0 +1,16 @@
+{
+  "id": "rel_004093",
+  "fromId": "per_000509",
+  "toId": "org_034",
+  "type": "director",
+  "status": "disputed",
+  "sourceIds": [
+    "src_000036"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

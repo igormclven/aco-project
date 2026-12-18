@@ -1,0 +1,18 @@
+{
+  "id": "rel_001821",
+  "fromId": "per_000248",
+  "toId": "org_123",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2024-10-31",
+  "summary": "Vínculo sintético (empleado/a): Fernanda Villegas Pérez — Servicios Fuente Vieja Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000437"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

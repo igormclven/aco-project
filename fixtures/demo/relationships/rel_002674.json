@@ -1,0 +1,17 @@
+{
+  "id": "rel_002674",
+  "fromId": "per_000428",
+  "toId": "org_078",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Fernando Castillo Paz — Tecnología Bosque S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000042"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

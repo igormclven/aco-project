@@ -1,0 +1,19 @@
+{
+  "id": "rel_004376",
+  "fromId": "org_033",
+  "toId": "org_032",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2015-11-13",
+  "summary": "Vínculo sintético (contratista): Distribuidora Robledal S.C. — Distribuidora Nieve Alta de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000016",
+    "src_000495"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

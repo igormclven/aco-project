@@ -1,0 +1,20 @@
+{
+  "id": "rel_004342",
+  "fromId": "per_000838",
+  "toId": "per_000413",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2016-03-20",
+  "endDate": "2018-11-24",
+  "summary": "Vínculo sintético (socio/a de negocio): Luisa Samper Dorado — Diego Murillo Crespo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000252",
+    "src_000284"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

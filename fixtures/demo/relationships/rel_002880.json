@@ -1,0 +1,17 @@
+{
+  "id": "rel_002880",
+  "fromId": "per_000351",
+  "toId": "per_000751",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Rosario Garcés Henríquez — Antonia Arriaga Lozano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000038"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

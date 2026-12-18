@@ -1,0 +1,19 @@
+{
+  "id": "rel_003086",
+  "fromId": "per_000014",
+  "toId": "per_000389",
+  "type": "parent",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0005",
+  "summary": "Vínculo sintético (progenitor/a): Héctor Reguera Ureña — Emilia Vera Franco. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000128",
+    "src_000248"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

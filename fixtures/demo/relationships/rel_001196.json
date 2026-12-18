@@ -1,0 +1,20 @@
+{
+  "id": "rel_001196",
+  "fromId": "per_000930",
+  "toId": "per_000030",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2018-06-28",
+  "caseId": "ACO-XX-2026-0195",
+  "summary": "Vínculo sintético (socio/a de negocio): Valeria Domínguez Olivares — Laura Alvarado Real. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000065",
+    "src_000115"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

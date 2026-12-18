@@ -1,0 +1,18 @@
+{
+  "id": "rel_003189",
+  "fromId": "per_000571",
+  "toId": "per_000846",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2012-09-18",
+  "summary": "Vínculo sintético (coimputado/a): Pablo Urbina Haro — Leandro Fontana Plaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000359"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

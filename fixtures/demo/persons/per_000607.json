@@ -1,0 +1,24 @@
+{
+  "id": "per_000607",
+  "fullName": "Gonzalo Gómez Prado",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Directora Financiera",
+      "organizationId": "org_147",
+      "organizationName": "Frente Ciudadano Claro (org_147)",
+      "startYear": 2009
+    }
+  ],
+  "summary": "Gonzalo Gómez Prado es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Directora Financiera en Frente Ciudadano Claro (org_147). Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000551"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

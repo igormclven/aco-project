@@ -1,0 +1,17 @@
+{
+  "id": "rel_002951",
+  "fromId": "per_000693",
+  "toId": "org_068",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Estela Montalvo Manrique — Cooperativa Fuente Vieja S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000217"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

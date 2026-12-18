@@ -1,0 +1,21 @@
+{
+  "id": "rel_003434",
+  "fromId": "per_000921",
+  "toId": "per_000821",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2021-08-14",
+  "caseId": "ACO-XX-2026-0047",
+  "summary": "Vínculo sintético (familiar): Carmen Rivero Jerez — David Pastor Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000124",
+    "src_000522",
+    "src_000652"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

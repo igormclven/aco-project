@@ -1,0 +1,19 @@
+{
+  "id": "rel_004645",
+  "fromId": "per_000976",
+  "toId": "org_131",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2023-08-28",
+  "summary": "Vínculo sintético (empleado/a): Lorena Torres Espinosa — Transportes Sierra Verde S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000587",
+    "src_000645"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

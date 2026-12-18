@@ -1,0 +1,17 @@
+{
+  "id": "rel_003160",
+  "fromId": "per_000179",
+  "toId": "per_000579",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Julián Claros Navarro — Sofía Posada Merino. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000092"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_002273",
+  "fromId": "per_000731",
+  "toId": "org_031",
+  "type": "contractor",
+  "status": "disputed",
+  "summary": "Vínculo sintético (contratista): Mario Camargo Chamorro — Asociación Colina Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000710"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

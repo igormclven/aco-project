@@ -1,0 +1,18 @@
+{
+  "id": "rel_001602",
+  "fromId": "per_000006",
+  "toId": "org_056",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2017-06-21",
+  "summary": "Vínculo sintético (empleado/a): Marcela Castellanos Verdejo — Holding Sierra Verde de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000029"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

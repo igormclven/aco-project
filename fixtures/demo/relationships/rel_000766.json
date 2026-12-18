@@ -1,0 +1,21 @@
+{
+  "id": "rel_000766",
+  "fromId": "per_000009",
+  "toId": "per_000872",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2019-10-20",
+  "endDate": "2022-06-22",
+  "caseId": "ACO-XX-2026-0088",
+  "summary": "Vínculo sintético (hermano/a): Jorge Valencia Prieto — Emilio Prieto Becerra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000122",
+    "src_000559"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

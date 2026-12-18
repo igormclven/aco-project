@@ -1,0 +1,18 @@
+{
+  "id": "rel_002000",
+  "fromId": "per_000197",
+  "toId": "org_147",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-12-11",
+  "summary": "Vínculo sintético (empleado/a): Natalia Cuéllar Serrano — Frente Ciudadano Claro (org_147). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000626"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

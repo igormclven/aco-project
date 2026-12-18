@@ -1,0 +1,17 @@
+{
+  "id": "rel_004964",
+  "fromId": "org_008",
+  "toId": "org_126",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Consultora Llano Grande Sociedad Anónima — Comercializadora Horizonte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000121"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

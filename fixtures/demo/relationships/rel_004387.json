@@ -1,0 +1,20 @@
+{
+  "id": "rel_004387",
+  "fromId": "per_000388",
+  "toId": "per_000363",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2014-04-17",
+  "endDate": "2017-07-17",
+  "summary": "Vínculo sintético (equipo de campaña): Gonzalo Manrique Sabater — Ruth Caballero Silva. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000160",
+    "src_000172"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

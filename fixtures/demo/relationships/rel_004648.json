@@ -1,0 +1,18 @@
+{
+  "id": "rel_004648",
+  "fromId": "per_000011",
+  "toId": "per_000964",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Gabriela Ayala Murillo — Hugo Farías Muro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000045",
+    "src_000068"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

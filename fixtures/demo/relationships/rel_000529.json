@@ -1,0 +1,18 @@
+{
+  "id": "rel_000529",
+  "fromId": "per_000345",
+  "toId": "per_000395",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2012-08-12",
+  "summary": "Vínculo sintético (progenitor/a): Laura Vega Cobos — Pedro Uribe Márquez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000322"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

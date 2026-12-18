@@ -1,0 +1,20 @@
+{
+  "id": "rel_004503",
+  "fromId": "per_000901",
+  "toId": "org_087",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2015-06-17",
+  "endDate": "2018-04-13",
+  "summary": "Vínculo sintético (militancia política): Leticia Escalante Martín — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000327",
+    "src_000585"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

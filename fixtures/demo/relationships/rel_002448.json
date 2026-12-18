@@ -1,0 +1,17 @@
+{
+  "id": "rel_002448",
+  "fromId": "per_000288",
+  "toId": "org_003",
+  "type": "political_party",
+  "status": "disputed",
+  "summary": "Vínculo sintético (militancia política): Rubén Alfaro Cabrera — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000090"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

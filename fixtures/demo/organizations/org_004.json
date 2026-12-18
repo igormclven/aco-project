@@ -1,0 +1,17 @@
+{
+  "id": "org_004",
+  "name": "Servicios Sendero Ciudadana",
+  "kind": "ngo",
+  "jurisdiction": "XX-S",
+  "summary": "Organización sintética ficticia (organización ciudadana) del ámbito de gestión de residuos con sede en Región Sur de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000244",
+    "src_000377"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

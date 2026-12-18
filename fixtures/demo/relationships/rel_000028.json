@@ -1,0 +1,19 @@
+{
+  "id": "rel_000028",
+  "fromId": "per_000818",
+  "toId": "per_000028",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Tomás Farías Borrego — Ana Galindo Nieto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000373",
+    "src_000410",
+    "src_000526"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

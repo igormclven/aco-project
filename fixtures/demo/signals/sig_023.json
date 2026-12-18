@@ -1,0 +1,15 @@
+{
+  "id": "sig_023",
+  "targetId": "per_000963",
+  "title": "Señalamiento en foro público sobre Sebastián Roca Enríquez",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Sebastián Roca Enríquez.",
+  "sourceIds": [
+    "src_000713"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

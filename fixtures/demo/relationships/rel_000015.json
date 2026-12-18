@@ -1,0 +1,20 @@
+{
+  "id": "rel_000015",
+  "fromId": "per_000805",
+  "toId": "per_000015",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2025-08-07",
+  "endDate": "2026-06-11",
+  "summary": "Vínculo sintético (hermano/a): Valeria Montero Soto — Eduardo Roldán Castañeda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000237",
+    "src_000242"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

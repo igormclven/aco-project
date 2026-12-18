@@ -1,0 +1,16 @@
+{
+  "id": "src_000381",
+  "type": "court",
+  "tier": "A",
+  "title": "Sentencia interlocutoria — src_000381",
+  "publisher": "Sala de Apelaciones Ficticia",
+  "url": "https://example.invalid/court/src_000381",
+  "publishedAt": "2018-07-09",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

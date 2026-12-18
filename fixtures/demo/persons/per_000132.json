@@ -1,0 +1,23 @@
+{
+  "id": "per_000132",
+  "fullName": "Salvador Leal Cano",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Comisionado de Servicios",
+      "organizationId": "org_009",
+      "organizationName": "Constructora Valle Norte de XX"
+    }
+  ],
+  "summary": "Salvador Leal Cano es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Comisionado de Servicios en Constructora Valle Norte de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000401"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

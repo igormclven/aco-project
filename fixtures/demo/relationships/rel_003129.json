@@ -1,0 +1,18 @@
+{
+  "id": "rel_003129",
+  "fromId": "per_000330",
+  "toId": "org_055",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Pilar Sáenz Jerez — Cooperativa Saltos S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000270",
+    "src_000730"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

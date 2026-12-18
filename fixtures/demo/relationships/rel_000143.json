@@ -1,0 +1,20 @@
+{
+  "id": "rel_000143",
+  "fromId": "per_000933",
+  "toId": "per_000143",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2021-03-16",
+  "endDate": "2025-01-13",
+  "summary": "Vínculo sintético (coimputado/a): Florencia Haro Valero — Juan Solís Montero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000251",
+    "src_000651"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

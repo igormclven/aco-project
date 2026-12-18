@@ -1,0 +1,17 @@
+{
+  "id": "org_034",
+  "name": "Instituto Alameda Ciudadana",
+  "kind": "ngo",
+  "jurisdiction": "XX-C",
+  "summary": "Organización sintética ficticia (organización ciudadana) del ámbito de servicios sociales con sede en Distrito Central de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000038",
+    "src_000607"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004318",
+  "fromId": "per_000696",
+  "toId": "org_121",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2016-02-15",
+  "endDate": "2018-02-12",
+  "summary": "Vínculo sintético (contratista): Pablo Torre Arriaga — Energía Canal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000070",
+    "src_000185"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

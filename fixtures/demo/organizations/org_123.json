@@ -1,0 +1,16 @@
+{
+  "id": "org_123",
+  "name": "Servicios Fuente Vieja Sociedad Cooperativa",
+  "kind": "company",
+  "jurisdiction": "XX-N",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de logística con sede en Región Norte de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000340"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

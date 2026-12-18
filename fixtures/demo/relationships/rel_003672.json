@@ -1,0 +1,19 @@
+{
+  "id": "rel_003672",
+  "fromId": "per_000720",
+  "toId": "per_000645",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2021-04-09",
+  "summary": "Vínculo sintético (hermano/a): Felipe Nieves Polo — Valentina Belmonte González. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000322",
+    "src_000425"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

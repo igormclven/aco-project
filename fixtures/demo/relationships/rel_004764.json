@@ -1,0 +1,19 @@
+{
+  "id": "rel_004764",
+  "fromId": "per_000380",
+  "toId": "per_000030",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2019-03-06",
+  "endDate": "2022-01-31",
+  "summary": "Vínculo sintético (familiar): Elena Vélez Pizarro — Laura Alvarado Real. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000510"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

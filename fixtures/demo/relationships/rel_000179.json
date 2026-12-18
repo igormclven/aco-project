@@ -1,0 +1,17 @@
+{
+  "id": "rel_000179",
+  "fromId": "per_000989",
+  "toId": "per_000179",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Víctor Zavala Cordero — Julián Claros Navarro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000467"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

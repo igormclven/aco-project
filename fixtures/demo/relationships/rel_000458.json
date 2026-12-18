@@ -1,0 +1,18 @@
+{
+  "id": "rel_000458",
+  "fromId": "per_000118",
+  "toId": "per_000193",
+  "type": "parent",
+  "status": "disputed",
+  "summary": "Vínculo sintético (progenitor/a): Mónica Gaitán Salazar — Silvia Solís Chaparro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000543",
+    "src_000571"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

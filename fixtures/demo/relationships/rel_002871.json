@@ -1,0 +1,19 @@
+{
+  "id": "rel_002871",
+  "fromId": "org_145",
+  "toId": "org_045",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2017-10-17",
+  "endDate": "2020-11-13",
+  "sourceIds": [
+    "src_000052",
+    "src_000099"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

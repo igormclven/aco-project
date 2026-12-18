@@ -1,0 +1,17 @@
+{
+  "id": "rel_000989",
+  "fromId": "per_000273",
+  "toId": "per_000248",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Teresa Polo Portillo — Fernanda Villegas Pérez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000117"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

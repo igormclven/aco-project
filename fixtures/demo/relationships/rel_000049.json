@@ -1,0 +1,18 @@
+{
+  "id": "rel_000049",
+  "fromId": "per_000839",
+  "toId": "per_000048",
+  "type": "other",
+  "status": "active",
+  "startDate": "2023-07-01",
+  "summary": "Vínculo sintético (vínculo documentado): Federico Peralta Real — Margarita Serna Cabrera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000037"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

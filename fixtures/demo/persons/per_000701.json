@@ -1,0 +1,18 @@
+{
+  "id": "per_000701",
+  "fullName": "Jorge Gordillo Galindo",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Jorge Gordillo Galindo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000021",
+    "src_000458"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_004011",
+  "fromId": "per_000382",
+  "toId": "org_032",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Andrés Gil Flores — Distribuidora Nieve Alta de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000260"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

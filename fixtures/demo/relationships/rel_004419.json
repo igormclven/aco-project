@@ -1,0 +1,18 @@
+{
+  "id": "rel_004419",
+  "fromId": "per_000005",
+  "toId": "per_000904",
+  "type": "co_defendant",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0238",
+  "summary": "Vínculo sintético (coimputado/a): Samuel Giménez Amaya — Luis Ulloa Ballesteros. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000060"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001090",
+  "fromId": "org_060",
+  "toId": "org_118",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Constructora Saltos S.A. — Instituto Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000086",
+    "src_000411"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

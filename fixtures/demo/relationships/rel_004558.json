@@ -1,0 +1,20 @@
+{
+  "id": "rel_004558",
+  "fromId": "per_000926",
+  "toId": "org_101",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2025-12-31",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Santiago Sevilla Casado — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000111",
+    "src_000155"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

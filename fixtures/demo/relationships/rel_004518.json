@@ -1,0 +1,18 @@
+{
+  "id": "rel_004518",
+  "fromId": "per_000964",
+  "toId": "per_000544",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Hugo Farías Muro — Fernando Aguirre Rayo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000200",
+    "src_000620"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

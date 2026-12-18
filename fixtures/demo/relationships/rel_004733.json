@@ -1,0 +1,19 @@
+{
+  "id": "rel_004733",
+  "fromId": "per_000042",
+  "toId": "per_000667",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2016-01-04",
+  "summary": "Vínculo sintético (cónyuge): Joaquín Reina Chacón — Sergio Cedano Cervantes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000305",
+    "src_000402"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001228",
+  "fromId": "org_115",
+  "toId": "org_045",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2015-09-20",
+  "endDate": "2019-02-04",
+  "sourceIds": [
+    "src_000617"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002599",
+  "fromId": "per_000060",
+  "toId": "per_000685",
+  "type": "campaign",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0216",
+  "summary": "Vínculo sintético (equipo de campaña): Federico Domingo Escobar — Ricardo Urbina Grau. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000652"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

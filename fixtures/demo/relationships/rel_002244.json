@@ -1,0 +1,17 @@
+{
+  "id": "rel_002244",
+  "fromId": "per_000058",
+  "toId": "org_108",
+  "type": "contractor",
+  "status": "disputed",
+  "summary": "Vínculo sintético (contratista): Bruno Rivera Segura — Consultora Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000698"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

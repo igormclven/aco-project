@@ -1,0 +1,20 @@
+{
+  "id": "rel_001785",
+  "fromId": "per_000414",
+  "toId": "org_089",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-04-26",
+  "caseId": "ACO-XX-2026-0217",
+  "summary": "Vínculo sintético (empleado/a): Sergio Balboa Madrid — Cooperativa Colina de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000069",
+    "src_000461"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

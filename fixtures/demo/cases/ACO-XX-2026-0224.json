@@ -1,0 +1,54 @@
+{
+  "id": "ACO-XX-2026-0224",
+  "title": "Licitación amañada de servicios de limpieza en el llano grande",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2021-01-21",
+  "openedAt": "2018-01-17",
+  "actType": "public_procurement_fraud",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el llano grande. El expediente registra gravedad 4 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000145",
+    "src_000390",
+    "src_000509"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000050",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2021-01-21",
+      "sourceIds": [
+        "src_000127",
+        "src_000346"
+      ]
+    },
+    {
+      "personId": "per_000426",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2021-01-21",
+      "sourceIds": [
+        "src_000459",
+        "src_000479"
+      ]
+    },
+    {
+      "personId": "per_000427",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2021-01-21",
+      "sourceIds": [
+        "src_000136"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

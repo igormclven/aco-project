@@ -1,0 +1,53 @@
+{
+  "id": "ACO-XX-2026-0018",
+  "title": "Uso irregular de recursos de emergencia en el puerto viejo",
+  "caseType": "audit",
+  "jurisdiction": "XX-S",
+  "status": "charges",
+  "statusDate": "2025-09-15",
+  "openedAt": "2022-07-18",
+  "actType": "embezzlement",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el puerto viejo. El expediente registra gravedad 4 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000251",
+    "src_000637"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000047",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2025-09-15",
+      "sourceIds": [
+        "src_000311",
+        "src_000715"
+      ]
+    },
+    {
+      "personId": "per_000048",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2025-09-15",
+      "sourceIds": [
+        "src_000351"
+      ]
+    },
+    {
+      "personId": "per_000049",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2025-09-15",
+      "sourceIds": [
+        "src_000187",
+        "src_000251"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

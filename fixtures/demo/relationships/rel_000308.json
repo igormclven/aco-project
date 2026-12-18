@@ -1,0 +1,18 @@
+{
+  "id": "rel_000308",
+  "fromId": "per_000588",
+  "toId": "per_000613",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2014-04-14",
+  "summary": "Vínculo sintético (cónyuge): Óscar Colmenares Farías — Graciela Montalvo Coronado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000386"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

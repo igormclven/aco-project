@@ -1,0 +1,21 @@
+{
+  "id": "rel_001533",
+  "fromId": "per_000233",
+  "toId": "org_008",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2016-02-14",
+  "endDate": "2016-04-09",
+  "caseId": "ACO-XX-2026-0120",
+  "summary": "Vínculo sintético (director/a): Ariadna Arias Pedraza — Consultora Llano Grande Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000401",
+    "src_000531"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

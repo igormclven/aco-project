@@ -1,0 +1,16 @@
+{
+  "id": "sig_050",
+  "targetId": "per_000990",
+  "title": "Señalamiento en foro público sobre Iván Salas Ávila",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Iván Salas Ávila.",
+  "sourceIds": [
+    "src_000013",
+    "src_000733"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_004602",
+  "fromId": "per_000081",
+  "toId": "org_031",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Iván Salas Cano — Asociación Colina Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000307"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

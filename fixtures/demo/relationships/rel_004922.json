@@ -1,0 +1,18 @@
+{
+  "id": "rel_004922",
+  "fromId": "per_000703",
+  "toId": "org_103",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Emilio Puentes Lira — Grupo Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000276",
+    "src_000730"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

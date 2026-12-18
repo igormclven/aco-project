@@ -1,0 +1,19 @@
+{
+  "id": "rel_003118",
+  "fromId": "per_000352",
+  "toId": "org_002",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2016-11-09",
+  "summary": "Vínculo sintético (contratista): Victoria Isaza Paredes — Inversora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000028",
+    "src_000530"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

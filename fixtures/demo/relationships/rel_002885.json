@@ -1,0 +1,18 @@
+{
+  "id": "rel_002885",
+  "fromId": "per_000726",
+  "toId": "per_000476",
+  "type": "other",
+  "status": "active",
+  "startDate": "2014-07-23",
+  "summary": "Vínculo sintético (vínculo documentado): Susana Pineda Rivas — Roberto Carrillo Escudero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000339"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

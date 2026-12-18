@@ -1,0 +1,21 @@
+{
+  "id": "rel_003503",
+  "fromId": "per_000893",
+  "toId": "per_000643",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2020-09-21",
+  "endDate": "2023-03-24",
+  "summary": "Vínculo sintético (cónyuge): Salvador Reguera Yáñez — Mario Escobar Mena. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000058",
+    "src_000227",
+    "src_000353"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

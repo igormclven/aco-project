@@ -1,0 +1,18 @@
+{
+  "id": "rel_000096",
+  "fromId": "per_000886",
+  "toId": "per_000096",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2018-07-01",
+  "summary": "Vínculo sintético (familiar): Esteban Saavedra Nieves — Mario Escudero Madrigal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000272"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_004454",
+  "fromId": "per_000252",
+  "toId": "org_077",
+  "type": "director",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0130",
+  "summary": "Vínculo sintético (director/a): Yolanda Borbón Serrano — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000369"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

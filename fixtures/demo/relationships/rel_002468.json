@@ -1,0 +1,18 @@
+{
+  "id": "rel_002468",
+  "fromId": "per_000685",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2019-02-16",
+  "summary": "Vínculo sintético (militancia política): Ricardo Urbina Grau — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000415"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

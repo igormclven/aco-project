@@ -1,0 +1,17 @@
+{
+  "id": "src_000153",
+  "type": "social_media",
+  "tier": "C",
+  "title": "Hilo en red social — src_000153",
+  "publisher": "Red Social Ficticia",
+  "url": "https://example.invalid/social_media/src_000153",
+  "publishedAt": "2019-02-18",
+  "retrievedAt": "2019-03-28",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

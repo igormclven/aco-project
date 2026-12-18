@@ -1,0 +1,20 @@
+{
+  "id": "rel_002126",
+  "fromId": "per_000559",
+  "toId": "org_109",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-02-06",
+  "endDate": "2016-07-16",
+  "summary": "Vínculo sintético (empleado/a): Valentina Ureña Ponce — Consultora Fuente Vieja de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000197",
+    "src_000217"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

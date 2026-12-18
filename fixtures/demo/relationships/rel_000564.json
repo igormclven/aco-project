@@ -1,0 +1,18 @@
+{
+  "id": "rel_000564",
+  "fromId": "per_000067",
+  "toId": "per_000417",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Raquel Bustamante Fuentes — Mónica Villalobos Franco. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000031",
+    "src_000156"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

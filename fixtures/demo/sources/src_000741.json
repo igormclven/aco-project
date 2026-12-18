@@ -1,0 +1,16 @@
+{
+  "id": "src_000741",
+  "type": "court",
+  "tier": "A",
+  "title": "Sentencia interlocutoria — src_000741",
+  "publisher": "Juzgado Ficticio de Primera Instancia",
+  "url": "https://example.invalid/court/src_000741",
+  "publishedAt": "2023-02-19",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

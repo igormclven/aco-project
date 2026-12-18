@@ -1,0 +1,25 @@
+{
+  "id": "per_000148",
+  "fullName": "Daniela Iriarte Espinosa",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_144",
+      "organizationName": "Fondo Monte Claro Ciudadana",
+      "startYear": 1998,
+      "endYear": 2004
+    }
+  ],
+  "summary": "Daniela Iriarte Espinosa es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Fondo Monte Claro Ciudadana. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000426"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

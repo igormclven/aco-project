@@ -1,0 +1,18 @@
+{
+  "id": "rel_001903",
+  "fromId": "per_000501",
+  "toId": "org_001",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Inés Delgado Matos — Holding Saltos Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000147",
+    "src_000632"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

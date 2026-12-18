@@ -1,0 +1,17 @@
+{
+  "id": "src_000074",
+  "type": "other",
+  "tier": "C",
+  "title": "Documento filtrado sin verificar — src_000074",
+  "publisher": "Archivo Ciudadano Ficticio",
+  "url": "https://example.invalid/other/src_000074",
+  "publishedAt": "2026-02-21",
+  "retrievedAt": "2026-02-22",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

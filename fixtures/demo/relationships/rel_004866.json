@@ -1,0 +1,20 @@
+{
+  "id": "rel_004866",
+  "fromId": "per_000911",
+  "toId": "org_061",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-01-17",
+  "caseId": "ACO-XX-2026-0139",
+  "summary": "Vínculo sintético (empleado/a): Sandra Blanco Guerrero — Constructora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000025",
+    "src_000660"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

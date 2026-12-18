@@ -1,0 +1,20 @@
+{
+  "id": "rel_000516",
+  "fromId": "per_000366",
+  "toId": "per_000716",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2023-07-10",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (progenitor/a): Gonzalo Ochoa Tafur — Rebeca Rincón Lobo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000198",
+    "src_000300"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

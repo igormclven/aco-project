@@ -1,0 +1,19 @@
+{
+  "id": "rel_003641",
+  "fromId": "per_000783",
+  "toId": "per_000908",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2024-06-11",
+  "summary": "Vínculo sintético (vínculo documentado): Lorenzo Parra Dávila — Ángela Pascual Aragón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000165",
+    "src_000336"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

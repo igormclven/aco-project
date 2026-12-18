@@ -1,0 +1,19 @@
+{
+  "id": "rel_003408",
+  "fromId": "per_000856",
+  "toId": "per_000181",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2023-05-31",
+  "endDate": "2026-03-09",
+  "summary": "Vínculo sintético (hermano/a): Jorge Romo Somoza — Nicolás Mera Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000157"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

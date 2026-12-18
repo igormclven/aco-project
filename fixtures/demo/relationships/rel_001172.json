@@ -1,0 +1,18 @@
+{
+  "id": "rel_001172",
+  "fromId": "per_000315",
+  "toId": "per_000815",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2015-09-13",
+  "summary": "Vínculo sintético (socio/a de negocio): Mateo Ávila Lugo — Amalia Nava Monroy. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000677"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

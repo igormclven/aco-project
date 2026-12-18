@@ -1,0 +1,18 @@
+{
+  "id": "rel_000686",
+  "fromId": "per_000637",
+  "toId": "per_000587",
+  "type": "child",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hijo/a): Gloria Reguera Rivas — Verónica Solano Salgado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000167",
+    "src_000649"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

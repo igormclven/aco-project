@@ -1,0 +1,19 @@
+{
+  "id": "rel_000594",
+  "fromId": "per_000264",
+  "toId": "per_000689",
+  "type": "child",
+  "status": "active",
+  "startDate": "2024-08-05",
+  "summary": "Vínculo sintético (hijo/a): Cecilia Salcedo Moya — David Amaya Campos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000348",
+    "src_000697"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

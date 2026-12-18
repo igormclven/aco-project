@@ -1,0 +1,18 @@
+{
+  "id": "rel_004643",
+  "fromId": "per_000422",
+  "toId": "per_000147",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Ignacio Núñez Mansilla — Alejandra Cossío Carrillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000037",
+    "src_000641"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

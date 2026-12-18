@@ -1,0 +1,19 @@
+{
+  "id": "rel_001922",
+  "fromId": "per_000473",
+  "toId": "org_048",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2013-05-17",
+  "summary": "Vínculo sintético (empleado/a): Clara Murillo Miranda — Comercializadora Canal S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000260",
+    "src_000263"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

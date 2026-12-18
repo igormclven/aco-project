@@ -1,0 +1,20 @@
+{
+  "id": "rel_001276",
+  "fromId": "per_000579",
+  "toId": "per_000779",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2025-05-27",
+  "caseId": "ACO-XX-2026-0061",
+  "summary": "Vínculo sintético (socio/a de negocio): Sofía Posada Merino — Graciela Salcedo Cabrera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000112",
+    "src_000551"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

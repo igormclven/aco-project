@@ -1,0 +1,20 @@
+{
+  "id": "rel_001151",
+  "fromId": "org_006",
+  "toId": "org_110",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2013-03-07",
+  "endDate": "2014-10-25",
+  "summary": "Vínculo sintético (socio/a de negocio): Comercializadora Cumbre de XX — Constructora Nieve Alta Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000255",
+    "src_000507"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

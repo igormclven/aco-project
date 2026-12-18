@@ -1,0 +1,73 @@
+{
+  "id": "ACO-XX-2026-0053",
+  "title": "Activos omitidos ante control público en el puerto viejo",
+  "caseType": "administrative",
+  "jurisdiction": "XX-E",
+  "status": "final_sanction",
+  "statusDate": "2025-08-17",
+  "openedAt": "2024-04-07",
+  "actType": "asset_concealment",
+  "severity": 5,
+  "summary": "Caso sintético de materia administrativa sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el puerto viejo. El expediente registra gravedad 5 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000151",
+    "src_000228",
+    "src_000440"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000110",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2025-08-17",
+      "sourceIds": [
+        "src_000115",
+        "src_000401"
+      ]
+    },
+    {
+      "personId": "per_000053",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2025-08-17",
+      "sourceIds": [
+        "src_000131"
+      ]
+    },
+    {
+      "personId": "per_000111",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2025-08-17",
+      "sourceIds": [
+        "src_000180",
+        "src_000598"
+      ]
+    },
+    {
+      "personId": "per_000112",
+      "role": "perpetrator",
+      "status": "final_sanction",
+      "statusDate": "2025-08-17",
+      "sourceIds": [
+        "src_000436",
+        "src_000470"
+      ]
+    },
+    {
+      "personId": "per_000014",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2025-08-17",
+      "sourceIds": [
+        "src_000001"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

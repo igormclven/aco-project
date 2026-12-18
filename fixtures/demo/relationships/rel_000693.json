@@ -1,0 +1,21 @@
+{
+  "id": "rel_000693",
+  "fromId": "per_000084",
+  "toId": "per_000634",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2018-07-03",
+  "endDate": "2022-08-25",
+  "caseId": "ACO-XX-2026-0147",
+  "summary": "Vínculo sintético (hijo/a): Héctor Díaz Cuadrado — Lorenzo Vallejo Rangel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000333",
+    "src_000538"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

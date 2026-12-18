@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0029",
+  "title": "Designación de allegados en dirección en el distrito central",
+  "caseType": "administrative",
+  "jurisdiction": "XX-E",
+  "status": "trial",
+  "statusDate": "2026-09-19",
+  "openedAt": "2023-01-29",
+  "actType": "nepotism",
+  "severity": 1,
+  "summary": "Caso sintético de materia administrativa sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en el distrito central. El expediente registra gravedad 1 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000121",
+    "src_000395"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000069",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2026-09-19",
+      "sourceIds": [
+        "src_000607"
+      ]
+    },
+    {
+      "personId": "per_000070",
+      "role": "collaborator",
+      "status": "trial",
+      "statusDate": "2026-09-19",
+      "sourceIds": [
+        "src_000143",
+        "src_000628"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

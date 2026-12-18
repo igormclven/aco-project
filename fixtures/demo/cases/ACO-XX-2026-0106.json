@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0106",
+  "title": "Autorizaciones fuera de procedimiento en la costa sur",
+  "caseType": "administrative",
+  "jurisdiction": "XX-C",
+  "status": "final_acquittal",
+  "statusDate": "2022-02-02",
+  "openedAt": "2021-02-18",
+  "actType": "abuse_of_function",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en la costa sur. El expediente registra gravedad 4 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000120",
+    "src_000214",
+    "src_000262",
+    "src_000570"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000203",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2022-02-02",
+      "sourceIds": [
+        "src_000676"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_004496",
+  "fromId": "org_103",
+  "toId": "org_143",
+  "type": "other",
+  "status": "active",
+  "startDate": "2024-01-03",
+  "summary": "Vínculo sintético (vínculo documentado): Grupo Nieve Alta S.L. — Instituto Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000099"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

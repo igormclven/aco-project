@@ -1,0 +1,18 @@
+{
+  "id": "rel_003727",
+  "fromId": "per_000562",
+  "toId": "per_000087",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Manuela Alcázar Romo — Sandra Madrigal Hernández. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000406",
+    "src_000455"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

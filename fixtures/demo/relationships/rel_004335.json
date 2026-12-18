@@ -1,0 +1,18 @@
+{
+  "id": "rel_004335",
+  "fromId": "per_000563",
+  "toId": "org_088",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Silvia Lozano Madrid — Instituto Estuario Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000607",
+    "src_000651"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

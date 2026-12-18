@@ -1,0 +1,17 @@
+{
+  "id": "rel_004618",
+  "fromId": "per_000848",
+  "toId": "org_048",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Emilio Escudero Castillo — Comercializadora Canal S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000685"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "org_125",
+  "name": "Instituto Mirador S.C.",
+  "kind": "company",
+  "jurisdiction": "XX-S",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de tecnología con sede en Región Sur de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000642"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

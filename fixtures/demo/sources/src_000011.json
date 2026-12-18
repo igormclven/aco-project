@@ -1,0 +1,17 @@
+{
+  "id": "src_000011",
+  "type": "court",
+  "tier": "A",
+  "title": "Auto de procesamiento — src_000011",
+  "publisher": "Juzgado Ficticio de Primera Instancia",
+  "url": "https://example.invalid/court/src_000011",
+  "publishedAt": "2025-05-10",
+  "retrievedAt": "2025-06-24",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

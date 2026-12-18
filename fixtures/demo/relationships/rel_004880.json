@@ -1,0 +1,18 @@
+{
+  "id": "rel_004880",
+  "fromId": "per_000220",
+  "toId": "org_095",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Salvador Orellana Aguirre — Distribuidora Torre del Sur Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000700",
+    "src_000750"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

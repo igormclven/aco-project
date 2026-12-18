@@ -1,0 +1,18 @@
+{
+  "id": "rel_001382",
+  "fromId": "per_000367",
+  "toId": "org_117",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2024-10-07",
+  "summary": "Vínculo sintético (accionista): Rafael Santamaría Gómez — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000208"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

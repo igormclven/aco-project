@@ -1,0 +1,20 @@
+{
+  "id": "rel_000932",
+  "fromId": "per_000298",
+  "toId": "per_000148",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2012-11-19",
+  "caseId": "ACO-XX-2026-0154",
+  "summary": "Vínculo sintético (familiar): Fernando Claros Reguera — Daniela Iriarte Espinosa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000328",
+    "src_000661"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

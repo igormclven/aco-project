@@ -1,0 +1,19 @@
+{
+  "id": "rel_002626",
+  "fromId": "per_000112",
+  "toId": "per_000912",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2024-01-16",
+  "summary": "Vínculo sintético (equipo de campaña): David Ramos Roca — Fernanda Franco Saucedo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000179",
+    "src_000550"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

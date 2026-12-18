@@ -1,0 +1,17 @@
+{
+  "id": "rel_003360",
+  "fromId": "per_000912",
+  "toId": "org_137",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Fernanda Franco Saucedo — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000625"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001493",
+  "fromId": "per_000849",
+  "toId": "org_124",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Silvia Iriarte Alcázar — Constructora Fuente Vieja Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000536",
+    "src_000668"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

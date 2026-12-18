@@ -1,0 +1,19 @@
+{
+  "id": "rel_000976",
+  "fromId": "per_000897",
+  "toId": "per_000247",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2024-05-28",
+  "summary": "Vínculo sintético (familiar): Lucas García Téllez — Josefina Sanjuan Pedraza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000500",
+    "src_000685"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

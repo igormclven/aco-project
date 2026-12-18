@@ -1,0 +1,19 @@
+{
+  "id": "rel_001224",
+  "fromId": "per_000010",
+  "toId": "per_000924",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2014-08-05",
+  "caseId": "ACO-XX-2026-0194",
+  "summary": "Vínculo sintético (socio/a de negocio): Gabriel Gallardo Alfaro — Sandra Sanjuan Fuentes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000160"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

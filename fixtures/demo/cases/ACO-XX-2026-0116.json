@@ -1,0 +1,64 @@
+{
+  "id": "ACO-XX-2026-0116",
+  "title": "Causas conexas de la investigación en el puerto viejo",
+  "caseType": "audit",
+  "jurisdiction": "XX-C",
+  "status": "final_acquittal",
+  "statusDate": "2021-11-18",
+  "openedAt": "2019-12-10",
+  "actType": "other",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el puerto viejo. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000097",
+    "src_000749"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000224",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2021-11-18",
+      "sourceIds": [
+        "src_000419",
+        "src_000471"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000225",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2021-11-18",
+      "sourceIds": [
+        "src_000385"
+      ]
+    },
+    {
+      "personId": "per_000226",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2021-11-18",
+      "sourceIds": [
+        "src_000136"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000227",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2021-11-18",
+      "sourceIds": [
+        "src_000493",
+        "src_000599"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

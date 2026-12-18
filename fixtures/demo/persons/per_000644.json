@@ -1,0 +1,25 @@
+{
+  "id": "per_000644",
+  "fullName": "Teresa Esquivel Carrillo",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Secretaria de Planificación",
+      "organizationId": "org_073",
+      "organizationName": "Tecnología Bosque Sociedad Cooperativa",
+      "startYear": 2015
+    }
+  ],
+  "summary": "Teresa Esquivel Carrillo es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Secretaria de Planificación en Tecnología Bosque Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000422",
+    "src_000588"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_002660",
+  "fromId": "per_000092",
+  "toId": "org_092",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2025-06-12",
+  "endDate": "2025-08-11",
+  "caseId": "ACO-XX-2026-0110",
+  "summary": "Vínculo sintético (cargo designado): Antonia Hidalgo Dorado — Constructora Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000726"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_003563",
+  "fromId": "per_000375",
+  "toId": "org_150",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Ignacio Colmenares Redondo — Holding Horizonte S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000487",
+    "src_000698"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

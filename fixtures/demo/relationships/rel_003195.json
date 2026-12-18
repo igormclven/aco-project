@@ -1,0 +1,20 @@
+{
+  "id": "rel_003195",
+  "fromId": "per_000567",
+  "toId": "org_117",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2025-01-26",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Lucas Salgado Rueda — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000145",
+    "src_000221"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

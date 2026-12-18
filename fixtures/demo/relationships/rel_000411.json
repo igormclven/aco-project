@@ -1,0 +1,20 @@
+{
+  "id": "rel_000411",
+  "fromId": "per_000451",
+  "toId": "per_000326",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2021-02-01",
+  "endDate": "2023-11-04",
+  "summary": "Vínculo sintético (progenitor/a): Miguel Mora Prado — Lucas Esquivel Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000110",
+    "src_000541"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

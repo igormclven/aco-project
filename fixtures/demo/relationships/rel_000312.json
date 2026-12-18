@@ -1,0 +1,19 @@
+{
+  "id": "rel_000312",
+  "fromId": "per_000011",
+  "toId": "per_000439",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2016-06-22",
+  "summary": "Vínculo sintético (cónyuge): Gabriela Ayala Murillo — Fernanda Arce Isaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000510",
+    "src_000582"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

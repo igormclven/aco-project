@@ -1,0 +1,18 @@
+{
+  "id": "rel_000412",
+  "fromId": "per_000555",
+  "toId": "per_000130",
+  "type": "parent",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0060",
+  "summary": "Vínculo sintético (progenitor/a): Ramón Aguirre Herrera — Elena Mora Rueda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000198"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

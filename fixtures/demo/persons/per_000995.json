@@ -1,0 +1,25 @@
+{
+  "id": "per_000995",
+  "fullName": "Arturo Miranda Serrano",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Responsable de Adjudicaciones",
+      "organizationId": "org_147",
+      "organizationName": "Frente Ciudadano Claro (org_147)",
+      "startYear": 2013,
+      "endYear": 2022
+    }
+  ],
+  "summary": "Arturo Miranda Serrano es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Responsable de Adjudicaciones en Frente Ciudadano Claro (org_147). Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000142"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

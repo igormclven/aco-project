@@ -1,0 +1,18 @@
+{
+  "id": "rel_004076",
+  "fromId": "per_000431",
+  "toId": "per_000931",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2017-07-19",
+  "summary": "Vínculo sintético (coimputado/a): Carlos Cifuentes Ferrer — Rafael Bravo Huerta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000071"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002298",
+  "fromId": "per_000375",
+  "toId": "org_125",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2014-12-17",
+  "summary": "Vínculo sintético (contratista): Ignacio Colmenares Redondo — Instituto Mirador S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000491"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

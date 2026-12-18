@@ -1,0 +1,19 @@
+{
+  "id": "rel_001774",
+  "fromId": "per_000209",
+  "toId": "org_059",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-11-18",
+  "summary": "Vínculo sintético (empleado/a): Silvia Torralba Ocaña — Inversora Bahía Blanca de XX-N. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000299",
+    "src_000705"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000532",
+  "fromId": "per_000488",
+  "toId": "per_000463",
+  "type": "parent",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0249",
+  "summary": "Vínculo sintético (progenitor/a): Adriana Cifuentes Gómez — María Sanabria Martín. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000445"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

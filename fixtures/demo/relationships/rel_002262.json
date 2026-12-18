@@ -1,0 +1,20 @@
+{
+  "id": "rel_002262",
+  "fromId": "per_000077",
+  "toId": "org_127",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2024-02-25",
+  "endDate": "2024-05-17",
+  "caseId": "ACO-XX-2026-0033",
+  "sourceIds": [
+    "src_000088",
+    "src_000592"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

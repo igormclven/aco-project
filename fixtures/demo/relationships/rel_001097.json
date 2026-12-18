@@ -1,0 +1,20 @@
+{
+  "id": "rel_001097",
+  "fromId": "per_000699",
+  "toId": "per_000024",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2022-12-30",
+  "caseId": "ACO-XX-2026-0008",
+  "summary": "Vínculo sintético (socio/a de negocio): Ignacio Farías Sosa — Tomás Ponce Domínguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000369",
+    "src_000650"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

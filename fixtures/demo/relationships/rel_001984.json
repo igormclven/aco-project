@@ -1,0 +1,20 @@
+{
+  "id": "rel_001984",
+  "fromId": "per_000675",
+  "toId": "org_025",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2022-02-08",
+  "endDate": "2023-04-08",
+  "summary": "Vínculo sintético (empleado/a): Rafael Aragón Durán — Grupo Alameda S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000335",
+    "src_000429"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

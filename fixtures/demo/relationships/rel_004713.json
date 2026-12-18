@@ -1,0 +1,19 @@
+{
+  "id": "rel_004713",
+  "fromId": "per_000580",
+  "toId": "per_000655",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2015-03-20",
+  "caseId": "ACO-XX-2026-0228",
+  "summary": "Vínculo sintético (hermano/a): Luis Serna Moreno — Bruno Matos Bermúdez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000121"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

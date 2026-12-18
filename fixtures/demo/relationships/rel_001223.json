@@ -1,0 +1,18 @@
+{
+  "id": "rel_001223",
+  "fromId": "per_000731",
+  "toId": "per_000406",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Mario Camargo Chamorro — Alba Rincón Jerez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000531",
+    "src_000626"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

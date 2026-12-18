@@ -1,0 +1,20 @@
+{
+  "id": "rel_002486",
+  "fromId": "per_000986",
+  "toId": "org_127",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2019-04-24",
+  "endDate": "2019-05-26",
+  "summary": "Vínculo sintético (militancia política): Lucas Montero Solís — Frente Ciudadano Claro (org_127). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000399",
+    "src_000438"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

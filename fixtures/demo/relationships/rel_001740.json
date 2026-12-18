@@ -1,0 +1,20 @@
+{
+  "id": "rel_001740",
+  "fromId": "per_000617",
+  "toId": "org_092",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-01-10",
+  "caseId": "ACO-XX-2026-0250",
+  "summary": "Vínculo sintético (empleado/a): Irene Miranda Montero — Constructora Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000067",
+    "src_000539"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

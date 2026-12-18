@@ -1,0 +1,20 @@
+{
+  "id": "rel_003697",
+  "fromId": "per_000276",
+  "toId": "org_126",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-11-25",
+  "endDate": "2015-03-11",
+  "summary": "Vínculo sintético (empleado/a): Andrea Vega Terán — Comercializadora Horizonte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000358",
+    "src_000392"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

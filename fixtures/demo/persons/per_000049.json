@@ -1,0 +1,27 @@
+{
+  "id": "per_000049",
+  "fullName": "Julián Santamaría Campillo",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "organizationId": "org_146",
+      "organizationName": "Asociación Ribera de XX"
+    },
+    {
+      "title": "Inspector de Obras",
+      "startYear": 2019
+    }
+  ],
+  "summary": "Julián Santamaría Campillo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vicepresidente Ejecutivo en Asociación Ribera de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

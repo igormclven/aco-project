@@ -1,0 +1,20 @@
+{
+  "id": "rel_003303",
+  "fromId": "per_000888",
+  "toId": "org_088",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-03-08",
+  "endDate": "2015-10-03",
+  "summary": "Vínculo sintético (empleado/a): Clara Sarmiento Rocha — Instituto Estuario Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000537",
+    "src_000740"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

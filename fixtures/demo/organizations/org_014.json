@@ -1,0 +1,17 @@
+{
+  "id": "org_014",
+  "name": "Energía Prado Sol Ciudadana",
+  "kind": "ngo",
+  "jurisdiction": "XX-E",
+  "summary": "Organización sintética ficticia (organización ciudadana) del ámbito de obras públicas con sede en Región Este de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000331",
+    "src_000540"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

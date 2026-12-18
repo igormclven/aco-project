@@ -1,0 +1,20 @@
+{
+  "id": "rel_002325",
+  "fromId": "per_000620",
+  "toId": "org_137",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2017-09-11",
+  "endDate": "2021-11-12",
+  "summary": "Vínculo sintético (militancia política): Mario Iglesias Padilla — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000030",
+    "src_000392"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

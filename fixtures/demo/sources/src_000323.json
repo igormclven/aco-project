@@ -1,0 +1,15 @@
+{
+  "id": "src_000323",
+  "type": "social_media",
+  "tier": "C",
+  "title": "Publicación viral — src_000323",
+  "publisher": "Red Social Ficticia",
+  "url": "https://example.invalid/social_media/src_000323",
+  "publishedAt": "2023-06-21",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

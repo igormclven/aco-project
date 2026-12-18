@@ -1,0 +1,17 @@
+{
+  "id": "src_000435",
+  "type": "prosecution",
+  "tier": "A",
+  "title": "Dictamen de acusación — src_000435",
+  "publisher": "Ministerio Público Ficticio",
+  "url": "https://example.invalid/prosecution/src_000435",
+  "publishedAt": "2022-03-24",
+  "retrievedAt": "2022-04-30",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

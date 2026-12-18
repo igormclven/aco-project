@@ -1,0 +1,18 @@
+{
+  "id": "rel_002930",
+  "fromId": "org_103",
+  "toId": "org_041",
+  "type": "other",
+  "status": "active",
+  "startDate": "2018-10-11",
+  "summary": "Vínculo sintético (vínculo documentado): Grupo Nieve Alta S.L. — Energía Vega S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000470"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

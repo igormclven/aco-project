@@ -1,0 +1,25 @@
+{
+  "id": "per_000542",
+  "fullName": "Belén Belmonte Río",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Gerente General",
+      "organizationId": "org_040",
+      "organizationName": "Fundación Ribera Ltda.",
+      "startYear": 1998,
+      "endYear": 1998
+    }
+  ],
+  "summary": "Belén Belmonte Río es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Gerente General en Fundación Ribera Ltda.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000592"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

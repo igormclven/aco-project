@@ -1,0 +1,17 @@
+{
+  "id": "rel_001658",
+  "fromId": "per_000832",
+  "toId": "org_057",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Clara Ramos Pedroza — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000469"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

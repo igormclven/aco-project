@@ -1,0 +1,18 @@
+{
+  "id": "rel_002631",
+  "fromId": "per_000738",
+  "toId": "per_000983",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2017-03-27",
+  "summary": "Vínculo sintético (equipo de campaña): Camila Ortiz Lerma — Sofía Barral Rodríguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000626"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

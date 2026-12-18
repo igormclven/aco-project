@@ -1,0 +1,20 @@
+{
+  "id": "rel_004585",
+  "fromId": "org_059",
+  "toId": "org_049",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2015-02-16",
+  "summary": "Vínculo sintético (vínculo documentado): Inversora Bahía Blanca de XX-N — Tecnología Robledal de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000016",
+    "src_000655",
+    "src_000703"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

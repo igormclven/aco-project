@@ -1,0 +1,20 @@
+{
+  "id": "rel_001888",
+  "fromId": "per_000737",
+  "toId": "org_062",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2015-05-28",
+  "caseId": "ACO-XX-2026-0075",
+  "summary": "Vínculo sintético (empleado/a): Felipe Tapia Coronado — Instituto Piedra Alta de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000497",
+    "src_000644"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

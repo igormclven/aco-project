@@ -1,0 +1,17 @@
+{
+  "id": "rel_001436",
+  "fromId": "per_000879",
+  "toId": "org_079",
+  "type": "shareholder",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0138",
+  "sourceIds": [
+    "src_000588"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002222",
+  "fromId": "per_000520",
+  "toId": "org_145",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2023-08-09",
+  "caseId": "ACO-XX-2026-0001",
+  "summary": "Vínculo sintético (contratista): Manuel Iturbe Río — Logística Marisma Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000170"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

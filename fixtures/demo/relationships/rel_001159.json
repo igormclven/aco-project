@@ -1,0 +1,20 @@
+{
+  "id": "rel_001159",
+  "fromId": "per_000657",
+  "toId": "per_000857",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2020-08-19",
+  "summary": "Vínculo sintético (socio/a de negocio): Héctor Salcedo Calvo — Victoria Chacón Cordero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000081",
+    "src_000306",
+    "src_000517"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "per_000269",
+  "fullName": "Valeria Espinosa Balboa",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Directora Financiera",
+      "organizationId": "org_004",
+      "organizationName": "Servicios Sendero Ciudadana"
+    }
+  ],
+  "summary": "Valeria Espinosa Balboa es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Directora Financiera en Servicios Sendero Ciudadana. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000435"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

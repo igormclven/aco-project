@@ -1,0 +1,19 @@
+{
+  "id": "rel_000984",
+  "fromId": "per_000246",
+  "toId": "per_000896",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2016-03-17",
+  "summary": "Vínculo sintético (familiar): Miguel Mota Murillo — Gloria Castañeda Puentes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008",
+    "src_000601"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000754",
+  "fromId": "per_000323",
+  "toId": "per_000673",
+  "type": "sibling",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0170",
+  "summary": "Vínculo sintético (hermano/a): Fernando Tapia Rangel — Sofía Garay Fernández. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000415"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

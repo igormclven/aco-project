@@ -1,0 +1,17 @@
+{
+  "id": "rel_001158",
+  "fromId": "per_000213",
+  "toId": "per_000688",
+  "type": "business_partner",
+  "status": "active",
+  "sourceIds": [
+    "src_000575",
+    "src_000660"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

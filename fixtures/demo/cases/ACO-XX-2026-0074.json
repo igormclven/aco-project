@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0074",
+  "title": "Interés oculto en sociedad adjudicataria en el distrito central",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2026-05-07",
+  "openedAt": "2025-11-20",
+  "actType": "conflict_of_interest",
+  "severity": 2,
+  "summary": "Caso sintético de auditoría sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el distrito central. El expediente registra gravedad 2 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000050",
+    "src_000418"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000154",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2026-05-07",
+      "sourceIds": [
+        "src_000325",
+        "src_000712"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000155",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2026-05-07",
+      "sourceIds": [
+        "src_000589"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

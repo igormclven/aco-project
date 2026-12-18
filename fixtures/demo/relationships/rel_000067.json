@@ -1,0 +1,20 @@
+{
+  "id": "rel_000067",
+  "fromId": "per_000857",
+  "toId": "per_000067",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2014-05-03",
+  "endDate": "2014-12-10",
+  "summary": "Vínculo sintético (socio/a de negocio): Victoria Chacón Cordero — Raquel Bustamante Fuentes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000206",
+    "src_000426"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_004158",
+  "fromId": "per_000602",
+  "toId": "per_000702",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Ramón Puga Ochoa — Yolanda Leal Ponce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000261"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

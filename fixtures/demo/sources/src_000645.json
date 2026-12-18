@@ -1,0 +1,15 @@
+{
+  "id": "src_000645",
+  "type": "prosecution",
+  "tier": "B",
+  "title": "Informe de investigación preliminar — src_000645",
+  "publisher": "Ministerio Público Ficticio",
+  "url": "https://example.invalid/prosecution/src_000645",
+  "publishedAt": "2026-11-21",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

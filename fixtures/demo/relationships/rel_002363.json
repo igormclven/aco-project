@@ -1,0 +1,18 @@
+{
+  "id": "rel_002363",
+  "fromId": "per_000935",
+  "toId": "org_003",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2018-02-19",
+  "summary": "Vínculo sintético (militancia política): Hugo Guerra Guerra — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000415"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

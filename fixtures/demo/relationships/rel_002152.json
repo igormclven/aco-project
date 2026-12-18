@@ -1,0 +1,17 @@
+{
+  "id": "rel_002152",
+  "fromId": "per_000665",
+  "toId": "org_090",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Manuel Sánchez Tobar — Constructora Puerto Nuevo Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000597"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

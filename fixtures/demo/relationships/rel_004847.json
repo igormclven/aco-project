@@ -1,0 +1,18 @@
+{
+  "id": "rel_004847",
+  "fromId": "per_000509",
+  "toId": "per_000909",
+  "type": "parent",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0188",
+  "summary": "Vínculo sintético (progenitor/a): Carolina Velasco Aguirre — Vicente Domínguez Puentes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000007"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

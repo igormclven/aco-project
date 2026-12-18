@@ -1,0 +1,20 @@
+{
+  "id": "rel_000482",
+  "fromId": "per_000641",
+  "toId": "per_000116",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2025-04-05",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (progenitor/a): Teresa Caballero Calvo — Camila Haro Rueda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000285",
+    "src_000331"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

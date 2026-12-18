@@ -1,0 +1,22 @@
+{
+  "id": "rel_003860",
+  "fromId": "per_000438",
+  "toId": "org_138",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2024-11-02",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0232",
+  "summary": "Vínculo sintético (empleado/a): Alicia Villanueva Guzmán — Logística Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000170",
+    "src_000448",
+    "src_000479"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

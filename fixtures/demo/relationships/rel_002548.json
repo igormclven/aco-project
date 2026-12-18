@@ -1,0 +1,18 @@
+{
+  "id": "rel_002548",
+  "fromId": "per_000011",
+  "toId": "per_000150",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2021-06-03",
+  "summary": "Vínculo sintético (equipo de campaña): Gabriela Ayala Murillo — Patricia Sarmiento Cerdán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000072"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

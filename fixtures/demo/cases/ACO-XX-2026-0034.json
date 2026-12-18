@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0034",
+  "title": "Pliego a medida en concurso público en el llano grande",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "revoked",
+  "statusDate": "2025-05-21",
+  "openedAt": "2022-04-15",
+  "actType": "public_procurement_fraud",
+  "severity": 2,
+  "summary": "Caso sintético de materia administrativa sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el llano grande. El expediente registra gravedad 2 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000391",
+    "src_000457"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000079",
+      "role": "perpetrator",
+      "status": "revoked",
+      "statusDate": "2025-05-21",
+      "sourceIds": [
+        "src_000512",
+        "src_000721"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000080",
+      "role": "collaborator",
+      "status": "revoked",
+      "statusDate": "2025-05-21",
+      "sourceIds": [
+        "src_000478",
+        "src_000671"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003164",
+  "fromId": "per_000203",
+  "toId": "org_128",
+  "type": "director",
+  "status": "active",
+  "startDate": "2012-05-10",
+  "caseId": "ACO-XX-2026-0128",
+  "summary": "Vínculo sintético (director/a): Bruno Santos Núñez — Comercializadora Sierra Verde Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000390",
+    "src_000740"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000192",
+  "fromId": "per_000182",
+  "toId": "per_000907",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2021-01-15",
+  "endDate": "2022-10-05",
+  "summary": "Vínculo sintético (cónyuge): Mariana Campillo Rosell — Belén Vallejo Roldán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000288",
+    "src_000685"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

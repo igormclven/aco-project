@@ -1,0 +1,18 @@
+{
+  "id": "rel_002539",
+  "fromId": "per_000110",
+  "toId": "per_000810",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2014-04-17",
+  "summary": "Vínculo sintético (equipo de campaña): Magdalena Zúñiga Pineda — Sebastián Cobos Arce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000136"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

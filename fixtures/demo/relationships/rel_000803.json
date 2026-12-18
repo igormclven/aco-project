@@ -1,0 +1,18 @@
+{
+  "id": "rel_000803",
+  "fromId": "per_000002",
+  "toId": "per_000627",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2017-07-02",
+  "summary": "Vínculo sintético (hermano/a): Joaquín Andrade Gordillo — Jorge Ospina Rebollo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000456"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

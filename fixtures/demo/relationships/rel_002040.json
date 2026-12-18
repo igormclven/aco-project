@@ -1,0 +1,20 @@
+{
+  "id": "rel_002040",
+  "fromId": "per_000935",
+  "toId": "org_085",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2014-08-08",
+  "endDate": "2016-02-05",
+  "summary": "Vínculo sintético (empleado/a): Hugo Guerra Guerra — Cooperativa Monte Claro S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000116",
+    "src_000442"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

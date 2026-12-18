@@ -1,0 +1,25 @@
+{
+  "id": "per_000270",
+  "fullName": "Antonia Gil Castro",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_011",
+      "organizationName": "Comercializadora Faro S.L.",
+      "startYear": 1998,
+      "endYear": 2010
+    }
+  ],
+  "summary": "Antonia Gil Castro es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Comercializadora Faro S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000606"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

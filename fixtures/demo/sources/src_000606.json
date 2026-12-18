@@ -1,0 +1,16 @@
+{
+  "id": "src_000606",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Reportaje de datos — src_000606",
+  "publisher": "Portal Faro Abierto (ficticio)",
+  "url": "https://example.invalid/media_investigation/src_000606",
+  "publishedAt": "2018-09-23",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

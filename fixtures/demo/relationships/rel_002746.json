@@ -1,0 +1,21 @@
+{
+  "id": "rel_002746",
+  "fromId": "per_000557",
+  "toId": "per_000507",
+  "type": "co_defendant",
+  "status": "disputed",
+  "startDate": "2014-08-13",
+  "endDate": "2014-09-16",
+  "summary": "Vínculo sintético (coimputado/a): Pilar Mota Paredes — Hugo Juárez Zamora. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000234",
+    "src_000525",
+    "src_000677"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000058",
+  "fromId": "per_000848",
+  "toId": "per_000057",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2023-07-19",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (coimputado/a): Emilio Escudero Castillo — Sebastián Mesa Sierra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000301"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

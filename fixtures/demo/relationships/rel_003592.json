@@ -1,0 +1,19 @@
+{
+  "id": "rel_003592",
+  "fromId": "per_000154",
+  "toId": "per_000679",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2024-12-24",
+  "caseId": "ACO-XX-2026-0074",
+  "summary": "Vínculo sintético (coimputado/a): Arturo Cano Baquero — Carla Barajas Garzón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000359"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

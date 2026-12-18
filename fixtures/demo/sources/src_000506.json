@@ -1,0 +1,17 @@
+{
+  "id": "src_000506",
+  "type": "media_investigation",
+  "tier": "C",
+  "title": "Reportaje de datos — src_000506",
+  "publisher": "Diario La Brújula (ficticio)",
+  "url": "https://example.invalid/media_investigation/src_000506",
+  "publishedAt": "2019-09-19",
+  "retrievedAt": "2019-10-07",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

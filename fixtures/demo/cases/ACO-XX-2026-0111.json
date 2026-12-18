@@ -1,0 +1,74 @@
+{
+  "id": "ACO-XX-2026-0111",
+  "title": "Pliego a medida en concurso público en el distrito central",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2021-01-19",
+  "openedAt": "2020-08-31",
+  "actType": "public_procurement_fraud",
+  "severity": 5,
+  "summary": "Caso sintético de auditoría sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el distrito central. El expediente registra gravedad 5 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000625",
+    "src_000685"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000213",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2021-01-19",
+      "sourceIds": [
+        "src_000426",
+        "src_000489"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000214",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2021-01-19",
+      "sourceIds": [
+        "src_000016",
+        "src_000571"
+      ]
+    },
+    {
+      "personId": "per_000215",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2020-12-11",
+      "sourceIds": [
+        "src_000286",
+        "src_000440"
+      ]
+    },
+    {
+      "personId": "per_000058",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2021-01-19",
+      "sourceIds": [
+        "src_000196",
+        "src_000619"
+      ]
+    },
+    {
+      "personId": "per_000216",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2021-01-19",
+      "sourceIds": [
+        "src_000617"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_004794",
+  "fromId": "per_000801",
+  "toId": "org_001",
+  "type": "director",
+  "status": "active",
+  "startDate": "2017-03-23",
+  "summary": "Vínculo sintético (director/a): Irene Vergara Pineda — Holding Saltos Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000115"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

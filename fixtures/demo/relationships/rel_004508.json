@@ -1,0 +1,19 @@
+{
+  "id": "rel_004508",
+  "fromId": "per_000808",
+  "toId": "per_000933",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2021-08-29",
+  "endDate": "2025-08-30",
+  "summary": "Vínculo sintético (progenitor/a): Carmen Sandoval Núñez — Florencia Haro Valero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000575"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

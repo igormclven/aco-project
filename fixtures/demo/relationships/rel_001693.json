@@ -1,0 +1,20 @@
+{
+  "id": "rel_001693",
+  "fromId": "per_000860",
+  "toId": "org_060",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2020-02-17",
+  "endDate": "2021-02-05",
+  "caseId": "ACO-XX-2026-0202",
+  "summary": "Vínculo sintético (empleado/a): Josefina Madrid Velasco — Constructora Saltos S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000622"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

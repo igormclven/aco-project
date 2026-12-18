@@ -1,0 +1,18 @@
+{
+  "id": "rel_000476",
+  "fromId": "per_000726",
+  "toId": "per_000601",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2023-02-20",
+  "summary": "Vínculo sintético (progenitor/a): Susana Pineda Rivas — Elena Almendros Rebollo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000667"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

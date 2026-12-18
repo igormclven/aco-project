@@ -1,0 +1,18 @@
+{
+  "id": "rel_002769",
+  "fromId": "per_000068",
+  "toId": "per_000018",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2022-10-21",
+  "summary": "Vínculo sintético (coimputado/a): José Jaramillo Monge — Rafael Borrego Castellanos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000077"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004103",
+  "fromId": "per_000854",
+  "toId": "org_004",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-12-15",
+  "endDate": "2016-12-21",
+  "summary": "Vínculo sintético (empleado/a): Florencia Gómez Pizarro — Servicios Sendero Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000296",
+    "src_000409"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

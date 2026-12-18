@@ -1,0 +1,20 @@
+{
+  "id": "rel_001105",
+  "fromId": "per_000625",
+  "toId": "per_000150",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2020-05-08",
+  "endDate": "2021-04-09",
+  "summary": "Vínculo sintético (socio/a de negocio): Gabriela Sáenz Hoyos — Patricia Sarmiento Cerdán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000192",
+    "src_000568"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

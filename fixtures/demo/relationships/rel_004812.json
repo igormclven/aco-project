@@ -1,0 +1,19 @@
+{
+  "id": "rel_004812",
+  "fromId": "per_000238",
+  "toId": "org_063",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-03-18",
+  "endDate": "2021-09-27",
+  "summary": "Vínculo sintético (empleado/a): Óscar Ortega Rendón — Fondo Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000678"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

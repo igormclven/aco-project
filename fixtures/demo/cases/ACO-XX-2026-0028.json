@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0028",
+  "title": "Uso de cargo para trámite exprés en el distrito central",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-S",
+  "status": "dismissed",
+  "statusDate": "2024-05-08",
+  "openedAt": "2020-11-03",
+  "actType": "abuse_of_function",
+  "severity": 5,
+  "summary": "Caso sintético de materia disciplinaria sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en el distrito central. El expediente registra gravedad 5 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000055",
+    "src_000551"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000068",
+      "role": "organizer",
+      "status": "dismissed",
+      "statusDate": "2024-05-08",
+      "sourceIds": [
+        "src_000377"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

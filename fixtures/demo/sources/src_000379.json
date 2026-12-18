@@ -1,0 +1,17 @@
+{
+  "id": "src_000379",
+  "type": "official_gazette",
+  "tier": "B",
+  "title": "Decreto administrativo sintético — src_000379",
+  "publisher": "Boletín Oficial de XX",
+  "url": "https://example.invalid/official_gazette/src_000379",
+  "publishedAt": "2019-11-20",
+  "retrievedAt": "2019-12-23",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

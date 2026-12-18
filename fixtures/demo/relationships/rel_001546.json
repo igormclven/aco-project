@@ -1,0 +1,20 @@
+{
+  "id": "rel_001546",
+  "fromId": "per_000764",
+  "toId": "org_114",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2025-02-01",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (director/a): Elena Vidal Polo — Consultora Sendero Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000171",
+    "src_000306"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

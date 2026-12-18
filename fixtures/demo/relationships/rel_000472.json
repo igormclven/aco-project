@@ -1,0 +1,18 @@
+{
+  "id": "rel_000472",
+  "fromId": "per_000007",
+  "toId": "per_000591",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Nora Parra Carrillo — Hugo Soria Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000621",
+    "src_000700"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

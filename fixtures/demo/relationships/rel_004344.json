@@ -1,0 +1,19 @@
+{
+  "id": "rel_004344",
+  "fromId": "per_000282",
+  "toId": "org_007",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2016-06-16",
+  "summary": "Vínculo sintético (empleado/a): Mateo Nieto Roldán — Alianza por el Distrito. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000287",
+    "src_000575"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

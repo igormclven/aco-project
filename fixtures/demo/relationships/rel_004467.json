@@ -1,0 +1,20 @@
+{
+  "id": "rel_004467",
+  "fromId": "per_000012",
+  "toId": "org_062",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2024-11-16",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Magdalena Mora Arroyo — Instituto Piedra Alta de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000156",
+    "src_000657"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

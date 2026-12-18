@@ -1,0 +1,21 @@
+{
+  "id": "rel_002114",
+  "fromId": "per_000702",
+  "toId": "org_127",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-06-25",
+  "endDate": "2021-09-28",
+  "caseId": "ACO-XX-2026-0067",
+  "summary": "Vínculo sintético (empleado/a): Yolanda Leal Ponce — Frente Ciudadano Claro (org_127). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000378",
+    "src_000401"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

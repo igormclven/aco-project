@@ -1,0 +1,26 @@
+{
+  "id": "per_000777",
+  "fullName": "Emilia Godoy Hernández",
+  "aliases": [],
+  "jurisdiction": "XX-C",
+  "publicRoles": [
+    {
+      "title": "Jefa de Compras",
+      "organizationId": "org_022",
+      "organizationName": "Corporación Campo Real de XX",
+      "startYear": 2022,
+      "endYear": 2024
+    }
+  ],
+  "summary": "Emilia Godoy Hernández es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefa de Compras en Corporación Campo Real de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000527",
+    "src_000709"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

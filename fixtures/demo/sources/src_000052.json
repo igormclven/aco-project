@@ -1,0 +1,16 @@
+{
+  "id": "src_000052",
+  "type": "media",
+  "tier": "B",
+  "title": "Nota informativa — src_000052",
+  "publisher": "Agencia Noticias XX (ficticia)",
+  "url": "https://example.invalid/media/src_000052",
+  "publishedAt": "2019-04-21",
+  "jurisdiction": "XX-N",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

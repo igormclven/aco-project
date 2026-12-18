@@ -1,0 +1,20 @@
+{
+  "id": "rel_001648",
+  "fromId": "per_000228",
+  "toId": "org_103",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-05-27",
+  "endDate": "2016-08-07",
+  "caseId": "ACO-XX-2026-0118",
+  "summary": "Vínculo sintético (empleado/a): Héctor Linares Zapata — Grupo Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000547"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

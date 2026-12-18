@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0161",
+  "title": "Uso irregular de recursos de emergencia en el corredor este",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "investigation",
+  "statusDate": "2026-05-17",
+  "openedAt": "2024-10-27",
+  "actType": "embezzlement",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el corredor este. El expediente registra gravedad 3 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000192"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000309",
+      "role": "perpetrator",
+      "status": "investigation",
+      "statusDate": "2026-05-17",
+      "sourceIds": [
+        "src_000366",
+        "src_000576"
+      ]
+    },
+    {
+      "personId": "per_000310",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2026-05-17",
+      "sourceIds": [
+        "src_000187",
+        "src_000330"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

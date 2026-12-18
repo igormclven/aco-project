@@ -1,0 +1,24 @@
+{
+  "id": "per_000549",
+  "fullName": "Graciela Matos Cerdán",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_143",
+      "organizationName": "Instituto Colina Sociedad Cooperativa",
+      "startYear": 2009
+    }
+  ],
+  "summary": "Graciela Matos Cerdán es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Instituto Colina Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000105"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000818",
+  "fromId": "per_000481",
+  "toId": "per_000181",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2017-12-05",
+  "summary": "Vínculo sintético (hermano/a): Marta Villanueva Zárate — Nicolás Mera Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000257"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

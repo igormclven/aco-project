@@ -1,0 +1,18 @@
+{
+  "id": "rel_002518",
+  "fromId": "per_000804",
+  "toId": "org_057",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2016-01-18",
+  "summary": "Vínculo sintético (militancia política): Lorenzo Bermúdez Alvarado — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000218"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

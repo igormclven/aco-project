@@ -1,0 +1,18 @@
+{
+  "id": "rel_002251",
+  "fromId": "org_091",
+  "toId": "org_132",
+  "type": "contractor",
+  "status": "disputed",
+  "summary": "Vínculo sintético (contratista): Transportes Faro Sociedad Anónima — Cooperativa Valle Norte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000102",
+    "src_000185"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

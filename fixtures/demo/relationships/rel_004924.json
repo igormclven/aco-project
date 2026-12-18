@@ -1,0 +1,20 @@
+{
+  "id": "rel_004924",
+  "fromId": "per_000281",
+  "toId": "per_000181",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2017-09-12",
+  "caseId": "ACO-XX-2026-0092",
+  "summary": "Vínculo sintético (hermano/a): Miguel Casado Manrique — Nicolás Mera Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000275",
+    "src_000448"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

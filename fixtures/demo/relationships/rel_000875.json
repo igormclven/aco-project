@@ -1,0 +1,20 @@
+{
+  "id": "rel_000875",
+  "fromId": "per_000557",
+  "toId": "per_000457",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2017-09-01",
+  "endDate": "2021-02-06",
+  "summary": "Vínculo sintético (hermano/a): Pilar Mota Paredes — Sara Aguirre Valencia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000070",
+    "src_000191"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

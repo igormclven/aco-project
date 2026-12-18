@@ -1,0 +1,20 @@
+{
+  "id": "rel_002195",
+  "fromId": "per_000493",
+  "toId": "org_043",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2015-10-13",
+  "endDate": "2019-06-17",
+  "caseId": "ACO-XX-2026-0206",
+  "sourceIds": [
+    "src_000515",
+    "src_000750"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

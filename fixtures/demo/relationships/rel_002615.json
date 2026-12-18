@@ -1,0 +1,18 @@
+{
+  "id": "rel_002615",
+  "fromId": "per_000270",
+  "toId": "per_000965",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2012-02-26",
+  "summary": "Vínculo sintético (equipo de campaña): Antonia Gil Castro — Lorenzo Domingo Huerta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000210"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

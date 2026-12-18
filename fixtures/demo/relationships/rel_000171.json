@@ -1,0 +1,18 @@
+{
+  "id": "rel_000171",
+  "fromId": "per_000981",
+  "toId": "per_000171",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2012-05-26",
+  "summary": "Vínculo sintético (familiar): José Prieto Pedraza — Raúl Guerrero Gaitán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000086"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

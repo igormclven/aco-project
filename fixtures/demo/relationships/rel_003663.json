@@ -1,0 +1,21 @@
+{
+  "id": "rel_003663",
+  "fromId": "per_000202",
+  "toId": "org_027",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2015-03-26",
+  "endDate": "2017-06-11",
+  "caseId": "ACO-XX-2026-0105",
+  "summary": "Vínculo sintético (contratista): Tomás Salgado Sanabria — Partido Federal Nuevo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000421",
+    "src_000570"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

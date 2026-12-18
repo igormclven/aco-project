@@ -1,0 +1,18 @@
+{
+  "id": "rel_002662",
+  "fromId": "per_000660",
+  "toId": "org_085",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2021-09-10",
+  "summary": "Vínculo sintético (cargo designado): Manuel Gaitán Garcés — Cooperativa Monte Claro S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000562"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

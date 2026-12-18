@@ -1,0 +1,17 @@
+{
+  "id": "rel_001759",
+  "fromId": "per_000974",
+  "toId": "org_004",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Raquel Escobar Padilla — Servicios Sendero Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000222"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

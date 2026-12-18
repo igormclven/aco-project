@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0115",
+  "title": "Adjudicaciones dirigidas en obra vial en la región norte",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2025-08-13",
+  "openedAt": "2024-01-19",
+  "actType": "public_procurement_fraud",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la región norte. El expediente registra gravedad 3 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000137",
+    "src_000153",
+    "src_000275",
+    "src_000627"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000223",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2025-08-13",
+      "sourceIds": [
+        "src_000020"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

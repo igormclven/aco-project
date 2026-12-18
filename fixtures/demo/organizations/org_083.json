@@ -1,0 +1,18 @@
+{
+  "id": "org_083",
+  "name": "Consultora Valle Norte S.L.",
+  "kind": "company",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de vivienda con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000326",
+    "src_000627",
+    "src_000669"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

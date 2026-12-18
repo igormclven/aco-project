@@ -1,0 +1,19 @@
+{
+  "id": "rel_004122",
+  "fromId": "org_129",
+  "toId": "org_037",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2024-06-04",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (socio/a de negocio): Cooperativa Prado Sol de XX-E — Frente Ciudadano Claro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000588"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

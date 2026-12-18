@@ -1,0 +1,16 @@
+{
+  "id": "sig_063",
+  "targetId": "org_073",
+  "title": "Mención anónima sin verificar sobre Tecnología Bosque Sociedad Cooperativa",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Tecnología Bosque Sociedad Cooperativa.",
+  "sourceIds": [
+    "src_000123",
+    "src_000393"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

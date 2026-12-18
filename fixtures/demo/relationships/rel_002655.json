@@ -1,0 +1,19 @@
+{
+  "id": "rel_002655",
+  "fromId": "per_000033",
+  "toId": "org_033",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2023-08-18",
+  "endDate": "2026-08-27",
+  "summary": "Vínculo sintético (cargo designado): Ricardo Chacón Tovar — Distribuidora Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000699"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

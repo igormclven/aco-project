@@ -1,0 +1,18 @@
+{
+  "id": "per_000855",
+  "fullName": "Josefina Cáceres Zorrilla",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Josefina Cáceres Zorrilla es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000512",
+    "src_000731"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

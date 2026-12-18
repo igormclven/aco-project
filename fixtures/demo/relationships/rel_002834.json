@@ -1,0 +1,18 @@
+{
+  "id": "rel_002834",
+  "fromId": "per_000895",
+  "toId": "per_000345",
+  "type": "co_defendant",
+  "status": "disputed",
+  "summary": "Vínculo sintético (coimputado/a): Gonzalo Mota Giménez — Laura Vega Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000260",
+    "src_000418"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

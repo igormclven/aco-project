@@ -1,0 +1,17 @@
+{
+  "id": "rel_002171",
+  "fromId": "per_000256",
+  "toId": "org_081",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Ignacio Monroy Rayo — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000430"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

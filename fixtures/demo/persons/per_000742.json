@@ -1,0 +1,29 @@
+{
+  "id": "per_000742",
+  "fullName": "Sergio Salinas Vergara",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_096",
+      "organizationName": "Transportes Torre del Sur de XX",
+      "startYear": 2016
+    },
+    {
+      "title": "Coordinador de Licencias",
+      "organizationId": "org_054",
+      "organizationName": "Fundación Canal Ciudadana"
+    }
+  ],
+  "summary": "Sergio Salinas Vergara es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Transportes Torre del Sur de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000407"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

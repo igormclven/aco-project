@@ -1,0 +1,18 @@
+{
+  "id": "rel_000451",
+  "fromId": "per_000714",
+  "toId": "per_000589",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2020-03-16",
+  "sourceIds": [
+    "src_000186",
+    "src_000358"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

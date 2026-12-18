@@ -1,0 +1,17 @@
+{
+  "id": "src_000704",
+  "type": "other",
+  "tier": "C",
+  "title": "Comunicado anónimo — src_000704",
+  "publisher": "Archivo Ciudadano Ficticio",
+  "url": "https://example.invalid/other/src_000704",
+  "publishedAt": "2024-09-29",
+  "retrievedAt": "2024-10-21",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_003928",
+  "fromId": "per_000395",
+  "toId": "per_000965",
+  "type": "parent",
+  "status": "disputed",
+  "summary": "Vínculo sintético (progenitor/a): Pedro Uribe Márquez — Lorenzo Domingo Huerta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000626",
+    "src_000737"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

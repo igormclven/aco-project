@@ -1,0 +1,17 @@
+{
+  "id": "rel_000003",
+  "fromId": "per_000793",
+  "toId": "per_000003",
+  "type": "co_defendant",
+  "status": "disputed",
+  "summary": "Vínculo sintético (coimputado/a): Pablo Lasso Ortega — Nora Sosa Carrasco. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000020"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

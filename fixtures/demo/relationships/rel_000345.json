@@ -1,0 +1,20 @@
+{
+  "id": "rel_000345",
+  "fromId": "per_000646",
+  "toId": "per_000171",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2021-07-13",
+  "caseId": "ACO-XX-2026-0085",
+  "summary": "Vínculo sintético (cónyuge): Fátima Estrada Tobar — Raúl Guerrero Gaitán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000190",
+    "src_000352"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

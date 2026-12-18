@@ -1,0 +1,19 @@
+{
+  "id": "rel_001481",
+  "fromId": "per_000125",
+  "toId": "org_025",
+  "type": "director",
+  "status": "active",
+  "startDate": "2014-02-12",
+  "summary": "Vínculo sintético (director/a): Teresa Prado Correa — Grupo Alameda S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000400",
+    "src_000441"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

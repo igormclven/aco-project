@@ -1,0 +1,17 @@
+{
+  "id": "rel_000042",
+  "fromId": "per_000832",
+  "toId": "per_000042",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Clara Ramos Pedroza — Joaquín Reina Chacón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

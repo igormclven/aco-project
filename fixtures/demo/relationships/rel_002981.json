@@ -1,0 +1,18 @@
+{
+  "id": "rel_002981",
+  "fromId": "org_022",
+  "toId": "org_053",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2017-11-22",
+  "summary": "Vínculo sintético (vínculo documentado): Corporación Campo Real de XX — Asociación Prado Sol S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000596"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

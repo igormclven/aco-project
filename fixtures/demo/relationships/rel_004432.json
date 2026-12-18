@@ -1,0 +1,20 @@
+{
+  "id": "rel_004432",
+  "fromId": "org_095",
+  "toId": "org_051",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2013-11-26",
+  "endDate": "2017-12-06",
+  "caseId": "ACO-XX-2026-0126",
+  "summary": "Vínculo sintético (socio/a de negocio): Distribuidora Torre del Sur Sociedad Cooperativa — Instituto Torre del Sur S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000306"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

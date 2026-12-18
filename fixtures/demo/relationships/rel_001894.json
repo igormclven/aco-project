@@ -1,0 +1,18 @@
+{
+  "id": "rel_001894",
+  "fromId": "per_000663",
+  "toId": "org_038",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0094",
+  "summary": "Vínculo sintético (empleado/a): Natalia Terán Barajas — Fundación Prado Sol S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000496"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

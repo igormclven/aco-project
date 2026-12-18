@@ -1,0 +1,19 @@
+{
+  "id": "rel_000309",
+  "fromId": "per_000732",
+  "toId": "per_000632",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2012-04-17",
+  "summary": "Vínculo sintético (cónyuge): Ariadna Casado Salazar — Daniela Urbina Prat. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000134",
+    "src_000410"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000224",
+  "fromId": "per_000346",
+  "toId": "per_000621",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2023-11-06",
+  "summary": "Vínculo sintético (cónyuge): Mónica Cárdenas Cervantes — Rebeca Lasso Lara. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000617",
+    "src_000745"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

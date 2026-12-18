@@ -1,0 +1,20 @@
+{
+  "id": "rel_004716",
+  "fromId": "per_000669",
+  "toId": "per_000169",
+  "type": "child",
+  "status": "active",
+  "startDate": "2013-06-19",
+  "summary": "Vínculo sintético (hijo/a): Laura Rubio Garrido — Martín Nieto Fajardo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000082",
+    "src_000178",
+    "src_000383"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

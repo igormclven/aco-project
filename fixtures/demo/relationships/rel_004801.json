@@ -1,0 +1,19 @@
+{
+  "id": "rel_004801",
+  "fromId": "per_000562",
+  "toId": "per_000387",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Manuela Alcázar Romo — Emilia Galindo García. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000061",
+    "src_000235",
+    "src_000473"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

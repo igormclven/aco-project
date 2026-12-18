@@ -1,0 +1,18 @@
+{
+  "id": "rel_000133",
+  "fromId": "per_000923",
+  "toId": "per_000133",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Manuel Losada Contreras — Manuela Madrid Mansilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000387",
+    "src_000616"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

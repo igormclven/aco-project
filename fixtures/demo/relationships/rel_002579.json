@@ -1,0 +1,20 @@
+{
+  "id": "rel_002579",
+  "fromId": "per_000492",
+  "toId": "per_000192",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2017-09-21",
+  "endDate": "2018-04-04",
+  "summary": "Vínculo sintético (equipo de campaña): Óscar Hernández Fuentes — Luis Iglesias Giraldo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000398",
+    "src_000692"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002013",
+  "fromId": "per_000996",
+  "toId": "org_126",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-03-02",
+  "summary": "Vínculo sintético (empleado/a): Antonia Mesa Borrego — Comercializadora Horizonte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000055"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

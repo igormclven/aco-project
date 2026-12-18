@@ -1,0 +1,20 @@
+{
+  "id": "rel_001205",
+  "fromId": "org_067",
+  "toId": "org_090",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2022-03-28",
+  "endDate": "2023-08-13",
+  "summary": "Vínculo sintético (socio/a de negocio): Coalición Horizonte — Constructora Puerto Nuevo Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000477",
+    "src_000609"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

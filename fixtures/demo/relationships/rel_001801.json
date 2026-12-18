@@ -1,0 +1,18 @@
+{
+  "id": "rel_001801",
+  "fromId": "per_000493",
+  "toId": "org_118",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Gabriela Villalobos Paredes — Instituto Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000436",
+    "src_000741"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

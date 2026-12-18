@@ -1,0 +1,36 @@
+{
+  "id": "ACO-XX-2026-0168",
+  "title": "Hechos adicionales en el expediente en el llano grande",
+  "caseType": "other",
+  "jurisdiction": "XX-S",
+  "status": "final_conviction",
+  "statusDate": "2025-03-11",
+  "openedAt": "2021-08-17",
+  "actType": "other",
+  "severity": 1,
+  "summary": "Caso sintético de materia diversa sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el llano grande. El expediente registra gravedad 1 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000477",
+    "src_000545"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000320",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2025-03-11",
+      "sourceIds": [
+        "src_000097",
+        "src_000115",
+        "src_000706"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

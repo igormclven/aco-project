@@ -1,0 +1,17 @@
+{
+  "id": "rel_004465",
+  "fromId": "per_000933",
+  "toId": "per_000658",
+  "type": "co_defendant",
+  "status": "disputed",
+  "summary": "Vínculo sintético (coimputado/a): Florencia Haro Valero — Silvia Sierra Rosales. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000037"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

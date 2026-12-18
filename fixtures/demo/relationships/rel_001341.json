@@ -1,0 +1,18 @@
+{
+  "id": "rel_001341",
+  "fromId": "per_000303",
+  "toId": "org_053",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2021-05-25",
+  "summary": "Vínculo sintético (accionista): Gabriela Castro Henríquez — Asociación Prado Sol S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000596"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

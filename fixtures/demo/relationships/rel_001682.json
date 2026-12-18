@@ -1,0 +1,21 @@
+{
+  "id": "rel_001682",
+  "fromId": "per_000135",
+  "toId": "org_085",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2023-09-14",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0094",
+  "summary": "Vínculo sintético (empleado/a): Lucía Serna Santos — Cooperativa Monte Claro S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000025",
+    "src_000541"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

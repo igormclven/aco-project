@@ -1,0 +1,20 @@
+{
+  "id": "rel_004963",
+  "fromId": "per_000196",
+  "toId": "per_000846",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2016-12-04",
+  "endDate": "2019-05-15",
+  "summary": "Vínculo sintético (progenitor/a): David Galindo Barajas — Leandro Fontana Plaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000136",
+    "src_000692"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

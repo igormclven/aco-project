@@ -1,0 +1,18 @@
+{
+  "id": "rel_001318",
+  "fromId": "per_000696",
+  "toId": "per_000271",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2017-03-30",
+  "summary": "Vínculo sintético (socio/a de negocio): Pablo Torre Arriaga — Mateo Monge Ramos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000279"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

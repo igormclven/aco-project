@@ -1,0 +1,18 @@
+{
+  "id": "rel_001684",
+  "fromId": "per_000460",
+  "toId": "org_060",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-05-15",
+  "summary": "Vínculo sintético (empleado/a): Rubén Rebollo Borrego — Constructora Saltos S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000241"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

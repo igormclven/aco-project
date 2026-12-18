@@ -1,0 +1,26 @@
+{
+  "id": "per_000684",
+  "fullName": "Simón Portillo Sanabria",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Regidor Municipal",
+      "organizationId": "org_036",
+      "organizationName": "Fondo Río Sereno de XX-S",
+      "startYear": 2003,
+      "endYear": 2006
+    }
+  ],
+  "summary": "Simón Portillo Sanabria es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Regidor Municipal en Fondo Río Sereno de XX-S. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000290",
+    "src_000522"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

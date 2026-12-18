@@ -1,0 +1,20 @@
+{
+  "id": "rel_000322",
+  "fromId": "per_000001",
+  "toId": "per_000249",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2014-03-08",
+  "endDate": "2016-02-07",
+  "summary": "Vínculo sintético (cónyuge): Ramón Zamora Díaz — Rubén Marín Linares. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000307",
+    "src_000322"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

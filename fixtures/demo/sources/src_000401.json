@@ -1,0 +1,16 @@
+{
+  "id": "src_000401",
+  "type": "court",
+  "tier": "A",
+  "title": "Sentencia interlocutoria — src_000401",
+  "publisher": "Tribunal Sintético de lo Penal",
+  "url": "https://example.invalid/court/src_000401",
+  "publishedAt": "2018-03-08",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

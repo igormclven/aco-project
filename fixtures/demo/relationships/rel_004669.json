@@ -1,0 +1,19 @@
+{
+  "id": "rel_004669",
+  "fromId": "per_000191",
+  "toId": "per_000766",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2014-08-09",
+  "summary": "Vínculo sintético (hermano/a): Daniela Zavala Salas — Felipe Zúñiga Rosa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

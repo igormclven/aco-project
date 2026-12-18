@@ -1,0 +1,20 @@
+{
+  "id": "rel_004740",
+  "fromId": "per_000083",
+  "toId": "org_008",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-06-29",
+  "endDate": "2018-07-03",
+  "summary": "Vínculo sintético (empleado/a): Carlos Carvajal Maroto — Consultora Llano Grande Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000388",
+    "src_000630"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

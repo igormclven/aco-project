@@ -1,0 +1,17 @@
+{
+  "id": "rel_003231",
+  "fromId": "per_000281",
+  "toId": "org_047",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Miguel Casado Manrique — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000308"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

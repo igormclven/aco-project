@@ -1,0 +1,18 @@
+{
+  "id": "rel_002482",
+  "fromId": "per_000292",
+  "toId": "org_137",
+  "type": "political_party",
+  "status": "disputed",
+  "summary": "Vínculo sintético (militancia política): Fabián Terán Rocha — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000062",
+    "src_000221"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

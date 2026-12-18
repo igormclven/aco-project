@@ -1,0 +1,16 @@
+{
+  "id": "src_000046",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Investigación periodística — src_000046",
+  "publisher": "Diario La Brújula (ficticio)",
+  "url": "https://example.invalid/media_investigation/src_000046",
+  "publishedAt": "2020-06-02",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

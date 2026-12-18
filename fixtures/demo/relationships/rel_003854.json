@@ -1,0 +1,19 @@
+{
+  "id": "rel_003854",
+  "fromId": "per_000710",
+  "toId": "per_000210",
+  "type": "child",
+  "status": "active",
+  "startDate": "2022-05-24",
+  "caseId": "ACO-XX-2026-0109",
+  "summary": "Vínculo sintético (hijo/a): Gabriela Núñez Báez — Rubén Molina Martín. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000141"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

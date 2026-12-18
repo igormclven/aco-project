@@ -1,0 +1,18 @@
+{
+  "id": "rel_003083",
+  "fromId": "per_000792",
+  "toId": "org_017",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Hugo Orellana Pineda — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000399",
+    "src_000480"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

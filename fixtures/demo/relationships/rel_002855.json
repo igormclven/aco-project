@@ -1,0 +1,18 @@
+{
+  "id": "rel_002855",
+  "fromId": "per_000596",
+  "toId": "per_000821",
+  "type": "other",
+  "status": "disputed",
+  "summary": "Vínculo sintético (vínculo documentado): Marta Rangel Téllez — David Pastor Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000126",
+    "src_000571"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000677",
+  "fromId": "per_000791",
+  "toId": "per_000441",
+  "type": "child",
+  "status": "active",
+  "startDate": "2024-12-03",
+  "summary": "Vínculo sintético (hijo/a): Tomás Ortiz Cuadrado — Enrique Peralta Sanabria. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000378",
+    "src_000462"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

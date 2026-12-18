@@ -1,0 +1,65 @@
+{
+  "id": "ACO-XX-2026-0234",
+  "title": "Licitación amañada de servicios de limpieza en el puerto viejo",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2023-07-18",
+  "openedAt": "2022-04-18",
+  "actType": "public_procurement_fraud",
+  "severity": 1,
+  "summary": "Caso sintético de materia administrativa sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el puerto viejo. El expediente registra gravedad 1 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000115",
+    "src_000312",
+    "src_000652"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000442",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2023-07-18",
+      "sourceIds": [
+        "src_000080",
+        "src_000348"
+      ]
+    },
+    {
+      "personId": "per_000443",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2023-07-18",
+      "sourceIds": [
+        "src_000330",
+        "src_000609"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000004",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2023-07-18",
+      "sourceIds": [
+        "src_000431"
+      ]
+    },
+    {
+      "personId": "per_000444",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2023-07-18",
+      "sourceIds": [
+        "src_000156",
+        "src_000707"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

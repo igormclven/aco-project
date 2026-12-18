@@ -1,0 +1,55 @@
+{
+  "id": "ACO-XX-2026-0228",
+  "title": "Incumplimientos administrativos conexos en la costa sur",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2024-10-22",
+  "openedAt": "2021-09-13",
+  "actType": "other",
+  "severity": 2,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en la costa sur. El expediente registra gravedad 2 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000020",
+    "src_000696",
+    "src_000699"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000011",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2024-10-22",
+      "sourceIds": [
+        "src_000220",
+        "src_000520"
+      ]
+    },
+    {
+      "personId": "per_000431",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2024-10-22",
+      "sourceIds": [
+        "src_000481",
+        "src_000510"
+      ]
+    },
+    {
+      "personId": "per_000432",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2024-10-22",
+      "sourceIds": [
+        "src_000461",
+        "src_000489"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

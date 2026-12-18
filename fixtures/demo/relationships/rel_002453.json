@@ -1,0 +1,21 @@
+{
+  "id": "rel_002453",
+  "fromId": "per_000478",
+  "toId": "org_027",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2025-03-08",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0098",
+  "summary": "Vínculo sintético (militancia política): Alejandra Suárez Sabater — Partido Federal Nuevo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000236",
+    "src_000644"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

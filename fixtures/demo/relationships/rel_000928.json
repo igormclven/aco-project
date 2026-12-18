@@ -1,0 +1,21 @@
+{
+  "id": "rel_000928",
+  "fromId": "per_000143",
+  "toId": "per_000893",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2022-05-12",
+  "endDate": "2025-12-12",
+  "caseId": "ACO-XX-2026-0069",
+  "summary": "Vínculo sintético (familiar): Juan Solís Montero — Salvador Reguera Yáñez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000460",
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

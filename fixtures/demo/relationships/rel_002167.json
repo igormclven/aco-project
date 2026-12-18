@@ -1,0 +1,20 @@
+{
+  "id": "rel_002167",
+  "fromId": "per_000150",
+  "toId": "org_075",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2021-10-21",
+  "endDate": "2024-07-20",
+  "summary": "Vínculo sintético (empleado/a): Patricia Sarmiento Cerdán — Consultora Fuente Vieja S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000032",
+    "src_000575"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

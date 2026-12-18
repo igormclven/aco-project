@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0036",
+  "title": "Causas conexas de la investigación en el valle interior",
+  "caseType": "administrative",
+  "jurisdiction": "XX-C",
+  "status": "charges",
+  "statusDate": "2025-08-07",
+  "openedAt": "2023-11-10",
+  "actType": "other",
+  "severity": 5,
+  "summary": "Caso sintético de materia administrativa sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el valle interior. El expediente registra gravedad 5 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000148",
+    "src_000496"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000081",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2025-08-07",
+      "sourceIds": [
+        "src_000112",
+        "src_000516"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

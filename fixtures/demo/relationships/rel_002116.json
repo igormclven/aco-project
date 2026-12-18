@@ -1,0 +1,19 @@
+{
+  "id": "rel_002116",
+  "fromId": "per_000498",
+  "toId": "org_123",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-01-20",
+  "caseId": "ACO-XX-2026-0058",
+  "summary": "Vínculo sintético (empleado/a): Miguel Zavala Crespo — Servicios Fuente Vieja Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000159"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

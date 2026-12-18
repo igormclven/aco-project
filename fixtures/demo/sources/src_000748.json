@@ -1,0 +1,17 @@
+{
+  "id": "src_000748",
+  "type": "sanction_registry",
+  "tier": "A",
+  "title": "Inscripción de sanción firme — src_000748",
+  "publisher": "Sistema de Registro Disciplinario",
+  "url": "https://example.invalid/sanction_registry/src_000748",
+  "publishedAt": "2020-03-26",
+  "retrievedAt": "2020-03-29",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

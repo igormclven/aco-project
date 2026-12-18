@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0118",
+  "title": "Asesoría simultánea a entidad contratista en el llano grande",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "revoked",
+  "statusDate": "2020-09-24",
+  "openedAt": "2019-04-12",
+  "actType": "conflict_of_interest",
+  "severity": 1,
+  "summary": "Caso sintético de materia administrativa sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el llano grande. El expediente registra gravedad 1 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000137",
+    "src_000532"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000228",
+      "role": "perpetrator",
+      "status": "revoked",
+      "statusDate": "2020-09-24",
+      "sourceIds": [
+        "src_000119",
+        "src_000413"
+      ]
+    },
+    {
+      "personId": "per_000229",
+      "role": "collaborator",
+      "status": "revoked",
+      "statusDate": "2020-09-24",
+      "sourceIds": [
+        "src_000591",
+        "src_000650"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

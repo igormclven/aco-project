@@ -1,0 +1,17 @@
+{
+  "id": "rel_000462",
+  "fromId": "per_000003",
+  "toId": "per_000454",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Nora Sosa Carrasco — Joaquín Plaza Lozano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000128"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002608",
+  "fromId": "per_000555",
+  "toId": "per_000630",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2019-03-17",
+  "caseId": "ACO-XX-2026-0118",
+  "summary": "Vínculo sintético (equipo de campaña): Ramón Aguirre Herrera — Martín Ocaña Zorrilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000231"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

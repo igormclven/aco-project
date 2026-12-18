@@ -1,0 +1,21 @@
+{
+  "id": "rel_004001",
+  "fromId": "per_000438",
+  "toId": "org_038",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2015-07-05",
+  "endDate": "2016-01-12",
+  "summary": "Vínculo sintético (empleado/a): Alicia Villanueva Guzmán — Fundación Prado Sol S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000084",
+    "src_000300",
+    "src_000338"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

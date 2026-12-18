@@ -1,0 +1,19 @@
+{
+  "id": "rel_003333",
+  "fromId": "per_000140",
+  "toId": "org_140",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2024-12-21",
+  "endDate": "2025-08-28",
+  "summary": "Vínculo sintético (director/a): Isabel Figueroa Grau — Grupo Estuario S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000160"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

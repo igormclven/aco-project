@@ -1,0 +1,17 @@
+{
+  "id": "rel_002657",
+  "fromId": "per_000309",
+  "toId": "org_109",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Raquel Herrera Roca — Consultora Fuente Vieja de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000662"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

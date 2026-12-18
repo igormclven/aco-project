@@ -1,0 +1,18 @@
+{
+  "id": "rel_003299",
+  "fromId": "per_000031",
+  "toId": "per_000856",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Arturo Macías Guillén — Jorge Romo Somoza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000036",
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

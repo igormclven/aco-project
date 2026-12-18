@@ -1,0 +1,21 @@
+{
+  "id": "rel_000039",
+  "fromId": "per_000829",
+  "toId": "per_000039",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2017-10-18",
+  "endDate": "2019-02-14",
+  "caseId": "ACO-XX-2026-0013",
+  "summary": "Vínculo sintético (vínculo documentado): Leandro Saavedra Jerez — Mariana Vélez Quiroga. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000592",
+    "src_000683"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

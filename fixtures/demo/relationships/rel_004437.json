@@ -1,0 +1,18 @@
+{
+  "id": "rel_004437",
+  "fromId": "per_000610",
+  "toId": "per_000585",
+  "type": "parent",
+  "status": "disputed",
+  "summary": "Vínculo sintético (progenitor/a): Rebeca Santana Portillo — Guillermo Prieto Vidal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000296",
+    "src_000734"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

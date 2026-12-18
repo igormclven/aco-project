@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0072",
+  "title": "Fondos educativos derivados a cuentas privadas en el corredor este",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2025-07-11",
+  "openedAt": "2021-10-14",
+  "actType": "embezzlement",
+  "severity": 2,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el corredor este. El expediente registra gravedad 2 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000014",
+    "src_000336"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000148",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2025-07-11",
+      "sourceIds": [
+        "src_000332",
+        "src_000370"
+      ]
+    },
+    {
+      "personId": "per_000149",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2025-07-11",
+      "sourceIds": [
+        "src_000571",
+        "src_000658"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

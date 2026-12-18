@@ -1,0 +1,19 @@
+{
+  "id": "rel_003605",
+  "fromId": "per_000616",
+  "toId": "org_141",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2017-06-06",
+  "endDate": "2019-03-19",
+  "summary": "Vínculo sintético (empleado/a): José Marín Mesa — Editorial Molino Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000007"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002477",
+  "fromId": "per_000143",
+  "toId": "org_117",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Juan Solís Montero — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000428",
+    "src_000467"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

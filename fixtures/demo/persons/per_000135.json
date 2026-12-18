@@ -1,0 +1,26 @@
+{
+  "id": "per_000135",
+  "fullName": "Lucía Serna Santos",
+  "aliases": [
+    "El Enlace"
+  ],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Regidor Municipal",
+      "organizationId": "org_005",
+      "organizationName": "Inversora Saltos de XX-S",
+      "startYear": 1998
+    }
+  ],
+  "summary": "Lucía Serna Santos es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Regidor Municipal en Inversora Saltos de XX-S. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000201"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

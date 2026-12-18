@@ -1,0 +1,18 @@
+{
+  "id": "rel_001192",
+  "fromId": "per_000007",
+  "toId": "per_000811",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2017-06-16",
+  "summary": "Vínculo sintético (socio/a de negocio): Nora Parra Carrillo — José Prado Rojas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000490"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

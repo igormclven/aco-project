@@ -1,0 +1,62 @@
+{
+  "id": "ACO-XX-2026-0160",
+  "title": "Contraprestación ilícita en contrato de servicios en la sierra baja",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2022-08-11",
+  "openedAt": "2019-03-20",
+  "actType": "bribery",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en la sierra baja. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000300",
+    "src_000446"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000307",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2022-08-11",
+      "sourceIds": [
+        "src_000308"
+      ]
+    },
+    {
+      "personId": "per_000308",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2022-08-11",
+      "sourceIds": [
+        "src_000639"
+      ]
+    },
+    {
+      "personId": "per_000004",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2022-08-11",
+      "sourceIds": [
+        "src_000115"
+      ]
+    },
+    {
+      "personId": "per_000062",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2022-08-11",
+      "sourceIds": [
+        "src_000227",
+        "src_000561"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

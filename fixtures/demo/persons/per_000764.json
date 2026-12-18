@@ -1,0 +1,25 @@
+{
+  "id": "per_000764",
+  "fullName": "Elena Vidal Polo",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Gerente General",
+      "organizationId": "org_004",
+      "organizationName": "Servicios Sendero Ciudadana",
+      "startYear": 2015
+    }
+  ],
+  "summary": "Elena Vidal Polo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Gerente General en Servicios Sendero Ciudadana. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000450",
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

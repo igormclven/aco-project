@@ -1,0 +1,18 @@
+{
+  "id": "rel_001813",
+  "fromId": "per_000804",
+  "toId": "org_004",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Lorenzo Bermúdez Alvarado — Servicios Sendero Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000119",
+    "src_000306"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

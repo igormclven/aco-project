@@ -1,0 +1,19 @@
+{
+  "id": "rel_002652",
+  "fromId": "per_000349",
+  "toId": "org_099",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2014-07-31",
+  "summary": "Vínculo sintético (cargo designado): Ariadna Martínez Pacheco — Grupo Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000257",
+    "src_000321"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

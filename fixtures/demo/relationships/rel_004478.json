@@ -1,0 +1,19 @@
+{
+  "id": "rel_004478",
+  "fromId": "per_000852",
+  "toId": "org_002",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2012-11-05",
+  "summary": "Vínculo sintético (accionista): Roberto Río Maroto — Inversora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000392",
+    "src_000581"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

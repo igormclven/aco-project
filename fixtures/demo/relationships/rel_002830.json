@@ -1,0 +1,20 @@
+{
+  "id": "rel_002830",
+  "fromId": "per_000506",
+  "toId": "per_000731",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2014-07-23",
+  "endDate": "2016-11-09",
+  "summary": "Vínculo sintético (coimputado/a): Santiago Sosa Cerdán — Mario Camargo Chamorro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000319",
+    "src_000325"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

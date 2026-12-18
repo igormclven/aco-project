@@ -1,0 +1,18 @@
+{
+  "id": "rel_000183",
+  "fromId": "per_000993",
+  "toId": "per_000183",
+  "type": "co_defendant",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0092",
+  "summary": "Vínculo sintético (coimputado/a): Rosa Sanjuan Rendón — Jorge Madrigal Vergara. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000611"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

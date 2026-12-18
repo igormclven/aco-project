@@ -1,0 +1,19 @@
+{
+  "id": "rel_002076",
+  "fromId": "per_000329",
+  "toId": "org_029",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2025-11-11",
+  "endDate": "2026-01-24",
+  "summary": "Vínculo sintético (empleado/a): Daniela Andrade Andrade — Ingeniería Cumbre de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000540"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "src_000261",
+  "type": "court",
+  "tier": "A",
+  "title": "Auto de procesamiento — src_000261",
+  "publisher": "Tribunal Sintético de lo Penal",
+  "url": "https://example.invalid/court/src_000261",
+  "publishedAt": "2026-08-28",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

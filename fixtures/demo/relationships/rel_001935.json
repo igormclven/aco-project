@@ -1,0 +1,20 @@
+{
+  "id": "rel_001935",
+  "fromId": "per_000984",
+  "toId": "org_014",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-03-27",
+  "endDate": "2015-02-19",
+  "summary": "Vínculo sintético (empleado/a): Silvia Aldana Vallejo — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000115",
+    "src_000332"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

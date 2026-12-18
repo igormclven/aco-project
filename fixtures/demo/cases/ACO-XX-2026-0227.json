@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0227",
+  "title": "Declaración jurada incompleta en el distrito central",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2024-09-30",
+  "openedAt": "2022-06-13",
+  "actType": "asset_concealment",
+  "severity": 2,
+  "summary": "Caso sintético de materia administrativa sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el distrito central. El expediente registra gravedad 2 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000100",
+    "src_000156"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000430",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2024-09-30",
+      "sourceIds": [
+        "src_000498",
+        "src_000626"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

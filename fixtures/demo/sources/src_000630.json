@@ -1,0 +1,16 @@
+{
+  "id": "src_000630",
+  "type": "legislature",
+  "tier": "A",
+  "title": "Sesión de control político — src_000630",
+  "publisher": "Asamblea Legislativa Ficticia de XX",
+  "url": "https://example.invalid/legislature/src_000630",
+  "publishedAt": "2020-11-22",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

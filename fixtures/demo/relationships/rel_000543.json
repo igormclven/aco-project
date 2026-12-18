@@ -1,0 +1,18 @@
+{
+  "id": "rel_000543",
+  "fromId": "per_000523",
+  "toId": "per_000448",
+  "type": "parent",
+  "status": "disputed",
+  "summary": "Vínculo sintético (progenitor/a): Sergio Herrera Alarcón — Simón Fajardo Guerra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000047",
+    "src_000658"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

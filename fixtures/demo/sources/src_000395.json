@@ -1,0 +1,17 @@
+{
+  "id": "src_000395",
+  "type": "prosecution",
+  "tier": "B",
+  "title": "Informe de investigación preliminar — src_000395",
+  "publisher": "Fiscalía Especializada Sintética",
+  "url": "https://example.invalid/prosecution/src_000395",
+  "publishedAt": "2018-05-18",
+  "retrievedAt": "2018-06-02",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

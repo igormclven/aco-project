@@ -1,0 +1,16 @@
+{
+  "id": "src_000733",
+  "type": "social_media",
+  "tier": "C",
+  "title": "Publicación viral — src_000733",
+  "publisher": "Foro Vecinal Sintético",
+  "url": "https://example.invalid/social_media/src_000733",
+  "publishedAt": "2018-03-25",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

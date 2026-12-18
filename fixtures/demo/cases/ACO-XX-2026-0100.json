@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0100",
+  "title": "Pago de contraprestaciones por adjudicaciones en la sierra baja",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2023-04-06",
+  "openedAt": "2021-05-29",
+  "actType": "bribery",
+  "severity": 3,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en la sierra baja. El expediente registra gravedad 3 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000037",
+    "src_000095"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000195",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2023-04-06",
+      "sourceIds": [
+        "src_000086",
+        "src_000407"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000196",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2023-04-06",
+      "sourceIds": [
+        "src_000045",
+        "src_000538"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

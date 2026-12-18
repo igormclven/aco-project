@@ -1,0 +1,17 @@
+{
+  "id": "src_000467",
+  "type": "audit",
+  "tier": "A",
+  "title": "Hallazgo de control — src_000467",
+  "publisher": "Contraloría Sintética",
+  "url": "https://example.invalid/audit/src_000467",
+  "publishedAt": "2026-03-23",
+  "jurisdiction": "XX-S",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

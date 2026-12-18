@@ -1,0 +1,18 @@
+{
+  "id": "rel_003328",
+  "fromId": "per_000010",
+  "toId": "per_000354",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2025-07-09",
+  "summary": "Vínculo sintético (equipo de campaña): Gabriel Gallardo Alfaro — Gabriela Manrique Rangel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000059"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

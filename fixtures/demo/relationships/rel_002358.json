@@ -1,0 +1,18 @@
+{
+  "id": "rel_002358",
+  "fromId": "per_000238",
+  "toId": "org_107",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Óscar Ortega Rendón — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000459",
+    "src_000576"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

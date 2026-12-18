@@ -1,0 +1,18 @@
+{
+  "id": "rel_001143",
+  "fromId": "per_000406",
+  "toId": "per_000281",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Alba Rincón Jerez — Miguel Casado Manrique. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000471",
+    "src_000650"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

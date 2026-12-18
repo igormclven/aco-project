@@ -1,0 +1,19 @@
+{
+  "id": "rel_000965",
+  "fromId": "per_000124",
+  "toId": "per_000624",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2019-06-25",
+  "summary": "Vínculo sintético (familiar): Eduardo Pedroza Cedano — Patricia Carrillo Vives. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000457",
+    "src_000509"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_003656",
+  "fromId": "per_000819",
+  "toId": "per_000444",
+  "type": "spouse",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cónyuge): Eloísa Fonseca Bolaños — Ángela Peralta Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000736"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

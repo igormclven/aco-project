@@ -1,0 +1,18 @@
+{
+  "id": "rel_003904",
+  "fromId": "per_000663",
+  "toId": "org_063",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2025-05-17",
+  "summary": "Vínculo sintético (cargo designado): Natalia Terán Barajas — Fondo Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000660"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

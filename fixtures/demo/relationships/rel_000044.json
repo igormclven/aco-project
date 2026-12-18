@@ -1,0 +1,21 @@
+{
+  "id": "rel_000044",
+  "fromId": "per_000834",
+  "toId": "per_000044",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2018-08-30",
+  "endDate": "2019-05-17",
+  "caseId": "ACO-XX-2026-0179",
+  "summary": "Vínculo sintético (vínculo documentado): Verónica Arce Segura — Raúl Barbero Ruiz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000549",
+    "src_000738"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

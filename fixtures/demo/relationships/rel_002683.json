@@ -1,0 +1,21 @@
+{
+  "id": "rel_002683",
+  "fromId": "per_000623",
+  "toId": "org_148",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2022-12-23",
+  "endDate": "2024-07-08",
+  "caseId": "ACO-XX-2026-0164",
+  "summary": "Vínculo sintético (cargo designado): Claudia Cervantes Amaya — Servicios Valle Norte S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000146",
+    "src_000729"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

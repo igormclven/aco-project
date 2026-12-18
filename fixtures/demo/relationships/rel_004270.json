@@ -1,0 +1,20 @@
+{
+  "id": "rel_004270",
+  "fromId": "per_000414",
+  "toId": "org_014",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2015-05-22",
+  "endDate": "2016-07-15",
+  "caseId": "ACO-XX-2026-0217",
+  "summary": "Vínculo sintético (contratista): Sergio Balboa Madrid — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000160"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

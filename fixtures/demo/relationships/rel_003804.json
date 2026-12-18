@@ -1,0 +1,17 @@
+{
+  "id": "rel_003804",
+  "fromId": "per_000978",
+  "toId": "per_000758",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Ignacio Sandoval Peña — Antonia Naranjo Rincón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000067"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

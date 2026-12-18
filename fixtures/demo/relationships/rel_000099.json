@@ -1,0 +1,19 @@
+{
+  "id": "rel_000099",
+  "fromId": "per_000889",
+  "toId": "per_000099",
+  "type": "other",
+  "status": "active",
+  "startDate": "2018-03-11",
+  "summary": "Vínculo sintético (vínculo documentado): Sofía Enríquez Matos — Teresa Aparicio Caballero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000558",
+    "src_000597"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

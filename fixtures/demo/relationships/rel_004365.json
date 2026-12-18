@@ -1,0 +1,20 @@
+{
+  "id": "rel_004365",
+  "fromId": "per_000073",
+  "toId": "per_000473",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2015-04-29",
+  "endDate": "2016-06-02",
+  "summary": "Vínculo sintético (socio/a de negocio): Joaquín Sandoval Maldonado — Clara Murillo Miranda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000049",
+    "src_000140"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

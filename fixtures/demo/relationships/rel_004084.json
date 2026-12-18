@@ -1,0 +1,18 @@
+{
+  "id": "rel_004084",
+  "fromId": "per_000676",
+  "toId": "org_037",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Natalia Pedroza Becerra — Frente Ciudadano Claro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000016",
+    "src_000110"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "src_000326",
+  "type": "media_investigation",
+  "tier": "C",
+  "title": "Investigación periodística — src_000326",
+  "publisher": "Diario La Brújula (ficticio)",
+  "url": "https://example.invalid/media_investigation/src_000326",
+  "publishedAt": "2023-09-30",
+  "retrievedAt": "2023-10-15",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

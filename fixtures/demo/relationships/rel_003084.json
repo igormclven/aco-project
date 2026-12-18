@@ -1,0 +1,19 @@
+{
+  "id": "rel_003084",
+  "fromId": "per_000107",
+  "toId": "per_000357",
+  "type": "spouse",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0051",
+  "summary": "Vínculo sintético (cónyuge): Pedro Bolaños Mansilla — Lorenzo Borrego Pascual. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000275",
+    "src_000457"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

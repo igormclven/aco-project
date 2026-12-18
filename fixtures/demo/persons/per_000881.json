@@ -1,0 +1,27 @@
+{
+  "id": "per_000881",
+  "fullName": "Clara Peña Arenas",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Auditor Interno",
+      "startYear": 2017,
+      "endYear": 2020
+    },
+    {
+      "title": "Delegado de Distrito",
+      "startYear": 2012
+    }
+  ],
+  "summary": "Clara Peña Arenas es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Auditor Interno. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000222"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

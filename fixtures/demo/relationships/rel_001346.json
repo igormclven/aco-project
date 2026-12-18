@@ -1,0 +1,18 @@
+{
+  "id": "rel_001346",
+  "fromId": "org_128",
+  "toId": "org_143",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Comercializadora Sierra Verde Sociedad Cooperativa — Instituto Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000402",
+    "src_000595"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

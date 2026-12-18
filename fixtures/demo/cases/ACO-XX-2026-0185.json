@@ -1,0 +1,46 @@
+{
+  "id": "ACO-XX-2026-0185",
+  "title": "Transferencias fraccionadas por asesorías en el corredor este",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2023-10-23",
+  "openedAt": "2021-01-19",
+  "actType": "money_laundering",
+  "severity": 5,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en el corredor este. El expediente registra gravedad 5 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000271",
+    "src_000434"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000348",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2023-10-23",
+      "sourceIds": [
+        "src_000114",
+        "src_000527",
+        "src_000685"
+      ]
+    },
+    {
+      "personId": "per_000055",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2023-10-23",
+      "sourceIds": [
+        "src_000186",
+        "src_000551"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

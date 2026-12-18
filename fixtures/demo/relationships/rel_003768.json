@@ -1,0 +1,18 @@
+{
+  "id": "rel_003768",
+  "fromId": "org_036",
+  "toId": "org_039",
+  "type": "shareholder",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0073",
+  "summary": "Vínculo sintético (accionista): Fondo Río Sereno de XX-S — Cooperativa Estuario de XX-N. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000026"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

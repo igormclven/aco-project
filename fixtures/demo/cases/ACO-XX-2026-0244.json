@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0244",
+  "title": "Activos omitidos ante control público en el puerto viejo",
+  "caseType": "criminal",
+  "jurisdiction": "XX-E",
+  "status": "investigation",
+  "statusDate": "2025-04-10",
+  "openedAt": "2021-07-07",
+  "actType": "asset_concealment",
+  "severity": 1,
+  "summary": "Caso sintético de materia penal sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el puerto viejo. El expediente registra gravedad 1 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000529",
+    "src_000721"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000455",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2025-04-10",
+      "sourceIds": [
+        "src_000148"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

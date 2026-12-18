@@ -1,0 +1,26 @@
+{
+  "id": "per_000683",
+  "fullName": "Eva Cifuentes Castañeda",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Responsable de Adjudicaciones",
+      "organizationId": "org_094",
+      "organizationName": "Corporación Monte Claro Ciudadana",
+      "startYear": 2019,
+      "endYear": 2020
+    }
+  ],
+  "summary": "Eva Cifuentes Castañeda es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Responsable de Adjudicaciones en Corporación Monte Claro Ciudadana. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000385",
+    "src_000455"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

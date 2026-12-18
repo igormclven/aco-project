@@ -1,0 +1,20 @@
+{
+  "id": "rel_001741",
+  "fromId": "per_000696",
+  "toId": "org_021",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2024-09-14",
+  "endDate": "2025-11-18",
+  "caseId": "ACO-XX-2026-0042",
+  "summary": "Vínculo sintético (empleado/a): Pablo Torre Arriaga — Distribuidora Canal Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000296"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002763",
+  "fromId": "per_000012",
+  "toId": "per_000314",
+  "type": "co_defendant",
+  "status": "disputed",
+  "startDate": "2022-08-08",
+  "endDate": "2022-12-17",
+  "summary": "Vínculo sintético (coimputado/a): Magdalena Mora Arroyo — Rubén Sarmiento Iglesias. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000396"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

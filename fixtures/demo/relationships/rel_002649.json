@@ -1,0 +1,18 @@
+{
+  "id": "rel_002649",
+  "fromId": "per_000628",
+  "toId": "org_028",
+  "type": "appointee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cargo designado): Lorena Roca Vidal — Servicios Valle Norte S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000122",
+    "src_000630"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

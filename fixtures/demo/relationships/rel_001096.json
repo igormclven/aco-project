@@ -1,0 +1,17 @@
+{
+  "id": "rel_001096",
+  "fromId": "per_000447",
+  "toId": "per_000697",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Leandro Márquez Losada — Inés Chacón Santa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000029"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_001219",
+  "fromId": "per_000217",
+  "toId": "per_000317",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Joaquín Chamorro Ospina — Rosario Carballo León. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000392"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

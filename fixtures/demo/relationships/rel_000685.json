@@ -1,0 +1,19 @@
+{
+  "id": "rel_000685",
+  "fromId": "per_000703",
+  "toId": "per_000628",
+  "type": "child",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0146",
+  "summary": "Vínculo sintético (hijo/a): Emilio Puentes Lira — Lorena Roca Vidal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000484",
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

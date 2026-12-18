@@ -1,0 +1,18 @@
+{
+  "id": "rel_001548",
+  "fromId": "per_000476",
+  "toId": "org_001",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Roberto Carrillo Escudero — Holding Saltos Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000652",
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000640",
+  "fromId": "per_000613",
+  "toId": "per_000438",
+  "type": "child",
+  "status": "active",
+  "startDate": "2019-05-24",
+  "summary": "Vínculo sintético (hijo/a): Graciela Montalvo Coronado — Alicia Villanueva Guzmán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000172"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

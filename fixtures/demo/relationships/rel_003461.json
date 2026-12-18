@@ -1,0 +1,17 @@
+{
+  "id": "rel_003461",
+  "fromId": "per_000289",
+  "toId": "org_014",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Estela Mendoza Farías — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000362"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

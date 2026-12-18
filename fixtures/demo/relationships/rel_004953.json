@@ -1,0 +1,18 @@
+{
+  "id": "rel_004953",
+  "fromId": "per_000006",
+  "toId": "per_000268",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Marcela Castellanos Verdejo — Alejandro Delgado Tapia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000075",
+    "src_000581"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002853",
+  "fromId": "per_000722",
+  "toId": "org_122",
+  "type": "other",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0032",
+  "sourceIds": [
+    "src_000015",
+    "src_000558"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "src_000581",
+  "type": "court",
+  "tier": "A",
+  "title": "Resolución de apertura — src_000581",
+  "publisher": "Juzgado Ficticio de Primera Instancia",
+  "url": "https://example.invalid/court/src_000581",
+  "publishedAt": "2018-10-31",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

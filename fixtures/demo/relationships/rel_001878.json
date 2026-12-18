@@ -1,0 +1,20 @@
+{
+  "id": "rel_001878",
+  "fromId": "per_000977",
+  "toId": "org_082",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2012-09-03",
+  "endDate": "2015-09-05",
+  "caseId": "ACO-XX-2026-0164",
+  "summary": "Vínculo sintético (empleado/a): Isabel Zúñiga Sabater — Transportes Faro de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000182"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

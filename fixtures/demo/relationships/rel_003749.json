@@ -1,0 +1,19 @@
+{
+  "id": "rel_003749",
+  "fromId": "per_000754",
+  "toId": "per_000029",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2016-02-19",
+  "summary": "Vínculo sintético (coimputado/a): Héctor Nogueira Ibarra — José Escudero Lira. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000006",
+    "src_000276"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

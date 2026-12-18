@@ -1,0 +1,19 @@
+{
+  "id": "rel_002734",
+  "fromId": "per_000227",
+  "toId": "per_000577",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2020-02-05",
+  "summary": "Vínculo sintético (coimputado/a): Carlos Vásquez Santos — Luis Ramos Prieto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000292",
+    "src_000435"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

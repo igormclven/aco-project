@@ -1,0 +1,16 @@
+{
+  "id": "src_000546",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Investigación periodística — src_000546",
+  "publisher": "Revista Umbral (ficticia)",
+  "url": "https://example.invalid/media_investigation/src_000546",
+  "publishedAt": "2026-09-09",
+  "retrievedAt": "2026-09-24",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

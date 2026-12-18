@@ -1,0 +1,26 @@
+{
+  "id": "per_000710",
+  "fullName": "Gabriela Núñez Báez",
+  "aliases": [],
+  "jurisdiction": "XX-C",
+  "publicRoles": [
+    {
+      "title": "Presidente del Consejo",
+      "organizationId": "org_141",
+      "organizationName": "Editorial Molino Sociedad Cooperativa",
+      "startYear": 2013,
+      "endYear": 2021
+    }
+  ],
+  "summary": "Gabriela Núñez Báez es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Presidente del Consejo en Editorial Molino Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000237",
+    "src_000392"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

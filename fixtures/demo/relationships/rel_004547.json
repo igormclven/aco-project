@@ -1,0 +1,20 @@
+{
+  "id": "rel_004547",
+  "fromId": "per_000144",
+  "toId": "per_000044",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2013-03-12",
+  "endDate": "2013-09-17",
+  "summary": "Vínculo sintético (hermano/a): Luisa Macías Bernal — Raúl Barbero Ruiz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000555",
+    "src_000750"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002428",
+  "fromId": "per_000166",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2017-12-04",
+  "summary": "Vínculo sintético (militancia política): Antonio Valle Reina — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000651"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

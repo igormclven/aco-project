@@ -1,0 +1,19 @@
+{
+  "id": "rel_000165",
+  "fromId": "per_000975",
+  "toId": "per_000165",
+  "type": "sibling",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0081",
+  "summary": "Vínculo sintético (hermano/a): Lucas Sosa Borrego — Silvia Reguera Flores. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000209",
+    "src_000422"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

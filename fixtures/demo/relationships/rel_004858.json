@@ -1,0 +1,18 @@
+{
+  "id": "rel_004858",
+  "fromId": "per_000259",
+  "toId": "org_009",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2025-09-29",
+  "summary": "Vínculo sintético (empleado/a): Rafael Fonseca Palacios — Constructora Valle Norte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000395"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_001860",
+  "fromId": "per_000111",
+  "toId": "org_111",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2025-11-13",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Lucas Salcedo Caballero — Servicios Marisma S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008",
+    "src_000065",
+    "src_000474"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000782",
+  "fromId": "per_000089",
+  "toId": "per_000864",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2022-01-29",
+  "summary": "Vínculo sintético (hermano/a): Elena Rayo Gaitán — César Prado Calderón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000421",
+    "src_000667"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

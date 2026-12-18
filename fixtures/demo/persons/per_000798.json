@@ -1,0 +1,19 @@
+{
+  "id": "per_000798",
+  "fullName": "Alejandro Ulloa Otero",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [],
+  "summary": "Alejandro Ulloa Otero es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000046",
+    "src_000273",
+    "src_000548"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

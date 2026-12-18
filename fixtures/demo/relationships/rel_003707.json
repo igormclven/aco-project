@@ -1,0 +1,21 @@
+{
+  "id": "rel_003707",
+  "fromId": "per_000638",
+  "toId": "per_000588",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2020-05-12",
+  "endDate": "2022-09-01",
+  "summary": "Vínculo sintético (progenitor/a): Arturo Pérez Maldonado — Óscar Colmenares Farías. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000385",
+    "src_000492",
+    "src_000691"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

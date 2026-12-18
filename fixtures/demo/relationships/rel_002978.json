@@ -1,0 +1,18 @@
+{
+  "id": "rel_002978",
+  "fromId": "per_000901",
+  "toId": "org_101",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2015-09-25",
+  "summary": "Vínculo sintético (vínculo documentado): Leticia Escalante Martín — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000210"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

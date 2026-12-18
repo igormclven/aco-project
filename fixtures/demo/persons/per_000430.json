@@ -1,0 +1,20 @@
+{
+  "id": "per_000430",
+  "fullName": "Daniela Leal Lerma",
+  "aliases": [
+    "El Gestor"
+  ],
+  "jurisdiction": "XX-S",
+  "publicRoles": [],
+  "summary": "Daniela Leal Lerma es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000024",
+    "src_000562"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

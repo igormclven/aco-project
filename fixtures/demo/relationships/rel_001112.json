@@ -1,0 +1,21 @@
+{
+  "id": "rel_001112",
+  "fromId": "per_000428",
+  "toId": "per_000528",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2019-06-07",
+  "endDate": "2021-01-13",
+  "caseId": "ACO-XX-2026-0099",
+  "summary": "Vínculo sintético (socio/a de negocio): Fernando Castillo Paz — Julia Ochoa Leal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000655",
+    "src_000657"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

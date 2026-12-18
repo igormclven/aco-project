@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0214",
+  "title": "Expediente complementario de control en el valle interior",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2025-02-11",
+  "openedAt": "2022-01-30",
+  "actType": "other",
+  "severity": 5,
+  "summary": "Caso sintético de materia administrativa sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el valle interior. El expediente registra gravedad 5 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000566"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000407",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2025-02-11",
+      "sourceIds": [
+        "src_000060",
+        "src_000537"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

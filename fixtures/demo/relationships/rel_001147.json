@@ -1,0 +1,20 @@
+{
+  "id": "rel_001147",
+  "fromId": "per_000038",
+  "toId": "per_000263",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2013-03-01",
+  "caseId": "ACO-XX-2026-0013",
+  "summary": "Vínculo sintético (socio/a de negocio): Victoria Martínez Rubio — Daniela Galán Méndez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000018",
+    "src_000242"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

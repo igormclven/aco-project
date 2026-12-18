@@ -1,0 +1,19 @@
+{
+  "id": "rel_001738",
+  "fromId": "per_000759",
+  "toId": "org_109",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2017-01-22",
+  "endDate": "2019-07-29",
+  "summary": "Vínculo sintético (empleado/a): Carlos Lira Solís — Consultora Fuente Vieja de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000029"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

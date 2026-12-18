@@ -1,0 +1,20 @@
+{
+  "id": "rel_002046",
+  "fromId": "per_000861",
+  "toId": "org_061",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-04-13",
+  "endDate": "2015-07-07",
+  "summary": "Vínculo sintético (empleado/a): Teresa Serna Olmedo — Constructora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000068",
+    "src_000645"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

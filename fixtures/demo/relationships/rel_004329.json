@@ -1,0 +1,18 @@
+{
+  "id": "rel_004329",
+  "fromId": "per_000412",
+  "toId": "per_000137",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2012-06-23",
+  "summary": "Vínculo sintético (cónyuge): Adriana Cervantes Chamorro — Samuel Torre Macías. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000049"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

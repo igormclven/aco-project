@@ -1,0 +1,21 @@
+{
+  "id": "rel_004744",
+  "fromId": "per_000454",
+  "toId": "org_129",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2024-09-30",
+  "endDate": "2025-04-28",
+  "summary": "Vínculo sintético (empleado/a): Joaquín Plaza Lozano — Cooperativa Prado Sol de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000269",
+    "src_000299",
+    "src_000732"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

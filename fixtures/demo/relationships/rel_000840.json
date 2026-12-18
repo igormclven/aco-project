@@ -1,0 +1,21 @@
+{
+  "id": "rel_000840",
+  "fromId": "per_001000",
+  "toId": "per_000080",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2024-01-02",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (hermano/a): Claudia Rivas Aguirre — Felipe Barral Urbina. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000113",
+    "src_000142",
+    "src_000721"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

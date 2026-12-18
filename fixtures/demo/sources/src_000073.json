@@ -1,0 +1,15 @@
+{
+  "id": "src_000073",
+  "type": "social_media",
+  "tier": "C",
+  "title": "Hilo en red social — src_000073",
+  "publisher": "Foro Vecinal Sintético",
+  "url": "https://example.invalid/social_media/src_000073",
+  "publishedAt": "2022-11-22",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

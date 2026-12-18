@@ -1,0 +1,17 @@
+{
+  "id": "rel_004617",
+  "fromId": "per_000771",
+  "toId": "per_000021",
+  "type": "campaign",
+  "status": "active",
+  "summary": "Vínculo sintético (equipo de campaña): Silvia Nava Maldonado — César Santiago Calvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000458"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

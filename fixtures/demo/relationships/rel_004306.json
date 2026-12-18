@@ -1,0 +1,17 @@
+{
+  "id": "rel_004306",
+  "fromId": "per_000143",
+  "toId": "per_000443",
+  "type": "business_partner",
+  "status": "disputed",
+  "summary": "Vínculo sintético (socio/a de negocio): Juan Solís Montero — Clara Morales Fonseca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000202"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

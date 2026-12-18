@@ -1,0 +1,24 @@
+{
+  "id": "per_000088",
+  "fullName": "Emilio Arenas Luna",
+  "aliases": [],
+  "jurisdiction": "XX-C",
+  "publicRoles": [
+    {
+      "title": "Gerente General",
+      "organizationId": "org_019",
+      "organizationName": "Comercializadora Puerto Nuevo de XX"
+    }
+  ],
+  "summary": "Emilio Arenas Luna es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Gerente General en Comercializadora Puerto Nuevo de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000463",
+    "src_000727"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

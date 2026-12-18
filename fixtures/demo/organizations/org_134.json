@@ -1,0 +1,17 @@
+{
+  "id": "org_134",
+  "name": "Transportes Llano Grande Ciudadana",
+  "kind": "ngo",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (organización ciudadana) del ámbito de consultoría con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000451",
+    "src_000703"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

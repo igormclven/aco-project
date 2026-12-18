@@ -1,0 +1,19 @@
+{
+  "id": "rel_004724",
+  "fromId": "per_000436",
+  "toId": "org_061",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2012-07-09",
+  "endDate": "2014-06-16",
+  "summary": "Vínculo sintético (empleado/a): Marco Gálvez Salcedo — Constructora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000470"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

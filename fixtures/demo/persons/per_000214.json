@@ -1,0 +1,25 @@
+{
+  "id": "per_000214",
+  "fullName": "Manuela Castellanos Zorrilla",
+  "aliases": [
+    "El Enlace"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Delegado de Distrito",
+      "organizationId": "org_031",
+      "organizationName": "Asociación Colina Sociedad Anónima"
+    }
+  ],
+  "summary": "Manuela Castellanos Zorrilla es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Delegado de Distrito en Asociación Colina Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000111"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

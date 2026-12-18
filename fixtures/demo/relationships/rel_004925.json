@@ -1,0 +1,19 @@
+{
+  "id": "rel_004925",
+  "fromId": "per_000633",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2012-03-25",
+  "endDate": "2012-09-25",
+  "sourceIds": [
+    "src_000429",
+    "src_000459"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

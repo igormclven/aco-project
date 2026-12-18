@@ -1,0 +1,19 @@
+{
+  "id": "rel_000781",
+  "fromId": "per_000368",
+  "toId": "per_000168",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2025-04-04",
+  "caseId": "ACO-XX-2026-0192",
+  "summary": "Vínculo sintético (hermano/a): Cecilia Maldonado Santana — José Tejada Rincón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000431"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

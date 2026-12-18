@@ -1,0 +1,18 @@
+{
+  "id": "rel_001377",
+  "fromId": "per_000292",
+  "toId": "org_117",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2014-04-08",
+  "summary": "Vínculo sintético (accionista): Fabián Terán Rocha — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000161"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

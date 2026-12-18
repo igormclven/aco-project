@@ -1,0 +1,19 @@
+{
+  "id": "rel_002166",
+  "fromId": "per_000980",
+  "toId": "org_085",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Francisco Carrillo Saavedra — Cooperativa Monte Claro S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000063",
+    "src_000270",
+    "src_000328"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

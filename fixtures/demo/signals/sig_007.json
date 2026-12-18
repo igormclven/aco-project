@@ -1,0 +1,16 @@
+{
+  "id": "sig_007",
+  "targetId": "per_000947",
+  "title": "Señalamiento en foro público sobre Alba González Salgado",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Alba González Salgado.",
+  "sourceIds": [
+    "src_000033",
+    "src_000564"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

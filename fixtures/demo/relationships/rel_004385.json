@@ -1,0 +1,20 @@
+{
+  "id": "rel_004385",
+  "fromId": "per_000011",
+  "toId": "per_000514",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2012-12-24",
+  "endDate": "2013-12-23",
+  "summary": "Vínculo sintético (familiar): Gabriela Ayala Murillo — Sandra Rivas Garzón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000292",
+    "src_000440"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

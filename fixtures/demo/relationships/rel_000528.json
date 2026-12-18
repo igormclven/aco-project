@@ -1,0 +1,18 @@
+{
+  "id": "rel_000528",
+  "fromId": "per_000810",
+  "toId": "per_000110",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2013-10-06",
+  "summary": "Vínculo sintético (progenitor/a): Sebastián Cobos Arce — Magdalena Zúñiga Pineda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000085"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

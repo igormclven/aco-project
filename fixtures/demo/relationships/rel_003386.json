@@ -1,0 +1,18 @@
+{
+  "id": "rel_003386",
+  "fromId": "per_000447",
+  "toId": "org_097",
+  "type": "other",
+  "status": "disputed",
+  "summary": "Vínculo sintético (vínculo documentado): Leandro Márquez Losada — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000269",
+    "src_000670"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

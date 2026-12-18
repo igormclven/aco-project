@@ -1,0 +1,21 @@
+{
+  "id": "rel_002359",
+  "fromId": "per_000816",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2014-02-12",
+  "endDate": "2014-10-29",
+  "caseId": "ACO-XX-2026-0084",
+  "summary": "Vínculo sintético (militancia política): Gonzalo Madrid Esquivel — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000050",
+    "src_000152"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000779",
+  "fromId": "per_000365",
+  "toId": "per_000765",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2018-12-02",
+  "summary": "Vínculo sintético (hermano/a): David Salinas Zárate — Iván Naranjo Fernández. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000468"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

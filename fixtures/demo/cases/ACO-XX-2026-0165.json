@@ -1,0 +1,46 @@
+{
+  "id": "ACO-XX-2026-0165",
+  "title": "Gestión de reuniones para terceros en la sierra baja",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-N",
+  "status": "investigation",
+  "statusDate": "2026-06-21",
+  "openedAt": "2026-01-22",
+  "actType": "influence_peddling",
+  "severity": 5,
+  "summary": "Caso sintético de materia disciplinaria sobre tráfico de influencias: intermediación indebida para obtener decisiones favorables de autoridad en la sierra baja. El expediente registra gravedad 5 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000026",
+    "src_000436",
+    "src_000640"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000316",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2026-06-21",
+      "sourceIds": [
+        "src_000135",
+        "src_000550"
+      ]
+    },
+    {
+      "personId": "per_000317",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2026-06-21",
+      "sourceIds": [
+        "src_000206",
+        "src_000388"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_004250",
+  "fromId": "per_000982",
+  "toId": "per_000062",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Sergio Pizarro Lobo — Eloísa Ospina Serrano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000220",
+    "src_000571"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

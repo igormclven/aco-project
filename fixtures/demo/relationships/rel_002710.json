@@ -1,0 +1,20 @@
+{
+  "id": "rel_002710",
+  "fromId": "per_000205",
+  "toId": "org_080",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2019-12-19",
+  "endDate": "2022-05-05",
+  "summary": "Vínculo sintético (cargo designado): Felipe Lagos Contreras — Corporación Bahía Blanca Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000529",
+    "src_000568"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

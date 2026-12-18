@@ -1,0 +1,18 @@
+{
+  "id": "rel_004159",
+  "fromId": "per_000387",
+  "toId": "per_000037",
+  "type": "child",
+  "status": "active",
+  "startDate": "2016-02-24",
+  "summary": "Vínculo sintético (hijo/a): Emilia Galindo García — José Camacho Bustamante. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000262"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sig_057",
+  "targetId": "per_000997",
+  "title": "Mención anónima sin verificar sobre Ramón Baquero Olivares",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Ramón Baquero Olivares.",
+  "sourceIds": [
+    "src_000013"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

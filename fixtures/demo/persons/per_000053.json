@@ -1,0 +1,29 @@
+{
+  "id": "per_000053",
+  "fullName": "Eva Contreras Bravo",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Delegado de Distrito",
+      "organizationId": "org_005",
+      "organizationName": "Inversora Saltos de XX-S",
+      "startYear": 2018
+    },
+    {
+      "title": "Secretaria de Planificación",
+      "organizationId": "org_064",
+      "organizationName": "Tecnología Llano Grande Ciudadana"
+    }
+  ],
+  "summary": "Eva Contreras Bravo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Delegado de Distrito en Inversora Saltos de XX-S. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000109"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

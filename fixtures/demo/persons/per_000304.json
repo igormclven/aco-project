@@ -1,0 +1,29 @@
+{
+  "id": "per_000304",
+  "fullName": "Eduardo López Cobos",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Regidor Municipal",
+      "organizationId": "org_125",
+      "organizationName": "Instituto Mirador S.C."
+    },
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "organizationId": "org_045",
+      "organizationName": "Constructora Fuente Vieja Sociedad Cooperativa"
+    }
+  ],
+  "summary": "Eduardo López Cobos es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Regidor Municipal en Instituto Mirador S.C.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000087",
+    "src_000349"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_004588",
+  "fromId": "per_000784",
+  "toId": "org_009",
+  "type": "director",
+  "status": "disputed",
+  "summary": "Vínculo sintético (director/a): Sara Moreno Galán — Constructora Valle Norte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000518"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

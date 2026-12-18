@@ -1,0 +1,18 @@
+{
+  "id": "rel_002671",
+  "fromId": "per_000986",
+  "toId": "org_091",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2024-08-15",
+  "summary": "Vínculo sintético (cargo designado): Lucas Montero Solís — Transportes Faro Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000256"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

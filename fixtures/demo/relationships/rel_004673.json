@@ -1,0 +1,20 @@
+{
+  "id": "rel_004673",
+  "fromId": "per_000598",
+  "toId": "org_098",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-10-05",
+  "endDate": "2018-09-13",
+  "caseId": "ACO-XX-2026-0176",
+  "summary": "Vínculo sintético (empleado/a): Fernando Olmedo Torre — Comercializadora Horizonte S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000697"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

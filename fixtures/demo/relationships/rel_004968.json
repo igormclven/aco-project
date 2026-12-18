@@ -1,0 +1,20 @@
+{
+  "id": "rel_004968",
+  "fromId": "per_000003",
+  "toId": "per_000752",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2012-03-30",
+  "endDate": "2015-06-25",
+  "summary": "Vínculo sintético (socio/a de negocio): Nora Sosa Carrasco — Roberto Claros Bonilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000118",
+    "src_000581"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

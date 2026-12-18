@@ -1,0 +1,20 @@
+{
+  "id": "rel_003816",
+  "fromId": "per_000346",
+  "toId": "org_127",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2019-03-08",
+  "summary": "Vínculo sintético (militancia política): Mónica Cárdenas Cervantes — Frente Ciudadano Claro (org_127). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000086",
+    "src_000204",
+    "src_000481"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001503",
+  "fromId": "per_000279",
+  "toId": "org_079",
+  "type": "director",
+  "status": "active",
+  "startDate": "2023-09-23",
+  "summary": "Vínculo sintético (director/a): Ximena Pineda Garay — Consultora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000120",
+    "src_000655"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

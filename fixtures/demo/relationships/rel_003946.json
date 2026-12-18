@@ -1,0 +1,20 @@
+{
+  "id": "rel_003946",
+  "fromId": "per_000973",
+  "toId": "per_000603",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2012-03-17",
+  "endDate": "2013-12-06",
+  "summary": "Vínculo sintético (progenitor/a): Florencia Navarro Robledo — Enrique Alfaro Villalba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000198",
+    "src_000217"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

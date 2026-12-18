@@ -1,0 +1,16 @@
+{
+  "id": "src_000300",
+  "type": "legislature",
+  "tier": "B",
+  "title": "Acta de comisión — src_000300",
+  "publisher": "Comisión Parlamentaria Sintética",
+  "url": "https://example.invalid/legislature/src_000300",
+  "publishedAt": "2021-06-25",
+  "retrievedAt": "2021-07-20",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "src_000057",
+  "type": "audit",
+  "tier": "A",
+  "title": "Informe final de examen especial — src_000057",
+  "publisher": "Contraloría Sintética",
+  "url": "https://example.invalid/audit/src_000057",
+  "publishedAt": "2025-06-03",
+  "retrievedAt": "2025-06-12",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

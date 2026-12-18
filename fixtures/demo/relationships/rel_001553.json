@@ -1,0 +1,19 @@
+{
+  "id": "rel_001553",
+  "fromId": "per_000972",
+  "toId": "org_077",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2018-01-11",
+  "endDate": "2020-04-17",
+  "summary": "Vínculo sintético (director/a): Lucía Posada Flores — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000287"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001608",
+  "fromId": "per_000821",
+  "toId": "org_071",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-01-18",
+  "endDate": "2017-11-26",
+  "summary": "Vínculo sintético (empleado/a): David Pastor Cobos — Fondo Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000299"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

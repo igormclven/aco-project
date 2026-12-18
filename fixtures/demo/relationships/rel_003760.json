@@ -1,0 +1,18 @@
+{
+  "id": "rel_003760",
+  "fromId": "per_000760",
+  "toId": "per_000935",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2019-01-31",
+  "summary": "Vínculo sintético (socio/a de negocio): Mónica Barrantes Crespo — Hugo Guerra Guerra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000469"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

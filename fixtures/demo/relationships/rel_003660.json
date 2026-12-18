@@ -1,0 +1,21 @@
+{
+  "id": "rel_003660",
+  "fromId": "per_000005",
+  "toId": "per_000499",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2018-02-27",
+  "endDate": "2019-09-10",
+  "caseId": "ACO-XX-2026-0003",
+  "summary": "Vínculo sintético (cónyuge): Samuel Giménez Amaya — Olga Alcázar Enríquez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000215",
+    "src_000700"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

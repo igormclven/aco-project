@@ -1,0 +1,19 @@
+{
+  "id": "rel_003920",
+  "fromId": "per_000246",
+  "toId": "per_000596",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2022-11-30",
+  "summary": "Vínculo sintético (socio/a de negocio): Miguel Mota Murillo — Marta Rangel Téllez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000567",
+    "src_000638"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000920",
+  "fromId": "per_000334",
+  "toId": "per_000609",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2023-11-13",
+  "summary": "Vínculo sintético (familiar): Javier Fonseca Martínez — Alicia Pineda Soto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000428",
+    "src_000583",
+    "src_000668"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

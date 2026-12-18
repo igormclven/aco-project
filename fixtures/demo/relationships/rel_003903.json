@@ -1,0 +1,20 @@
+{
+  "id": "rel_003903",
+  "fromId": "per_000445",
+  "toId": "org_020",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2023-06-18",
+  "endDate": "2026-11-10",
+  "summary": "Vínculo sintético (contratista): Ricardo Tovar Toledo — Cooperativa Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000041",
+    "src_000542"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

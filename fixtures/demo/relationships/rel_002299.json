@@ -1,0 +1,18 @@
+{
+  "id": "rel_002299",
+  "fromId": "per_000630",
+  "toId": "org_080",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Martín Ocaña Zorrilla — Corporación Bahía Blanca Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000118",
+    "src_000316"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

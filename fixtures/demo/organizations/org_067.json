@@ -1,0 +1,17 @@
+{
+  "id": "org_067",
+  "name": "Coalición Horizonte",
+  "kind": "political_party",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (partido político) del ámbito de educación con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000050",
+    "src_000438"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

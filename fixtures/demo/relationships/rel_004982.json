@@ -1,0 +1,20 @@
+{
+  "id": "rel_004982",
+  "fromId": "per_000157",
+  "toId": "per_000457",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2021-08-14",
+  "endDate": "2022-02-06",
+  "summary": "Vínculo sintético (coimputado/a): Hugo Gómez Flores — Sara Aguirre Valencia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000071",
+    "src_000291"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

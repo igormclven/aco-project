@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0103",
+  "title": "Adjudicaciones dirigidas en obra vial en el valle interior",
+  "caseType": "administrative",
+  "jurisdiction": "XX-C",
+  "status": "final_conviction",
+  "statusDate": "2024-04-13",
+  "openedAt": "2021-11-02",
+  "actType": "public_procurement_fraud",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el valle interior. El expediente registra gravedad 3 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000245",
+    "src_000288",
+    "src_000303"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000200",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2024-04-13",
+      "sourceIds": [
+        "src_000282",
+        "src_000498"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

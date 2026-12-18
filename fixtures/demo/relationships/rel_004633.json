@@ -1,0 +1,18 @@
+{
+  "id": "rel_004633",
+  "fromId": "per_000779",
+  "toId": "per_000154",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2013-11-07",
+  "summary": "Vínculo sintético (familiar): Graciela Salcedo Cabrera — Arturo Cano Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000676"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

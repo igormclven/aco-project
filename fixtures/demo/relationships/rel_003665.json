@@ -1,0 +1,19 @@
+{
+  "id": "rel_003665",
+  "fromId": "per_000641",
+  "toId": "per_000616",
+  "type": "other",
+  "status": "active",
+  "startDate": "2014-03-02",
+  "summary": "Vínculo sintético (vínculo documentado): Teresa Caballero Calvo — José Marín Mesa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000212",
+    "src_000451"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

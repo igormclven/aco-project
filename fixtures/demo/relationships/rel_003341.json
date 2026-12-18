@@ -1,0 +1,21 @@
+{
+  "id": "rel_003341",
+  "fromId": "per_000651",
+  "toId": "per_000876",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2012-07-21",
+  "endDate": "2016-10-25",
+  "summary": "Vínculo sintético (coimputado/a): Vicente Olmedo Franco — Francisco Arroyo Angulo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000038",
+    "src_000343",
+    "src_000717"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

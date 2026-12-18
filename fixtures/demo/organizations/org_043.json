@@ -1,0 +1,17 @@
+{
+  "id": "org_043",
+  "name": "Asociación Piedra Alta Sociedad Cooperativa",
+  "kind": "company",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de servicios sociales con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000025",
+    "src_000720"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

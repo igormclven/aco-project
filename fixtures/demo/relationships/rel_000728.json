@@ -1,0 +1,18 @@
+{
+  "id": "rel_000728",
+  "fromId": "per_000396",
+  "toId": "per_000646",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): José Trejo Esquivel — Fátima Estrada Tobar. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000247",
+    "src_000341"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

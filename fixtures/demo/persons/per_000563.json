@@ -1,0 +1,25 @@
+{
+  "id": "per_000563",
+  "fullName": "Silvia Lozano Madrid",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_018",
+      "organizationName": "Fundación Robledal Sociedad Cooperativa",
+      "startYear": 2019,
+      "endYear": 2019
+    }
+  ],
+  "summary": "Silvia Lozano Madrid es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Fundación Robledal Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000230"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

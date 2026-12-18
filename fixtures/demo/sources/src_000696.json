@@ -1,0 +1,17 @@
+{
+  "id": "src_000696",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Reportaje de datos — src_000696",
+  "publisher": "Diario La Brújula (ficticio)",
+  "url": "https://example.invalid/media_investigation/src_000696",
+  "publishedAt": "2022-10-23",
+  "jurisdiction": "XX-S",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

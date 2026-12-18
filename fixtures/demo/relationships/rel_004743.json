@@ -1,0 +1,18 @@
+{
+  "id": "rel_004743",
+  "fromId": "per_000171",
+  "toId": "per_000371",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Raúl Guerrero Gaitán — Beatriz Vásquez Caballero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000032",
+    "src_000388"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

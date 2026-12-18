@@ -1,0 +1,20 @@
+{
+  "id": "rel_003492",
+  "fromId": "per_000141",
+  "toId": "per_000291",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2013-09-03",
+  "endDate": "2015-02-05",
+  "caseId": "ACO-XX-2026-0151",
+  "summary": "Vínculo sintético (vínculo documentado): Rosario Toledo Garrido — Lucía Oliva Mesa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000741"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

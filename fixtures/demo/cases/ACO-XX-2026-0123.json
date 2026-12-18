@@ -1,0 +1,43 @@
+{
+  "id": "ACO-XX-2026-0123",
+  "title": "Asesoría simultánea a entidad contratista en el distrito central",
+  "caseType": "audit",
+  "jurisdiction": "XX-N",
+  "status": "final_sanction",
+  "statusDate": "2026-04-29",
+  "openedAt": "2025-02-10",
+  "actType": "conflict_of_interest",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el distrito central. El expediente registra gravedad 4 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000495"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000016",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2026-04-29",
+      "sourceIds": [
+        "src_000438"
+      ]
+    },
+    {
+      "personId": "per_000031",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2026-04-29",
+      "sourceIds": [
+        "src_000318",
+        "src_000339"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

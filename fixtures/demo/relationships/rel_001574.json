@@ -1,0 +1,20 @@
+{
+  "id": "rel_001574",
+  "fromId": "per_000159",
+  "toId": "org_084",
+  "type": "director",
+  "status": "active",
+  "startDate": "2015-06-28",
+  "caseId": "ACO-XX-2026-0077",
+  "summary": "Vínculo sintético (director/a): Laura Sierra Carballo — Instituto Sierra Verde Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000611",
+    "src_000715"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

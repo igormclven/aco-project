@@ -1,0 +1,27 @@
+{
+  "id": "per_000558",
+  "fullName": "Cecilia Montero Miranda",
+  "aliases": [
+    "La Asesora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Inspector de Obras",
+      "organizationId": "org_051",
+      "organizationName": "Instituto Torre del Sur S.L.",
+      "startYear": 2010
+    }
+  ],
+  "summary": "Cecilia Montero Miranda es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Inspector de Obras en Instituto Torre del Sur S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000432",
+    "src_000458"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

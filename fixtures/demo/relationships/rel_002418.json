@@ -1,0 +1,18 @@
+{
+  "id": "rel_002418",
+  "fromId": "per_000138",
+  "toId": "org_027",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Cristina Vera Domínguez — Partido Federal Nuevo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000139",
+    "src_000684"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

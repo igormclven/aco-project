@@ -1,0 +1,20 @@
+{
+  "id": "rel_001054",
+  "fromId": "per_000625",
+  "toId": "per_000325",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2024-05-11",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0172",
+  "summary": "Vínculo sintético (familiar): Gabriela Sáenz Hoyos — Eloísa Téllez Río. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000215"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

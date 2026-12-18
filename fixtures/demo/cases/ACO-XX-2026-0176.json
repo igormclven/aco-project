@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0176",
+  "title": "Apropiación de partidas de infraestructura en el llano grande",
+  "caseType": "criminal",
+  "jurisdiction": "XX-C",
+  "status": "charges",
+  "statusDate": "2026-11-13",
+  "openedAt": "2023-03-16",
+  "actType": "embezzlement",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el llano grande. El expediente registra gravedad 4 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000172",
+    "src_000528"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000332",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2026-11-13",
+      "sourceIds": [
+        "src_000552",
+        "src_000709"
+      ]
+    },
+    {
+      "personId": "per_000333",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2026-11-13",
+      "sourceIds": [
+        "src_000151",
+        "src_000660"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

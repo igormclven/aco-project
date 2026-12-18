@@ -1,0 +1,20 @@
+{
+  "id": "rel_004128",
+  "fromId": "per_000868",
+  "toId": "org_043",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2016-09-29",
+  "endDate": "2018-02-21",
+  "caseId": "ACO-XX-2026-0001",
+  "summary": "Vínculo sintético (empleado/a): Jorge Madrid Trejo — Asociación Piedra Alta Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000717"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

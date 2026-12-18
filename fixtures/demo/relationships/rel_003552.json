@@ -1,0 +1,19 @@
+{
+  "id": "rel_003552",
+  "fromId": "per_000056",
+  "toId": "per_000906",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2017-04-24",
+  "caseId": "ACO-XX-2026-0022",
+  "summary": "Vínculo sintético (socio/a de negocio): Lucía Casas Pizarro — Julián Cervantes Cordero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000071"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

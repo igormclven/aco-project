@@ -1,0 +1,21 @@
+{
+  "id": "rel_001620",
+  "fromId": "per_000657",
+  "toId": "org_007",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2023-12-20",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Héctor Salcedo Calvo — Alianza por el Distrito. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000005",
+    "src_000651",
+    "src_000653"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

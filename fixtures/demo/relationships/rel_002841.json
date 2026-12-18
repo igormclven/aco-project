@@ -1,0 +1,18 @@
+{
+  "id": "rel_002841",
+  "fromId": "per_000071",
+  "toId": "per_000546",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2021-06-23",
+  "summary": "Vínculo sintético (coimputado/a): Emilio Giraldo Monge — Óscar Calderón Bermúdez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000002"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

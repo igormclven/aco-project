@@ -1,0 +1,18 @@
+{
+  "id": "rel_003673",
+  "fromId": "per_000601",
+  "toId": "per_000226",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Elena Almendros Rebollo — Fátima Dávila Cossío. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000526",
+    "src_000576"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

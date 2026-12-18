@@ -1,0 +1,15 @@
+{
+  "id": "sig_039",
+  "targetId": "per_000979",
+  "title": "Señalamiento en foro público sobre Sebastián Quiroga Cuesta",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Sebastián Quiroga Cuesta.",
+  "sourceIds": [
+    "src_000333"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

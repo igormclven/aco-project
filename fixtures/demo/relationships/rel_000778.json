@@ -1,0 +1,19 @@
+{
+  "id": "rel_000778",
+  "fromId": "per_000006",
+  "toId": "per_000391",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2017-10-29",
+  "summary": "Vínculo sintético (hermano/a): Marcela Castellanos Verdejo — Ricardo Olivares Porras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000271",
+    "src_000739"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

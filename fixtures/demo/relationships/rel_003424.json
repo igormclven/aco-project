@@ -1,0 +1,18 @@
+{
+  "id": "rel_003424",
+  "fromId": "per_000179",
+  "toId": "org_027",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Julián Claros Navarro — Partido Federal Nuevo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000355",
+    "src_000657"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

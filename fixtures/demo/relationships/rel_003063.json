@@ -1,0 +1,20 @@
+{
+  "id": "rel_003063",
+  "fromId": "per_000273",
+  "toId": "org_098",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2025-03-10",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Teresa Polo Portillo — Comercializadora Horizonte S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000039",
+    "src_000111"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

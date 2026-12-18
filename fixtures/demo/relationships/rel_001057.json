@@ -1,0 +1,20 @@
+{
+  "id": "rel_001057",
+  "fromId": "per_000509",
+  "toId": "per_000159",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2020-03-23",
+  "endDate": "2023-10-10",
+  "caseId": "ACO-XX-2026-0077",
+  "summary": "Vínculo sintético (familiar): Carolina Velasco Aguirre — Laura Sierra Carballo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000622"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

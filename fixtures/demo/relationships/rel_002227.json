@@ -1,0 +1,17 @@
+{
+  "id": "rel_002227",
+  "fromId": "org_131",
+  "toId": "org_070",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Transportes Sierra Verde S.A. — Ingeniería Bahía Blanca Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000522"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

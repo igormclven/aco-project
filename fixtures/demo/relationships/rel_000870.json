@@ -1,0 +1,20 @@
+{
+  "id": "rel_000870",
+  "fromId": "per_000615",
+  "toId": "per_000115",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2014-08-27",
+  "endDate": "2018-04-21",
+  "summary": "Vínculo sintético (hermano/a): Nicolás Posada Muro — Francisco Martín Pantoja. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000700",
+    "src_000740"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

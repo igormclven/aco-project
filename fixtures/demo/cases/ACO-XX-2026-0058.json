@@ -1,0 +1,54 @@
+{
+  "id": "ACO-XX-2026-0058",
+  "title": "Interés oculto en sociedad adjudicataria en la sierra baja",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2024-10-23",
+  "openedAt": "2021-10-22",
+  "actType": "conflict_of_interest",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en la sierra baja. El expediente registra gravedad 4 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000082",
+    "src_000177",
+    "src_000532"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000122",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2024-10-23",
+      "sourceIds": [
+        "src_000120",
+        "src_000535"
+      ]
+    },
+    {
+      "personId": "per_000123",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2024-10-23",
+      "sourceIds": [
+        "src_000078",
+        "src_000107"
+      ]
+    },
+    {
+      "personId": "per_000124",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2024-10-23",
+      "sourceIds": [
+        "src_000252"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

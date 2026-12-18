@@ -1,0 +1,21 @@
+{
+  "id": "rel_001710",
+  "fromId": "per_000540",
+  "toId": "org_015",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2016-12-20",
+  "endDate": "2017-03-09",
+  "caseId": "ACO-XX-2026-0223",
+  "summary": "Vínculo sintético (empleado/a): Josefina Becerra Porras — Holding Faro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000588",
+    "src_000642"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

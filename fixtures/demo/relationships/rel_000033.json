@@ -1,0 +1,17 @@
+{
+  "id": "rel_000033",
+  "fromId": "per_000823",
+  "toId": "per_000033",
+  "type": "co_defendant",
+  "status": "disputed",
+  "summary": "Vínculo sintético (coimputado/a): Patricio Iglesias Osorio — Ricardo Chacón Tovar. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000690"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

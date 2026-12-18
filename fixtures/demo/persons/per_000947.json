@@ -1,0 +1,22 @@
+{
+  "id": "per_000947",
+  "fullName": "Alba González Salgado",
+  "aliases": [],
+  "jurisdiction": "XX-C",
+  "publicRoles": [
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "startYear": 2015
+    }
+  ],
+  "summary": "Alba González Salgado es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vicepresidente Ejecutivo. Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000091"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004934",
+  "fromId": "per_000994",
+  "toId": "org_124",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2016-11-23",
+  "caseId": "ACO-XX-2026-0242",
+  "summary": "Vínculo sintético (contratista): Diana Saavedra Báez — Constructora Fuente Vieja Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000355",
+    "src_000540"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

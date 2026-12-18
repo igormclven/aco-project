@@ -1,0 +1,20 @@
+{
+  "id": "rel_003488",
+  "fromId": "per_000360",
+  "toId": "org_035",
+  "type": "appointee",
+  "status": "disputed",
+  "startDate": "2020-07-10",
+  "caseId": "ACO-XX-2026-0189",
+  "summary": "Vínculo sintético (cargo designado): Marco Rendón Cárdenas — Inversora Colina S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000075",
+    "src_000327"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

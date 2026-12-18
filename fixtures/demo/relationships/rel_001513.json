@@ -1,0 +1,18 @@
+{
+  "id": "rel_001513",
+  "fromId": "per_000115",
+  "toId": "org_040",
+  "type": "director",
+  "status": "active",
+  "startDate": "2013-06-23",
+  "summary": "Vínculo sintético (director/a): Francisco Martín Pantoja — Fundación Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000499"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

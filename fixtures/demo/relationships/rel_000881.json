@@ -1,0 +1,18 @@
+{
+  "id": "rel_000881",
+  "fromId": "per_000094",
+  "toId": "per_000719",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Sergio Polo Prieto — Virginia Lara Chamorro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000104",
+    "src_000526"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

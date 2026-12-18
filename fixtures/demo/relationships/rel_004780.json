@@ -1,0 +1,19 @@
+{
+  "id": "rel_004780",
+  "fromId": "per_000656",
+  "toId": "org_056",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0168",
+  "summary": "Vínculo sintético (empleado/a): Beatriz Verdejo Ureña — Holding Sierra Verde de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000131",
+    "src_000236"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

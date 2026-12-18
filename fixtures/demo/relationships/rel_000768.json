@@ -1,0 +1,20 @@
+{
+  "id": "rel_000768",
+  "fromId": "per_000303",
+  "toId": "per_000228",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2017-04-23",
+  "endDate": "2017-11-04",
+  "summary": "Vínculo sintético (hermano/a): Gabriela Castro Henríquez — Héctor Linares Zapata. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000234",
+    "src_000275"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

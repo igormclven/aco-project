@@ -1,0 +1,18 @@
+{
+  "id": "rel_002578",
+  "fromId": "per_000007",
+  "toId": "per_000966",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2021-04-24",
+  "summary": "Vínculo sintético (equipo de campaña): Nora Parra Carrillo — Ximena Lerma Porras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000197"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000638",
+  "fromId": "per_000454",
+  "toId": "per_000479",
+  "type": "child",
+  "status": "active",
+  "startDate": "2018-09-14",
+  "summary": "Vínculo sintético (hijo/a): Joaquín Plaza Lozano — Daniela Molina Hernández. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000617",
+    "src_000705",
+    "src_000706"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

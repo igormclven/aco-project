@@ -1,0 +1,20 @@
+{
+  "id": "rel_002351",
+  "fromId": "per_000623",
+  "toId": "org_117",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2023-04-28",
+  "endDate": "2024-08-16",
+  "summary": "Vínculo sintético (militancia política): Claudia Cervantes Amaya — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000007",
+    "src_000558"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

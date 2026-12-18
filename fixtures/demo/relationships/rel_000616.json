@@ -1,0 +1,21 @@
+{
+  "id": "rel_000616",
+  "fromId": "per_000005",
+  "toId": "per_000546",
+  "type": "child",
+  "status": "disputed",
+  "startDate": "2025-10-10",
+  "endDate": "2026-06-03",
+  "caseId": "ACO-XX-2026-0003",
+  "summary": "Vínculo sintético (hijo/a): Samuel Giménez Amaya — Óscar Calderón Bermúdez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000092",
+    "src_000720"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

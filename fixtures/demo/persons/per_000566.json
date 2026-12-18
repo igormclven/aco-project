@@ -1,0 +1,25 @@
+{
+  "id": "per_000566",
+  "fullName": "Dolores Godoy Sandoval",
+  "aliases": [
+    "La Asesora"
+  ],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Regidor Municipal",
+      "startYear": 2015,
+      "endYear": 2026
+    }
+  ],
+  "summary": "Dolores Godoy Sandoval es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Regidor Municipal. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000701"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

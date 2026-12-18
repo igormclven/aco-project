@@ -1,0 +1,52 @@
+{
+  "id": "ACO-XX-2026-0047",
+  "title": "Adjudicaciones dirigidas en obra vial en el llano grande",
+  "caseType": "criminal",
+  "jurisdiction": "XX-C",
+  "status": "final_conviction",
+  "statusDate": "2023-12-12",
+  "openedAt": "2023-09-11",
+  "actType": "public_procurement_fraud",
+  "severity": 1,
+  "summary": "Caso sintético de materia penal sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el llano grande. El expediente registra gravedad 1 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000638"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000102",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2023-12-12",
+      "sourceIds": [
+        "src_000010",
+        "src_000123",
+        "src_000475"
+      ]
+    },
+    {
+      "personId": "per_000047",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2023-12-12",
+      "sourceIds": [
+        "src_000129"
+      ]
+    },
+    {
+      "personId": "per_000103",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2023-12-12",
+      "sourceIds": [
+        "src_000166"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_004185",
+  "fromId": "per_000275",
+  "toId": "per_000675",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2015-12-27",
+  "endDate": "2019-04-10",
+  "summary": "Vínculo sintético (vínculo documentado): Lucas Valdivia Figueroa — Rafael Aragón Durán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000616"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

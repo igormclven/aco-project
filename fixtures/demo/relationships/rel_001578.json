@@ -1,0 +1,18 @@
+{
+  "id": "rel_001578",
+  "fromId": "per_000317",
+  "toId": "org_092",
+  "type": "director",
+  "status": "active",
+  "startDate": "2024-02-14",
+  "summary": "Vínculo sintético (director/a): Rosario Carballo León — Constructora Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000650"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

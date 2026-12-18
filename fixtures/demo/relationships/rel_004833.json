@@ -1,0 +1,20 @@
+{
+  "id": "rel_004833",
+  "fromId": "per_000391",
+  "toId": "per_000366",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2018-02-17",
+  "endDate": "2021-08-15",
+  "summary": "Vínculo sintético (equipo de campaña): Ricardo Olivares Porras — Gonzalo Ochoa Tafur. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000017",
+    "src_000431"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

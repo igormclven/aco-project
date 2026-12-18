@@ -1,0 +1,20 @@
+{
+  "id": "rel_001153",
+  "fromId": "per_000777",
+  "toId": "per_000627",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2025-04-28",
+  "summary": "Vínculo sintético (socio/a de negocio): Emilia Godoy Hernández — Jorge Ospina Rebollo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000206",
+    "src_000349",
+    "src_000454"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_003573",
+  "fromId": "per_000010",
+  "toId": "per_000221",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2014-04-18",
+  "endDate": "2017-07-04",
+  "summary": "Vínculo sintético (hermano/a): Gabriel Gallardo Alfaro — Carlos Becerra Mota. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000500",
+    "src_000551",
+    "src_000704"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

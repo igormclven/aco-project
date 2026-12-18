@@ -1,0 +1,18 @@
+{
+  "id": "rel_003561",
+  "fromId": "per_000208",
+  "toId": "org_008",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2025-03-24",
+  "summary": "Vínculo sintético (contratista): Gabriel Angulo Camargo — Consultora Llano Grande Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000478"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

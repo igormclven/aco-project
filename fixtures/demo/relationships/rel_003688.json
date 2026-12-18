@@ -1,0 +1,20 @@
+{
+  "id": "rel_003688",
+  "fromId": "per_000801",
+  "toId": "org_003",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2018-11-24",
+  "endDate": "2021-12-12",
+  "summary": "Vínculo sintético (militancia política): Irene Vergara Pineda — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000245",
+    "src_000525"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

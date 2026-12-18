@@ -1,0 +1,19 @@
+{
+  "id": "rel_000141",
+  "fromId": "per_000931",
+  "toId": "per_000141",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2016-11-27",
+  "summary": "Vínculo sintético (familiar): Rafael Bravo Huerta — Rosario Toledo Garrido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000308",
+    "src_000377"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ACO-XX-2026-0082",
+  "title": "Incumplimientos administrativos conexos en el llano grande",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2025-11-19",
+  "openedAt": "2023-06-06",
+  "actType": "other",
+  "severity": 2,
+  "summary": "Caso sintético de materia administrativa sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el llano grande. El expediente registra gravedad 2 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000376",
+    "src_000381"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000166",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2025-11-19",
+      "sourceIds": [
+        "src_000116",
+        "src_000749"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000167",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2025-11-19",
+      "sourceIds": [
+        "src_000431"
+      ]
+    },
+    {
+      "personId": "per_000168",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2025-11-19",
+      "sourceIds": [
+        "src_000040"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

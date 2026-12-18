@@ -1,0 +1,20 @@
+{
+  "id": "rel_004607",
+  "fromId": "per_000007",
+  "toId": "per_000486",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2013-01-02",
+  "caseId": "ACO-XX-2026-0004",
+  "summary": "Vínculo sintético (socio/a de negocio): Nora Parra Carrillo — Magdalena Cano Villalba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000558",
+    "src_000646"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

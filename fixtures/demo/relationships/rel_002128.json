@@ -1,0 +1,20 @@
+{
+  "id": "rel_002128",
+  "fromId": "per_000612",
+  "toId": "org_087",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2016-09-27",
+  "endDate": "2018-07-30",
+  "summary": "Vínculo sintético (empleado/a): Arturo Becerra León — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000465",
+    "src_000531"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

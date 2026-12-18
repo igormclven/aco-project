@@ -1,0 +1,17 @@
+{
+  "id": "rel_002884",
+  "fromId": "per_000492",
+  "toId": "org_042",
+  "type": "other",
+  "status": "disputed",
+  "summary": "Vínculo sintético (vínculo documentado): Óscar Hernández Fuentes — Servicios Estuario de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000400"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

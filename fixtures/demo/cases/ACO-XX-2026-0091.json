@@ -1,0 +1,36 @@
+{
+  "id": "ACO-XX-2026-0091",
+  "title": "Cargos de confianza asignados a parientes en el valle interior",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "dismissed",
+  "statusDate": "2021-11-06",
+  "openedAt": "2019-03-06",
+  "actType": "nepotism",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en el valle interior. El expediente registra gravedad 3 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000180",
+    "src_000348",
+    "src_000373",
+    "src_000721"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000180",
+      "role": "perpetrator",
+      "status": "dismissed",
+      "statusDate": "2021-11-06",
+      "sourceIds": [
+        "src_000319",
+        "src_000526"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

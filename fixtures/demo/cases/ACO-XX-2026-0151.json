@@ -1,0 +1,53 @@
+{
+  "id": "ACO-XX-2026-0151",
+  "title": "Intermediación ante autoridad contratante en el llano grande",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "investigation",
+  "statusDate": "2025-02-04",
+  "openedAt": "2023-07-31",
+  "actType": "influence_peddling",
+  "severity": 5,
+  "summary": "Caso sintético de materia disciplinaria sobre tráfico de influencias: intermediación indebida para obtener decisiones favorables de autoridad en el llano grande. El expediente registra gravedad 5 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000140",
+    "src_000551"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000291",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2025-02-04",
+      "sourceIds": [
+        "src_000202",
+        "src_000309"
+      ]
+    },
+    {
+      "personId": "per_000292",
+      "role": "organizer",
+      "status": "investigation",
+      "statusDate": "2025-02-04",
+      "sourceIds": [
+        "src_000237"
+      ]
+    },
+    {
+      "personId": "per_000293",
+      "role": "perpetrator",
+      "status": "investigation",
+      "statusDate": "2025-02-04",
+      "sourceIds": [
+        "src_000182",
+        "src_000578"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

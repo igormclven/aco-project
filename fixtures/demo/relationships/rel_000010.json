@@ -1,0 +1,17 @@
+{
+  "id": "rel_000010",
+  "fromId": "per_000800",
+  "toId": "per_000010",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Andrea Esparza Correa — Gabriel Gallardo Alfaro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000322"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

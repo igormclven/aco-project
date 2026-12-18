@@ -1,0 +1,20 @@
+{
+  "id": "rel_004165",
+  "fromId": "per_000561",
+  "toId": "per_000661",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2016-07-15",
+  "endDate": "2019-01-04",
+  "summary": "Vínculo sintético (coimputado/a): Federico Domingo Casado — Javier Santos Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000130",
+    "src_000662"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

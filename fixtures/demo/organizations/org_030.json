@@ -1,0 +1,18 @@
+{
+  "id": "org_030",
+  "name": "Logística Sierra Verde Sociedad Anónima",
+  "kind": "company",
+  "jurisdiction": "XX-N",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de consultoría con sede en Región Norte de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000369",
+    "src_000393",
+    "src_000561"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

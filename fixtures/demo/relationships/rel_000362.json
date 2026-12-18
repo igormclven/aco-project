@@ -1,0 +1,20 @@
+{
+  "id": "rel_000362",
+  "fromId": "per_000924",
+  "toId": "per_000024",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2018-07-08",
+  "endDate": "2019-05-31",
+  "summary": "Vínculo sintético (cónyuge): Sandra Sanjuan Fuentes — Tomás Ponce Domínguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000548",
+    "src_000565"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

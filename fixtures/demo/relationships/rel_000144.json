@@ -1,0 +1,19 @@
+{
+  "id": "rel_000144",
+  "fromId": "per_000934",
+  "toId": "per_000144",
+  "type": "other",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0069",
+  "summary": "Vínculo sintético (vínculo documentado): Ximena Trejo Casas — Luisa Macías Bernal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000475",
+    "src_000715"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

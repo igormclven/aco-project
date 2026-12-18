@@ -1,0 +1,20 @@
+{
+  "id": "rel_003996",
+  "fromId": "per_000196",
+  "toId": "per_000771",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2023-08-01",
+  "endDate": "2026-12-12",
+  "summary": "Vínculo sintético (socio/a de negocio): David Galindo Barajas — Silvia Nava Maldonado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000316",
+    "src_000528"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "src_000163",
+  "type": "social_media",
+  "tier": "C",
+  "title": "Hilo en red social — src_000163",
+  "publisher": "Red Social Ficticia",
+  "url": "https://example.invalid/social_media/src_000163",
+  "publishedAt": "2021-05-13",
+  "retrievedAt": "2021-06-27",
+  "jurisdiction": "XX",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

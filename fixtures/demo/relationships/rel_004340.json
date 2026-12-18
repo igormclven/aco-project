@@ -1,0 +1,18 @@
+{
+  "id": "rel_004340",
+  "fromId": "per_000785",
+  "toId": "org_110",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2023-12-05",
+  "summary": "Vínculo sintético (accionista): Lidia Delgado Iriarte — Constructora Nieve Alta Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000195"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

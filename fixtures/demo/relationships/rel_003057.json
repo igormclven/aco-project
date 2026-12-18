@@ -1,0 +1,18 @@
+{
+  "id": "rel_003057",
+  "fromId": "per_000452",
+  "toId": "org_002",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-09-08",
+  "summary": "Vínculo sintético (empleado/a): Gabriela Arias Moya — Inversora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000449"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

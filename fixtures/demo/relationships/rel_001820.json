@@ -1,0 +1,17 @@
+{
+  "id": "rel_001820",
+  "fromId": "per_000208",
+  "toId": "org_033",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Gabriel Angulo Camargo — Distribuidora Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000341"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

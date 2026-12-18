@@ -1,0 +1,18 @@
+{
+  "id": "rel_004994",
+  "fromId": "per_000346",
+  "toId": "per_000196",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2017-10-31",
+  "summary": "Vínculo sintético (familiar): Mónica Cárdenas Cervantes — David Galindo Barajas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000355"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

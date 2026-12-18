@@ -1,0 +1,17 @@
+{
+  "id": "rel_004813",
+  "fromId": "per_000647",
+  "toId": "org_022",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Sergio Sáenz Duarte — Corporación Campo Real de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000362"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

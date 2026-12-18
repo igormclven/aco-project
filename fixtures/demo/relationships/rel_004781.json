@@ -1,0 +1,19 @@
+{
+  "id": "rel_004781",
+  "fromId": "per_000817",
+  "toId": "per_000567",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2014-02-18",
+  "endDate": "2017-04-19",
+  "summary": "Vínculo sintético (equipo de campaña): Lucía Fernández Valero — Lucas Salgado Rueda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000358"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003396",
+  "fromId": "per_000157",
+  "toId": "org_082",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2023-01-25",
+  "endDate": "2025-01-28",
+  "summary": "Vínculo sintético (empleado/a): Hugo Gómez Flores — Transportes Faro de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000291",
+    "src_000480"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

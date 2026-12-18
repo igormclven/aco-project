@@ -1,0 +1,19 @@
+{
+  "id": "rel_002052",
+  "fromId": "per_000920",
+  "toId": "org_045",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-12-07",
+  "summary": "Vínculo sintético (empleado/a): Javier Torralba Cedano — Constructora Fuente Vieja Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000271",
+    "src_000618"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

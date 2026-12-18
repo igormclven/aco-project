@@ -1,0 +1,19 @@
+{
+  "id": "rel_003394",
+  "fromId": "per_000566",
+  "toId": "per_000041",
+  "type": "child",
+  "status": "active",
+  "startDate": "2020-02-19",
+  "caseId": "ACO-XX-2026-0015",
+  "summary": "Vínculo sintético (hijo/a): Dolores Godoy Sandoval — Natalia Cuadrado Amaya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000131"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

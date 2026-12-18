@@ -1,0 +1,19 @@
+{
+  "id": "rel_003744",
+  "fromId": "per_000827",
+  "toId": "per_000077",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2025-02-01",
+  "endDate": "2025-04-16",
+  "summary": "Vínculo sintético (vínculo documentado): Esteban Rueda Nava — Pilar Gaitán Campillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000075"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000502",
+  "fromId": "per_000421",
+  "toId": "per_000271",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2018-04-04",
+  "summary": "Vínculo sintético (progenitor/a): Emilio Cervantes Morales — Mateo Monge Ramos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000019"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000270",
+  "fromId": "per_000222",
+  "toId": "per_000347",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): José Palma Porras — Pilar Garzón Gordillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000192",
+    "src_000208"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

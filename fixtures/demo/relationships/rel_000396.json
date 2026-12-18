@@ -1,0 +1,17 @@
+{
+  "id": "rel_000396",
+  "fromId": "per_000646",
+  "toId": "per_000446",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Fátima Estrada Tobar — Gabriel Reyes Jiménez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000597"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

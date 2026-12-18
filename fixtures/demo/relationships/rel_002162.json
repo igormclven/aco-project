@@ -1,0 +1,20 @@
+{
+  "id": "rel_002162",
+  "fromId": "per_000117",
+  "toId": "org_142",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2015-12-24",
+  "caseId": "ACO-XX-2026-0056",
+  "summary": "Vínculo sintético (empleado/a): Lidia Restrepo Valle — Tecnología Campo Real de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000062",
+    "src_000382"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

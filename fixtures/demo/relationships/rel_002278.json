@@ -1,0 +1,20 @@
+{
+  "id": "rel_002278",
+  "fromId": "per_000823",
+  "toId": "org_148",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2017-04-20",
+  "endDate": "2018-05-12",
+  "caseId": "ACO-XX-2026-0083",
+  "sourceIds": [
+    "src_000077",
+    "src_000731"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

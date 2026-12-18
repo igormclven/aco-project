@@ -1,0 +1,16 @@
+{
+  "id": "src_000156",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Serie especial de investigación — src_000156",
+  "publisher": "Portal Faro Abierto (ficticio)",
+  "url": "https://example.invalid/media_investigation/src_000156",
+  "publishedAt": "2022-11-27",
+  "retrievedAt": "2022-12-24",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

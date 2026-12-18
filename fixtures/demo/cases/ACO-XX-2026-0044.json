@@ -1,0 +1,72 @@
+{
+  "id": "ACO-XX-2026-0044",
+  "title": "Declaración jurada incompleta en el llano grande",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2026-04-14",
+  "openedAt": "2025-08-24",
+  "actType": "asset_concealment",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el llano grande. El expediente registra gravedad 3 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000379",
+    "src_000709"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000095",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2026-04-14",
+      "sourceIds": [
+        "src_000090"
+      ]
+    },
+    {
+      "personId": "per_000096",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2026-04-14",
+      "sourceIds": [
+        "src_000349"
+      ]
+    },
+    {
+      "personId": "per_000071",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2026-04-14",
+      "sourceIds": [
+        "src_000015",
+        "src_000536"
+      ]
+    },
+    {
+      "personId": "per_000097",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2026-04-14",
+      "sourceIds": [
+        "src_000168",
+        "src_000650"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000098",
+      "role": "beneficiary",
+      "status": "dismissed",
+      "statusDate": "2025-10-18",
+      "sourceIds": [
+        "src_000749"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_002780",
+  "fromId": "per_000011",
+  "toId": "per_000297",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2020-10-22",
+  "endDate": "2022-02-02",
+  "caseId": "ACO-XX-2026-0159",
+  "summary": "Vínculo sintético (coimputado/a): Gabriela Ayala Murillo — Carla Galindo Romo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000247",
+    "src_000518"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

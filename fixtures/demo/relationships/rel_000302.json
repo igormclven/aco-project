@@ -1,0 +1,20 @@
+{
+  "id": "rel_000302",
+  "fromId": "per_000625",
+  "toId": "per_000475",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2022-01-29",
+  "endDate": "2024-10-04",
+  "summary": "Vínculo sintético (cónyuge): Gabriela Sáenz Hoyos — Pedro Muñoz Garrido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000455",
+    "src_000550"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

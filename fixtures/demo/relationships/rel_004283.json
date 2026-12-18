@@ -1,0 +1,21 @@
+{
+  "id": "rel_004283",
+  "fromId": "per_000678",
+  "toId": "org_003",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2024-02-01",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Laura Maroto Duarte — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000554",
+    "src_000618",
+    "src_000738"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

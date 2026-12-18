@@ -1,0 +1,18 @@
+{
+  "id": "rel_003448",
+  "fromId": "per_000593",
+  "toId": "per_000693",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Ricardo Alfaro Tejada — Estela Montalvo Manrique. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000131",
+    "src_000501"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

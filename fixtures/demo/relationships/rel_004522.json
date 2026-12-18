@@ -1,0 +1,20 @@
+{
+  "id": "rel_004522",
+  "fromId": "per_000308",
+  "toId": "per_000333",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2023-07-04",
+  "summary": "Vínculo sintético (hermano/a): Martín Puentes Castellanos — Gabriel Lira Plaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000298",
+    "src_000460",
+    "src_000484"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

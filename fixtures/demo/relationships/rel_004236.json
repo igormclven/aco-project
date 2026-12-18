@@ -1,0 +1,17 @@
+{
+  "id": "rel_004236",
+  "fromId": "per_000319",
+  "toId": "per_000494",
+  "type": "sibling",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hermano/a): María Castañeda Montoya — César Montalvo Donoso. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000437"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

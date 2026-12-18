@@ -1,0 +1,16 @@
+{
+  "id": "src_000012",
+  "type": "media",
+  "tier": "B",
+  "title": "Crónica judicial — src_000012",
+  "publisher": "Diario Vespertino Ficticio",
+  "url": "https://example.invalid/media/src_000012",
+  "publishedAt": "2020-11-21",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

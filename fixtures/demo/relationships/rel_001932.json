@@ -1,0 +1,19 @@
+{
+  "id": "rel_001932",
+  "fromId": "per_000881",
+  "toId": "org_006",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2022-02-03",
+  "endDate": "2024-06-24",
+  "summary": "Vínculo sintético (empleado/a): Clara Peña Arenas — Comercializadora Cumbre de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000439"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_003591",
+  "fromId": "per_000011",
+  "toId": "per_000647",
+  "type": "relative",
+  "status": "disputed",
+  "summary": "Vínculo sintético (familiar): Gabriela Ayala Murillo — Sergio Sáenz Duarte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000155"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

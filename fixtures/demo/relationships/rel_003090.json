@@ -1,0 +1,18 @@
+{
+  "id": "rel_003090",
+  "fromId": "per_000521",
+  "toId": "org_047",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Cecilia Brenes Villalba — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000071",
+    "src_000095"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

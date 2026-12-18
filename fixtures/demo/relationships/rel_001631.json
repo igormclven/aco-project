@@ -1,0 +1,18 @@
+{
+  "id": "rel_001631",
+  "fromId": "per_000128",
+  "toId": "org_128",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Eloísa Manrique Urbina — Comercializadora Sierra Verde Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000460",
+    "src_000590"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

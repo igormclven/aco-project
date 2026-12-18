@@ -1,0 +1,17 @@
+{
+  "id": "rel_000496",
+  "fromId": "per_000724",
+  "toId": "per_000224",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Sofía Uribe Díaz — Eduardo Maldonado Patiño. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000426"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

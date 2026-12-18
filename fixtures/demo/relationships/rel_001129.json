@@ -1,0 +1,19 @@
+{
+  "id": "rel_001129",
+  "fromId": "per_000716",
+  "toId": "per_000041",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2021-01-17",
+  "summary": "Vínculo sintético (socio/a de negocio): Rebeca Rincón Lobo — Natalia Cuadrado Amaya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000006",
+    "src_000040"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

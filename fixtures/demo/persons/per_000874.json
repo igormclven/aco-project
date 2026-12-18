@@ -1,0 +1,25 @@
+{
+  "id": "per_000874",
+  "fullName": "Antonia Jaramillo Rubio",
+  "aliases": [
+    "La Coordinadora"
+  ],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "startYear": 2012
+    }
+  ],
+  "summary": "Antonia Jaramillo Rubio es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000182",
+    "src_000258"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

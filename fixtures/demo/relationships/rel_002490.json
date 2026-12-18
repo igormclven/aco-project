@@ -1,0 +1,19 @@
+{
+  "id": "rel_002490",
+  "fromId": "per_000736",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2012-07-29",
+  "endDate": "2015-12-25",
+  "caseId": "ACO-XX-2026-0150",
+  "sourceIds": [
+    "src_000047"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

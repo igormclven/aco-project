@@ -1,0 +1,20 @@
+{
+  "id": "rel_003340",
+  "fromId": "org_043",
+  "toId": "org_012",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2012-11-30",
+  "endDate": "2014-09-16",
+  "summary": "Vínculo sintético (vínculo documentado): Asociación Piedra Alta Sociedad Cooperativa — Comercializadora Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000039",
+    "src_000529"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

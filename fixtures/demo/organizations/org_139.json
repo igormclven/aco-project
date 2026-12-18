@@ -1,0 +1,17 @@
+{
+  "id": "org_139",
+  "name": "Constructora Colina de XX",
+  "kind": "other",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (entidad diversa) del ámbito de servicios sociales con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000069",
+    "src_000646"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

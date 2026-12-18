@@ -1,0 +1,16 @@
+{
+  "id": "rel_000188",
+  "fromId": "per_000998",
+  "toId": "per_000188",
+  "type": "co_defendant",
+  "status": "active",
+  "sourceIds": [
+    "src_000475"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

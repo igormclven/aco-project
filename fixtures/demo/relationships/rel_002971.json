@@ -1,0 +1,18 @@
+{
+  "id": "rel_002971",
+  "fromId": "per_000003",
+  "toId": "per_000688",
+  "type": "other",
+  "status": "active",
+  "startDate": "2017-01-28",
+  "summary": "Vínculo sintético (vínculo documentado): Nora Sosa Carrasco — Rodrigo Cordero Miranda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000352"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

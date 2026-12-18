@@ -1,0 +1,16 @@
+{
+  "id": "src_000737",
+  "type": "audit",
+  "tier": "A",
+  "title": "Hallazgo de control — src_000737",
+  "publisher": "Órgano de Control Interno Ficticio",
+  "url": "https://example.invalid/audit/src_000737",
+  "publishedAt": "2022-06-16",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

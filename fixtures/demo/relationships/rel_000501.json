@@ -1,0 +1,20 @@
+{
+  "id": "rel_000501",
+  "fromId": "per_000984",
+  "toId": "per_000114",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2024-04-21",
+  "caseId": "ACO-XX-2026-0211",
+  "summary": "Vínculo sintético (progenitor/a): Silvia Aldana Vallejo — Eva Cepeda Coronado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000171",
+    "src_000365"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000430",
+  "fromId": "per_000900",
+  "toId": "per_000500",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2023-12-04",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0076",
+  "summary": "Vínculo sintético (progenitor/a): Felipe Miralles Lira — Nicolás Martínez Fonseca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000637"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

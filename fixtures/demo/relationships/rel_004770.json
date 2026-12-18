@@ -1,0 +1,17 @@
+{
+  "id": "rel_004770",
+  "fromId": "per_000102",
+  "toId": "org_002",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Lorena Huerta Betancourt — Inversora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000739"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

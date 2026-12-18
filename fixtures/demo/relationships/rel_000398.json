@@ -1,0 +1,18 @@
+{
+  "id": "rel_000398",
+  "fromId": "per_000204",
+  "toId": "per_000999",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2020-05-20",
+  "summary": "Vínculo sintético (progenitor/a): Margarita Naranjo Paredes — Belén Arenas Cedano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000071"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

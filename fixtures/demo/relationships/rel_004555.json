@@ -1,0 +1,19 @@
+{
+  "id": "rel_004555",
+  "fromId": "per_000934",
+  "toId": "org_034",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-11-07",
+  "summary": "Vínculo sintético (empleado/a): Ximena Trejo Casas — Instituto Alameda Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000038",
+    "src_000702"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

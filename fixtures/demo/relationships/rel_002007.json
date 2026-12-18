@@ -1,0 +1,17 @@
+{
+  "id": "rel_002007",
+  "fromId": "per_000077",
+  "toId": "org_052",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Pilar Gaitán Campillo — Asociación Torre del Sur de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000678"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

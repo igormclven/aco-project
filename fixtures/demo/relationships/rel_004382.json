@@ -1,0 +1,18 @@
+{
+  "id": "rel_004382",
+  "fromId": "org_072",
+  "toId": "org_025",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2021-12-04",
+  "endDate": "2023-02-11",
+  "sourceIds": [
+    "src_000522"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

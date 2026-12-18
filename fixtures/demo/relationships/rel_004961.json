@@ -1,0 +1,18 @@
+{
+  "id": "rel_004961",
+  "fromId": "per_000396",
+  "toId": "org_146",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): José Trejo Esquivel — Asociación Ribera de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000258",
+    "src_000717"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

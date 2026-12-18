@@ -1,0 +1,18 @@
+{
+  "id": "rel_001013",
+  "fromId": "per_000486",
+  "toId": "per_000161",
+  "type": "relative",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0078",
+  "summary": "Vínculo sintético (familiar): Magdalena Cano Villalba — Josefina Ortega Tafur. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000329"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

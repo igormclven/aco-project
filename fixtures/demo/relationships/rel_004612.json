@@ -1,0 +1,19 @@
+{
+  "id": "rel_004612",
+  "fromId": "per_000440",
+  "toId": "per_000465",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2016-07-29",
+  "endDate": "2020-05-05",
+  "summary": "Vínculo sintético (socio/a de negocio): José Esparza Rueda — Rosa Ávila Bermúdez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000730"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

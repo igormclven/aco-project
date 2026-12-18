@@ -1,0 +1,20 @@
+{
+  "id": "rel_001304",
+  "fromId": "per_000355",
+  "toId": "per_000130",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2013-07-06",
+  "endDate": "2014-10-12",
+  "summary": "Vínculo sintético (socio/a de negocio): Martín Alarcón Merino — Elena Mora Rueda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000596",
+    "src_000698"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

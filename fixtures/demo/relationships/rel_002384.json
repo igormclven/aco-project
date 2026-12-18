@@ -1,0 +1,17 @@
+{
+  "id": "rel_002384",
+  "fromId": "per_000520",
+  "toId": "org_087",
+  "type": "political_party",
+  "status": "disputed",
+  "summary": "Vínculo sintético (militancia política): Manuel Iturbe Río — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000107"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

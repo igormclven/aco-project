@@ -1,0 +1,17 @@
+{
+  "id": "rel_002268",
+  "fromId": "per_000663",
+  "toId": "org_013",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Natalia Terán Barajas — Logística Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000227"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

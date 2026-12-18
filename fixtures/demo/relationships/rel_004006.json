@@ -1,0 +1,19 @@
+{
+  "id": "rel_004006",
+  "fromId": "per_000405",
+  "toId": "per_000280",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2022-01-02",
+  "endDate": "2024-05-11",
+  "summary": "Vínculo sintético (hermano/a): Camila Marín Linares — Estela Monge Quintero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000048"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "per_000713",
+  "fullName": "Mateo Olmedo Falcón",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Concejal de Hacienda",
+      "organizationId": "org_003",
+      "organizationName": "Partido Cívico Renovación"
+    }
+  ],
+  "summary": "Mateo Olmedo Falcón es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Concejal de Hacienda en Partido Cívico Renovación. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000051",
+    "src_000186",
+    "src_000474"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

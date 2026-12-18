@@ -1,0 +1,19 @@
+{
+  "id": "rel_003415",
+  "fromId": "per_000003",
+  "toId": "per_000057",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2023-09-11",
+  "endDate": "2024-07-13",
+  "summary": "Vínculo sintético (equipo de campaña): Nora Sosa Carrasco — Sebastián Mesa Sierra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000336"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

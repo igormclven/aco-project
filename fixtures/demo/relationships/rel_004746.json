@@ -1,0 +1,20 @@
+{
+  "id": "rel_004746",
+  "fromId": "per_000377",
+  "toId": "org_057",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2020-11-17",
+  "endDate": "2021-02-16",
+  "summary": "Vínculo sintético (militancia política): Alba Fontana Valencia — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000380",
+    "src_000630"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

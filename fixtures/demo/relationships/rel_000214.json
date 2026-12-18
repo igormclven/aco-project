@@ -1,0 +1,20 @@
+{
+  "id": "rel_000214",
+  "fromId": "per_000835",
+  "toId": "per_000010",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2015-01-28",
+  "caseId": "ACO-XX-2026-0194",
+  "summary": "Vínculo sintético (cónyuge): Manuela Pascual Cáceres — Gabriel Gallardo Alfaro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000418"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

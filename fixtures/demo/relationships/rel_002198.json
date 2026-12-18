@@ -1,0 +1,20 @@
+{
+  "id": "rel_002198",
+  "fromId": "per_000463",
+  "toId": "org_038",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2014-05-10",
+  "caseId": "ACO-XX-2026-0249",
+  "summary": "Vínculo sintético (contratista): María Sanabria Martín — Fundación Prado Sol S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000017",
+    "src_000422"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_004782",
+  "fromId": "per_000654",
+  "toId": "org_054",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Emilia Ospina Garcés — Fundación Canal Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000108",
+    "src_000134"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

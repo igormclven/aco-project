@@ -1,0 +1,18 @@
+{
+  "id": "rel_000701",
+  "fromId": "per_000638",
+  "toId": "per_000288",
+  "type": "child",
+  "status": "disputed",
+  "startDate": "2012-05-05",
+  "summary": "Vínculo sintético (hijo/a): Arturo Pérez Maldonado — Rubén Alfaro Cabrera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000385"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

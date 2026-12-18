@@ -1,0 +1,18 @@
+{
+  "id": "rel_000061",
+  "fromId": "per_000851",
+  "toId": "per_000060",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Antonio Fuentes Montero — Federico Domingo Escobar. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000600"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001217",
+  "fromId": "org_103",
+  "toId": "org_008",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2025-04-22",
+  "summary": "Vínculo sintético (socio/a de negocio): Grupo Nieve Alta S.L. — Consultora Llano Grande Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000015"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

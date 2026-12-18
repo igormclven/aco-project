@@ -1,0 +1,75 @@
+{
+  "id": "ACO-XX-2026-0186",
+  "title": "Bloqueo de auditorías internas en la región norte",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2021-02-12",
+  "openedAt": "2019-11-02",
+  "actType": "abuse_of_function",
+  "severity": 2,
+  "summary": "Caso sintético de materia administrativa sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en la región norte. El expediente registra gravedad 2 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000251"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000349",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2021-02-12",
+      "sourceIds": [
+        "src_000156"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000350",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2021-02-12",
+      "sourceIds": [
+        "src_000290"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000351",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2021-02-12",
+      "sourceIds": [
+        "src_000139",
+        "src_000481"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000352",
+      "role": "perpetrator",
+      "status": "final_sanction",
+      "statusDate": "2021-02-12",
+      "sourceIds": [
+        "src_000403",
+        "src_000419",
+        "src_000501"
+      ]
+    },
+    {
+      "personId": "per_000353",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2021-02-12",
+      "sourceIds": [
+        "src_000322",
+        "src_000500"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

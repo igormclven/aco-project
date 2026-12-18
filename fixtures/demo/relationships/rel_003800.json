@@ -1,0 +1,18 @@
+{
+  "id": "rel_003800",
+  "fromId": "per_000339",
+  "toId": "org_014",
+  "type": "director",
+  "status": "active",
+  "startDate": "2012-01-21",
+  "summary": "Vínculo sintético (director/a): Esteban Gordillo Paredes — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000535"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

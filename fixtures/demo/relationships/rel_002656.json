@@ -1,0 +1,18 @@
+{
+  "id": "rel_002656",
+  "fromId": "per_000581",
+  "toId": "org_031",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2024-06-28",
+  "summary": "Vínculo sintético (cargo designado): Roberto Rosa Arenas — Asociación Colina Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000717"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

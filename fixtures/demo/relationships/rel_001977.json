@@ -1,0 +1,22 @@
+{
+  "id": "rel_001977",
+  "fromId": "per_000028",
+  "toId": "org_103",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2013-07-13",
+  "endDate": "2013-10-05",
+  "caseId": "ACO-XX-2026-0009",
+  "summary": "Vínculo sintético (empleado/a): Ana Galindo Nieto — Grupo Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000067",
+    "src_000238",
+    "src_000273"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

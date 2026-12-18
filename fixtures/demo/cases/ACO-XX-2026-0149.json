@@ -1,0 +1,67 @@
+{
+  "id": "ACO-XX-2026-0149",
+  "title": "Contraprestación ilícita en contrato de servicios en el distrito central",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-N",
+  "status": "final_acquittal",
+  "statusDate": "2024-11-22",
+  "openedAt": "2023-08-07",
+  "actType": "bribery",
+  "severity": 3,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000006",
+    "src_000340",
+    "src_000639"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000286",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2024-11-22",
+      "sourceIds": [
+        "src_000129",
+        "src_000357"
+      ]
+    },
+    {
+      "personId": "per_000287",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2024-11-22",
+      "sourceIds": [
+        "src_000432",
+        "src_000570"
+      ]
+    },
+    {
+      "personId": "per_000288",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2024-11-22",
+      "sourceIds": [
+        "src_000302",
+        "src_000386"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000289",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2024-11-22",
+      "sourceIds": [
+        "src_000203",
+        "src_000558"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

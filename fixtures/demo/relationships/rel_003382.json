@@ -1,0 +1,17 @@
+{
+  "id": "rel_003382",
+  "fromId": "per_000745",
+  "toId": "per_000370",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Julia Quintana Claros — Iván Fontana Barral. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000388"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

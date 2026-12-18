@@ -1,0 +1,18 @@
+{
+  "id": "rel_002565",
+  "fromId": "per_000896",
+  "toId": "per_000246",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2022-12-05",
+  "summary": "Vínculo sintético (equipo de campaña): Gloria Castañeda Puentes — Miguel Mota Murillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000059"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

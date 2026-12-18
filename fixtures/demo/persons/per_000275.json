@@ -1,0 +1,25 @@
+{
+  "id": "per_000275",
+  "fullName": "Lucas Valdivia Figueroa",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Directora Financiera",
+      "organizationId": "org_110",
+      "organizationName": "Constructora Nieve Alta Sociedad Anónima",
+      "startYear": 2019
+    }
+  ],
+  "summary": "Lucas Valdivia Figueroa es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Directora Financiera en Constructora Nieve Alta Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000491",
+    "src_000532"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

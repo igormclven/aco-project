@@ -1,0 +1,19 @@
+{
+  "id": "rel_000093",
+  "fromId": "per_000883",
+  "toId": "per_000093",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Estela Palma Soto — Enrique Martín Escudero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000222",
+    "src_000243",
+    "src_000419"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000639",
+  "fromId": "per_000842",
+  "toId": "per_000267",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2025-05-23",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0139",
+  "summary": "Vínculo sintético (hijo/a): Emilio Nogueira Vargas — Ana Dorado Villalobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000482"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

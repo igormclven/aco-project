@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0170",
+  "title": "Desvío de fondos de programas sociales en el puerto viejo",
+  "caseType": "audit",
+  "jurisdiction": "XX-E",
+  "status": "final_sanction",
+  "statusDate": "2020-05-30",
+  "openedAt": "2019-10-17",
+  "actType": "embezzlement",
+  "severity": 2,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el puerto viejo. El expediente registra gravedad 2 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000320",
+    "src_000597"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000323",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2020-05-30",
+      "sourceIds": [
+        "src_000011",
+        "src_000628"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

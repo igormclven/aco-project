@@ -1,0 +1,17 @@
+{
+  "id": "rel_002006",
+  "fromId": "per_000545",
+  "toId": "org_045",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Alejandra Valle Albornoz — Constructora Fuente Vieja Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000249"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

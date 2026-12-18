@@ -1,0 +1,19 @@
+{
+  "id": "rel_001287",
+  "fromId": "per_000175",
+  "toId": "per_000200",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2014-11-03",
+  "endDate": "2014-12-07",
+  "summary": "Vínculo sintético (socio/a de negocio): Simón Cerdán Arroyo — Sofía Estrada Pedraza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000439"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

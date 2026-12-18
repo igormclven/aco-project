@@ -1,0 +1,20 @@
+{
+  "id": "rel_001316",
+  "fromId": "per_000460",
+  "toId": "per_000360",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2017-06-26",
+  "endDate": "2019-05-22",
+  "caseId": "ACO-XX-2026-0248",
+  "sourceIds": [
+    "src_000191",
+    "src_000527"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

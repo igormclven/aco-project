@@ -1,0 +1,18 @@
+{
+  "id": "rel_001804",
+  "fromId": "per_000851",
+  "toId": "org_026",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2017-01-29",
+  "summary": "Vínculo sintético (empleado/a): Antonio Fuentes Montero — Asociación Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

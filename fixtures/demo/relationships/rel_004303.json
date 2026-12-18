@@ -1,0 +1,21 @@
+{
+  "id": "rel_004303",
+  "fromId": "per_000158",
+  "toId": "per_000383",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2019-02-19",
+  "endDate": "2019-04-01",
+  "caseId": "ACO-XX-2026-0200",
+  "summary": "Vínculo sintético (hijo/a): Rodrigo Rosa Borbón — Rafael Silva Zapata. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000397",
+    "src_000406"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

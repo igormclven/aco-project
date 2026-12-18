@@ -1,0 +1,17 @@
+{
+  "id": "src_000004",
+  "type": "other",
+  "tier": "C",
+  "title": "Entrada de archivo — src_000004",
+  "publisher": "Archivo Ciudadano Ficticio",
+  "url": "https://example.invalid/other/src_000004",
+  "publishedAt": "2018-04-14",
+  "retrievedAt": "2018-04-16",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

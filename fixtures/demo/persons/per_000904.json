@@ -1,0 +1,30 @@
+{
+  "id": "per_000904",
+  "fullName": "Luis Ulloa Ballesteros",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Coordinador de Licencias",
+      "organizationId": "org_078",
+      "organizationName": "Tecnología Bosque S.L.",
+      "startYear": 2014
+    },
+    {
+      "title": "Inspector de Obras",
+      "organizationId": "org_146",
+      "organizationName": "Asociación Ribera de XX",
+      "startYear": 2015
+    }
+  ],
+  "summary": "Luis Ulloa Ballesteros es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Coordinador de Licencias en Tecnología Bosque S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000152"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

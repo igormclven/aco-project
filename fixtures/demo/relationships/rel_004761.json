@@ -1,0 +1,20 @@
+{
+  "id": "rel_004761",
+  "fromId": "per_000711",
+  "toId": "per_000286",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2020-08-04",
+  "endDate": "2021-12-03",
+  "caseId": "ACO-XX-2026-0149",
+  "sourceIds": [
+    "src_000021",
+    "src_000621"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

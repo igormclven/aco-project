@@ -1,0 +1,16 @@
+{
+  "id": "org_015",
+  "name": "Holding Faro S.L.",
+  "kind": "company",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de gestión de residuos con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000039"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_001600",
+  "fromId": "per_000818",
+  "toId": "org_143",
+  "type": "director",
+  "status": "active",
+  "startDate": "2016-06-04",
+  "summary": "Vínculo sintético (director/a): Tomás Farías Borrego — Instituto Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000164",
+    "src_000165",
+    "src_000399"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

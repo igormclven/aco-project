@@ -1,0 +1,18 @@
+{
+  "id": "rel_002694",
+  "fromId": "per_000064",
+  "toId": "org_064",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Mercedes Luna Alvarado — Tecnología Llano Grande Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000236"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0016",
+  "title": "Adjudicaciones dirigidas en obra vial en el llano grande",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2024-03-26",
+  "openedAt": "2022-03-25",
+  "actType": "public_procurement_fraud",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el llano grande. El expediente registra gravedad 3 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000046",
+    "src_000105",
+    "src_000579"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000045",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2024-03-26",
+      "sourceIds": [
+        "src_000456"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "per_000194",
+  "fullName": "Beatriz Pascual Giraldo",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Vocal de la Comisión",
+      "startYear": 2004
+    }
+  ],
+  "summary": "Beatriz Pascual Giraldo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vocal de la Comisión. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000640"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

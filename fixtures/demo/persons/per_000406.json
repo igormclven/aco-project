@@ -1,0 +1,18 @@
+{
+  "id": "per_000406",
+  "fullName": "Alba Rincón Jerez",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [],
+  "summary": "Alba Rincón Jerez es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000132",
+    "src_000568"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

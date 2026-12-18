@@ -1,0 +1,17 @@
+{
+  "id": "rel_001236",
+  "fromId": "per_000855",
+  "toId": "per_000305",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Josefina Cáceres Zorrilla — Diego Correa Alvarado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000497"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

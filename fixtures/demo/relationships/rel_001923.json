@@ -1,0 +1,19 @@
+{
+  "id": "rel_001923",
+  "fromId": "per_000118",
+  "toId": "org_118",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2015-11-10",
+  "summary": "Vínculo sintético (empleado/a): Mónica Gaitán Salazar — Instituto Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000230",
+    "src_000406"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

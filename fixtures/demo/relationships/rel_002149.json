@@ -1,0 +1,17 @@
+{
+  "id": "rel_002149",
+  "fromId": "per_000171",
+  "toId": "org_021",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Raúl Guerrero Gaitán — Distribuidora Canal Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000216"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

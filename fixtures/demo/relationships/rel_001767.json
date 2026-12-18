@@ -1,0 +1,20 @@
+{
+  "id": "rel_001767",
+  "fromId": "per_000626",
+  "toId": "org_026",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2012-06-27",
+  "caseId": "ACO-XX-2026-0238",
+  "summary": "Vínculo sintético (empleado/a): Daniel Tafur Castañeda — Asociación Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000047",
+    "src_000058"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000744",
+  "fromId": "per_000157",
+  "toId": "per_000232",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2015-12-10",
+  "summary": "Vínculo sintético (hermano/a): Hugo Gómez Flores — Santiago Zúñiga Zárate. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000142",
+    "src_000166"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

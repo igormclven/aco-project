@@ -1,0 +1,19 @@
+{
+  "id": "rel_000843",
+  "fromId": "per_000561",
+  "toId": "per_000786",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2016-12-02",
+  "summary": "Vínculo sintético (hermano/a): Federico Domingo Casado — Mateo Martín Barrantes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000049",
+    "src_000147"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003908",
+  "fromId": "per_000245",
+  "toId": "per_000145",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2017-11-14",
+  "summary": "Vínculo sintético (socio/a de negocio): Rosario Linares Polo — Martín Pantoja Salas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000065",
+    "src_000082",
+    "src_000234"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

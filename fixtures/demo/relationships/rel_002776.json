@@ -1,0 +1,18 @@
+{
+  "id": "rel_002776",
+  "fromId": "per_000780",
+  "toId": "per_000880",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Manuel Salcedo Pizarro — Vicente Losada Flores. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000055",
+    "src_000277"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

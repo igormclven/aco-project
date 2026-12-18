@@ -1,0 +1,19 @@
+{
+  "id": "rel_002747",
+  "fromId": "per_000493",
+  "toId": "per_000093",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2012-03-14",
+  "endDate": "2013-07-01",
+  "caseId": "ACO-XX-2026-0042",
+  "sourceIds": [
+    "src_000470"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

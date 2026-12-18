@@ -1,0 +1,19 @@
+{
+  "id": "rel_003852",
+  "fromId": "per_000003",
+  "toId": "per_000822",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2015-05-04",
+  "endDate": "2015-12-01",
+  "summary": "Vínculo sintético (coimputado/a): Nora Sosa Carrasco — Adriana Casas Pulido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000230"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

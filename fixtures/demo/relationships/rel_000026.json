@@ -1,0 +1,18 @@
+{
+  "id": "rel_000026",
+  "fromId": "per_000816",
+  "toId": "per_000026",
+  "type": "relative",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0097",
+  "summary": "Vínculo sintético (familiar): Gonzalo Madrid Esquivel — Felipe Torre Valencia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

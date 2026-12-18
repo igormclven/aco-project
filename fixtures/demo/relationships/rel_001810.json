@@ -1,0 +1,20 @@
+{
+  "id": "rel_001810",
+  "fromId": "per_000250",
+  "toId": "org_075",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-08-11",
+  "endDate": "2018-04-05",
+  "summary": "Vínculo sintético (empleado/a): Gabriela Salgado Peralta — Consultora Fuente Vieja S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000479",
+    "src_000646"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000857",
+  "fromId": "per_000111",
+  "toId": "per_000686",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2024-11-25",
+  "caseId": "ACO-XX-2026-0124",
+  "summary": "Vínculo sintético (hermano/a): Lucas Salcedo Caballero — Raúl Lobo Zapata. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000465",
+    "src_000613"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

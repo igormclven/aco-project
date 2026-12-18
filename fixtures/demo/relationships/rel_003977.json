@@ -1,0 +1,19 @@
+{
+  "id": "rel_003977",
+  "fromId": "per_000186",
+  "toId": "per_000111",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2021-01-05",
+  "caseId": "ACO-XX-2026-0053",
+  "summary": "Vínculo sintético (socio/a de negocio): Raquel Saavedra Gálvez — Lucas Salcedo Caballero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000340"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

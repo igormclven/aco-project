@@ -1,0 +1,17 @@
+{
+  "id": "rel_000896",
+  "fromId": "per_000154",
+  "toId": "per_000104",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Arturo Cano Baquero — Julián Domingo Rodríguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000715"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

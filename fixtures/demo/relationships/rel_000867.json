@@ -1,0 +1,19 @@
+{
+  "id": "rel_000867",
+  "fromId": "per_000758",
+  "toId": "per_000058",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2025-05-31",
+  "endDate": "2025-11-04",
+  "summary": "Vínculo sintético (hermano/a): Antonia Naranjo Rincón — Bruno Rivera Segura. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000659"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

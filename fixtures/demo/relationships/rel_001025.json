@@ -1,0 +1,18 @@
+{
+  "id": "rel_001025",
+  "fromId": "per_000055",
+  "toId": "per_000705",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2022-09-28",
+  "summary": "Vínculo sintético (familiar): Samuel Madrid Madrigal — Roberto Salazar Plaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000591"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

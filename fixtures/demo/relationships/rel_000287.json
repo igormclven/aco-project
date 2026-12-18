@@ -1,0 +1,20 @@
+{
+  "id": "rel_000287",
+  "fromId": "per_000670",
+  "toId": "per_000965",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2020-10-21",
+  "endDate": "2021-11-06",
+  "summary": "Vínculo sintético (cónyuge): Paula Cobos Segovia — Lorenzo Domingo Huerta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000230",
+    "src_000520"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

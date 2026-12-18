@@ -1,0 +1,20 @@
+{
+  "id": "rel_000295",
+  "fromId": "per_000289",
+  "toId": "per_000984",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2021-06-18",
+  "endDate": "2023-02-24",
+  "summary": "Vínculo sintético (cónyuge): Estela Mendoza Farías — Silvia Aldana Vallejo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000295",
+    "src_000382"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

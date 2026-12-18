@@ -1,0 +1,17 @@
+{
+  "id": "src_000509",
+  "type": "official_gazette",
+  "tier": "A",
+  "title": "Decreto administrativo sintético — src_000509",
+  "publisher": "Gaceta Oficial de XX (ficticia)",
+  "url": "https://example.invalid/official_gazette/src_000509",
+  "publishedAt": "2018-03-01",
+  "retrievedAt": "2018-03-15",
+  "jurisdiction": "XX-N",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

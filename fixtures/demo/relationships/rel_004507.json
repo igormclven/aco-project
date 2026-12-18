@@ -1,0 +1,17 @@
+{
+  "id": "rel_004507",
+  "fromId": "org_079",
+  "toId": "org_150",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Consultora Llano Grande de XX-S — Holding Horizonte S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "org_063",
+  "name": "Fondo Vega Sociedad Anónima",
+  "kind": "company",
+  "jurisdiction": "XX-N",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de comunicaciones con sede en Región Norte de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000091",
+    "src_000455",
+    "src_000704"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

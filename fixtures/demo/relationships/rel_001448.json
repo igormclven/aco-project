@@ -1,0 +1,20 @@
+{
+  "id": "rel_001448",
+  "fromId": "per_000523",
+  "toId": "org_023",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2016-10-27",
+  "endDate": "2018-03-22",
+  "summary": "Vínculo sintético (accionista): Sergio Herrera Alarcón — Tecnología Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000552"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

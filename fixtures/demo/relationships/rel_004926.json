@@ -1,0 +1,20 @@
+{
+  "id": "rel_004926",
+  "fromId": "per_000981",
+  "toId": "org_061",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2017-10-26",
+  "summary": "Vínculo sintético (empleado/a): José Prieto Pedraza — Constructora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000003",
+    "src_000142",
+    "src_000638"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

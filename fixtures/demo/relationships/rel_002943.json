@@ -1,0 +1,20 @@
+{
+  "id": "rel_002943",
+  "fromId": "per_000478",
+  "toId": "per_000153",
+  "type": "other",
+  "status": "active",
+  "startDate": "2013-03-01",
+  "caseId": "ACO-XX-2026-0073",
+  "summary": "Vínculo sintético (vínculo documentado): Alejandra Suárez Sabater — Paula Maldonado Paredes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000282",
+    "src_000615"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

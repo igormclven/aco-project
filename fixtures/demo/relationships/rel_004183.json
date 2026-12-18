@@ -1,0 +1,20 @@
+{
+  "id": "rel_004183",
+  "fromId": "per_000008",
+  "toId": "per_000307",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2018-08-22",
+  "endDate": "2019-08-01",
+  "summary": "Vínculo sintético (vínculo documentado): Guillermo Samper Torres — Juan Grau Ávila. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000102",
+    "src_000695"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

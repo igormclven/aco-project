@@ -1,0 +1,18 @@
+{
+  "id": "rel_000995",
+  "fromId": "per_000039",
+  "toId": "per_000589",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2023-07-18",
+  "summary": "Vínculo sintético (familiar): Mariana Vélez Quiroga — Ana Paz Terán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000147"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

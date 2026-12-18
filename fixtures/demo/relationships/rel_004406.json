@@ -1,0 +1,20 @@
+{
+  "id": "rel_004406",
+  "fromId": "per_000165",
+  "toId": "org_090",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2020-01-02",
+  "endDate": "2022-01-07",
+  "caseId": "ACO-XX-2026-0081",
+  "summary": "Vínculo sintético (empleado/a): Silvia Reguera Flores — Constructora Puerto Nuevo Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000566"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

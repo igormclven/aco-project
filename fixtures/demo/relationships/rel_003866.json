@@ -1,0 +1,17 @@
+{
+  "id": "rel_003866",
+  "fromId": "per_000337",
+  "toId": "org_112",
+  "type": "director",
+  "status": "disputed",
+  "summary": "Vínculo sintético (director/a): Fernando Oliva Ayala — Energía Sendero de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000006"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

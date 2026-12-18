@@ -1,0 +1,19 @@
+{
+  "id": "rel_000344",
+  "fromId": "per_000646",
+  "toId": "per_000771",
+  "type": "spouse",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0039",
+  "summary": "Vínculo sintético (cónyuge): Fátima Estrada Tobar — Silvia Nava Maldonado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000115",
+    "src_000489"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

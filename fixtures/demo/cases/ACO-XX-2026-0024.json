@@ -1,0 +1,46 @@
+{
+  "id": "ACO-XX-2026-0024",
+  "title": "Apropiación de partidas de infraestructura en la región norte",
+  "caseType": "audit",
+  "jurisdiction": "XX-N",
+  "status": "dismissed",
+  "statusDate": "2025-03-25",
+  "openedAt": "2023-07-05",
+  "actType": "embezzlement",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en la región norte. El expediente registra gravedad 4 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000169",
+    "src_000227",
+    "src_000317"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000061",
+      "role": "beneficiary",
+      "status": "dismissed",
+      "statusDate": "2025-03-25",
+      "sourceIds": [
+        "src_000719"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000062",
+      "role": "organizer",
+      "status": "dismissed",
+      "statusDate": "2025-03-25",
+      "sourceIds": [
+        "src_000527",
+        "src_000717"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

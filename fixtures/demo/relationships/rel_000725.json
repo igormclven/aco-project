@@ -1,0 +1,18 @@
+{
+  "id": "rel_000725",
+  "fromId": "per_000209",
+  "toId": "per_000034",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Silvia Torralba Ocaña — Bruno Giménez Páez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000386",
+    "src_000528"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

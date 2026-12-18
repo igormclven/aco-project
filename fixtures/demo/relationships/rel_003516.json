@@ -1,0 +1,18 @@
+{
+  "id": "rel_003516",
+  "fromId": "per_000377",
+  "toId": "per_000972",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Alba Fontana Valencia — Lucía Posada Flores. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000535",
+    "src_000571"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

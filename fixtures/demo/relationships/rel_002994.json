@@ -1,0 +1,19 @@
+{
+  "id": "rel_002994",
+  "fromId": "per_000739",
+  "toId": "per_000314",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2021-08-30",
+  "endDate": "2023-05-01",
+  "summary": "Vínculo sintético (vínculo documentado): Francisco Camacho Velasco — Rubén Sarmiento Iglesias. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000699"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

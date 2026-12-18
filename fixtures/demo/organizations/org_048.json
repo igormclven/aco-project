@@ -1,0 +1,16 @@
+{
+  "id": "org_048",
+  "name": "Comercializadora Canal S.L.",
+  "kind": "company",
+  "jurisdiction": "XX-E",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de logística con sede en Región Este de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000705"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

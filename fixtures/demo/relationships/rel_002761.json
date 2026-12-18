@@ -1,0 +1,20 @@
+{
+  "id": "rel_002761",
+  "fromId": "per_000745",
+  "toId": "per_000320",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2024-01-06",
+  "endDate": "2024-02-14",
+  "summary": "Vínculo sintético (coimputado/a): Julia Quintana Claros — Fátima Cabrera Montiel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000602",
+    "src_000746"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

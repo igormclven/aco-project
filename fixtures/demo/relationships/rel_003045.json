@@ -1,0 +1,19 @@
+{
+  "id": "rel_003045",
+  "fromId": "per_000372",
+  "toId": "org_022",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2017-12-03",
+  "summary": "Vínculo sintético (contratista): Andrea Solís Iriarte — Corporación Campo Real de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000010",
+    "src_000570"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_004072",
+  "fromId": "per_000140",
+  "toId": "per_000015",
+  "type": "campaign",
+  "status": "active",
+  "summary": "Vínculo sintético (equipo de campaña): Isabel Figueroa Grau — Eduardo Roldán Castañeda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000461"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

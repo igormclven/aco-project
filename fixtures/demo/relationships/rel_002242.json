@@ -1,0 +1,18 @@
+{
+  "id": "rel_002242",
+  "fromId": "per_000679",
+  "toId": "org_104",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2020-06-20",
+  "summary": "Vínculo sintético (contratista): Carla Barajas Garzón — Instituto Puerto Nuevo Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000509"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

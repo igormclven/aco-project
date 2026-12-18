@@ -1,0 +1,20 @@
+{
+  "id": "rel_001633",
+  "fromId": "per_000796",
+  "toId": "org_096",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2017-06-09",
+  "endDate": "2019-07-29",
+  "summary": "Vínculo sintético (empleado/a): Manuel Zúñiga Palacios — Transportes Torre del Sur de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000172",
+    "src_000256"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

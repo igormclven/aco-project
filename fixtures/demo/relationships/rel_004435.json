@@ -1,0 +1,18 @@
+{
+  "id": "rel_004435",
+  "fromId": "org_013",
+  "toId": "org_077",
+  "type": "shareholder",
+  "status": "disputed",
+  "summary": "Vínculo sintético (accionista): Logística Robledal S.C. — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000352",
+    "src_000584"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

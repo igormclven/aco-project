@@ -1,0 +1,19 @@
+{
+  "id": "rel_003542",
+  "fromId": "per_000088",
+  "toId": "org_038",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-01-26",
+  "caseId": "ACO-XX-2026-0040",
+  "summary": "Vínculo sintético (empleado/a): Emilio Arenas Luna — Fundación Prado Sol S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000585"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

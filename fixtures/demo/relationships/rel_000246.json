@@ -1,0 +1,19 @@
+{
+  "id": "rel_000246",
+  "fromId": "per_000723",
+  "toId": "per_000198",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2020-11-16",
+  "caseId": "ACO-XX-2026-0141",
+  "summary": "Vínculo sintético (cónyuge): Federico Ospina Rosell — Irene Rendón Garrido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000622"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

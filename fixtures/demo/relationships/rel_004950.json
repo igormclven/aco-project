@@ -1,0 +1,18 @@
+{
+  "id": "rel_004950",
+  "fromId": "per_000426",
+  "toId": "per_000101",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Víctor Ramos Haro — Graciela Bermúdez Rivero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000602",
+    "src_000712"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003130",
+  "fromId": "per_000477",
+  "toId": "per_000152",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2017-05-29",
+  "endDate": "2018-02-01",
+  "summary": "Vínculo sintético (progenitor/a): Antonio Osorio Osorio — Esteban Torralba Lobo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332",
+    "src_000420"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

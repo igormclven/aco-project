@@ -1,0 +1,19 @@
+{
+  "id": "rel_000182",
+  "fromId": "per_000992",
+  "toId": "per_000182",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2020-12-16",
+  "summary": "Vínculo sintético (socio/a de negocio): Daniela Quintana Sanjuan — Mariana Campillo Rosell. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000265",
+    "src_000602"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

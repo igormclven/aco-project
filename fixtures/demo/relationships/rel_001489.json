@@ -1,0 +1,19 @@
+{
+  "id": "rel_001489",
+  "fromId": "per_000255",
+  "toId": "org_030",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2016-08-01",
+  "endDate": "2018-08-22",
+  "summary": "Vínculo sintético (director/a): Enrique Fernández Vidal — Logística Sierra Verde Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000399"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

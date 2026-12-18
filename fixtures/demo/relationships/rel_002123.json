@@ -1,0 +1,19 @@
+{
+  "id": "rel_002123",
+  "fromId": "per_000099",
+  "toId": "org_074",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2021-11-10",
+  "endDate": "2022-10-25",
+  "summary": "Vínculo sintético (empleado/a): Teresa Aparicio Caballero — Inversora Valle Norte Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000260"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

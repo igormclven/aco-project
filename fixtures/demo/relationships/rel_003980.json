@@ -1,0 +1,18 @@
+{
+  "id": "rel_003980",
+  "fromId": "per_000664",
+  "toId": "per_000914",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Daniel Gutiérrez Zavala — David Castro Zárate. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000101",
+    "src_000428"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

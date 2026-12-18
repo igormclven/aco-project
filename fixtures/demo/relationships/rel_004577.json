@@ -1,0 +1,19 @@
+{
+  "id": "rel_004577",
+  "fromId": "per_000006",
+  "toId": "per_000429",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2015-11-18",
+  "summary": "Vínculo sintético (hermano/a): Marcela Castellanos Verdejo — Lucas Osorio Núñez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000328",
+    "src_000535"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

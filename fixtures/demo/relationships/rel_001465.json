@@ -1,0 +1,19 @@
+{
+  "id": "rel_001465",
+  "fromId": "per_000461",
+  "toId": "org_061",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2015-06-05",
+  "endDate": "2017-07-28",
+  "sourceIds": [
+    "src_000042",
+    "src_000372"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

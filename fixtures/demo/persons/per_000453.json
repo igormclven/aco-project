@@ -1,0 +1,26 @@
+{
+  "id": "per_000453",
+  "fullName": "Ricardo Aparicio Garzón",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Regidor Municipal"
+    },
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_021",
+      "organizationName": "Distribuidora Canal Sociedad Anónima"
+    }
+  ],
+  "summary": "Ricardo Aparicio Garzón es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Regidor Municipal. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000595"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

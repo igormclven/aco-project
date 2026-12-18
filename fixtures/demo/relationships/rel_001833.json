@@ -1,0 +1,18 @@
+{
+  "id": "rel_001833",
+  "fromId": "per_000135",
+  "toId": "org_110",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2024-11-08",
+  "summary": "Vínculo sintético (empleado/a): Lucía Serna Santos — Constructora Nieve Alta Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000062"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

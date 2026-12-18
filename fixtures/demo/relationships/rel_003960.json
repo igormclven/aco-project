@@ -1,0 +1,20 @@
+{
+  "id": "rel_003960",
+  "fromId": "per_000238",
+  "toId": "org_113",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2024-06-04",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Óscar Ortega Rendón — Logística Estuario Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000365",
+    "src_000623"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

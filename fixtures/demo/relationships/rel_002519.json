@@ -1,0 +1,18 @@
+{
+  "id": "rel_002519",
+  "fromId": "per_000840",
+  "toId": "org_003",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2021-10-18",
+  "summary": "Vínculo sintético (militancia política): Patricia Cuesta Cuesta — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000247"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

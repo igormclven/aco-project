@@ -1,0 +1,34 @@
+{
+  "id": "per_000641",
+  "fullName": "Teresa Caballero Calvo",
+  "aliases": [
+    "El Tesorero"
+  ],
+  "jurisdiction": "XX-C",
+  "publicRoles": [
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "organizationId": "org_053",
+      "organizationName": "Asociación Prado Sol S.L.",
+      "startYear": 2004,
+      "endYear": 2011
+    },
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_013",
+      "organizationName": "Logística Robledal S.C.",
+      "startYear": 2010,
+      "endYear": 2022
+    }
+  ],
+  "summary": "Teresa Caballero Calvo es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vicepresidente Ejecutivo en Asociación Prado Sol S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000402"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001370",
+  "fromId": "per_000119",
+  "toId": "org_019",
+  "type": "shareholder",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0056",
+  "summary": "Vínculo sintético (accionista): María Salcedo Villalba — Comercializadora Puerto Nuevo de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000561"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

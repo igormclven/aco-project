@@ -1,0 +1,18 @@
+{
+  "id": "rel_000574",
+  "fromId": "per_000010",
+  "toId": "per_000235",
+  "type": "parent",
+  "status": "disputed",
+  "summary": "Vínculo sintético (progenitor/a): Gabriel Gallardo Alfaro — Sebastián Colmenares Crespo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000119",
+    "src_000560"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

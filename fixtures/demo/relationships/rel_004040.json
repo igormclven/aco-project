@@ -1,0 +1,18 @@
+{
+  "id": "rel_004040",
+  "fromId": "per_000220",
+  "toId": "per_000545",
+  "type": "child",
+  "status": "active",
+  "startDate": "2022-10-06",
+  "summary": "Vínculo sintético (hijo/a): Salvador Orellana Aguirre — Alejandra Valle Albornoz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000091"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

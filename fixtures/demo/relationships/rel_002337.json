@@ -1,0 +1,20 @@
+{
+  "id": "rel_002337",
+  "fromId": "per_000976",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2015-07-25",
+  "endDate": "2016-03-03",
+  "caseId": "ACO-XX-2026-0181",
+  "sourceIds": [
+    "src_000195",
+    "src_000689"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

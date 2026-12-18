@@ -1,0 +1,21 @@
+{
+  "id": "rel_001729",
+  "fromId": "per_000701",
+  "toId": "org_126",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-02-11",
+  "caseId": "ACO-XX-2026-0247",
+  "summary": "Vínculo sintético (empleado/a): Jorge Gordillo Galindo — Comercializadora Horizonte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000249",
+    "src_000446",
+    "src_000493"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

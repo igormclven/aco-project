@@ -1,0 +1,19 @@
+{
+  "id": "rel_004722",
+  "fromId": "per_000470",
+  "toId": "per_000020",
+  "type": "business_partner",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0006",
+  "summary": "Vínculo sintético (socio/a de negocio): Gabriela Ibarra Reyes — Raquel Trejo Peralta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000308",
+    "src_000370"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

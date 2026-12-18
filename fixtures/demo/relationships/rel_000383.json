@@ -1,0 +1,18 @@
+{
+  "id": "rel_000383",
+  "fromId": "per_000577",
+  "toId": "per_000527",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2021-06-06",
+  "summary": "Vínculo sintético (progenitor/a): Luis Ramos Prieto — Andrés Tapia Montoya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000501"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

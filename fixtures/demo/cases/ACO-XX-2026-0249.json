@@ -1,0 +1,43 @@
+{
+  "id": "ACO-XX-2026-0249",
+  "title": "Incumplimientos administrativos conexos en el valle interior",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2023-08-18",
+  "openedAt": "2022-04-12",
+  "actType": "other",
+  "severity": 2,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el valle interior. El expediente registra gravedad 2 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000195",
+    "src_000639"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000463",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2023-08-18",
+      "sourceIds": [
+        "src_000047"
+      ]
+    },
+    {
+      "personId": "per_000464",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2023-08-18",
+      "sourceIds": [
+        "src_000557",
+        "src_000600"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

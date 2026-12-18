@@ -1,0 +1,19 @@
+{
+  "id": "rel_002276",
+  "fromId": "per_000813",
+  "toId": "org_113",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2015-01-06",
+  "endDate": "2016-05-14",
+  "sourceIds": [
+    "src_000157",
+    "src_000439"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

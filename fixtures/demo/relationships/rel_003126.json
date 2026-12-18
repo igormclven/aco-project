@@ -1,0 +1,18 @@
+{
+  "id": "rel_003126",
+  "fromId": "per_000282",
+  "toId": "per_000507",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Mateo Nieto Roldán — Hugo Juárez Zamora. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000521",
+    "src_000714"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

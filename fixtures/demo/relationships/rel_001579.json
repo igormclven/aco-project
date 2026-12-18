@@ -1,0 +1,19 @@
+{
+  "id": "rel_001579",
+  "fromId": "per_000608",
+  "toId": "org_033",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2012-10-06",
+  "endDate": "2017-01-24",
+  "summary": "Vínculo sintético (director/a): Ángela Silva Díaz — Distribuidora Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000662"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

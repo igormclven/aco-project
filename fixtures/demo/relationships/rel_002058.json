@@ -1,0 +1,18 @@
+{
+  "id": "rel_002058",
+  "fromId": "per_000246",
+  "toId": "org_121",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-11-12",
+  "summary": "Vínculo sintético (empleado/a): Miguel Mota Murillo — Energía Canal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000278"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

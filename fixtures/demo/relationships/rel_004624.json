@@ -1,0 +1,19 @@
+{
+  "id": "rel_004624",
+  "fromId": "per_000925",
+  "toId": "per_000675",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Simón Madrid Galán — Rafael Aragón Durán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000324",
+    "src_000361",
+    "src_000589"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

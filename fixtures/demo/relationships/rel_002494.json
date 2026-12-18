@@ -1,0 +1,18 @@
+{
+  "id": "rel_002494",
+  "fromId": "per_000233",
+  "toId": "org_147",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Ariadna Arias Pedraza — Frente Ciudadano Claro (org_147). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000105",
+    "src_000567"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

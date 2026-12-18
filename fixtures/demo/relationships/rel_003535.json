@@ -1,0 +1,18 @@
+{
+  "id": "rel_003535",
+  "fromId": "per_000005",
+  "toId": "per_000304",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2025-10-08",
+  "summary": "Vínculo sintético (cónyuge): Samuel Giménez Amaya — Eduardo López Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000012"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

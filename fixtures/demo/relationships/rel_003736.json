@@ -1,0 +1,18 @@
+{
+  "id": "rel_003736",
+  "fromId": "per_000927",
+  "toId": "per_000997",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2024-10-01",
+  "endDate": "2026-12-18",
+  "sourceIds": [
+    "src_000155"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

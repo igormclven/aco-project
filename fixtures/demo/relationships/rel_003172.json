@@ -1,0 +1,17 @@
+{
+  "id": "rel_003172",
+  "fromId": "per_000876",
+  "toId": "per_000326",
+  "type": "parent",
+  "status": "disputed",
+  "summary": "Vínculo sintético (progenitor/a): Francisco Arroyo Angulo — Lucas Esquivel Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000285"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

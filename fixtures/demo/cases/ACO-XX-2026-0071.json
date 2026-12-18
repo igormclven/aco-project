@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0071",
+  "title": "Hechos adicionales en el expediente en el puerto viejo",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2021-12-29",
+  "openedAt": "2021-02-23",
+  "actType": "other",
+  "severity": 1,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el puerto viejo. El expediente registra gravedad 1 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000329",
+    "src_000588",
+    "src_000596"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000033",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2021-12-29",
+      "sourceIds": [
+        "src_000402"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000147",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2021-12-29",
+      "sourceIds": [
+        "src_000085",
+        "src_000422"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

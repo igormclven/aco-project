@@ -1,0 +1,17 @@
+{
+  "id": "rel_001107",
+  "fromId": "per_000005",
+  "toId": "per_000917",
+  "type": "business_partner",
+  "status": "disputed",
+  "summary": "Vínculo sintético (socio/a de negocio): Samuel Giménez Amaya — Lucía Pérez Nieto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000362"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

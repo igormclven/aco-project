@@ -1,0 +1,18 @@
+{
+  "id": "rel_003313",
+  "fromId": "per_000292",
+  "toId": "per_000842",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2018-05-03",
+  "summary": "Vínculo sintético (socio/a de negocio): Fabián Terán Rocha — Emilio Nogueira Vargas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

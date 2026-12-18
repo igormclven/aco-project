@@ -1,0 +1,19 @@
+{
+  "id": "rel_003033",
+  "fromId": "per_000372",
+  "toId": "per_000247",
+  "type": "other",
+  "status": "active",
+  "startDate": "2020-08-10",
+  "summary": "Vínculo sintético (vínculo documentado): Andrea Solís Iriarte — Josefina Sanjuan Pedraza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000389",
+    "src_000528"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

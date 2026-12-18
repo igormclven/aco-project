@@ -1,0 +1,21 @@
+{
+  "id": "rel_001596",
+  "fromId": "per_000034",
+  "toId": "org_059",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2019-11-21",
+  "endDate": "2021-11-15",
+  "caseId": "ACO-XX-2026-0181",
+  "summary": "Vínculo sintético (director/a): Bruno Giménez Páez — Inversora Bahía Blanca de XX-N. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000190",
+    "src_000726"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

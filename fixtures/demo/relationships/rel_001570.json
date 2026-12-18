@@ -1,0 +1,18 @@
+{
+  "id": "rel_001570",
+  "fromId": "per_000824",
+  "toId": "org_149",
+  "type": "director",
+  "status": "active",
+  "startDate": "2019-12-30",
+  "summary": "Vínculo sintético (director/a): Antonio Gálvez Castañeda — Holding Torre del Sur de XX-C. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000530"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

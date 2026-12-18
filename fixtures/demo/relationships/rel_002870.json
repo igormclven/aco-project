@@ -1,0 +1,18 @@
+{
+  "id": "rel_002870",
+  "fromId": "per_000443",
+  "toId": "per_000418",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Clara Morales Fonseca — Marcela Rueda Puentes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000330",
+    "src_000449"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

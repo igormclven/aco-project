@@ -1,0 +1,20 @@
+{
+  "id": "rel_002218",
+  "fromId": "per_000145",
+  "toId": "org_120",
+  "type": "contractor",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0069",
+  "summary": "Vínculo sintético (contratista): Martín Pantoja Salas — Logística Faro Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000154",
+    "src_000497",
+    "src_000535"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

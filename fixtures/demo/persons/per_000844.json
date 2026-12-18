@@ -1,0 +1,23 @@
+{
+  "id": "per_000844",
+  "fullName": "Josefina Esparza Mejía",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Comisionado de Servicios",
+      "organizationId": "org_028",
+      "organizationName": "Servicios Valle Norte S.A."
+    }
+  ],
+  "summary": "Josefina Esparza Mejía es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Comisionado de Servicios en Servicios Valle Norte S.A.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000738"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

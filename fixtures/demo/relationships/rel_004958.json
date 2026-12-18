@@ -1,0 +1,19 @@
+{
+  "id": "rel_004958",
+  "fromId": "per_000061",
+  "toId": "org_061",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2014-03-12",
+  "endDate": "2017-01-10",
+  "summary": "Vínculo sintético (vínculo documentado): Eugenia Pizarro Paz — Constructora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000427"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

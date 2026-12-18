@@ -1,0 +1,17 @@
+{
+  "id": "rel_002666",
+  "fromId": "per_000103",
+  "toId": "org_128",
+  "type": "appointee",
+  "status": "disputed",
+  "startDate": "2016-11-12",
+  "sourceIds": [
+    "src_000425"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

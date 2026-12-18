@@ -1,0 +1,18 @@
+{
+  "id": "rel_002017",
+  "fromId": "per_000566",
+  "toId": "org_066",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2015-01-04",
+  "summary": "Vínculo sintético (empleado/a): Dolores Godoy Sandoval — Fondo Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000252"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

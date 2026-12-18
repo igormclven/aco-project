@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0221",
+  "title": "Uso irregular de recursos de emergencia en la región norte",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2026-04-16",
+  "openedAt": "2023-12-08",
+  "actType": "embezzlement",
+  "severity": 1,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en la región norte. El expediente registra gravedad 1 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000256"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000422",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2026-04-16",
+      "sourceIds": [
+        "src_000112",
+        "src_000629"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

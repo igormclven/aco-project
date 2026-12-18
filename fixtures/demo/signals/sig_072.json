@@ -1,0 +1,15 @@
+{
+  "id": "sig_072",
+  "targetId": "org_009",
+  "title": "Mención anónima sin verificar sobre Constructora Valle Norte de XX",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Constructora Valle Norte de XX.",
+  "sourceIds": [
+    "src_000153"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

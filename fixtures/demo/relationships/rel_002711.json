@@ -1,0 +1,17 @@
+{
+  "id": "rel_002711",
+  "fromId": "per_000962",
+  "toId": "org_042",
+  "type": "appointee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cargo designado): Ximena Bravo Contreras — Servicios Estuario de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000131"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

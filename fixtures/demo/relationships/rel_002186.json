@@ -1,0 +1,18 @@
+{
+  "id": "rel_002186",
+  "fromId": "org_109",
+  "toId": "org_042",
+  "type": "contractor",
+  "status": "disputed",
+  "summary": "Vínculo sintético (contratista): Consultora Fuente Vieja de XX — Servicios Estuario de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000052",
+    "src_000407"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

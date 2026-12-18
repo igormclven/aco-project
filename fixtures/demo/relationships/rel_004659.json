@@ -1,0 +1,18 @@
+{
+  "id": "rel_004659",
+  "fromId": "per_000820",
+  "toId": "per_000295",
+  "type": "child",
+  "status": "active",
+  "startDate": "2025-10-18",
+  "summary": "Vínculo sintético (hijo/a): Ruth Toledo Sarmiento — Javier Orellana Maroto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000279"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

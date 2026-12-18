@@ -1,0 +1,20 @@
+{
+  "id": "rel_001328",
+  "fromId": "per_000206",
+  "toId": "per_000406",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2012-12-23",
+  "caseId": "ACO-XX-2026-0213",
+  "summary": "Vínculo sintético (socio/a de negocio): Andrea Camargo Ochoa — Alba Rincón Jerez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000155",
+    "src_000289"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

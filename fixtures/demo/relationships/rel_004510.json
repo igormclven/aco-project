@@ -1,0 +1,20 @@
+{
+  "id": "rel_004510",
+  "fromId": "per_000896",
+  "toId": "org_046",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2016-03-10",
+  "caseId": "ACO-XX-2026-0085",
+  "summary": "Vínculo sintético (contratista): Gloria Castañeda Puentes — Logística Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000385",
+    "src_000462"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

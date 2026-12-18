@@ -1,0 +1,20 @@
+{
+  "id": "rel_004511",
+  "fromId": "per_000175",
+  "toId": "org_025",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2022-02-20",
+  "caseId": "ACO-XX-2026-0088",
+  "summary": "Vínculo sintético (contratista): Simón Cerdán Arroyo — Grupo Alameda S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000146",
+    "src_000711"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

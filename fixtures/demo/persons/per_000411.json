@@ -1,0 +1,25 @@
+{
+  "id": "per_000411",
+  "fullName": "Raúl Barrantes Tejada",
+  "aliases": [],
+  "jurisdiction": "XX-C",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_025",
+      "organizationName": "Grupo Alameda S.L.",
+      "startYear": 2011,
+      "endYear": 2014
+    }
+  ],
+  "summary": "Raúl Barrantes Tejada es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Grupo Alameda S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000348"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003156",
+  "fromId": "per_000201",
+  "toId": "per_000876",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2022-09-07",
+  "endDate": "2023-02-21",
+  "summary": "Vínculo sintético (cónyuge): Fernando Cordero Dorado — Francisco Arroyo Angulo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000528"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

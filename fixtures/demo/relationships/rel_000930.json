@@ -1,0 +1,18 @@
+{
+  "id": "rel_000930",
+  "fromId": "per_000910",
+  "toId": "per_000460",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2012-11-07",
+  "sourceIds": [
+    "src_000170",
+    "src_000342"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

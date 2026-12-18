@@ -1,0 +1,17 @@
+{
+  "id": "org_057",
+  "name": "Partido del Bien Común",
+  "kind": "political_party",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (partido político) del ámbito de salud con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000306",
+    "src_000316"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000022",
+  "fromId": "per_000812",
+  "toId": "per_000021",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2013-10-13",
+  "summary": "Vínculo sintético (socio/a de negocio): Eva Olivares Delgado — César Santiago Calvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000557"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

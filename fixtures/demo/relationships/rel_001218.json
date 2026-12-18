@@ -1,0 +1,20 @@
+{
+  "id": "rel_001218",
+  "fromId": "per_000356",
+  "toId": "per_000231",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2025-11-26",
+  "summary": "Vínculo sintético (socio/a de negocio): Julia Posada Aguirre — Rafael Ruiz Alarcón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000123",
+    "src_000641",
+    "src_000746"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

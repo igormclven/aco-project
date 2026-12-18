@@ -1,0 +1,20 @@
+{
+  "id": "rel_000359",
+  "fromId": "per_000978",
+  "toId": "per_000458",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2017-07-18",
+  "endDate": "2018-09-27",
+  "summary": "Vínculo sintético (cónyuge): Ignacio Sandoval Peña — Verónica Fuentes Macías. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000086",
+    "src_000549"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

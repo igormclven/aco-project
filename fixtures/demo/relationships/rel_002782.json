@@ -1,0 +1,20 @@
+{
+  "id": "rel_002782",
+  "fromId": "per_000785",
+  "toId": "per_000910",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2014-01-28",
+  "endDate": "2015-04-03",
+  "summary": "Vínculo sintético (coimputado/a): Lidia Delgado Iriarte — Carmen Robles Ureña. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000178",
+    "src_000209"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

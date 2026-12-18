@@ -1,0 +1,18 @@
+{
+  "id": "rel_004545",
+  "fromId": "per_000017",
+  "toId": "org_142",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Sofía Correa Rosell — Tecnología Campo Real de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000448",
+    "src_000648"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

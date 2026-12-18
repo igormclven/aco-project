@@ -1,0 +1,21 @@
+{
+  "id": "rel_004855",
+  "fromId": "per_000483",
+  "toId": "per_000758",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2016-06-22",
+  "caseId": "ACO-XX-2026-0203",
+  "summary": "Vínculo sintético (cónyuge): Rodrigo Salcedo Borbón — Antonia Naranjo Rincón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000248",
+    "src_000402",
+    "src_000504"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

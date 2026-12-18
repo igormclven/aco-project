@@ -1,0 +1,18 @@
+{
+  "id": "rel_003965",
+  "fromId": "per_000355",
+  "toId": "per_000280",
+  "type": "spouse",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cónyuge): Martín Alarcón Merino — Estela Monge Quintero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000298",
+    "src_000712"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

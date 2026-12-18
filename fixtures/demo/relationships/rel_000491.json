@@ -1,0 +1,18 @@
+{
+  "id": "rel_000491",
+  "fromId": "per_000001",
+  "toId": "per_000630",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2021-01-11",
+  "summary": "Vínculo sintético (progenitor/a): Ramón Zamora Díaz — Martín Ocaña Zorrilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000200"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

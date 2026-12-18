@@ -1,0 +1,17 @@
+{
+  "id": "org_122",
+  "name": "Corporación Valle Norte de XX",
+  "kind": "public_body",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (organismo público) del ámbito de obras públicas con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000585",
+    "src_000628"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

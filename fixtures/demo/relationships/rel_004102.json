@@ -1,0 +1,18 @@
+{
+  "id": "rel_004102",
+  "fromId": "per_000570",
+  "toId": "org_045",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2025-07-01",
+  "summary": "Vínculo sintético (empleado/a): David Carrillo Cuadrado — Constructora Fuente Vieja Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000348"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003840",
+  "fromId": "per_000352",
+  "toId": "per_000702",
+  "type": "child",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0186",
+  "summary": "Vínculo sintético (hijo/a): Victoria Isaza Paredes — Yolanda Leal Ponce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000389",
+    "src_000745"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

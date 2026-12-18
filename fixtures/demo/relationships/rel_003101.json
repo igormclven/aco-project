@@ -1,0 +1,20 @@
+{
+  "id": "rel_003101",
+  "fromId": "per_000495",
+  "toId": "org_020",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2012-05-01",
+  "endDate": "2013-04-02",
+  "caseId": "ACO-XX-2026-0234",
+  "sourceIds": [
+    "src_000392",
+    "src_000659"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

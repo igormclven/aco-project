@@ -1,0 +1,19 @@
+{
+  "id": "rel_001912",
+  "fromId": "per_000932",
+  "toId": "org_107",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2020-08-03",
+  "summary": "Vínculo sintético (empleado/a): Diego Sánchez Arias — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000658",
+    "src_000667"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

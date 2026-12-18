@@ -1,0 +1,24 @@
+{
+  "id": "per_000950",
+  "fullName": "Óscar Quiroga Pacheco",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_097",
+      "organizationName": "Coalición Horizonte (org_097)",
+      "startYear": 2022
+    }
+  ],
+  "summary": "Óscar Quiroga Pacheco es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Asesor de Gabinete en Coalición Horizonte (org_097). Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000476"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

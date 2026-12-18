@@ -1,0 +1,18 @@
+{
+  "id": "rel_004456",
+  "fromId": "per_000605",
+  "toId": "per_000755",
+  "type": "child",
+  "status": "active",
+  "startDate": "2023-09-05",
+  "summary": "Vínculo sintético (hijo/a): Leticia Durán Sáenz — Rosa Pascual Montiel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000662"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

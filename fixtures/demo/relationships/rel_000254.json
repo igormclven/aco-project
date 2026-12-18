@@ -1,0 +1,19 @@
+{
+  "id": "rel_000254",
+  "fromId": "per_000348",
+  "toId": "per_000098",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2014-09-16",
+  "endDate": "2018-11-19",
+  "summary": "Vínculo sintético (cónyuge): Eloísa Cáceres Santamaría — Josefina Pedraza Moya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000057"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

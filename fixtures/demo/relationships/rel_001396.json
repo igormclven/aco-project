@@ -1,0 +1,20 @@
+{
+  "id": "rel_001396",
+  "fromId": "per_000612",
+  "toId": "org_137",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2019-04-12",
+  "caseId": "ACO-XX-2026-0017",
+  "summary": "Vínculo sintético (accionista): Arturo Becerra León — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000429",
+    "src_000622"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_004148",
+  "fromId": "per_000651",
+  "toId": "org_126",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Vicente Olmedo Franco — Comercializadora Horizonte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000427"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

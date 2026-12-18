@@ -1,0 +1,21 @@
+{
+  "id": "rel_004734",
+  "fromId": "per_000045",
+  "toId": "org_070",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-03-13",
+  "endDate": "2019-04-12",
+  "summary": "Vínculo sintético (empleado/a): Gonzalo Mansilla Torralba — Ingeniería Bahía Blanca Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000311",
+    "src_000427",
+    "src_000564"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

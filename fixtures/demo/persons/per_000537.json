@@ -1,0 +1,21 @@
+{
+  "id": "per_000537",
+  "fullName": "Hugo Trujillo León",
+  "aliases": [
+    "El Comisionista"
+  ],
+  "jurisdiction": "XX-N",
+  "publicRoles": [],
+  "summary": "Hugo Trujillo León es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000273",
+    "src_000377",
+    "src_000710"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

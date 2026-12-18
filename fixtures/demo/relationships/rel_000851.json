@@ -1,0 +1,19 @@
+{
+  "id": "rel_000851",
+  "fromId": "per_000073",
+  "toId": "per_000748",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2018-12-17",
+  "summary": "Vínculo sintético (hermano/a): Joaquín Sandoval Maldonado — Esteban Betancourt Valero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000165",
+    "src_000246"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

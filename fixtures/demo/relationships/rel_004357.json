@@ -1,0 +1,20 @@
+{
+  "id": "rel_004357",
+  "fromId": "per_000886",
+  "toId": "org_036",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2020-01-14",
+  "caseId": "ACO-XX-2026-0059",
+  "summary": "Vínculo sintético (contratista): Esteban Saavedra Nieves — Fondo Río Sereno de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000079",
+    "src_000236"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_002849",
+  "fromId": "per_000756",
+  "toId": "per_000806",
+  "type": "other",
+  "status": "active",
+  "startDate": "2019-11-23",
+  "caseId": "ACO-XX-2026-0231",
+  "summary": "Vínculo sintético (vínculo documentado): Martín Isaza Lerma — Sergio Madrigal Monge. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000011",
+    "src_000637"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

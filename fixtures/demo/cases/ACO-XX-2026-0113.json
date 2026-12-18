@@ -1,0 +1,37 @@
+{
+  "id": "ACO-XX-2026-0113",
+  "title": "Compra de voluntades en comisión técnica en el corredor este",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2023-10-05",
+  "openedAt": "2020-10-28",
+  "actType": "bribery",
+  "severity": 3,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el corredor este. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000295",
+    "src_000472",
+    "src_000567",
+    "src_000705"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000219",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2023-10-05",
+      "sourceIds": [
+        "src_000302",
+        "src_000489",
+        "src_000493"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_001775",
+  "fromId": "per_000680",
+  "toId": "org_105",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Cristina Rey Báez — Fondo Faro Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000737"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002691",
+  "fromId": "per_000847",
+  "toId": "org_022",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2014-04-27",
+  "summary": "Vínculo sintético (cargo designado): Eugenia Zamora Isaza — Corporación Campo Real de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000025"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

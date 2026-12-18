@@ -1,0 +1,20 @@
+{
+  "id": "rel_000439",
+  "fromId": "per_000472",
+  "toId": "per_000747",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2024-02-25",
+  "summary": "Vínculo sintético (progenitor/a): Magdalena Rivera Galán — Joaquín Nava Hoyos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000152",
+    "src_000196",
+    "src_000224"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

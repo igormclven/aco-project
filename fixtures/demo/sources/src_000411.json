@@ -1,0 +1,17 @@
+{
+  "id": "src_000411",
+  "type": "court",
+  "tier": "A",
+  "title": "Resolución de apertura — src_000411",
+  "publisher": "Sala de Apelaciones Ficticia",
+  "url": "https://example.invalid/court/src_000411",
+  "publishedAt": "2023-01-23",
+  "retrievedAt": "2023-02-08",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

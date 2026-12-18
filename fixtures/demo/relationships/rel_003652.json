@@ -1,0 +1,19 @@
+{
+  "id": "rel_003652",
+  "fromId": "per_000764",
+  "toId": "org_014",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2023-11-02",
+  "summary": "Vínculo sintético (accionista): Elena Vidal Polo — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000525",
+    "src_000550"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000091",
+  "fromId": "per_000881",
+  "toId": "per_000091",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2021-04-11",
+  "endDate": "2022-12-11",
+  "summary": "Vínculo sintético (familiar): Clara Peña Arenas — Isabel Plaza Barrios. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000556"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

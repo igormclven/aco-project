@@ -1,0 +1,19 @@
+{
+  "id": "rel_000259",
+  "fromId": "per_000148",
+  "toId": "per_000473",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Daniela Iriarte Espinosa — Clara Murillo Miranda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000111",
+    "src_000295",
+    "src_000563"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

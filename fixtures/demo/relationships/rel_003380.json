@@ -1,0 +1,18 @@
+{
+  "id": "rel_003380",
+  "fromId": "per_000282",
+  "toId": "org_057",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Mateo Nieto Roldán — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000288",
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

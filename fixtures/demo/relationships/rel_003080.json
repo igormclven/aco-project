@@ -1,0 +1,19 @@
+{
+  "id": "rel_003080",
+  "fromId": "per_000299",
+  "toId": "per_000899",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2020-11-30",
+  "summary": "Vínculo sintético (progenitor/a): María Reyes Sevilla — Alicia Montoya Lobo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000321",
+    "src_000601"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_004146",
+  "fromId": "per_000331",
+  "toId": "org_081",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Roberto Lara Pinto — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000391"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

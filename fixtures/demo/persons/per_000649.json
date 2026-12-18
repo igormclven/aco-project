@@ -1,0 +1,29 @@
+{
+  "id": "per_000649",
+  "fullName": "Patricia Carvajal Sanabria",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Gerente General",
+      "startYear": 1998
+    },
+    {
+      "title": "Comisionado de Servicios",
+      "organizationId": "org_112",
+      "organizationName": "Energía Sendero de XX",
+      "startYear": 2019
+    }
+  ],
+  "summary": "Patricia Carvajal Sanabria es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Gerente General. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000669",
+    "src_000740"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

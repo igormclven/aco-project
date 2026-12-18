@@ -1,0 +1,17 @@
+{
+  "id": "rel_002832",
+  "fromId": "per_000796",
+  "toId": "per_000596",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Manuel Zúñiga Palacios — Marta Rangel Téllez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000267"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

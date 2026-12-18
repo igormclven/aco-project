@@ -1,0 +1,18 @@
+{
+  "id": "rel_002922",
+  "fromId": "per_000566",
+  "toId": "org_091",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Dolores Godoy Sandoval — Transportes Faro Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000451",
+    "src_000576"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

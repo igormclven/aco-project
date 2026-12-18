@@ -1,0 +1,17 @@
+{
+  "id": "rel_003331",
+  "fromId": "per_000908",
+  "toId": "org_058",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2016-08-12",
+  "sourceIds": [
+    "src_000382"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

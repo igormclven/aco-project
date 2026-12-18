@@ -1,0 +1,18 @@
+{
+  "id": "rel_003529",
+  "fromId": "per_000708",
+  "toId": "per_000158",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2013-11-23",
+  "summary": "Vínculo sintético (progenitor/a): Samuel Verdejo Muro — Rodrigo Rosa Borbón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000642"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

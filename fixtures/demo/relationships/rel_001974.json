@@ -1,0 +1,22 @@
+{
+  "id": "rel_001974",
+  "fromId": "per_000371",
+  "toId": "org_096",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2019-11-04",
+  "endDate": "2022-02-17",
+  "caseId": "ACO-XX-2026-0195",
+  "summary": "Vínculo sintético (empleado/a): Beatriz Vásquez Caballero — Transportes Torre del Sur de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000003",
+    "src_000191",
+    "src_000368"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001456",
+  "fromId": "per_000937",
+  "toId": "org_062",
+  "type": "director",
+  "status": "active",
+  "startDate": "2021-10-11",
+  "summary": "Vínculo sintético (director/a): Carla Zúñiga Baquero — Instituto Piedra Alta de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000289",
+    "src_000358"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

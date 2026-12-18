@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0208",
+  "title": "Sobreprecios en contrato de equipamiento en la costa sur",
+  "caseType": "audit",
+  "jurisdiction": "XX-E",
+  "status": "dismissed",
+  "statusDate": "2023-06-03",
+  "openedAt": "2021-05-13",
+  "actType": "public_procurement_fraud",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la costa sur. El expediente registra gravedad 4 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000429"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000396",
+      "role": "perpetrator",
+      "status": "dismissed",
+      "statusDate": "2023-06-03",
+      "sourceIds": [
+        "src_000011",
+        "src_000017"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

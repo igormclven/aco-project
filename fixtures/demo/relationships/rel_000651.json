@@ -1,0 +1,19 @@
+{
+  "id": "rel_000651",
+  "fromId": "per_000393",
+  "toId": "per_000818",
+  "type": "child",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0206",
+  "summary": "Vínculo sintético (hijo/a): Magdalena Cobos Domingo — Tomás Farías Borrego. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000285",
+    "src_000481"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

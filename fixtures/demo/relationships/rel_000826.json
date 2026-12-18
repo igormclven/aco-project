@@ -1,0 +1,21 @@
+{
+  "id": "rel_000826",
+  "fromId": "per_000004",
+  "toId": "per_000522",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2025-12-17",
+  "caseId": "ACO-XX-2026-0015",
+  "summary": "Vínculo sintético (hermano/a): Inés Rivas Gómez — Laura Villalobos Londoño. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000100",
+    "src_000273",
+    "src_000545"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

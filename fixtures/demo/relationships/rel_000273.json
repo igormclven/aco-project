@@ -1,0 +1,19 @@
+{
+  "id": "rel_000273",
+  "fromId": "per_000077",
+  "toId": "per_000227",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2020-06-13",
+  "summary": "Vínculo sintético (cónyuge): Pilar Gaitán Campillo — Carlos Vásquez Santos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000068",
+    "src_000157"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

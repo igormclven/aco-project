@@ -1,0 +1,18 @@
+{
+  "id": "rel_001413",
+  "fromId": "per_000491",
+  "toId": "org_091",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Daniela Maroto Río — Transportes Faro Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000271",
+    "src_000315"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_002060",
+  "fromId": "per_000267",
+  "toId": "org_042",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-03-19",
+  "endDate": "2016-04-24",
+  "caseId": "ACO-XX-2026-0139",
+  "summary": "Vínculo sintético (empleado/a): Ana Dorado Villalobos — Servicios Estuario de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000018",
+    "src_000163"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003557",
+  "fromId": "per_000054",
+  "toId": "per_000154",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2020-06-14",
+  "summary": "Vínculo sintético (familiar): Adriana Roca Guerra — Arturo Cano Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000310",
+    "src_000633",
+    "src_000635"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003610",
+  "fromId": "per_000517",
+  "toId": "org_067",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2018-07-09",
+  "summary": "Vínculo sintético (empleado/a): Eloísa Moreno Vera — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000171",
+    "src_000221"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

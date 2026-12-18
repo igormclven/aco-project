@@ -1,0 +1,20 @@
+{
+  "id": "rel_002286",
+  "fromId": "org_094",
+  "toId": "org_035",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2022-12-11",
+  "endDate": "2025-08-03",
+  "summary": "Vínculo sintético (contratista): Corporación Monte Claro Ciudadana — Inversora Colina S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000151",
+    "src_000215"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

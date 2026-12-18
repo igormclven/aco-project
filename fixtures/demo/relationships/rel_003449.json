@@ -1,0 +1,18 @@
+{
+  "id": "rel_003449",
+  "fromId": "per_000797",
+  "toId": "org_097",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2024-02-19",
+  "summary": "Vínculo sintético (contratista): Valentina Urbina Robledo — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000442"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

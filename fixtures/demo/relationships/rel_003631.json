@@ -1,0 +1,21 @@
+{
+  "id": "rel_003631",
+  "fromId": "per_000172",
+  "toId": "per_000422",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2020-08-28",
+  "endDate": "2023-12-13",
+  "summary": "Vínculo sintético (progenitor/a): Manuel Aparicio Valdivia — Ignacio Núñez Mansilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000092",
+    "src_000345",
+    "src_000393"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

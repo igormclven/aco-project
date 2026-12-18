@@ -1,0 +1,15 @@
+{
+  "id": "sig_047",
+  "targetId": "per_000987",
+  "title": "Señalamiento en foro público sobre Leandro Quiroga Pérez",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Leandro Quiroga Pérez.",
+  "sourceIds": [
+    "src_000444"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

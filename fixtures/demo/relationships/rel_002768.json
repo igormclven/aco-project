@@ -1,0 +1,19 @@
+{
+  "id": "rel_002768",
+  "fromId": "per_000518",
+  "toId": "per_000143",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2020-01-12",
+  "endDate": "2023-04-20",
+  "sourceIds": [
+    "src_000194",
+    "src_000376"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

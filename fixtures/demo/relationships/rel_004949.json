@@ -1,0 +1,18 @@
+{
+  "id": "rel_004949",
+  "fromId": "per_000692",
+  "toId": "per_000962",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Jorge Zúñiga Baquero — Ximena Bravo Contreras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000381",
+    "src_000511"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

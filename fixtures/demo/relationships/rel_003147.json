@@ -1,0 +1,17 @@
+{
+  "id": "rel_003147",
+  "fromId": "per_000650",
+  "toId": "per_000100",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Sebastián Rivero Rodríguez — Víctor Cordero Ávila. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000465"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

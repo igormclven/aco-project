@@ -1,0 +1,17 @@
+{
+  "id": "rel_004720",
+  "fromId": "per_000168",
+  "toId": "org_043",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): José Tejada Rincón — Asociación Piedra Alta Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000428"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

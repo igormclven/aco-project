@@ -1,0 +1,20 @@
+{
+  "id": "rel_001239",
+  "fromId": "per_000302",
+  "toId": "per_000752",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2014-02-20",
+  "endDate": "2016-06-07",
+  "caseId": "ACO-XX-2026-0080",
+  "summary": "Vínculo sintético (socio/a de negocio): Miguel Real Arias — Roberto Claros Bonilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000015"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

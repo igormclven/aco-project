@@ -1,0 +1,21 @@
+{
+  "id": "rel_004819",
+  "fromId": "per_000251",
+  "toId": "org_101",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2023-05-19",
+  "endDate": "2025-11-14",
+  "summary": "Vínculo sintético (empleado/a): Leandro Villalobos Ospina — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000253",
+    "src_000366",
+    "src_000697"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

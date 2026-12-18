@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0020",
+  "title": "Incumplimientos administrativos conexos en la región norte",
+  "caseType": "administrative",
+  "jurisdiction": "XX-S",
+  "status": "final_acquittal",
+  "statusDate": "2021-05-19",
+  "openedAt": "2018-09-26",
+  "actType": "other",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en la región norte. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000445"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000052",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2021-05-19",
+      "sourceIds": [
+        "src_000350"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000053",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2021-05-19",
+      "sourceIds": [
+        "src_000030",
+        "src_000271"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

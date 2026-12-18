@@ -1,0 +1,18 @@
+{
+  "id": "rel_002062",
+  "fromId": "per_000890",
+  "toId": "org_065",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Tomás Isaza Escalante — Editorial Alameda S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000488",
+    "src_000618"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

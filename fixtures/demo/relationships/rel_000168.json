@@ -1,0 +1,20 @@
+{
+  "id": "rel_000168",
+  "fromId": "per_000978",
+  "toId": "per_000168",
+  "type": "co_defendant",
+  "status": "disputed",
+  "startDate": "2020-08-12",
+  "summary": "Vínculo sintético (coimputado/a): Ignacio Sandoval Peña — José Tejada Rincón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000051",
+    "src_000523",
+    "src_000658"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

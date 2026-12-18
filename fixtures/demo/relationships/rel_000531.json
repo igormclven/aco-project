@@ -1,0 +1,18 @@
+{
+  "id": "rel_000531",
+  "fromId": "per_000382",
+  "toId": "per_000732",
+  "type": "parent",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0199",
+  "summary": "Vínculo sintético (progenitor/a): Andrés Gil Flores — Ariadna Casado Salazar. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000479"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

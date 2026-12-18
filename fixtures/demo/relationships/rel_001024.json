@@ -1,0 +1,17 @@
+{
+  "id": "rel_001024",
+  "fromId": "per_000457",
+  "toId": "per_000582",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Sara Aguirre Valencia — Alba Salas Quintero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000459"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

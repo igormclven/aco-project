@@ -1,0 +1,18 @@
+{
+  "id": "rel_002200",
+  "fromId": "per_000557",
+  "toId": "org_032",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Pilar Mota Paredes — Distribuidora Nieve Alta de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000172",
+    "src_000597"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

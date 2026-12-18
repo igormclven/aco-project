@@ -1,0 +1,65 @@
+{
+  "id": "ACO-XX-2026-0191",
+  "title": "Desvío de fondos de programas sociales en el corredor este",
+  "caseType": "audit",
+  "jurisdiction": "XX-S",
+  "status": "dismissed",
+  "statusDate": "2020-08-20",
+  "openedAt": "2019-06-12",
+  "actType": "embezzlement",
+  "severity": 1,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el corredor este. El expediente registra gravedad 1 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000149"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000364",
+      "role": "perpetrator",
+      "status": "dismissed",
+      "statusDate": "2020-08-20",
+      "sourceIds": [
+        "src_000538",
+        "src_000558"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000365",
+      "role": "collaborator",
+      "status": "dismissed",
+      "statusDate": "2020-08-20",
+      "sourceIds": [
+        "src_000084",
+        "src_000477"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000366",
+      "role": "beneficiary",
+      "status": "dismissed",
+      "statusDate": "2020-08-20",
+      "sourceIds": [
+        "src_000631"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000367",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2019-10-08",
+      "sourceIds": [
+        "src_000691"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

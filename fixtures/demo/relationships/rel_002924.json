@@ -1,0 +1,19 @@
+{
+  "id": "rel_002924",
+  "fromId": "org_071",
+  "toId": "org_126",
+  "type": "other",
+  "status": "active",
+  "startDate": "2025-07-30",
+  "caseId": "ACO-XX-2026-0162",
+  "summary": "Vínculo sintético (vínculo documentado): Fondo Nieve Alta S.L. — Comercializadora Horizonte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000232"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

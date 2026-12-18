@@ -1,0 +1,19 @@
+{
+  "id": "rel_004691",
+  "fromId": "per_000784",
+  "toId": "org_084",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2024-04-15",
+  "summary": "Vínculo sintético (empleado/a): Sara Moreno Galán — Instituto Sierra Verde Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000069",
+    "src_000258"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

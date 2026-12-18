@@ -1,0 +1,20 @@
+{
+  "id": "rel_001739",
+  "fromId": "per_000338",
+  "toId": "org_063",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-04-23",
+  "endDate": "2014-10-30",
+  "summary": "Vínculo sintético (empleado/a): Leticia Villegas Arias — Fondo Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000083",
+    "src_000608"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

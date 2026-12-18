@@ -1,0 +1,18 @@
+{
+  "id": "rel_004621",
+  "fromId": "per_000110",
+  "toId": "per_000610",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2013-11-09",
+  "summary": "Vínculo sintético (familiar): Magdalena Zúñiga Pineda — Rebeca Santana Portillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000092"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

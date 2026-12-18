@@ -1,0 +1,20 @@
+{
+  "id": "rel_001871",
+  "fromId": "per_000136",
+  "toId": "org_136",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2016-03-13",
+  "endDate": "2017-05-30",
+  "summary": "Vínculo sintético (empleado/a): Sergio Vera Plaza — Tecnología Nieve Alta de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000229",
+    "src_000369"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001844",
+  "fromId": "per_000280",
+  "toId": "org_130",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Estela Monge Quintero — Consultora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000131",
+    "src_000666"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "src_000217",
+  "type": "audit",
+  "tier": "B",
+  "title": "Hallazgo de control — src_000217",
+  "publisher": "Órgano de Control Interno Ficticio",
+  "url": "https://example.invalid/audit/src_000217",
+  "publishedAt": "2020-09-26",
+  "jurisdiction": "XX-S",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

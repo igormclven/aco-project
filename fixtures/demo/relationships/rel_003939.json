@@ -1,0 +1,20 @@
+{
+  "id": "rel_003939",
+  "fromId": "per_000625",
+  "toId": "org_127",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2018-01-20",
+  "endDate": "2022-04-10",
+  "summary": "Vínculo sintético (militancia política): Gabriela Sáenz Hoyos — Frente Ciudadano Claro (org_127). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000544",
+    "src_000581"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0038",
+  "title": "Apropiación de partidas de infraestructura en el distrito central",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2023-04-30",
+  "openedAt": "2020-09-07",
+  "actType": "embezzlement",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000055",
+    "src_000410",
+    "src_000705"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000084",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2023-04-30",
+      "sourceIds": [
+        "src_000070",
+        "src_000714"
+      ]
+    },
+    {
+      "personId": "per_000085",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2023-04-30",
+      "sourceIds": [
+        "src_000282"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

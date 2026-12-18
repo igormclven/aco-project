@@ -1,0 +1,20 @@
+{
+  "id": "rel_003000",
+  "fromId": "per_000627",
+  "toId": "per_000177",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2013-10-13",
+  "endDate": "2016-01-07",
+  "summary": "Vínculo sintético (vínculo documentado): Jorge Ospina Rebollo — Daniel Rubio Segovia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000172",
+    "src_000351"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

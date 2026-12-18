@@ -1,0 +1,19 @@
+{
+  "id": "rel_002835",
+  "fromId": "per_000474",
+  "toId": "per_000174",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2019-06-14",
+  "endDate": "2022-10-27",
+  "summary": "Vínculo sintético (coimputado/a): Diana Dávila Sarmiento — Eugenia Rosell León. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

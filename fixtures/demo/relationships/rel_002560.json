@@ -1,0 +1,19 @@
+{
+  "id": "rel_002560",
+  "fromId": "per_000394",
+  "toId": "per_000244",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2015-05-17",
+  "summary": "Vínculo sintético (equipo de campaña): Raúl Fernández Camacho — Gloria Espinosa Montero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000106",
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

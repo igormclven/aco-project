@@ -1,0 +1,17 @@
+{
+  "id": "src_000165",
+  "type": "prosecution",
+  "tier": "A",
+  "title": "Dictamen de acusación — src_000165",
+  "publisher": "Ministerio Público Ficticio",
+  "url": "https://example.invalid/prosecution/src_000165",
+  "publishedAt": "2021-12-21",
+  "jurisdiction": "XX",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001453",
+  "fromId": "per_000606",
+  "toId": "org_081",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2017-06-21",
+  "endDate": "2021-07-31",
+  "summary": "Vínculo sintético (director/a): Nora Duarte Sandoval — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000086"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

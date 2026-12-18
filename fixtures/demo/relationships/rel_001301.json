@@ -1,0 +1,19 @@
+{
+  "id": "rel_001301",
+  "fromId": "org_067",
+  "toId": "org_063",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2019-10-26",
+  "endDate": "2021-07-01",
+  "summary": "Vínculo sintético (socio/a de negocio): Coalición Horizonte — Fondo Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000627"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

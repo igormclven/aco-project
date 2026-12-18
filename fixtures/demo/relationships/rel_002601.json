@@ -1,0 +1,21 @@
+{
+  "id": "rel_002601",
+  "fromId": "per_000217",
+  "toId": "per_000067",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2017-01-21",
+  "endDate": "2019-02-22",
+  "caseId": "ACO-XX-2026-0197",
+  "summary": "Vínculo sintético (equipo de campaña): Joaquín Chamorro Ospina — Raquel Bustamante Fuentes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000261",
+    "src_000645"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

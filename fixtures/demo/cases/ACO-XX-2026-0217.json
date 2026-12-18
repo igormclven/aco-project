@@ -1,0 +1,64 @@
+{
+  "id": "ACO-XX-2026-0217",
+  "title": "Adquisición de inmuebles con fondos opacos en el distrito central",
+  "caseType": "criminal",
+  "jurisdiction": "XX-E",
+  "status": "final_conviction",
+  "statusDate": "2023-11-26",
+  "openedAt": "2022-12-13",
+  "actType": "money_laundering",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000136",
+    "src_000350"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000412",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2023-11-26",
+      "sourceIds": [
+        "src_000197"
+      ]
+    },
+    {
+      "personId": "per_000413",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2023-11-26",
+      "sourceIds": [
+        "src_000348",
+        "src_000512"
+      ]
+    },
+    {
+      "personId": "per_000414",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2023-11-26",
+      "sourceIds": [
+        "src_000052",
+        "src_000061"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000415",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2023-11-26",
+      "sourceIds": [
+        "src_000010",
+        "src_000062"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

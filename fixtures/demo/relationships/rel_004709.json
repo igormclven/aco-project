@@ -1,0 +1,19 @@
+{
+  "id": "rel_004709",
+  "fromId": "per_000371",
+  "toId": "org_121",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Beatriz Vásquez Caballero — Energía Canal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000054",
+    "src_000260",
+    "src_000728"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

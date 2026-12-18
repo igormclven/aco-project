@@ -1,0 +1,43 @@
+{
+  "id": "ACO-XX-2026-0094",
+  "title": "Expediente complementario de control en la región norte",
+  "caseType": "audit",
+  "jurisdiction": "XX-S",
+  "status": "investigation",
+  "statusDate": "2025-10-02",
+  "openedAt": "2023-09-08",
+  "actType": "other",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en la región norte. El expediente registra gravedad 4 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000708"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000185",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2025-10-02",
+      "sourceIds": [
+        "src_000306",
+        "src_000460"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000186",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2025-10-02",
+      "sourceIds": [
+        "src_000007"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

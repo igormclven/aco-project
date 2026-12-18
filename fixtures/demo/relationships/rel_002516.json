@@ -1,0 +1,19 @@
+{
+  "id": "rel_002516",
+  "fromId": "per_000603",
+  "toId": "org_003",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2016-07-18",
+  "endDate": "2017-03-15",
+  "summary": "Vínculo sintético (militancia política): Enrique Alfaro Villalba — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000557"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

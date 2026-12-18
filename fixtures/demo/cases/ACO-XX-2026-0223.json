@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0223",
+  "title": "Desvío de fondos de programas sociales en el distrito central",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2022-05-09",
+  "openedAt": "2019-05-31",
+  "actType": "embezzlement",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el distrito central. El expediente registra gravedad 4 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000105",
+    "src_000117"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000425",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2022-05-09",
+      "sourceIds": [
+        "src_000718"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

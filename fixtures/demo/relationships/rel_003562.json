@@ -1,0 +1,18 @@
+{
+  "id": "rel_003562",
+  "fromId": "per_000630",
+  "toId": "per_000975",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2020-11-29",
+  "summary": "Vínculo sintético (socio/a de negocio): Martín Ocaña Zorrilla — Lucas Sosa Borrego. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000640"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

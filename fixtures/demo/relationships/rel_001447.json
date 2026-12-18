@@ -1,0 +1,19 @@
+{
+  "id": "rel_001447",
+  "fromId": "per_000072",
+  "toId": "org_072",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2020-06-27",
+  "caseId": "ACO-XX-2026-0031",
+  "summary": "Vínculo sintético (accionista): Sandra Fajardo Losada — Consultora Costa Azul de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000375"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

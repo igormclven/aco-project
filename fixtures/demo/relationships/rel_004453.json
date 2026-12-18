@@ -1,0 +1,17 @@
+{
+  "id": "rel_004453",
+  "fromId": "per_000406",
+  "toId": "org_106",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Alba Rincón Jerez — Asociación Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000736"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

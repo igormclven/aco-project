@@ -1,0 +1,18 @@
+{
+  "id": "rel_002102",
+  "fromId": "per_000777",
+  "toId": "org_052",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Emilia Godoy Hernández — Asociación Torre del Sur de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000675",
+    "src_000704"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

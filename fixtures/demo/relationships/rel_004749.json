@@ -1,0 +1,19 @@
+{
+  "id": "rel_004749",
+  "fromId": "per_000394",
+  "toId": "org_003",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2019-07-05",
+  "caseId": "ACO-XX-2026-0206",
+  "summary": "Vínculo sintético (militancia política): Raúl Fernández Camacho — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000676"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

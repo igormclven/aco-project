@@ -1,0 +1,19 @@
+{
+  "id": "rel_003272",
+  "fromId": "per_000246",
+  "toId": "per_000371",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2012-06-12",
+  "summary": "Vínculo sintético (familiar): Miguel Mota Murillo — Beatriz Vásquez Caballero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000436",
+    "src_000592"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

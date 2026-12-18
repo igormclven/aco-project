@@ -1,0 +1,18 @@
+{
+  "id": "rel_004706",
+  "fromId": "per_000978",
+  "toId": "per_000833",
+  "type": "child",
+  "status": "active",
+  "startDate": "2019-07-29",
+  "summary": "Vínculo sintético (hijo/a): Ignacio Sandoval Peña — Bruno Salas Lira. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000442"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

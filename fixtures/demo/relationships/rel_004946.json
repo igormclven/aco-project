@@ -1,0 +1,19 @@
+{
+  "id": "rel_004946",
+  "fromId": "per_000002",
+  "toId": "per_000106",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2018-02-17",
+  "endDate": "2018-06-02",
+  "summary": "Vínculo sintético (vínculo documentado): Joaquín Andrade Gordillo — Rodrigo Nieves Carvajal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000358"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

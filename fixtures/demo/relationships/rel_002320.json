@@ -1,0 +1,17 @@
+{
+  "id": "rel_002320",
+  "fromId": "org_056",
+  "toId": "org_125",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Holding Sierra Verde de XX — Instituto Mirador S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000091"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

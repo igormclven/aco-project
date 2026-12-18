@@ -1,0 +1,20 @@
+{
+  "id": "rel_001850",
+  "fromId": "per_000129",
+  "toId": "org_079",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-03-04",
+  "endDate": "2015-10-13",
+  "summary": "Vínculo sintético (empleado/a): Salvador Ponce Prat — Consultora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000311",
+    "src_000325"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

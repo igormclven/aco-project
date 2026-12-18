@@ -1,0 +1,18 @@
+{
+  "id": "rel_003091",
+  "fromId": "per_000845",
+  "toId": "org_070",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Joaquín Bustamante Porras — Ingeniería Bahía Blanca Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000327",
+    "src_000586"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

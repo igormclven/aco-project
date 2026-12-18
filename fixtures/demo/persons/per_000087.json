@@ -1,0 +1,23 @@
+{
+  "id": "per_000087",
+  "fullName": "Sandra Madrigal Hernández",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Jefe de Gabinete",
+      "organizationId": "org_037",
+      "organizationName": "Frente Ciudadano Claro"
+    }
+  ],
+  "summary": "Sandra Madrigal Hernández es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefe de Gabinete en Frente Ciudadano Claro. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000269"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

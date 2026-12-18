@@ -1,0 +1,18 @@
+{
+  "id": "rel_004466",
+  "fromId": "per_000864",
+  "toId": "org_014",
+  "type": "employee",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0213",
+  "summary": "Vínculo sintético (empleado/a): César Prado Calderón — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

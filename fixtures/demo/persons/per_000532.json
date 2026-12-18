@@ -1,0 +1,25 @@
+{
+  "id": "per_000532",
+  "fullName": "Manuel Cepeda Ramos",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_083",
+      "organizationName": "Consultora Valle Norte S.L.",
+      "startYear": 2014
+    }
+  ],
+  "summary": "Manuel Cepeda Ramos es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Asesor de Gabinete en Consultora Valle Norte S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000237",
+    "src_000350"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003194",
+  "fromId": "per_000347",
+  "toId": "org_047",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2013-02-08",
+  "endDate": "2014-01-09",
+  "caseId": "ACO-XX-2026-0184",
+  "sourceIds": [
+    "src_000124",
+    "src_000460"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

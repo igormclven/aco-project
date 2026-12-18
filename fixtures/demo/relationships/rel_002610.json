@@ -1,0 +1,20 @@
+{
+  "id": "rel_002610",
+  "fromId": "per_000922",
+  "toId": "per_000222",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2012-07-17",
+  "endDate": "2012-11-08",
+  "summary": "Vínculo sintético (equipo de campaña): Javier Duarte Garzón — José Palma Porras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000462",
+    "src_000498"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

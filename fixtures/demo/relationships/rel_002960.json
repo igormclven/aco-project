@@ -1,0 +1,19 @@
+{
+  "id": "rel_002960",
+  "fromId": "per_000304",
+  "toId": "per_000929",
+  "type": "other",
+  "status": "active",
+  "startDate": "2023-06-13",
+  "caseId": "ACO-XX-2026-0158",
+  "summary": "Vínculo sintético (vínculo documentado): Eduardo López Cobos — Eduardo Calvo Valdés. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000080"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003771",
+  "fromId": "per_000457",
+  "toId": "per_000182",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2018-11-21",
+  "summary": "Vínculo sintético (equipo de campaña): Sara Aguirre Valencia — Mariana Campillo Rosell. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000300",
+    "src_000722"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

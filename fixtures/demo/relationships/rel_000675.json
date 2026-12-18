@@ -1,0 +1,18 @@
+{
+  "id": "rel_000675",
+  "fromId": "per_000602",
+  "toId": "per_000552",
+  "type": "child",
+  "status": "active",
+  "startDate": "2017-08-14",
+  "summary": "Vínculo sintético (hijo/a): Ramón Puga Ochoa — Patricia Barral Santa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000229"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

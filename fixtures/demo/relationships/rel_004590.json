@@ -1,0 +1,19 @@
+{
+  "id": "rel_004590",
+  "fromId": "per_000273",
+  "toId": "per_000848",
+  "type": "other",
+  "status": "active",
+  "startDate": "2018-07-17",
+  "caseId": "ACO-XX-2026-0141",
+  "summary": "Vínculo sintético (vínculo documentado): Teresa Polo Portillo — Emilio Escudero Castillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000352"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

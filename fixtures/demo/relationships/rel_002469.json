@@ -1,0 +1,18 @@
+{
+  "id": "rel_002469",
+  "fromId": "per_000564",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2025-01-19",
+  "summary": "Vínculo sintético (militancia política): Virginia Paz Dorado — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000331"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

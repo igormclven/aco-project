@@ -1,0 +1,19 @@
+{
+  "id": "rel_000742",
+  "fromId": "per_000660",
+  "toId": "per_000485",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2023-03-26",
+  "summary": "Vínculo sintético (hermano/a): Manuel Gaitán Garcés — Daniel Cano Toledo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000159",
+    "src_000299"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

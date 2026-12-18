@@ -1,0 +1,19 @@
+{
+  "id": "rel_003010",
+  "fromId": "per_000590",
+  "toId": "org_090",
+  "type": "other",
+  "status": "active",
+  "startDate": "2016-09-23",
+  "summary": "Vínculo sintético (vínculo documentado): Carlos Rojas Arias — Constructora Puerto Nuevo Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000381",
+    "src_000435"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

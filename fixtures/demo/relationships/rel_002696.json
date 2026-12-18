@@ -1,0 +1,20 @@
+{
+  "id": "rel_002696",
+  "fromId": "per_000699",
+  "toId": "org_149",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2022-11-30",
+  "summary": "Vínculo sintético (cargo designado): Ignacio Farías Sosa — Holding Torre del Sur de XX-C. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000139",
+    "src_000431",
+    "src_000603"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

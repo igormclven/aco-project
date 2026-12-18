@@ -1,0 +1,20 @@
+{
+  "id": "per_000339",
+  "fullName": "Esteban Gordillo Paredes",
+  "aliases": [
+    "La Coordinadora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Esteban Gordillo Paredes es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000122",
+    "src_000407"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

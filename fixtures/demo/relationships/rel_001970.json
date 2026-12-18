@@ -1,0 +1,19 @@
+{
+  "id": "rel_001970",
+  "fromId": "per_000933",
+  "toId": "org_008",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2016-04-24",
+  "endDate": "2016-07-07",
+  "summary": "Vínculo sintético (empleado/a): Florencia Haro Valero — Consultora Llano Grande Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000011"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001847",
+  "fromId": "per_000601",
+  "toId": "org_076",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2018-02-10",
+  "summary": "Vínculo sintético (empleado/a): Elena Almendros Rebollo — Transportes Ribera de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000525",
+    "src_000556"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

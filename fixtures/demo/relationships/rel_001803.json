@@ -1,0 +1,19 @@
+{
+  "id": "rel_001803",
+  "fromId": "per_000101",
+  "toId": "org_101",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2021-04-03",
+  "endDate": "2022-09-28",
+  "summary": "Vínculo sintético (empleado/a): Graciela Bermúdez Rivero — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000557"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

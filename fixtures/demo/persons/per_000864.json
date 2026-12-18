@@ -1,0 +1,25 @@
+{
+  "id": "per_000864",
+  "fullName": "César Prado Calderón",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Delegado de Distrito",
+      "organizationId": "org_133",
+      "organizationName": "Asociación Sendero Ltda.",
+      "startYear": 2007
+    }
+  ],
+  "summary": "César Prado Calderón es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Delegado de Distrito en Asociación Sendero Ltda.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000033",
+    "src_000275"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

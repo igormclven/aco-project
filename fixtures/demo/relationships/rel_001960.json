@@ -1,0 +1,20 @@
+{
+  "id": "rel_001960",
+  "fromId": "per_000656",
+  "toId": "org_081",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2024-05-14",
+  "summary": "Vínculo sintético (empleado/a): Beatriz Verdejo Ureña — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000254",
+    "src_000425",
+    "src_000478"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

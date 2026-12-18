@@ -1,0 +1,17 @@
+{
+  "id": "rel_004339",
+  "fromId": "per_000548",
+  "toId": "per_000673",
+  "type": "sibling",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hermano/a): Esteban Vallejo Sanabria — Sofía Garay Fernández. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000622"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

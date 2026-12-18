@@ -1,0 +1,17 @@
+{
+  "id": "src_000032",
+  "type": "media",
+  "tier": "B",
+  "title": "Nota informativa — src_000032",
+  "publisher": "Diario Vespertino Ficticio",
+  "url": "https://example.invalid/media/src_000032",
+  "publishedAt": "2020-10-02",
+  "retrievedAt": "2020-10-25",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_004677",
+  "fromId": "per_000731",
+  "toId": "org_117",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2020-10-05",
+  "summary": "Vínculo sintético (militancia política): Mario Camargo Chamorro — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000256",
+    "src_000441"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

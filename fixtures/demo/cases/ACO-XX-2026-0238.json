@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0238",
+  "title": "Activos omitidos ante control público en la sierra baja",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "revoked",
+  "statusDate": "2020-05-29",
+  "openedAt": "2019-11-04",
+  "actType": "asset_concealment",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en la sierra baja. El expediente registra gravedad 4 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000441",
+    "src_000531"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000037",
+      "role": "collaborator",
+      "status": "revoked",
+      "statusDate": "2020-05-29",
+      "sourceIds": [
+        "src_000147"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

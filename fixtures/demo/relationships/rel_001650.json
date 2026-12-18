@@ -1,0 +1,18 @@
+{
+  "id": "rel_001650",
+  "fromId": "per_000847",
+  "toId": "org_072",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0108",
+  "summary": "Vínculo sintético (empleado/a): Eugenia Zamora Isaza — Consultora Costa Azul de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000241"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

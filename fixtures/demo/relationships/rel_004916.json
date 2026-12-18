@@ -1,0 +1,18 @@
+{
+  "id": "rel_004916",
+  "fromId": "per_000538",
+  "toId": "org_138",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-08-28",
+  "summary": "Vínculo sintético (empleado/a): Ariadna Ocaña Aparicio — Logística Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

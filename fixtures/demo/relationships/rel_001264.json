@@ -1,0 +1,20 @@
+{
+  "id": "rel_001264",
+  "fromId": "per_000592",
+  "toId": "per_000192",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2025-02-05",
+  "caseId": "ACO-XX-2026-0097",
+  "summary": "Vínculo sintético (socio/a de negocio): Hugo Montalvo Tapia — Luis Iglesias Giraldo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000305",
+    "src_000467"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

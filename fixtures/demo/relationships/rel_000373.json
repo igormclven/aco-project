@@ -1,0 +1,19 @@
+{
+  "id": "rel_000373",
+  "fromId": "per_000575",
+  "toId": "per_000150",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2013-12-16",
+  "summary": "Vínculo sintético (progenitor/a): Ángela Diez Ayala — Patricia Sarmiento Cerdán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000246",
+    "src_000456"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

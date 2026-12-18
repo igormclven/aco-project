@@ -1,0 +1,25 @@
+{
+  "id": "per_000511",
+  "fullName": "Gabriel Bolaños Lerma",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Jefe de Gabinete",
+      "organizationId": "org_103",
+      "organizationName": "Grupo Nieve Alta S.L.",
+      "startYear": 2004
+    }
+  ],
+  "summary": "Gabriel Bolaños Lerma es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefe de Gabinete en Grupo Nieve Alta S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000012",
+    "src_000295"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

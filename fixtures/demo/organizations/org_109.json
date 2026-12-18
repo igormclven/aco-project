@@ -1,0 +1,17 @@
+{
+  "id": "org_109",
+  "name": "Consultora Fuente Vieja de XX",
+  "kind": "other",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (entidad diversa) del ámbito de salud con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000329",
+    "src_000382"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

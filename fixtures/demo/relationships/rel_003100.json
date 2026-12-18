@@ -1,0 +1,17 @@
+{
+  "id": "rel_003100",
+  "fromId": "per_000462",
+  "toId": "per_000982",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Valeria Escobar Mejía — Sergio Pizarro Lobo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000042"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

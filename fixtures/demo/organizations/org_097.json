@@ -1,0 +1,16 @@
+{
+  "id": "org_097",
+  "name": "Coalición Horizonte (org_097)",
+  "kind": "political_party",
+  "jurisdiction": "XX-E",
+  "summary": "Organización sintética ficticia (partido político) del ámbito de obras públicas con sede en Región Este de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000639"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

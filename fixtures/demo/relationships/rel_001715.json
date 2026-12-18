@@ -1,0 +1,20 @@
+{
+  "id": "rel_001715",
+  "fromId": "per_000085",
+  "toId": "org_060",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2020-03-08",
+  "endDate": "2022-03-03",
+  "caseId": "ACO-XX-2026-0038",
+  "summary": "Vínculo sintético (empleado/a): Salvador Moreno Paredes — Constructora Saltos S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000385"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

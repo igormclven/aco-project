@@ -1,0 +1,20 @@
+{
+  "id": "rel_001591",
+  "fromId": "per_000732",
+  "toId": "org_132",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2014-02-26",
+  "endDate": "2017-06-03",
+  "summary": "Vínculo sintético (director/a): Ariadna Casado Salazar — Cooperativa Valle Norte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000027",
+    "src_000366"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

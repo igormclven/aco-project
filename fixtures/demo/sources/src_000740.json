@@ -1,0 +1,18 @@
+{
+  "id": "src_000740",
+  "type": "legislature",
+  "tier": "A",
+  "title": "Informe legislativo — src_000740",
+  "publisher": "Asamblea Legislativa Ficticia de XX",
+  "url": "https://example.invalid/legislature/src_000740",
+  "publishedAt": "2025-03-10",
+  "retrievedAt": "2025-04-07",
+  "jurisdiction": "XX-N",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

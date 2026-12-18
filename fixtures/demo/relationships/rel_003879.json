@@ -1,0 +1,19 @@
+{
+  "id": "rel_003879",
+  "fromId": "per_000115",
+  "toId": "org_040",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2025-11-23",
+  "summary": "Vínculo sintético (empleado/a): Francisco Martín Pantoja — Fundación Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000359",
+    "src_000491"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

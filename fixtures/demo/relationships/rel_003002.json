@@ -1,0 +1,18 @@
+{
+  "id": "rel_003002",
+  "fromId": "per_000824",
+  "toId": "per_000049",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Antonio Gálvez Castañeda — Julián Santamaría Campillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000250",
+    "src_000579"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

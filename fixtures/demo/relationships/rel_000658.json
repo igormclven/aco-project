@@ -1,0 +1,20 @@
+{
+  "id": "rel_000658",
+  "fromId": "per_000001",
+  "toId": "per_000008",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2012-05-13",
+  "endDate": "2012-07-09",
+  "summary": "Vínculo sintético (hijo/a): Ramón Zamora Díaz — Guillermo Samper Torres. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000236",
+    "src_000277"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_003452",
+  "fromId": "per_000398",
+  "toId": "org_073",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Isabel Vargas Aragón — Tecnología Bosque Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000220"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

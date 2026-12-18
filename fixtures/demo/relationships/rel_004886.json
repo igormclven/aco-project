@@ -1,0 +1,18 @@
+{
+  "id": "rel_004886",
+  "fromId": "per_000004",
+  "toId": "per_000804",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2016-07-29",
+  "summary": "Vínculo sintético (progenitor/a): Inés Rivas Gómez — Lorenzo Bermúdez Alvarado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000065"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

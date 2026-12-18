@@ -1,0 +1,33 @@
+{
+  "id": "per_000052",
+  "fullName": "Beatriz Calvo Marín",
+  "aliases": [
+    "La Socia"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_101",
+      "organizationName": "Asociación Molino Sociedad Anónima",
+      "startYear": 2011
+    },
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_069",
+      "organizationName": "Constructora Monte Claro de XX",
+      "startYear": 2009,
+      "endYear": 2021
+    }
+  ],
+  "summary": "Beatriz Calvo Marín es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Asesor de Gabinete en Asociación Molino Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000292"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "src_000502",
+  "type": "media",
+  "tier": "C",
+  "title": "Crónica judicial — src_000502",
+  "publisher": "Agencia Noticias XX (ficticia)",
+  "url": "https://example.invalid/media/src_000502",
+  "publishedAt": "2021-08-24",
+  "retrievedAt": "2021-09-17",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

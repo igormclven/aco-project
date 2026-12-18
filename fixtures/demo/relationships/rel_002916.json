@@ -1,0 +1,17 @@
+{
+  "id": "rel_002916",
+  "fromId": "per_000490",
+  "toId": "org_015",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Salvador Garrido Sarmiento — Holding Faro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000728"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000101",
+  "fromId": "per_000891",
+  "toId": "per_000101",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2021-07-28",
+  "summary": "Vínculo sintético (familiar): Paula Verdejo Mena — Graciela Bermúdez Rivero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000007"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

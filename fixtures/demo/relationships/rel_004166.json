@@ -1,0 +1,18 @@
+{
+  "id": "rel_004166",
+  "fromId": "per_000117",
+  "toId": "org_117",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Lidia Restrepo Valle — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000565",
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

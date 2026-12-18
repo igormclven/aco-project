@@ -1,0 +1,18 @@
+{
+  "id": "rel_003068",
+  "fromId": "per_000227",
+  "toId": "org_027",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Carlos Vásquez Santos — Partido Federal Nuevo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000227",
+    "src_000296"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

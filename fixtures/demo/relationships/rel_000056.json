@@ -1,0 +1,18 @@
+{
+  "id": "rel_000056",
+  "fromId": "per_000846",
+  "toId": "per_000055",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2024-05-12",
+  "summary": "Vínculo sintético (familiar): Leandro Fontana Plaza — Samuel Madrid Madrigal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000398"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

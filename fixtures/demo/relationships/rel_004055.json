@@ -1,0 +1,18 @@
+{
+  "id": "rel_004055",
+  "fromId": "per_000546",
+  "toId": "per_000296",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Óscar Calderón Bermúdez — Julián Ureña Patiño. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000136",
+    "src_000727"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

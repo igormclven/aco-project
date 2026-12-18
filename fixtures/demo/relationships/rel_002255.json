@@ -1,0 +1,18 @@
+{
+  "id": "rel_002255",
+  "fromId": "per_000592",
+  "toId": "org_017",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Hugo Montalvo Tapia — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000392",
+    "src_000615"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

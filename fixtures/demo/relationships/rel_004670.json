@@ -1,0 +1,20 @@
+{
+  "id": "rel_004670",
+  "fromId": "per_000808",
+  "toId": "per_000108",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2022-04-28",
+  "caseId": "ACO-XX-2026-0131",
+  "summary": "Vínculo sintético (familiar): Carmen Sandoval Núñez — Belén Soria Osorio. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000240",
+    "src_000589"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

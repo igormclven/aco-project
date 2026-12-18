@@ -1,0 +1,20 @@
+{
+  "id": "rel_004045",
+  "fromId": "per_000558",
+  "toId": "org_107",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2014-08-18",
+  "caseId": "ACO-XX-2026-0105",
+  "summary": "Vínculo sintético (militancia política): Cecilia Montero Miranda — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000622",
+    "src_000726"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

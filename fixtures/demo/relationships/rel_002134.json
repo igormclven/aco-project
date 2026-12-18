@@ -1,0 +1,21 @@
+{
+  "id": "rel_002134",
+  "fromId": "per_000668",
+  "toId": "org_068",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2023-09-22",
+  "endDate": "2024-04-29",
+  "caseId": "ACO-XX-2026-0227",
+  "summary": "Vínculo sintético (empleado/a): Eugenia Ibáñez Balboa — Cooperativa Fuente Vieja S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000268",
+    "src_000480"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

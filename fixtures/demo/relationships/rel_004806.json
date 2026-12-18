@@ -1,0 +1,17 @@
+{
+  "id": "rel_004806",
+  "fromId": "per_000410",
+  "toId": "org_010",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Simón Galindo Fontana — Ingeniería Campo Real Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000618"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

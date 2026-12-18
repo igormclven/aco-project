@@ -1,0 +1,18 @@
+{
+  "id": "rel_000523",
+  "fromId": "per_000988",
+  "toId": "per_000043",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2015-07-29",
+  "summary": "Vínculo sintético (progenitor/a): Lucía Sanjuan Hernández — Sergio Fajardo Belmonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000042"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

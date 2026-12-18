@@ -1,0 +1,18 @@
+{
+  "id": "rel_002897",
+  "fromId": "per_000503",
+  "toId": "per_000603",
+  "type": "other",
+  "status": "active",
+  "startDate": "2020-04-16",
+  "summary": "Vínculo sintético (vínculo documentado): Teresa Zorrilla Alfaro — Enrique Alfaro Villalba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000497"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001034",
+  "fromId": "per_000900",
+  "toId": "per_000500",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Felipe Miralles Lira — Nicolás Martínez Fonseca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000105",
+    "src_000547"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_000510",
+  "fromId": "per_000389",
+  "toId": "per_000289",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Emilia Vera Franco — Estela Mendoza Farías. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "ACO-XX-2026-0229",
+  "title": "Fondos educativos derivados a cuentas privadas en el llano grande",
+  "caseType": "audit",
+  "jurisdiction": "XX-E",
+  "status": "investigation",
+  "statusDate": "2026-05-11",
+  "openedAt": "2022-07-15",
+  "actType": "embezzlement",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el llano grande. El expediente registra gravedad 4 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000242"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000433",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2026-05-11",
+      "sourceIds": [
+        "src_000257",
+        "src_000359"
+      ]
+    },
+    {
+      "personId": "per_000434",
+      "role": "organizer",
+      "status": "investigation",
+      "statusDate": "2026-05-11",
+      "sourceIds": [
+        "src_000275"
+      ]
+    },
+    {
+      "personId": "per_000435",
+      "role": "perpetrator",
+      "status": "investigation",
+      "statusDate": "2026-05-11",
+      "sourceIds": [
+        "src_000006",
+        "src_000113"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

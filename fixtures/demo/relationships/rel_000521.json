@@ -1,0 +1,19 @@
+{
+  "id": "rel_000521",
+  "fromId": "per_000761",
+  "toId": "per_000361",
+  "type": "parent",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0190",
+  "summary": "Vínculo sintético (progenitor/a): Miguel Haro Soria — Eduardo Grau Montalvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000379",
+    "src_000608"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

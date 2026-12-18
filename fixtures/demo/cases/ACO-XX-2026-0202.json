@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0202",
+  "title": "Inmuebles no declarados fuera del territorio en el puerto viejo",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2024-11-03",
+  "openedAt": "2021-09-07",
+  "actType": "asset_concealment",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el puerto viejo. El expediente registra gravedad 4 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000464",
+    "src_000645"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000386",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2024-11-03",
+      "sourceIds": [
+        "src_000459",
+        "src_000609"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

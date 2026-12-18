@@ -1,0 +1,20 @@
+{
+  "id": "rel_004554",
+  "fromId": "per_000603",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2012-08-08",
+  "summary": "Vínculo sintético (militancia política): Enrique Alfaro Villalba — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000247",
+    "src_000504",
+    "src_000558"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

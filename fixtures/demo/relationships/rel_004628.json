@@ -1,0 +1,18 @@
+{
+  "id": "rel_004628",
+  "fromId": "per_000238",
+  "toId": "per_000288",
+  "type": "child",
+  "status": "active",
+  "startDate": "2013-04-23",
+  "summary": "Vínculo sintético (hijo/a): Óscar Ortega Rendón — Rubén Alfaro Cabrera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000330"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

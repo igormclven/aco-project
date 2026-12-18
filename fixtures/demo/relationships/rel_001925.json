@@ -1,0 +1,18 @@
+{
+  "id": "rel_001925",
+  "fromId": "per_000184",
+  "toId": "org_109",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Emilia Cifuentes Linares — Consultora Fuente Vieja de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000255",
+    "src_000739"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

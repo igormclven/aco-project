@@ -1,0 +1,20 @@
+{
+  "id": "rel_002324",
+  "fromId": "per_000769",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2012-02-15",
+  "endDate": "2013-04-27",
+  "summary": "Vínculo sintético (militancia política): Iván Ortiz Montero — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000049",
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000508",
+  "fromId": "per_000238",
+  "toId": "per_000063",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2014-08-05",
+  "summary": "Vínculo sintético (progenitor/a): Óscar Ortega Rendón — Carlos Fernández Soria. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000225"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

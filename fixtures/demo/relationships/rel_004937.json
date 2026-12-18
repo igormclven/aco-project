@@ -1,0 +1,19 @@
+{
+  "id": "rel_004937",
+  "fromId": "per_000774",
+  "toId": "org_074",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2019-03-22",
+  "summary": "Vínculo sintético (accionista): Miguel Vergara Arroyo — Inversora Valle Norte Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000420",
+    "src_000631"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

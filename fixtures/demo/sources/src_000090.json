@@ -1,0 +1,16 @@
+{
+  "id": "src_000090",
+  "type": "legislature",
+  "tier": "A",
+  "title": "Informe legislativo — src_000090",
+  "publisher": "Comisión Parlamentaria Sintética",
+  "url": "https://example.invalid/legislature/src_000090",
+  "publishedAt": "2026-01-23",
+  "jurisdiction": "XX-N",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

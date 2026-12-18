@@ -1,0 +1,17 @@
+{
+  "id": "rel_002339",
+  "fromId": "per_000821",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): David Pastor Cobos — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000450"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

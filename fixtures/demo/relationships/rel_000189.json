@@ -1,0 +1,18 @@
+{
+  "id": "rel_000189",
+  "fromId": "per_000999",
+  "toId": "per_000189",
+  "type": "other",
+  "status": "active",
+  "startDate": "2021-04-27",
+  "summary": "Vínculo sintético (vínculo documentado): Belén Arenas Cedano — Lorenzo Mejía Ponce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000350"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

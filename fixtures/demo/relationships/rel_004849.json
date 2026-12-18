@@ -1,0 +1,20 @@
+{
+  "id": "rel_004849",
+  "fromId": "per_000271",
+  "toId": "per_000966",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2016-11-13",
+  "endDate": "2020-06-01",
+  "summary": "Vínculo sintético (socio/a de negocio): Mateo Monge Ramos — Ximena Lerma Porras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000352",
+    "src_000551"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

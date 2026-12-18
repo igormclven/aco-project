@@ -1,0 +1,18 @@
+{
+  "id": "rel_003404",
+  "fromId": "per_000779",
+  "toId": "org_104",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2013-02-22",
+  "summary": "Vínculo sintético (accionista): Graciela Salcedo Cabrera — Instituto Puerto Nuevo Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000660"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

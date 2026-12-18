@@ -1,0 +1,21 @@
+{
+  "id": "rel_003398",
+  "fromId": "org_056",
+  "toId": "org_043",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2025-08-17",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0235",
+  "summary": "Vínculo sintético (accionista): Holding Sierra Verde de XX — Asociación Piedra Alta Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000169",
+    "src_000701"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

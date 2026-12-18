@@ -1,0 +1,18 @@
+{
+  "id": "rel_000471",
+  "fromId": "per_000416",
+  "toId": "per_000841",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2015-11-03",
+  "summary": "Vínculo sintético (progenitor/a): Emilio Paz Urbina — David Miranda Monge. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000405"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

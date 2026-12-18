@@ -1,0 +1,20 @@
+{
+  "id": "rel_000072",
+  "fromId": "per_000862",
+  "toId": "per_000072",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2022-10-09",
+  "endDate": "2023-01-29",
+  "caseId": "ACO-XX-2026-0031",
+  "summary": "Vínculo sintético (socio/a de negocio): Ángela Ureña Quintana — Sandra Fajardo Losada. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000040"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

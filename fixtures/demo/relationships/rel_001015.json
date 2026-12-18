@@ -1,0 +1,20 @@
+{
+  "id": "rel_001015",
+  "fromId": "per_000974",
+  "toId": "per_000854",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2014-08-20",
+  "endDate": "2014-09-27",
+  "summary": "Vínculo sintético (familiar): Raquel Escobar Padilla — Florencia Gómez Pizarro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000042",
+    "src_000728"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

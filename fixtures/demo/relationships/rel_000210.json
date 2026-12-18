@@ -1,0 +1,17 @@
+{
+  "id": "rel_000210",
+  "fromId": "per_000006",
+  "toId": "per_000845",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Marcela Castellanos Verdejo — Joaquín Bustamante Porras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000141"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

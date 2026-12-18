@@ -1,0 +1,17 @@
+{
+  "id": "rel_003538",
+  "fromId": "per_000856",
+  "toId": "per_000081",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Jorge Romo Somoza — Iván Salas Cano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000145"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

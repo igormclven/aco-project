@@ -1,0 +1,19 @@
+{
+  "id": "rel_002858",
+  "fromId": "org_098",
+  "toId": "org_089",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2018-10-11",
+  "summary": "Vínculo sintético (vínculo documentado): Comercializadora Horizonte S.L. — Cooperativa Colina de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000026",
+    "src_000375"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

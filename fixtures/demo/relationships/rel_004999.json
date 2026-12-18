@@ -1,0 +1,17 @@
+{
+  "id": "rel_004999",
+  "fromId": "per_000988",
+  "toId": "org_143",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Lucía Sanjuan Hernández — Instituto Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000712"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

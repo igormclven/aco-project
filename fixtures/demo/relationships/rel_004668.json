@@ -1,0 +1,19 @@
+{
+  "id": "rel_004668",
+  "fromId": "per_000839",
+  "toId": "per_000914",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2016-08-31",
+  "endDate": "2018-07-10",
+  "summary": "Vínculo sintético (hijo/a): Federico Peralta Real — David Castro Zárate. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000265"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000848",
+  "fromId": "per_000151",
+  "toId": "per_000126",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2013-07-20",
+  "endDate": "2014-03-12",
+  "summary": "Vínculo sintético (hermano/a): Pablo Cedano Tapia — Magdalena Enríquez Reguera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000577",
+    "src_000727"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

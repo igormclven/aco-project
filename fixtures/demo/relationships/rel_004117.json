@@ -1,0 +1,19 @@
+{
+  "id": "rel_004117",
+  "fromId": "per_000748",
+  "toId": "org_098",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2017-07-30",
+  "endDate": "2019-08-25",
+  "summary": "Vínculo sintético (empleado/a): Esteban Betancourt Valero — Comercializadora Horizonte S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000122"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_000946",
+  "fromId": "per_000205",
+  "toId": "per_000105",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2025-03-06",
+  "endDate": "2025-09-04",
+  "caseId": "ACO-XX-2026-0138",
+  "summary": "Vínculo sintético (familiar): Felipe Lagos Contreras — Mónica Carrasco Calvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000175",
+    "src_000238"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

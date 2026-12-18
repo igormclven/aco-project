@@ -1,0 +1,17 @@
+{
+  "id": "rel_001814",
+  "fromId": "per_000763",
+  "toId": "org_063",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2025-10-03",
+  "sourceIds": [
+    "src_000665"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

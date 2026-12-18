@@ -1,0 +1,19 @@
+{
+  "id": "rel_004075",
+  "fromId": "per_000573",
+  "toId": "org_048",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-11-15",
+  "summary": "Vínculo sintético (empleado/a): Ruth Paz Casas — Comercializadora Canal S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000116",
+    "src_000432"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

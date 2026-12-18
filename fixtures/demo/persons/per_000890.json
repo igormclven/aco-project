@@ -1,0 +1,25 @@
+{
+  "id": "per_000890",
+  "fullName": "Tomás Isaza Escalante",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Directora Financiera",
+      "organizationId": "org_073",
+      "organizationName": "Tecnología Bosque Sociedad Cooperativa",
+      "startYear": 2019
+    }
+  ],
+  "summary": "Tomás Isaza Escalante es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Directora Financiera en Tecnología Bosque Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000191",
+    "src_000452"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002452",
+  "fromId": "per_000907",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0093",
+  "summary": "Vínculo sintético (militancia política): Belén Vallejo Roldán — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000455"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

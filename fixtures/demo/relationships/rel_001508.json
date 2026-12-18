@@ -1,0 +1,21 @@
+{
+  "id": "rel_001508",
+  "fromId": "per_000856",
+  "toId": "org_081",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2025-03-23",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0015",
+  "summary": "Vínculo sintético (director/a): Jorge Romo Somoza — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000308",
+    "src_000312"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

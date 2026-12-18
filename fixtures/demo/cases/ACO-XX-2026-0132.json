@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0132",
+  "title": "Designación de allegados en dirección en el llano grande",
+  "caseType": "administrative",
+  "jurisdiction": "XX-C",
+  "status": "charges",
+  "statusDate": "2025-03-22",
+  "openedAt": "2023-10-07",
+  "actType": "nepotism",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en el llano grande. El expediente registra gravedad 4 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000586"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000256",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2025-03-22",
+      "sourceIds": [
+        "src_000528",
+        "src_000590"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

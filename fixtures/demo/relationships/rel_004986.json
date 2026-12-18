@@ -1,0 +1,18 @@
+{
+  "id": "rel_004986",
+  "fromId": "per_000713",
+  "toId": "per_000938",
+  "type": "sibling",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0237",
+  "summary": "Vínculo sintético (hermano/a): Mateo Olmedo Falcón — Silvia Téllez Montalvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000167"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

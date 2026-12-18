@@ -1,0 +1,20 @@
+{
+  "id": "rel_000347",
+  "fromId": "per_000474",
+  "toId": "per_000274",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2013-02-08",
+  "caseId": "ACO-XX-2026-0180",
+  "summary": "Vínculo sintético (cónyuge): Diana Dávila Sarmiento — Eloísa Otero Figueroa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000262",
+    "src_000675"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

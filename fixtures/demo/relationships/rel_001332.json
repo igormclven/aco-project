@@ -1,0 +1,20 @@
+{
+  "id": "rel_001332",
+  "fromId": "per_000161",
+  "toId": "org_011",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2023-04-17",
+  "endDate": "2025-12-11",
+  "summary": "Vínculo sintético (accionista): Josefina Ortega Tafur — Comercializadora Faro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000359",
+    "src_000735"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

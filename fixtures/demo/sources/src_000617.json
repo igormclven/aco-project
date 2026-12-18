@@ -1,0 +1,17 @@
+{
+  "id": "src_000617",
+  "type": "audit",
+  "tier": "A",
+  "title": "Informe final de examen especial — src_000617",
+  "publisher": "Auditoría General de XX",
+  "url": "https://example.invalid/audit/src_000617",
+  "publishedAt": "2020-02-06",
+  "retrievedAt": "2020-03-01",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

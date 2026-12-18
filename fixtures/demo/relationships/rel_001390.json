@@ -1,0 +1,18 @@
+{
+  "id": "rel_001390",
+  "fromId": "per_000466",
+  "toId": "org_016",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2025-06-16",
+  "summary": "Vínculo sintético (accionista): Marta Fontana Ospina — Tecnología Marisma de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000367"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

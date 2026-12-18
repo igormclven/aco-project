@@ -1,0 +1,18 @@
+{
+  "id": "rel_000276",
+  "fromId": "per_000482",
+  "toId": "per_000432",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2022-05-12",
+  "summary": "Vínculo sintético (cónyuge): Inés Hidalgo Sandoval — Eloísa Cossío Amaya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000610"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

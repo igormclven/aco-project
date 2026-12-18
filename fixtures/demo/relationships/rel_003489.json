@@ -1,0 +1,19 @@
+{
+  "id": "rel_003489",
+  "fromId": "per_000338",
+  "toId": "per_000463",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2012-04-04",
+  "endDate": "2014-04-21",
+  "summary": "Vínculo sintético (hermano/a): Leticia Villegas Arias — María Sanabria Martín. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000649"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_000758",
+  "fromId": "per_000376",
+  "toId": "per_000451",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Joaquín Cabrera Valle — Miguel Mora Prado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000580"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

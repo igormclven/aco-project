@@ -1,0 +1,20 @@
+{
+  "id": "rel_002762",
+  "fromId": "per_000553",
+  "toId": "per_000453",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2012-02-28",
+  "endDate": "2014-12-26",
+  "summary": "Vínculo sintético (coimputado/a): Emilio Figueroa Cobos — Ricardo Aparicio Garzón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000040",
+    "src_000556"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

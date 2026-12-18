@@ -1,0 +1,18 @@
+{
+  "id": "rel_000217",
+  "fromId": "per_000857",
+  "toId": "per_000382",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2012-07-02",
+  "caseId": "ACO-XX-2026-0199",
+  "sourceIds": [
+    "src_000696"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

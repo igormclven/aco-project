@@ -1,0 +1,18 @@
+{
+  "id": "rel_004204",
+  "fromId": "per_000988",
+  "toId": "per_000618",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2015-07-14",
+  "summary": "Vínculo sintético (progenitor/a): Lucía Sanjuan Hernández — Elisa Franco Cortés. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000571"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

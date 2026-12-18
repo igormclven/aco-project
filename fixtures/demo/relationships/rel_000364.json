@@ -1,0 +1,20 @@
+{
+  "id": "rel_000364",
+  "fromId": "per_000807",
+  "toId": "per_000057",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2021-04-14",
+  "endDate": "2023-10-23",
+  "summary": "Vínculo sintético (cónyuge): Yolanda Vélez Uribe — Sebastián Mesa Sierra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000555",
+    "src_000628"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

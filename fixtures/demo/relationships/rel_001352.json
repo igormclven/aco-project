@@ -1,0 +1,18 @@
+{
+  "id": "rel_001352",
+  "fromId": "per_000147",
+  "toId": "org_047",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Alejandra Cossío Carrillo — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000229",
+    "src_000602"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

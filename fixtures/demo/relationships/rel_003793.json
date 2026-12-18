@@ -1,0 +1,18 @@
+{
+  "id": "rel_003793",
+  "fromId": "per_000052",
+  "toId": "per_000602",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2022-07-02",
+  "summary": "Vínculo sintético (progenitor/a): Beatriz Calvo Marín — Ramón Puga Ochoa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000496"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

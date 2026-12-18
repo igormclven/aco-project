@@ -1,0 +1,18 @@
+{
+  "id": "rel_001830",
+  "fromId": "per_000068",
+  "toId": "org_068",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2021-09-07",
+  "summary": "Vínculo sintético (empleado/a): José Jaramillo Monge — Cooperativa Fuente Vieja S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000631"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

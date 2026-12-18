@@ -1,0 +1,18 @@
+{
+  "id": "rel_002534",
+  "fromId": "per_000575",
+  "toId": "per_000800",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2016-05-18",
+  "summary": "Vínculo sintético (equipo de campaña): Ángela Diez Ayala — Andrea Esparza Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000709"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

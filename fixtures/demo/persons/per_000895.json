@@ -1,0 +1,31 @@
+{
+  "id": "per_000895",
+  "fullName": "Gonzalo Mota Giménez",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Regidor Municipal",
+      "startYear": 2011,
+      "endYear": 2026
+    },
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "organizationId": "org_133",
+      "organizationName": "Asociación Sendero Ltda.",
+      "startYear": 2008,
+      "endYear": 2017
+    }
+  ],
+  "summary": "Gonzalo Mota Giménez es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Regidor Municipal. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000045",
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_003370",
+  "fromId": "org_107",
+  "toId": "org_022",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Partido Cívico Renovación (org_107) — Corporación Campo Real de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000122"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

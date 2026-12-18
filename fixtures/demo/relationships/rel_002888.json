@@ -1,0 +1,18 @@
+{
+  "id": "rel_002888",
+  "fromId": "per_000587",
+  "toId": "per_000087",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Verónica Solano Salgado — Sandra Madrigal Hernández. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000235",
+    "src_000657"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

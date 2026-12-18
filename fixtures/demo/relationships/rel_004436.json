@@ -1,0 +1,19 @@
+{
+  "id": "rel_004436",
+  "fromId": "per_000617",
+  "toId": "per_000192",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2025-06-09",
+  "summary": "Vínculo sintético (hermano/a): Irene Miranda Montero — Luis Iglesias Giraldo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000504",
+    "src_000638"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

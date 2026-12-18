@@ -1,0 +1,21 @@
+{
+  "id": "rel_002820",
+  "fromId": "per_000380",
+  "toId": "per_001000",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2014-09-08",
+  "endDate": "2017-09-01",
+  "caseId": "ACO-XX-2026-0199",
+  "summary": "Vínculo sintético (coimputado/a): Elena Vélez Pizarro — Claudia Rivas Aguirre. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000071",
+    "src_000271"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0017",
+  "title": "Compra de voluntades en comisión técnica en el distrito central",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2024-07-31",
+  "openedAt": "2023-12-18",
+  "actType": "bribery",
+  "severity": 2,
+  "summary": "Caso sintético de materia penal sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el distrito central. El expediente registra gravedad 2 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000747"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000046",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2024-07-31",
+      "sourceIds": [
+        "src_000059",
+        "src_000286"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

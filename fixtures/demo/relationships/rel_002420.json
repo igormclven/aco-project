@@ -1,0 +1,19 @@
+{
+  "id": "rel_002420",
+  "fromId": "per_000963",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2013-02-25",
+  "endDate": "2014-04-11",
+  "summary": "Vínculo sintético (militancia política): Sebastián Roca Enríquez — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000121"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

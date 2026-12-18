@@ -1,0 +1,19 @@
+{
+  "id": "rel_002158",
+  "fromId": "per_000260",
+  "toId": "org_035",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2016-07-04",
+  "endDate": "2017-10-17",
+  "summary": "Vínculo sintético (empleado/a): Ana Iglesias Caballero — Inversora Colina S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000155"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

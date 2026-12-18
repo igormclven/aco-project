@@ -1,0 +1,20 @@
+{
+  "id": "rel_002296",
+  "fromId": "per_000173",
+  "toId": "org_148",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2012-08-19",
+  "endDate": "2015-08-20",
+  "summary": "Vínculo sintético (contratista): Gloria González Colmenares — Servicios Valle Norte S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000198",
+    "src_000458"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

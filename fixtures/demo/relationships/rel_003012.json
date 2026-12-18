@@ -1,0 +1,20 @@
+{
+  "id": "rel_003012",
+  "fromId": "per_000414",
+  "toId": "org_114",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2021-01-27",
+  "endDate": "2021-12-05",
+  "summary": "Vínculo sintético (vínculo documentado): Sergio Balboa Madrid — Consultora Sendero Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000193",
+    "src_000439"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

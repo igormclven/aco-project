@@ -1,0 +1,17 @@
+{
+  "id": "rel_000578",
+  "fromId": "per_000009",
+  "toId": "per_000705",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Jorge Valencia Prieto — Roberto Salazar Plaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000561"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002701",
+  "fromId": "per_000877",
+  "toId": "org_102",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2012-02-15",
+  "summary": "Vínculo sintético (cargo designado): Julia Casado Silva — Distribuidora Faro de XX-C. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000186",
+    "src_000657"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

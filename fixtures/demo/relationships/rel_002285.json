@@ -1,0 +1,20 @@
+{
+  "id": "rel_002285",
+  "fromId": "per_000824",
+  "toId": "org_149",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2023-07-03",
+  "endDate": "2023-09-30",
+  "summary": "Vínculo sintético (contratista): Antonio Gálvez Castañeda — Holding Torre del Sur de XX-C. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000358",
+    "src_000396"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

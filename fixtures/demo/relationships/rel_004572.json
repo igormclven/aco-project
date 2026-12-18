@@ -1,0 +1,20 @@
+{
+  "id": "rel_004572",
+  "fromId": "per_000118",
+  "toId": "org_093",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2012-11-02",
+  "endDate": "2016-06-19",
+  "caseId": "ACO-XX-2026-0056",
+  "sourceIds": [
+    "src_000344",
+    "src_000468"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

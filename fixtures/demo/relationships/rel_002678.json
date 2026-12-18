@@ -1,0 +1,19 @@
+{
+  "id": "rel_002678",
+  "fromId": "per_000814",
+  "toId": "org_014",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2022-01-01",
+  "summary": "Vínculo sintético (cargo designado): Carolina Prieto Ramos — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000152",
+    "src_000491"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

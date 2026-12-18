@@ -1,0 +1,18 @@
+{
+  "id": "rel_001934",
+  "fromId": "per_000435",
+  "toId": "org_010",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-03-17",
+  "summary": "Vínculo sintético (empleado/a): Mercedes Reyes Salcedo — Ingeniería Campo Real Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000565"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

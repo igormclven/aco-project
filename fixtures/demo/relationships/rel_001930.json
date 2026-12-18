@@ -1,0 +1,18 @@
+{
+  "id": "rel_001930",
+  "fromId": "per_000874",
+  "toId": "org_124",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Antonia Jaramillo Rubio — Constructora Fuente Vieja Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000186",
+    "src_000482"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

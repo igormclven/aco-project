@@ -1,0 +1,18 @@
+{
+  "id": "rel_000795",
+  "fromId": "per_000231",
+  "toId": "per_000306",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2020-11-18",
+  "summary": "Vínculo sintético (hermano/a): Rafael Ruiz Alarcón — Magdalena Diez Pulido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000119"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_001369",
+  "fromId": "per_000356",
+  "toId": "org_131",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Julia Posada Aguirre — Transportes Sierra Verde S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000217"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

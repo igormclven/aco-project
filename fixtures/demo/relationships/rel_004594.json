@@ -1,0 +1,20 @@
+{
+  "id": "rel_004594",
+  "fromId": "per_000442",
+  "toId": "org_042",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2016-03-16",
+  "caseId": "ACO-XX-2026-0234",
+  "summary": "Vínculo sintético (contratista): Fernanda Bernal Mejía — Servicios Estuario de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000240",
+    "src_000249"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

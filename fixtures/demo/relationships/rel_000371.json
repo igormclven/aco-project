@@ -1,0 +1,20 @@
+{
+  "id": "rel_000371",
+  "fromId": "per_000094",
+  "toId": "per_000344",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2018-06-15",
+  "summary": "Vínculo sintético (progenitor/a): Sergio Polo Prieto — Jorge Delgado Campillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000049",
+    "src_000493",
+    "src_000728"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

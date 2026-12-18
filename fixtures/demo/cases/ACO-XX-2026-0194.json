@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0194",
+  "title": "Activos omitidos ante control público en la costa sur",
+  "caseType": "criminal",
+  "jurisdiction": "XX-N",
+  "status": "final_sanction",
+  "statusDate": "2022-05-05",
+  "openedAt": "2021-11-09",
+  "actType": "asset_concealment",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en la costa sur. El expediente registra gravedad 4 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000568"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000010",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2022-05-05",
+      "sourceIds": [
+        "src_000121"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

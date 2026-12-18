@@ -1,0 +1,18 @@
+{
+  "id": "rel_003718",
+  "fromId": "org_019",
+  "toId": "org_005",
+  "type": "shareholder",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0101",
+  "summary": "Vínculo sintético (accionista): Comercializadora Puerto Nuevo de XX — Inversora Saltos de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000556"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

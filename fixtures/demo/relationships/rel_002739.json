@@ -1,0 +1,19 @@
+{
+  "id": "rel_002739",
+  "fromId": "per_000510",
+  "toId": "per_000980",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2013-03-04",
+  "caseId": "ACO-XX-2026-0193",
+  "summary": "Vínculo sintético (coimputado/a): Lorena Bonilla Galindo — Francisco Carrillo Saavedra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000745"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

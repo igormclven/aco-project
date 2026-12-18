@@ -1,0 +1,16 @@
+{
+  "id": "src_000181",
+  "type": "court",
+  "tier": "C",
+  "title": "Acta de audiencia — src_000181",
+  "publisher": "Tribunal Sintético de lo Penal",
+  "url": "https://example.invalid/court/src_000181",
+  "publishedAt": "2019-09-06",
+  "retrievedAt": "2019-09-16",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

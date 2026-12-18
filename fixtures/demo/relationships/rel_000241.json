@@ -1,0 +1,19 @@
+{
+  "id": "rel_000241",
+  "fromId": "per_000162",
+  "toId": "per_000312",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2014-02-01",
+  "summary": "Vínculo sintético (cónyuge): Julia Crespo Garcés — Samuel Uribe Londoño. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000176",
+    "src_000737"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

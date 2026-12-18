@@ -1,0 +1,17 @@
+{
+  "id": "src_000334",
+  "type": "other",
+  "tier": "C",
+  "title": "Comunicado anónimo — src_000334",
+  "publisher": "Blog de denuncias sintético",
+  "url": "https://example.invalid/other/src_000334",
+  "publishedAt": "2018-01-04",
+  "retrievedAt": "2018-02-01",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

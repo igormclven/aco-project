@@ -1,0 +1,17 @@
+{
+  "id": "rel_001987",
+  "fromId": "per_000001",
+  "toId": "org_101",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0001",
+  "sourceIds": [
+    "src_000072"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "per_000155",
+  "fullName": "Iván Peña Muñoz",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Jefa de Compras",
+      "organizationId": "org_069",
+      "organizationName": "Constructora Monte Claro de XX"
+    }
+  ],
+  "summary": "Iván Peña Muñoz es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefa de Compras en Constructora Monte Claro de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000006"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

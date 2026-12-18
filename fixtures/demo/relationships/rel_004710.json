@@ -1,0 +1,20 @@
+{
+  "id": "rel_004710",
+  "fromId": "per_000128",
+  "toId": "per_000303",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2013-04-27",
+  "endDate": "2015-10-09",
+  "summary": "Vínculo sintético (socio/a de negocio): Eloísa Manrique Urbina — Gabriela Castro Henríquez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000020",
+    "src_000527"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

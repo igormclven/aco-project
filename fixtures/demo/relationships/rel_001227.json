@@ -1,0 +1,20 @@
+{
+  "id": "rel_001227",
+  "fromId": "per_000806",
+  "toId": "per_000931",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2021-12-19",
+  "endDate": "2022-10-27",
+  "summary": "Vínculo sintético (socio/a de negocio): Sergio Madrigal Monge — Rafael Bravo Huerta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000110",
+    "src_000189"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

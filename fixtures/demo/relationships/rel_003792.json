@@ -1,0 +1,20 @@
+{
+  "id": "rel_003792",
+  "fromId": "per_000826",
+  "toId": "org_126",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2016-06-20",
+  "summary": "Vínculo sintético (contratista): Clara Lara Peralta — Comercializadora Horizonte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000433",
+    "src_000476",
+    "src_000560"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001938",
+  "fromId": "per_000088",
+  "toId": "org_088",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2013-04-25",
+  "caseId": "ACO-XX-2026-0203",
+  "sourceIds": [
+    "src_000260",
+    "src_000309"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

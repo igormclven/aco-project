@@ -1,0 +1,20 @@
+{
+  "id": "rel_000107",
+  "fromId": "per_000897",
+  "toId": "per_000107",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2018-02-01",
+  "caseId": "ACO-XX-2026-0051",
+  "summary": "Vínculo sintético (socio/a de negocio): Lucas García Téllez — Pedro Bolaños Mansilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000158",
+    "src_000269"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

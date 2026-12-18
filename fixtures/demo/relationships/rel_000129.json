@@ -1,0 +1,20 @@
+{
+  "id": "rel_000129",
+  "fromId": "per_000919",
+  "toId": "per_000129",
+  "type": "other",
+  "status": "active",
+  "startDate": "2019-03-15",
+  "caseId": "ACO-XX-2026-0060",
+  "summary": "Vínculo sintético (vínculo documentado): Irene Méndez Dávila — Salvador Ponce Prat. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000036",
+    "src_000745"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

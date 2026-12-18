@@ -1,0 +1,18 @@
+{
+  "id": "rel_002514",
+  "fromId": "per_000150",
+  "toId": "org_087",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2012-03-17",
+  "summary": "Vínculo sintético (militancia política): Patricia Sarmiento Cerdán — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000625"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

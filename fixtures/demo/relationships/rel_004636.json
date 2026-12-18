@@ -1,0 +1,19 @@
+{
+  "id": "rel_004636",
+  "fromId": "per_000886",
+  "toId": "org_111",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2012-10-23",
+  "endDate": "2014-07-14",
+  "summary": "Vínculo sintético (empleado/a): Esteban Saavedra Nieves — Servicios Marisma S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000420"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

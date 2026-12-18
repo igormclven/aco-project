@@ -1,0 +1,32 @@
+{
+  "id": "ACO-XX-2026-0099",
+  "title": "Activos omitidos ante control público en el distrito central",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2023-03-18",
+  "openedAt": "2020-12-24",
+  "actType": "asset_concealment",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el distrito central. El expediente registra gravedad 4 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000597"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000056",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2023-03-18",
+      "sourceIds": [
+        "src_000266"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

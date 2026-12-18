@@ -1,0 +1,17 @@
+{
+  "id": "rel_001643",
+  "fromId": "per_000682",
+  "toId": "org_007",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Esteban Carballo Muñoz — Alianza por el Distrito. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

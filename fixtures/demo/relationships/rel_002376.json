@@ -1,0 +1,17 @@
+{
+  "id": "rel_002376",
+  "fromId": "per_000888",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Clara Sarmiento Rocha — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000047"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

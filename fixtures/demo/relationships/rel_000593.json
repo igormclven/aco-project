@@ -1,0 +1,18 @@
+{
+  "id": "rel_000593",
+  "fromId": "per_000859",
+  "toId": "per_000934",
+  "type": "child",
+  "status": "active",
+  "startDate": "2024-06-03",
+  "summary": "Vínculo sintético (hijo/a): Rafael Duarte Salazar — Ximena Trejo Casas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000100"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

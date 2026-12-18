@@ -1,0 +1,18 @@
+{
+  "id": "rel_002553",
+  "fromId": "per_000006",
+  "toId": "per_000280",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2015-02-17",
+  "caseId": "ACO-XX-2026-0049",
+  "sourceIds": [
+    "src_000669"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

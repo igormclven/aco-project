@@ -1,0 +1,17 @@
+{
+  "id": "rel_002506",
+  "fromId": "per_000726",
+  "toId": "org_027",
+  "type": "political_party",
+  "status": "disputed",
+  "sourceIds": [
+    "src_000170",
+    "src_000215"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

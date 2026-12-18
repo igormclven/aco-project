@@ -1,0 +1,20 @@
+{
+  "id": "rel_001477",
+  "fromId": "per_000976",
+  "toId": "org_081",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2015-11-19",
+  "endDate": "2018-02-03",
+  "summary": "Vínculo sintético (director/a): Lorena Torres Espinosa — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000422",
+    "src_000586"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}
