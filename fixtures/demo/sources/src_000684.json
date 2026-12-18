@@ -1,0 +1,16 @@
+{
+  "id": "src_000684",
+  "type": "other",
+  "tier": "C",
+  "title": "Entrada de archivo — src_000684",
+  "publisher": "Repositorio Documental XX",
+  "url": "https://example.invalid/other/src_000684",
+  "publishedAt": "2022-03-27",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004616",
+  "fromId": "per_000041",
+  "toId": "org_091",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2025-12-11",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (vínculo documentado): Natalia Cuadrado Amaya — Transportes Faro Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000041",
+    "src_000541"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

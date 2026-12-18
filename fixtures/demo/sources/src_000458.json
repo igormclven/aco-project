@@ -1,0 +1,16 @@
+{
+  "id": "src_000458",
+  "type": "sanction_registry",
+  "tier": "A",
+  "title": "Inscripción de sanción firme — src_000458",
+  "publisher": "Registro Público de Sanciones Ficticio",
+  "url": "https://example.invalid/sanction_registry/src_000458",
+  "publishedAt": "2019-10-05",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

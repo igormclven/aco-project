@@ -1,0 +1,24 @@
+{
+  "id": "per_000744",
+  "fullName": "Marcela Cabrera Manrique",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Coordinador de Licencias",
+      "organizationId": "org_144",
+      "organizationName": "Fondo Monte Claro Ciudadana",
+      "startYear": 2011
+    }
+  ],
+  "summary": "Marcela Cabrera Manrique es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Coordinador de Licencias en Fondo Monte Claro Ciudadana. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000171"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

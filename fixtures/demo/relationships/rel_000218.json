@@ -1,0 +1,20 @@
+{
+  "id": "rel_000218",
+  "fromId": "per_000295",
+  "toId": "per_000545",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2015-06-03",
+  "endDate": "2017-01-01",
+  "summary": "Vínculo sintético (cónyuge): Javier Orellana Maroto — Alejandra Valle Albornoz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000161",
+    "src_000470"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

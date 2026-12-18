@@ -1,0 +1,17 @@
+{
+  "id": "src_000049",
+  "type": "official_gazette",
+  "tier": "A",
+  "title": "Publicación de nombramiento — src_000049",
+  "publisher": "Gaceta Oficial de XX (ficticia)",
+  "url": "https://example.invalid/official_gazette/src_000049",
+  "publishedAt": "2018-04-19",
+  "retrievedAt": "2018-04-30",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "rel_004002",
+  "fromId": "per_000206",
+  "toId": "org_031",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2024-02-03",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0213",
+  "summary": "Vínculo sintético (empleado/a): Andrea Camargo Ochoa — Asociación Colina Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000056",
+    "src_000118",
+    "src_000321"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

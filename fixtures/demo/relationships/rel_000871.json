@@ -1,0 +1,19 @@
+{
+  "id": "rel_000871",
+  "fromId": "per_000745",
+  "toId": "per_000820",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2023-07-28",
+  "summary": "Vínculo sintético (hermano/a): Julia Quintana Claros — Ruth Toledo Sarmiento. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000276",
+    "src_000442"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

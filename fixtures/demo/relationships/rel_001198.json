@@ -1,0 +1,20 @@
+{
+  "id": "rel_001198",
+  "fromId": "per_000612",
+  "toId": "per_000262",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2023-09-29",
+  "endDate": "2026-06-13",
+  "summary": "Vínculo sintético (socio/a de negocio): Arturo Becerra León — Yolanda Borbón Montalvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000475",
+    "src_000559"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002213",
+  "fromId": "per_000009",
+  "toId": "org_034",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2019-02-04",
+  "caseId": "ACO-XX-2026-0087",
+  "summary": "Vínculo sintético (contratista): Jorge Valencia Prieto — Instituto Alameda Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000082"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

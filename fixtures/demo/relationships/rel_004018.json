@@ -1,0 +1,19 @@
+{
+  "id": "rel_004018",
+  "fromId": "per_000063",
+  "toId": "per_000713",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2015-10-16",
+  "endDate": "2017-06-21",
+  "summary": "Vínculo sintético (hermano/a): Carlos Fernández Soria — Mateo Olmedo Falcón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000665"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

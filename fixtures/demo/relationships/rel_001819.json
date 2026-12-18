@@ -1,0 +1,20 @@
+{
+  "id": "rel_001819",
+  "fromId": "per_000238",
+  "toId": "org_088",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2022-12-21",
+  "endDate": "2025-01-18",
+  "summary": "Vínculo sintético (empleado/a): Óscar Ortega Rendón — Instituto Estuario Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000088",
+    "src_000596"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "ACO-XX-2026-0049",
+  "title": "Adjudicaciones dirigidas en obra vial en la región norte",
+  "caseType": "audit",
+  "jurisdiction": "XX-C",
+  "status": "dismissed",
+  "statusDate": "2019-02-21",
+  "openedAt": "2018-01-15",
+  "actType": "public_procurement_fraud",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la región norte. El expediente registra gravedad 3 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000251",
+    "src_000277",
+    "src_000353",
+    "src_000705"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000006",
+      "role": "beneficiary",
+      "status": "dismissed",
+      "statusDate": "2019-02-21",
+      "sourceIds": [
+        "src_000351",
+        "src_000685"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "per_000690",
+  "fullName": "Valeria Somoza Fajardo",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Jefe de Gabinete",
+      "organizationId": "org_131",
+      "organizationName": "Transportes Sierra Verde S.A.",
+      "startYear": 2021,
+      "endYear": 2022
+    }
+  ],
+  "summary": "Valeria Somoza Fajardo es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefe de Gabinete en Transportes Sierra Verde S.A.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000480"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

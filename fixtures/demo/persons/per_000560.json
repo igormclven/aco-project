@@ -1,0 +1,29 @@
+{
+  "id": "per_000560",
+  "fullName": "Marta Bernal Olivares",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "startYear": 2022,
+      "endYear": 2022
+    },
+    {
+      "title": "Jefe de Gabinete",
+      "organizationId": "org_073",
+      "organizationName": "Tecnología Bosque Sociedad Cooperativa",
+      "startYear": 2022
+    }
+  ],
+  "summary": "Marta Bernal Olivares es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vicepresidente Ejecutivo. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000080"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

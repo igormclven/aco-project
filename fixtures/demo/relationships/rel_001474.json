@@ -1,0 +1,18 @@
+{
+  "id": "rel_001474",
+  "fromId": "per_000167",
+  "toId": "org_017",
+  "type": "director",
+  "status": "active",
+  "startDate": "2024-07-06",
+  "summary": "Vínculo sintético (director/a): César Torres Guerra — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000566"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

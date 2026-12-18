@@ -1,0 +1,20 @@
+{
+  "id": "rel_004881",
+  "fromId": "per_000524",
+  "toId": "org_099",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2024-06-13",
+  "endDate": "2026-10-30",
+  "summary": "Vínculo sintético (vínculo documentado): Fabián Isaza Caballero — Grupo Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000015",
+    "src_000617"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

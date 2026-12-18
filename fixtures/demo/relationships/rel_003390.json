@@ -1,0 +1,18 @@
+{
+  "id": "rel_003390",
+  "fromId": "per_000765",
+  "toId": "per_000565",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2013-03-04",
+  "summary": "Vínculo sintético (equipo de campaña): Iván Naranjo Fernández — Mario Velasco Hidalgo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000180"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

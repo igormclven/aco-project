@@ -1,0 +1,19 @@
+{
+  "id": "rel_002582",
+  "fromId": "per_000785",
+  "toId": "per_000310",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2015-11-03",
+  "summary": "Vínculo sintético (equipo de campaña): Lidia Delgado Iriarte — Antonio Ávila Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000049",
+    "src_000212"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

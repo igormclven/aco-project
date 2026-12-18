@@ -1,0 +1,19 @@
+{
+  "id": "rel_002155",
+  "fromId": "per_000211",
+  "toId": "org_136",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-07-02",
+  "summary": "Vínculo sintético (empleado/a): Carmen Pulido Mena — Tecnología Nieve Alta de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000302",
+    "src_000410"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

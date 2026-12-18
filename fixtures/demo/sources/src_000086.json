@@ -1,0 +1,18 @@
+{
+  "id": "src_000086",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Serie especial de investigación — src_000086",
+  "publisher": "Diario La Brújula (ficticio)",
+  "url": "https://example.invalid/media_investigation/src_000086",
+  "publishedAt": "2021-01-17",
+  "retrievedAt": "2021-02-14",
+  "jurisdiction": "XX-C",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

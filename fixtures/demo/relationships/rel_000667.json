@@ -1,0 +1,19 @@
+{
+  "id": "rel_000667",
+  "fromId": "per_000014",
+  "toId": "per_000864",
+  "type": "child",
+  "status": "active",
+  "startDate": "2023-08-31",
+  "summary": "Vínculo sintético (hijo/a): Héctor Reguera Ureña — César Prado Calderón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266",
+    "src_000362"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

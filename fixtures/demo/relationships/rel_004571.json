@@ -1,0 +1,18 @@
+{
+  "id": "rel_004571",
+  "fromId": "per_000104",
+  "toId": "per_000329",
+  "type": "child",
+  "status": "active",
+  "startDate": "2024-09-18",
+  "summary": "Vínculo sintético (hijo/a): Julián Domingo Rodríguez — Daniela Andrade Andrade. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000030"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

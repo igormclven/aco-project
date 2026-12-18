@@ -1,0 +1,18 @@
+{
+  "id": "rel_003039",
+  "fromId": "per_000740",
+  "toId": "per_000790",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2013-02-05",
+  "endDate": "2013-06-23",
+  "sourceIds": [
+    "src_000142"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

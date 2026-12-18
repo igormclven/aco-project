@@ -1,0 +1,17 @@
+{
+  "id": "rel_000589",
+  "fromId": "per_000211",
+  "toId": "per_000561",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Carmen Pulido Mena — Federico Domingo Casado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000556"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

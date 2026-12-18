@@ -1,0 +1,18 @@
+{
+  "id": "rel_000350",
+  "fromId": "per_000552",
+  "toId": "per_000627",
+  "type": "spouse",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0015",
+  "summary": "Vínculo sintético (cónyuge): Patricia Barral Santa — Jorge Ospina Rebollo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000160"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

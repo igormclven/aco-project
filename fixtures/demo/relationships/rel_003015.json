@@ -1,0 +1,19 @@
+{
+  "id": "rel_003015",
+  "fromId": "org_071",
+  "toId": "org_053",
+  "type": "other",
+  "status": "active",
+  "startDate": "2012-11-06",
+  "caseId": "ACO-XX-2026-0244",
+  "summary": "Vínculo sintético (vínculo documentado): Fondo Nieve Alta S.L. — Asociación Prado Sol S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000439"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003138",
+  "fromId": "per_000463",
+  "toId": "per_000388",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2024-09-26",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (vínculo documentado): María Sanabria Martín — Gonzalo Manrique Sabater. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000150",
+    "src_000709"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

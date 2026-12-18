@@ -1,0 +1,20 @@
+{
+  "id": "rel_000098",
+  "fromId": "per_000888",
+  "toId": "per_000098",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2024-08-15",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (coimputado/a): Clara Sarmiento Rocha — Josefina Pedraza Moya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000199",
+    "src_000220"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

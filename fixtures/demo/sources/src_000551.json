@@ -1,0 +1,17 @@
+{
+  "id": "src_000551",
+  "type": "court",
+  "tier": "A",
+  "title": "Resolución de apertura — src_000551",
+  "publisher": "Sala de Apelaciones Ficticia",
+  "url": "https://example.invalid/court/src_000551",
+  "publishedAt": "2021-02-27",
+  "jurisdiction": "XX-N",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

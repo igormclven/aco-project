@@ -1,0 +1,18 @@
+{
+  "id": "org_091",
+  "name": "Transportes Faro Sociedad Anónima",
+  "kind": "company",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de energía con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000358",
+    "src_000467",
+    "src_000472"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

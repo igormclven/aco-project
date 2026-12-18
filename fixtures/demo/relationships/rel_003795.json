@@ -1,0 +1,18 @@
+{
+  "id": "rel_003795",
+  "fromId": "per_000877",
+  "toId": "org_127",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Julia Casado Silva — Frente Ciudadano Claro (org_127). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000251",
+    "src_000511"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

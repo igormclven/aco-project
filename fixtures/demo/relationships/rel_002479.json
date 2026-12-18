@@ -1,0 +1,18 @@
+{
+  "id": "rel_002479",
+  "fromId": "per_000392",
+  "toId": "org_117",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2023-02-17",
+  "summary": "Vínculo sintético (militancia política): Roberto Mena Cepeda — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000256"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

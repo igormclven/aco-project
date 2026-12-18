@@ -1,0 +1,19 @@
+{
+  "id": "rel_002904",
+  "fromId": "per_000666",
+  "toId": "org_041",
+  "type": "other",
+  "status": "active",
+  "startDate": "2019-08-14",
+  "caseId": "ACO-XX-2026-0077",
+  "summary": "Vínculo sintético (vínculo documentado): Ignacio Borbón Maldonado — Energía Vega S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000049"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_003233",
+  "fromId": "per_000798",
+  "toId": "org_023",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0205",
+  "summary": "Vínculo sintético (empleado/a): Alejandro Ulloa Otero — Tecnología Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000178"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

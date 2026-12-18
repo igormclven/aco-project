@@ -1,0 +1,19 @@
+{
+  "id": "rel_000517",
+  "fromId": "per_000536",
+  "toId": "per_000261",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2015-01-24",
+  "endDate": "2017-08-24",
+  "summary": "Vínculo sintético (progenitor/a): Eugenia Téllez Terán — Sofía Montiel Ocaña. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000118"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

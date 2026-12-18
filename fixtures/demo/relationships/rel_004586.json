@@ -1,0 +1,17 @@
+{
+  "id": "rel_004586",
+  "fromId": "per_000510",
+  "toId": "per_000135",
+  "type": "child",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hijo/a): Lorena Bonilla Galindo — Lucía Serna Santos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000005"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

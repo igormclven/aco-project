@@ -1,0 +1,19 @@
+{
+  "id": "rel_001661",
+  "fromId": "per_000715",
+  "toId": "org_040",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-04-05",
+  "caseId": "ACO-XX-2026-0177",
+  "summary": "Vínculo sintético (empleado/a): Sergio Arias Moreno — Fundación Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000475"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

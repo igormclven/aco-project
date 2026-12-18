@@ -1,0 +1,17 @@
+{
+  "id": "rel_004563",
+  "fromId": "per_000329",
+  "toId": "org_054",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Daniela Andrade Andrade — Fundación Canal Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000461"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

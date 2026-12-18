@@ -1,0 +1,53 @@
+{
+  "id": "ACO-XX-2026-0002",
+  "title": "Nombramientos de familiares en secretarías en el puerto viejo",
+  "caseType": "administrative",
+  "jurisdiction": "XX-C",
+  "status": "final_acquittal",
+  "statusDate": "2020-12-28",
+  "openedAt": "2019-11-11",
+  "actType": "nepotism",
+  "severity": 2,
+  "summary": "Caso sintético de materia administrativa sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en el puerto viejo. El expediente registra gravedad 2 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000236",
+    "src_000512"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000001",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2020-12-28",
+      "sourceIds": [
+        "src_000119"
+      ]
+    },
+    {
+      "personId": "per_000002",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2020-12-28",
+      "sourceIds": [
+        "src_000157",
+        "src_000288"
+      ]
+    },
+    {
+      "personId": "per_000003",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2020-12-28",
+      "sourceIds": [
+        "src_000235",
+        "src_000709"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

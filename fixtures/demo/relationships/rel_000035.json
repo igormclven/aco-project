@@ -1,0 +1,19 @@
+{
+  "id": "rel_000035",
+  "fromId": "per_000825",
+  "toId": "per_000035",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2025-01-03",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (hermano/a): Arturo Solís Sanabria — Rosario Cuesta Ospina. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000308"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

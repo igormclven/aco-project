@@ -1,0 +1,20 @@
+{
+  "id": "rel_004789",
+  "fromId": "per_000934",
+  "toId": "per_000184",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2021-05-17",
+  "caseId": "ACO-XX-2026-0093",
+  "summary": "Vínculo sintético (cónyuge): Ximena Trejo Casas — Emilia Cifuentes Linares. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000207",
+    "src_000256"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

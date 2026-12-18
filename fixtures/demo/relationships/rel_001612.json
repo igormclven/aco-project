@@ -1,0 +1,20 @@
+{
+  "id": "rel_001612",
+  "fromId": "per_000144",
+  "toId": "org_094",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-05-16",
+  "endDate": "2019-09-04",
+  "summary": "Vínculo sintético (empleado/a): Luisa Macías Bernal — Corporación Monte Claro Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000022",
+    "src_000389"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

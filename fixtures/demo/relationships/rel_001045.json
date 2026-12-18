@@ -1,0 +1,19 @@
+{
+  "id": "rel_001045",
+  "fromId": "per_000759",
+  "toId": "per_000434",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2024-02-20",
+  "endDate": "2026-11-16",
+  "summary": "Vínculo sintético (familiar): Carlos Lira Solís — Pedro Rincón Vargas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000092"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

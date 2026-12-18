@@ -1,0 +1,19 @@
+{
+  "id": "rel_000810",
+  "fromId": "per_000009",
+  "toId": "per_000527",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2015-04-23",
+  "summary": "Vínculo sintético (hermano/a): Jorge Valencia Prieto — Andrés Tapia Montoya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000526",
+    "src_000723"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

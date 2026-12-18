@@ -1,0 +1,20 @@
+{
+  "id": "rel_000186",
+  "fromId": "per_000996",
+  "toId": "per_000186",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2017-03-28",
+  "caseId": "ACO-XX-2026-0094",
+  "summary": "Vínculo sintético (familiar): Antonia Mesa Borrego — Raquel Saavedra Gálvez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000230",
+    "src_000689"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

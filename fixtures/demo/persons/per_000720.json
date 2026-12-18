@@ -1,0 +1,24 @@
+{
+  "id": "per_000720",
+  "fullName": "Felipe Nieves Polo",
+  "aliases": [],
+  "jurisdiction": "XX-C",
+  "publicRoles": [
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_035",
+      "organizationName": "Inversora Colina S.A."
+    }
+  ],
+  "summary": "Felipe Nieves Polo es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Director de Contratación en Inversora Colina S.A.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000052",
+    "src_000741"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

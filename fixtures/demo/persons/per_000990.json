@@ -1,0 +1,26 @@
+{
+  "id": "per_000990",
+  "fullName": "Iván Salas Ávila",
+  "aliases": [
+    "El Norteño"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Responsable de Adjudicaciones",
+      "organizationId": "org_075",
+      "organizationName": "Consultora Fuente Vieja S.L.",
+      "startYear": 1999
+    }
+  ],
+  "summary": "Iván Salas Ávila es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Responsable de Adjudicaciones en Consultora Fuente Vieja S.L.. Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

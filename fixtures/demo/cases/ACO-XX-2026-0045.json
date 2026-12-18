@@ -1,0 +1,43 @@
+{
+  "id": "ACO-XX-2026-0045",
+  "title": "Pliego a medida en concurso público en el valle interior",
+  "caseType": "criminal",
+  "jurisdiction": "XX-E",
+  "status": "revoked",
+  "statusDate": "2020-10-24",
+  "openedAt": "2019-10-08",
+  "actType": "public_procurement_fraud",
+  "severity": 2,
+  "summary": "Caso sintético de materia penal sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el valle interior. El expediente registra gravedad 2 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000402"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000099",
+      "role": "organizer",
+      "status": "revoked",
+      "statusDate": "2020-10-24",
+      "sourceIds": [
+        "src_000365"
+      ]
+    },
+    {
+      "personId": "per_000100",
+      "role": "perpetrator",
+      "status": "revoked",
+      "statusDate": "2020-10-24",
+      "sourceIds": [
+        "src_000284",
+        "src_000379"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

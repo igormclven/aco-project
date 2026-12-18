@@ -1,0 +1,20 @@
+{
+  "id": "rel_004441",
+  "fromId": "per_000741",
+  "toId": "org_016",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-03-21",
+  "summary": "Vínculo sintético (empleado/a): Silvia Guzmán Miranda — Tecnología Marisma de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000463",
+    "src_000497",
+    "src_000736"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

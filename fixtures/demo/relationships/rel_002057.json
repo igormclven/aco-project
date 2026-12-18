@@ -1,0 +1,20 @@
+{
+  "id": "rel_002057",
+  "fromId": "per_000901",
+  "toId": "org_101",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2016-02-18",
+  "endDate": "2018-02-04",
+  "caseId": "ACO-XX-2026-0169",
+  "summary": "Vínculo sintético (empleado/a): Leticia Escalante Martín — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000647"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000436",
+  "fromId": "per_000607",
+  "toId": "per_000807",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2012-04-17",
+  "summary": "Vínculo sintético (progenitor/a): Gonzalo Gómez Prado — Yolanda Vélez Uribe. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266",
+    "src_000519"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

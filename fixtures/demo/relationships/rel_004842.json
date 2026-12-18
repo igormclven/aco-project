@@ -1,0 +1,17 @@
+{
+  "id": "rel_004842",
+  "fromId": "per_000524",
+  "toId": "org_074",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Fabián Isaza Caballero — Inversora Valle Norte Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000435"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

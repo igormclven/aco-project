@@ -1,0 +1,18 @@
+{
+  "id": "rel_002249",
+  "fromId": "per_000707",
+  "toId": "org_132",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Juan Pizarro Zúñiga — Cooperativa Valle Norte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000220",
+    "src_000561"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

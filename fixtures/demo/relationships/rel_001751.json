@@ -1,0 +1,19 @@
+{
+  "id": "rel_001751",
+  "fromId": "per_000562",
+  "toId": "org_012",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-07-02",
+  "summary": "Vínculo sintético (empleado/a): Manuela Alcázar Romo — Comercializadora Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000269",
+    "src_000546"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "per_000943",
+  "fullName": "Daniela Sosa Martínez",
+  "aliases": [
+    "La Mediadora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Gerente General",
+      "organizationId": "org_044",
+      "organizationName": "Instituto Robledal Ciudadana",
+      "startYear": 2021
+    }
+  ],
+  "summary": "Daniela Sosa Martínez es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Gerente General en Instituto Robledal Ciudadana. Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000107",
+    "src_000496"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_002726",
+  "fromId": "per_000811",
+  "toId": "per_000336",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2024-04-23",
+  "summary": "Vínculo sintético (coimputado/a): José Prado Rojas — Salvador Palma Ibáñez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000450",
+    "src_000604",
+    "src_000649"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

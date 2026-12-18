@@ -1,0 +1,20 @@
+{
+  "id": "rel_000361",
+  "fromId": "per_000869",
+  "toId": "per_000669",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2018-01-24",
+  "caseId": "ACO-XX-2026-0007",
+  "summary": "Vínculo sintético (cónyuge): Vicente Sabater Betancourt — Laura Rubio Garrido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000375",
+    "src_000589"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

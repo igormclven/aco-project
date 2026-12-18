@@ -1,0 +1,18 @@
+{
+  "id": "rel_003574",
+  "fromId": "per_000231",
+  "toId": "org_081",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2024-04-09",
+  "summary": "Vínculo sintético (contratista): Rafael Ruiz Alarcón — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000001"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

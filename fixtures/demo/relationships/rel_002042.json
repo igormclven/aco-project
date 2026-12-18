@@ -1,0 +1,18 @@
+{
+  "id": "rel_002042",
+  "fromId": "per_000063",
+  "toId": "org_138",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2012-05-03",
+  "summary": "Vínculo sintético (empleado/a): Carlos Fernández Soria — Logística Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000231"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

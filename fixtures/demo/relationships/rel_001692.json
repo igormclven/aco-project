@@ -1,0 +1,18 @@
+{
+  "id": "rel_001692",
+  "fromId": "per_000359",
+  "toId": "org_034",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2021-11-25",
+  "summary": "Vínculo sintético (empleado/a): Beatriz Mejía Robles — Instituto Alameda Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000437"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

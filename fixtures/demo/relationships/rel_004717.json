@@ -1,0 +1,20 @@
+{
+  "id": "rel_004717",
+  "fromId": "per_000857",
+  "toId": "org_007",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2017-05-07",
+  "summary": "Vínculo sintético (empleado/a): Victoria Chacón Cordero — Alianza por el Distrito. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000090",
+    "src_000094",
+    "src_000446"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

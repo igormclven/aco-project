@@ -1,0 +1,20 @@
+{
+  "id": "rel_001098",
+  "fromId": "per_000868",
+  "toId": "per_000963",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2018-05-19",
+  "endDate": "2019-10-31",
+  "summary": "Vínculo sintético (socio/a de negocio): Jorge Madrid Trejo — Sebastián Roca Enríquez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000146",
+    "src_000192"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

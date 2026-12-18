@@ -1,0 +1,19 @@
+{
+  "id": "rel_004468",
+  "fromId": "per_000003",
+  "toId": "per_000044",
+  "type": "child",
+  "status": "active",
+  "startDate": "2021-08-30",
+  "summary": "Vínculo sintético (hijo/a): Nora Sosa Carrasco — Raúl Barbero Ruiz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000079",
+    "src_000729"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "src_000149",
+  "type": "official_gazette",
+  "tier": "A",
+  "title": "Anuncio de licitación — src_000149",
+  "publisher": "Boletín Oficial de XX",
+  "url": "https://example.invalid/official_gazette/src_000149",
+  "publishedAt": "2021-09-23",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

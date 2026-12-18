@@ -1,0 +1,19 @@
+{
+  "id": "rel_003863",
+  "fromId": "per_000029",
+  "toId": "per_000304",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2015-07-15",
+  "summary": "Vínculo sintético (progenitor/a): José Escudero Lira — Eduardo López Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000452",
+    "src_000652"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

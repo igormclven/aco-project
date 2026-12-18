@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0156",
+  "title": "Presión sobre funcionarios de mesa en el corredor este",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2026-04-27",
+  "openedAt": "2023-10-01",
+  "actType": "influence_peddling",
+  "severity": 2,
+  "summary": "Caso sintético de materia disciplinaria sobre tráfico de influencias: intermediación indebida para obtener decisiones favorables de autoridad en el corredor este. El expediente registra gravedad 2 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000497",
+    "src_000668"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000064",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2026-04-27",
+      "sourceIds": [
+        "src_000235"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

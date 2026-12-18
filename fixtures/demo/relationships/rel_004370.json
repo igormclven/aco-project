@@ -1,0 +1,19 @@
+{
+  "id": "rel_004370",
+  "fromId": "per_000669",
+  "toId": "org_119",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-08-06",
+  "summary": "Vínculo sintético (empleado/a): Laura Rubio Garrido — Inversora Valle Norte de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000310",
+    "src_000319"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

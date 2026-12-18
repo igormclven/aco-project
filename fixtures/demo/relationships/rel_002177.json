@@ -1,0 +1,18 @@
+{
+  "id": "rel_002177",
+  "fromId": "per_000254",
+  "toId": "org_029",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2016-05-03",
+  "summary": "Vínculo sintético (contratista): Victoria Saavedra Naranjo — Ingeniería Cumbre de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000245"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_000263",
+  "fullName": "Daniela Galán Méndez",
+  "aliases": [
+    "El Gestor"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Vocal de la Comisión",
+      "organizationId": "org_082",
+      "organizationName": "Transportes Faro de XX"
+    }
+  ],
+  "summary": "Daniela Galán Méndez es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vocal de la Comisión en Transportes Faro de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000632",
+    "src_000690"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

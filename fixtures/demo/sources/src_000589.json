@@ -1,0 +1,16 @@
+{
+  "id": "src_000589",
+  "type": "official_gazette",
+  "tier": "A",
+  "title": "Publicación de nombramiento — src_000589",
+  "publisher": "Boletín Oficial de XX",
+  "url": "https://example.invalid/official_gazette/src_000589",
+  "publishedAt": "2024-06-17",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002481",
+  "fromId": "per_000001",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2023-07-12",
+  "summary": "Vínculo sintético (militancia política): Ramón Zamora Díaz — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000146"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

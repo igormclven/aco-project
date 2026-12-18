@@ -1,0 +1,19 @@
+{
+  "id": "rel_001032",
+  "fromId": "per_000336",
+  "toId": "per_000436",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2023-06-23",
+  "summary": "Vínculo sintético (familiar): Salvador Palma Ibáñez — Marco Gálvez Salcedo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000465",
+    "src_000559"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

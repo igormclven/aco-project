@@ -1,0 +1,19 @@
+{
+  "id": "rel_003569",
+  "fromId": "per_000975",
+  "toId": "org_105",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2021-08-11",
+  "endDate": "2023-02-03",
+  "sourceIds": [
+    "src_000048",
+    "src_000447"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

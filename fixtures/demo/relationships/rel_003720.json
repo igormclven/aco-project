@@ -1,0 +1,18 @@
+{
+  "id": "rel_003720",
+  "fromId": "per_000101",
+  "toId": "per_000201",
+  "type": "co_defendant",
+  "status": "disputed",
+  "summary": "Vínculo sintético (coimputado/a): Graciela Bermúdez Rivero — Fernando Cordero Dorado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000240",
+    "src_000307"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000748",
+  "fromId": "per_000095",
+  "toId": "per_000965",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2023-08-03",
+  "endDate": "2024-08-14",
+  "caseId": "ACO-XX-2026-0044",
+  "summary": "Vínculo sintético (hermano/a): Fernando Mota Domingo — Lorenzo Domingo Huerta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000545"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

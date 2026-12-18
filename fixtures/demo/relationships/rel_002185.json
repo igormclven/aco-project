@@ -1,0 +1,20 @@
+{
+  "id": "rel_002185",
+  "fromId": "org_093",
+  "toId": "org_111",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2021-06-21",
+  "caseId": "ACO-XX-2026-0111",
+  "summary": "Vínculo sintético (contratista): Editorial Vega S.A. — Servicios Marisma S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000099",
+    "src_000156"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

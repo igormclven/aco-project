@@ -1,0 +1,19 @@
+{
+  "id": "rel_002939",
+  "fromId": "per_000774",
+  "toId": "per_000924",
+  "type": "other",
+  "status": "active",
+  "startDate": "2024-07-02",
+  "summary": "Vínculo sintético (vínculo documentado): Miguel Vergara Arroyo — Sandra Sanjuan Fuentes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000282",
+    "src_000431"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

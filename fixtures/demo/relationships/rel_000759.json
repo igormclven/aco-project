@@ -1,0 +1,21 @@
+{
+  "id": "rel_000759",
+  "fromId": "per_000621",
+  "toId": "per_000246",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2020-05-01",
+  "endDate": "2021-09-27",
+  "caseId": "ACO-XX-2026-0126",
+  "sourceIds": [
+    "src_000309",
+    "src_000582",
+    "src_000627"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

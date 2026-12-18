@@ -1,0 +1,19 @@
+{
+  "id": "rel_000166",
+  "fromId": "per_000976",
+  "toId": "per_000166",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2025-10-09",
+  "summary": "Vínculo sintético (familiar): Lorena Torres Espinosa — Antonio Valle Reina. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000078",
+    "src_000179"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

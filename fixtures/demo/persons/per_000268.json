@@ -1,0 +1,23 @@
+{
+  "id": "per_000268",
+  "fullName": "Alejandro Delgado Tapia",
+  "aliases": [],
+  "jurisdiction": "XX-C",
+  "publicRoles": [
+    {
+      "title": "Concejal de Hacienda",
+      "organizationId": "org_084",
+      "organizationName": "Instituto Sierra Verde Ciudadana"
+    }
+  ],
+  "summary": "Alejandro Delgado Tapia es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Concejal de Hacienda en Instituto Sierra Verde Ciudadana. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000062"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

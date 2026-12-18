@@ -1,0 +1,20 @@
+{
+  "id": "rel_000094",
+  "fromId": "per_000884",
+  "toId": "per_000094",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2016-12-21",
+  "endDate": "2020-10-07",
+  "summary": "Vínculo sintético (vínculo documentado): Elisa Cordero Rey — Sergio Polo Prieto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000443",
+    "src_000610"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

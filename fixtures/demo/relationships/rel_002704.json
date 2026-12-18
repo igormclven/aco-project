@@ -1,0 +1,17 @@
+{
+  "id": "rel_002704",
+  "fromId": "per_000034",
+  "toId": "org_134",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Bruno Giménez Páez — Transportes Llano Grande Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000122"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

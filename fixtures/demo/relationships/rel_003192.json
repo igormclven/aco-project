@@ -1,0 +1,18 @@
+{
+  "id": "rel_003192",
+  "fromId": "per_000502",
+  "toId": "per_000327",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2014-11-29",
+  "summary": "Vínculo sintético (equipo de campaña): Carlos Pantoja Salinas — Gonzalo Cárdenas Camargo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000392"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

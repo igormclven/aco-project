@@ -1,0 +1,20 @@
+{
+  "id": "rel_001642",
+  "fromId": "per_000616",
+  "toId": "org_066",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-07-04",
+  "endDate": "2018-12-13",
+  "summary": "Vínculo sintético (empleado/a): José Marín Mesa — Fondo Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000559",
+    "src_000606"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

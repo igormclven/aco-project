@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0172",
+  "title": "Licitación amañada de servicios de limpieza en el corredor este",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "investigation",
+  "statusDate": "2026-11-02",
+  "openedAt": "2023-02-25",
+  "actType": "public_procurement_fraud",
+  "severity": 2,
+  "summary": "Caso sintético de materia penal sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el corredor este. El expediente registra gravedad 2 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000222",
+    "src_000466",
+    "src_000495",
+    "src_000670"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000325",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2026-11-02",
+      "sourceIds": [
+        "src_000041"
+      ]
+    },
+    {
+      "personId": "per_000326",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2026-11-02",
+      "sourceIds": [
+        "src_000670"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

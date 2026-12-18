@@ -1,0 +1,19 @@
+{
+  "id": "rel_003755",
+  "fromId": "org_101",
+  "toId": "org_050",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2014-04-27",
+  "endDate": "2015-08-29",
+  "summary": "Vínculo sintético (vínculo documentado): Asociación Molino Sociedad Anónima — Logística Torre del Sur S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000070"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

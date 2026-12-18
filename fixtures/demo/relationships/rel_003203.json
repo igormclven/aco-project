@@ -1,0 +1,19 @@
+{
+  "id": "rel_003203",
+  "fromId": "per_000901",
+  "toId": "org_001",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2021-11-28",
+  "endDate": "2022-05-18",
+  "sourceIds": [
+    "src_000439",
+    "src_000679"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002692",
+  "fromId": "per_000890",
+  "toId": "org_040",
+  "type": "appointee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cargo designado): Tomás Isaza Escalante — Fundación Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000240",
+    "src_000577"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "src_000184",
+  "type": "other",
+  "tier": "C",
+  "title": "Documento filtrado sin verificar — src_000184",
+  "publisher": "Repositorio Documental XX",
+  "url": "https://example.invalid/other/src_000184",
+  "publishedAt": "2020-10-22",
+  "retrievedAt": "2020-11-29",
+  "jurisdiction": "XX-N",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

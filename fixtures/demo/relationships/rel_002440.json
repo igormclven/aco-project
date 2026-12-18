@@ -1,0 +1,19 @@
+{
+  "id": "rel_002440",
+  "fromId": "per_000429",
+  "toId": "org_107",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2020-02-27",
+  "endDate": "2021-10-25",
+  "summary": "Vínculo sintético (militancia política): Lucas Osorio Núñez — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000107"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

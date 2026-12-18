@@ -1,0 +1,19 @@
+{
+  "id": "rel_003802",
+  "fromId": "per_000137",
+  "toId": "per_000662",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2024-07-08",
+  "endDate": "2026-01-07",
+  "summary": "Vínculo sintético (socio/a de negocio): Samuel Torre Macías — Eva Olivares Cerdán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000651"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

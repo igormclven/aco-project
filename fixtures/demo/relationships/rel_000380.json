@@ -1,0 +1,19 @@
+{
+  "id": "rel_000380",
+  "fromId": "per_000004",
+  "toId": "per_000411",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2021-06-24",
+  "summary": "Vínculo sintético (progenitor/a): Inés Rivas Gómez — Raúl Barrantes Tejada. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000586",
+    "src_000699"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

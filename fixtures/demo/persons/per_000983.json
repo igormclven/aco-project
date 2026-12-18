@@ -1,0 +1,28 @@
+{
+  "id": "per_000983",
+  "fullName": "Sofía Barral Rodríguez",
+  "aliases": [
+    "El Intermediario"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "organizationId": "org_014",
+      "organizationName": "Energía Prado Sol Ciudadana",
+      "startYear": 2001,
+      "endYear": 2013
+    }
+  ],
+  "summary": "Sofía Barral Rodríguez es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vicepresidente Ejecutivo en Energía Prado Sol Ciudadana. Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000076",
+    "src_000151"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

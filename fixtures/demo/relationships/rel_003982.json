@@ -1,0 +1,18 @@
+{
+  "id": "rel_003982",
+  "fromId": "per_000392",
+  "toId": "per_000367",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2024-05-13",
+  "summary": "Vínculo sintético (familiar): Roberto Mena Cepeda — Rafael Santamaría Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000689"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

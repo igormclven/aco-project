@@ -1,0 +1,17 @@
+{
+  "id": "rel_004246",
+  "fromId": "per_000344",
+  "toId": "org_019",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Jorge Delgado Campillo — Comercializadora Puerto Nuevo de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000406"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

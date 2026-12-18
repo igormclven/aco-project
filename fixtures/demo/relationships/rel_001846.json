@@ -1,0 +1,18 @@
+{
+  "id": "rel_001846",
+  "fromId": "per_000842",
+  "toId": "org_117",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-08-01",
+  "summary": "Vínculo sintético (empleado/a): Emilio Nogueira Vargas — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000350"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

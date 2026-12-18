@@ -1,0 +1,18 @@
+{
+  "id": "rel_004152",
+  "fromId": "per_000257",
+  "toId": "per_000732",
+  "type": "other",
+  "status": "active",
+  "startDate": "2021-05-23",
+  "summary": "Vínculo sintético (vínculo documentado): Fabián Restrepo Díaz — Ariadna Casado Salazar. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000066"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

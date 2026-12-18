@@ -1,0 +1,18 @@
+{
+  "id": "rel_003044",
+  "fromId": "per_000094",
+  "toId": "org_069",
+  "type": "shareholder",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0120",
+  "summary": "Vínculo sintético (accionista): Sergio Polo Prieto — Constructora Monte Claro de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000149"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

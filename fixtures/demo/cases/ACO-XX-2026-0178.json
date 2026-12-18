@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0178",
+  "title": "Interés oculto en sociedad adjudicataria en el valle interior",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2023-09-23",
+  "openedAt": "2022-12-28",
+  "actType": "conflict_of_interest",
+  "severity": 2,
+  "summary": "Caso sintético de materia administrativa sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el valle interior. El expediente registra gravedad 2 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000530",
+    "src_000619"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000335",
+      "role": "perpetrator",
+      "status": "final_sanction",
+      "statusDate": "2023-09-23",
+      "sourceIds": [
+        "src_000220",
+        "src_000442"
+      ]
+    },
+    {
+      "personId": "per_000336",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2023-09-23",
+      "sourceIds": [
+        "src_000162",
+        "src_000397"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

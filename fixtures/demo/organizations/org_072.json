@@ -1,0 +1,16 @@
+{
+  "id": "org_072",
+  "name": "Consultora Costa Azul de XX-S",
+  "kind": "public_body",
+  "jurisdiction": "XX-S",
+  "summary": "Organización sintética ficticia (organismo público) del ámbito de gestión de residuos con sede en Región Sur de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000175"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002329",
+  "fromId": "per_000422",
+  "toId": "org_087",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Ignacio Núñez Mansilla — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000217",
+    "src_000547"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

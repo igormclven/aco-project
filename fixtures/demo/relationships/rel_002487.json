@@ -1,0 +1,18 @@
+{
+  "id": "rel_002487",
+  "fromId": "per_000142",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2016-02-17",
+  "summary": "Vínculo sintético (militancia política): Luisa Robles Peña — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000091"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

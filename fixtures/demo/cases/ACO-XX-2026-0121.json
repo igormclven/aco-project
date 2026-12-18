@@ -1,0 +1,42 @@
+{
+  "id": "ACO-XX-2026-0121",
+  "title": "Declaración jurada incompleta en la sierra baja",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2025-02-02",
+  "openedAt": "2021-04-25",
+  "actType": "asset_concealment",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en la sierra baja. El expediente registra gravedad 4 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000366",
+    "src_000555"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000238",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2025-02-02",
+      "sourceIds": [
+        "src_000395"
+      ]
+    },
+    {
+      "personId": "per_000239",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2025-02-02",
+      "sourceIds": [
+        "src_000552"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

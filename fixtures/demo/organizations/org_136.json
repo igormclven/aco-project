@@ -1,0 +1,17 @@
+{
+  "id": "org_136",
+  "name": "Tecnología Nieve Alta de XX-E",
+  "kind": "public_body",
+  "jurisdiction": "XX-E",
+  "summary": "Organización sintética ficticia (organismo público) del ámbito de servicios sociales con sede en Región Este de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000337",
+    "src_000365"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

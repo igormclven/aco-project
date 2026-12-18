@@ -1,0 +1,18 @@
+{
+  "id": "rel_004830",
+  "fromId": "per_000976",
+  "toId": "org_006",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Lorena Torres Espinosa — Comercializadora Cumbre de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000305",
+    "src_000308"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

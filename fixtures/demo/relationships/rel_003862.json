@@ -1,0 +1,19 @@
+{
+  "id": "rel_003862",
+  "fromId": "per_000369",
+  "toId": "org_027",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2012-12-03",
+  "endDate": "2016-02-14",
+  "summary": "Vínculo sintético (militancia política): Fernando Bermúdez Betancourt — Partido Federal Nuevo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000016"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

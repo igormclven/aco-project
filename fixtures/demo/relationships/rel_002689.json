@@ -1,0 +1,18 @@
+{
+  "id": "rel_002689",
+  "fromId": "per_000057",
+  "toId": "org_107",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Sebastián Mesa Sierra — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000276",
+    "src_000482"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_001255",
+  "fromId": "per_000686",
+  "toId": "per_000836",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2021-02-13",
+  "endDate": "2022-04-04",
+  "summary": "Vínculo sintético (socio/a de negocio): Raúl Lobo Zapata — Elena Lugo Barral. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000472",
+    "src_000616"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

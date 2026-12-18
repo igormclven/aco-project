@@ -1,0 +1,18 @@
+{
+  "id": "rel_000924",
+  "fromId": "per_000579",
+  "toId": "per_000679",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2025-11-23",
+  "summary": "Vínculo sintético (familiar): Sofía Posada Merino — Carla Barajas Garzón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000316"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

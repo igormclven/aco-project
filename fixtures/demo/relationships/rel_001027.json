@@ -1,0 +1,19 @@
+{
+  "id": "rel_001027",
+  "fromId": "per_000857",
+  "toId": "per_000632",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2024-06-05",
+  "summary": "Vínculo sintético (familiar): Victoria Chacón Cordero — Daniela Urbina Prat. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000131",
+    "src_000396"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

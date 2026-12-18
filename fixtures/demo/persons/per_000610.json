@@ -1,0 +1,24 @@
+{
+  "id": "per_000610",
+  "fullName": "Rebeca Santana Portillo",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_006",
+      "organizationName": "Comercializadora Cumbre de XX"
+    }
+  ],
+  "summary": "Rebeca Santana Portillo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Comercializadora Cumbre de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000287",
+    "src_000675"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

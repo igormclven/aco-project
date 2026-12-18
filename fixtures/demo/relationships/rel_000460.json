@@ -1,0 +1,20 @@
+{
+  "id": "rel_000460",
+  "fromId": "per_000820",
+  "toId": "per_000895",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2024-08-16",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (progenitor/a): Ruth Toledo Sarmiento — Gonzalo Mota Giménez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000109",
+    "src_000129"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

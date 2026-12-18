@@ -1,0 +1,18 @@
+{
+  "id": "rel_000068",
+  "fromId": "per_000858",
+  "toId": "per_000068",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2025-10-01",
+  "summary": "Vínculo sintético (coimputado/a): Lidia Lira Patiño — José Jaramillo Monge. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000628"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

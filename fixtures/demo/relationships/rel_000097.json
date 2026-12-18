@@ -1,0 +1,18 @@
+{
+  "id": "rel_000097",
+  "fromId": "per_000887",
+  "toId": "per_000097",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2020-07-06",
+  "summary": "Vínculo sintético (socio/a de negocio): Luis Zárate Urbina — Daniel Godoy Muro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000499"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

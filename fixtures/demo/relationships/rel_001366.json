@@ -1,0 +1,18 @@
+{
+  "id": "rel_001366",
+  "fromId": "per_000426",
+  "toId": "org_026",
+  "type": "shareholder",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0116",
+  "summary": "Vínculo sintético (accionista): Víctor Ramos Haro — Asociación Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000467"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

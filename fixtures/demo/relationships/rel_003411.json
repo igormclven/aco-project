@@ -1,0 +1,17 @@
+{
+  "id": "rel_003411",
+  "fromId": "per_000051",
+  "toId": "org_101",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Eduardo Contreras Báez — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000515"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

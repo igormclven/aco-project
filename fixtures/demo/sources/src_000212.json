@@ -1,0 +1,16 @@
+{
+  "id": "src_000212",
+  "type": "media",
+  "tier": "C",
+  "title": "Reporte regional — src_000212",
+  "publisher": "Diario Vespertino Ficticio",
+  "url": "https://example.invalid/media/src_000212",
+  "publishedAt": "2018-06-12",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

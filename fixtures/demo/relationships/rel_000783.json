@@ -1,0 +1,20 @@
+{
+  "id": "rel_000783",
+  "fromId": "per_000500",
+  "toId": "per_000875",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2017-03-18",
+  "endDate": "2018-09-25",
+  "summary": "Vínculo sintético (hermano/a): Nicolás Martínez Fonseca — Teresa Olmedo Escobar. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000272",
+    "src_000318"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

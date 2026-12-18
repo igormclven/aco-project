@@ -1,0 +1,20 @@
+{
+  "id": "rel_003116",
+  "fromId": "per_000483",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2022-11-15",
+  "caseId": "ACO-XX-2026-0101",
+  "summary": "Vínculo sintético (militancia política): Rodrigo Salcedo Borbón — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000156",
+    "src_000589"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003477",
+  "fromId": "per_000003",
+  "toId": "per_000148",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2021-07-16",
+  "endDate": "2023-12-23",
+  "summary": "Vínculo sintético (familiar): Nora Sosa Carrasco — Daniela Iriarte Espinosa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000122",
+    "src_000179"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

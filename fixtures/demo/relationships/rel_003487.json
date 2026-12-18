@@ -1,0 +1,18 @@
+{
+  "id": "rel_003487",
+  "fromId": "per_000378",
+  "toId": "per_000128",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2022-02-26",
+  "summary": "Vínculo sintético (socio/a de negocio): Arturo Madrigal Méndez — Eloísa Manrique Urbina. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000546"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

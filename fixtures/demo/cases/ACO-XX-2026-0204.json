@@ -1,0 +1,56 @@
+{
+  "id": "ACO-XX-2026-0204",
+  "title": "Pago de contraprestaciones por adjudicaciones en la región norte",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2020-06-16",
+  "openedAt": "2017-07-16",
+  "actType": "bribery",
+  "severity": 5,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en la región norte. El expediente registra gravedad 5 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000062",
+    "src_000080",
+    "src_000148"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000004",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2020-06-16",
+      "sourceIds": [
+        "src_000325"
+      ]
+    },
+    {
+      "personId": "per_000388",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2020-06-16",
+      "sourceIds": [
+        "src_000339",
+        "src_000571"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000389",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2020-06-16",
+      "sourceIds": [
+        "src_000116",
+        "src_000286"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

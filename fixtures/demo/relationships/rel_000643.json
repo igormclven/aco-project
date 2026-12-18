@@ -1,0 +1,17 @@
+{
+  "id": "rel_000643",
+  "fromId": "per_000475",
+  "toId": "per_000375",
+  "type": "child",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hijo/a): Pedro Muñoz Garrido — Ignacio Colmenares Redondo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000166"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

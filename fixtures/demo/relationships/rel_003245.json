@@ -1,0 +1,18 @@
+{
+  "id": "rel_003245",
+  "fromId": "per_000481",
+  "toId": "per_000106",
+  "type": "other",
+  "status": "active",
+  "startDate": "2017-05-12",
+  "summary": "Vínculo sintético (vínculo documentado): Marta Villanueva Zárate — Rodrigo Nieves Carvajal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000669"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

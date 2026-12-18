@@ -1,0 +1,19 @@
+{
+  "id": "rel_004615",
+  "fromId": "per_000015",
+  "toId": "org_140",
+  "type": "other",
+  "status": "active",
+  "startDate": "2021-03-29",
+  "summary": "Vínculo sintético (vínculo documentado): Eduardo Roldán Castañeda — Grupo Estuario S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000368",
+    "src_000652"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

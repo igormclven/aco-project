@@ -1,0 +1,17 @@
+{
+  "id": "src_000567",
+  "type": "audit",
+  "tier": "A",
+  "title": "Hallazgo de control — src_000567",
+  "publisher": "Contraloría Sintética",
+  "url": "https://example.invalid/audit/src_000567",
+  "publishedAt": "2018-07-09",
+  "retrievedAt": "2018-07-23",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

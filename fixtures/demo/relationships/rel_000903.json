@@ -1,0 +1,20 @@
+{
+  "id": "rel_000903",
+  "fromId": "per_000519",
+  "toId": "per_000344",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2017-07-11",
+  "caseId": "ACO-XX-2026-0031",
+  "summary": "Vínculo sintético (familiar): Alba Restrepo Terán — Jorge Delgado Campillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000441",
+    "src_000747"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_003779",
+  "fromId": "per_000243",
+  "toId": "per_000643",
+  "type": "campaign",
+  "status": "active",
+  "summary": "Vínculo sintético (equipo de campaña): Raúl Albornoz Cuadrado — Mario Escobar Mena. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000089"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "per_000655",
+  "fullName": "Bruno Matos Bermúdez",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Inspector de Obras",
+      "organizationId": "org_075",
+      "organizationName": "Consultora Fuente Vieja S.L.",
+      "startYear": 2021
+    },
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_032",
+      "organizationName": "Distribuidora Nieve Alta de XX",
+      "startYear": 2014,
+      "endYear": 2015
+    }
+  ],
+  "summary": "Bruno Matos Bermúdez es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Inspector de Obras en Consultora Fuente Vieja S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000175",
+    "src_000639"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

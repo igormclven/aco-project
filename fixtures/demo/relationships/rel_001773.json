@@ -1,0 +1,18 @@
+{
+  "id": "rel_001773",
+  "fromId": "per_000589",
+  "toId": "org_039",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-04-14",
+  "summary": "Vínculo sintético (empleado/a): Ana Paz Terán — Cooperativa Estuario de XX-N. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000420"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

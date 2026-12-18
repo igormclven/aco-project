@@ -1,0 +1,19 @@
+{
+  "id": "rel_002055",
+  "fromId": "per_000471",
+  "toId": "org_046",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-07-01",
+  "endDate": "2019-04-04",
+  "summary": "Vínculo sintético (empleado/a): Samuel Falcón Garrido — Logística Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000226"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

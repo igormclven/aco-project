@@ -1,0 +1,24 @@
+{
+  "id": "per_000498",
+  "fullName": "Miguel Zavala Crespo",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_089",
+      "organizationName": "Cooperativa Colina de XX",
+      "startYear": 2010
+    }
+  ],
+  "summary": "Miguel Zavala Crespo es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Cooperativa Colina de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000215"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

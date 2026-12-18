@@ -1,0 +1,17 @@
+{
+  "id": "src_000480",
+  "type": "legislature",
+  "tier": "A",
+  "title": "Informe legislativo — src_000480",
+  "publisher": "Asamblea Legislativa Ficticia de XX",
+  "url": "https://example.invalid/legislature/src_000480",
+  "publishedAt": "2023-11-21",
+  "retrievedAt": "2023-11-29",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

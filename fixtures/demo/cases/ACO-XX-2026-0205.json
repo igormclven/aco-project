@@ -1,0 +1,53 @@
+{
+  "id": "ACO-XX-2026-0205",
+  "title": "Expediente complementario de control en el distrito central",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2024-12-18",
+  "openedAt": "2023-07-18",
+  "actType": "other",
+  "severity": 5,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el distrito central. El expediente registra gravedad 5 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000102",
+    "src_000327"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000390",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2024-12-18",
+      "sourceIds": [
+        "src_000311"
+      ]
+    },
+    {
+      "personId": "per_000391",
+      "role": "organizer",
+      "status": "dismissed",
+      "statusDate": "2023-12-26",
+      "sourceIds": [
+        "src_000142",
+        "src_000236"
+      ]
+    },
+    {
+      "personId": "per_000392",
+      "role": "perpetrator",
+      "status": "dismissed",
+      "statusDate": "2024-01-29",
+      "sourceIds": [
+        "src_000087",
+        "src_000425"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

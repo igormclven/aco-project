@@ -1,0 +1,19 @@
+{
+  "id": "rel_000547",
+  "fromId": "per_000160",
+  "toId": "per_000935",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2024-02-01",
+  "summary": "Vínculo sintético (progenitor/a): Hugo Cuesta Cárdenas — Hugo Guerra Guerra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000351",
+    "src_000486"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

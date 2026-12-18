@@ -1,0 +1,18 @@
+{
+  "id": "rel_000191",
+  "fromId": "per_000259",
+  "toId": "per_000359",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Rafael Fonseca Palacios — Beatriz Mejía Robles. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000379",
+    "src_000512"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

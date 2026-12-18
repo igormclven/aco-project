@@ -1,0 +1,17 @@
+{
+  "id": "rel_001628",
+  "fromId": "per_000499",
+  "toId": "org_149",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Olga Alcázar Enríquez — Holding Torre del Sur de XX-C. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000289"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

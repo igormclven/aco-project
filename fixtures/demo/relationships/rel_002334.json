@@ -1,0 +1,20 @@
+{
+  "id": "rel_002334",
+  "fromId": "per_000546",
+  "toId": "org_003",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2018-04-06",
+  "endDate": "2020-01-06",
+  "summary": "Vínculo sintético (militancia política): Óscar Calderón Bermúdez — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000399",
+    "src_000591"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

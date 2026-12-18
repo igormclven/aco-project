@@ -1,0 +1,21 @@
+{
+  "id": "rel_000114",
+  "fromId": "per_000904",
+  "toId": "per_000114",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2019-11-13",
+  "endDate": "2022-01-06",
+  "caseId": "ACO-XX-2026-0054",
+  "summary": "Vínculo sintético (vínculo documentado): Luis Ulloa Ballesteros — Eva Cepeda Coronado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000635",
+    "src_000737"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

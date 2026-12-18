@@ -1,0 +1,17 @@
+{
+  "id": "rel_003463",
+  "fromId": "per_000102",
+  "toId": "per_000527",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Lorena Huerta Betancourt — Andrés Tapia Montoya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000006"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

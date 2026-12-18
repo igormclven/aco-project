@@ -1,0 +1,20 @@
+{
+  "id": "rel_002283",
+  "fromId": "org_020",
+  "toId": "org_148",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2024-05-20",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0026",
+  "summary": "Vínculo sintético (contratista): Cooperativa Ribera Ltda. — Servicios Valle Norte S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000262"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

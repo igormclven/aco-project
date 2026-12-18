@@ -1,0 +1,15 @@
+{
+  "id": "sig_059",
+  "targetId": "per_000999",
+  "title": "Señalamiento en foro público sobre Belén Arenas Cedano",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Belén Arenas Cedano.",
+  "sourceIds": [
+    "src_000544"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

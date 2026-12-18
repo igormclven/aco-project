@@ -1,0 +1,19 @@
+{
+  "id": "rel_004556",
+  "fromId": "per_000010",
+  "toId": "per_000908",
+  "type": "other",
+  "status": "active",
+  "startDate": "2013-04-13",
+  "summary": "Vínculo sintético (vínculo documentado): Gabriel Gallardo Alfaro — Ángela Pascual Aragón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000320",
+    "src_000622"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

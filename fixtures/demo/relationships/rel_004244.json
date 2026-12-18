@@ -1,0 +1,20 @@
+{
+  "id": "rel_004244",
+  "fromId": "per_000328",
+  "toId": "org_028",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-12-11",
+  "endDate": "2019-02-25",
+  "summary": "Vínculo sintético (empleado/a): Valeria Ortiz Cerdán — Servicios Valle Norte S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000428",
+    "src_000732"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

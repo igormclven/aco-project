@@ -1,0 +1,23 @@
+{
+  "id": "per_000388",
+  "fullName": "Gonzalo Manrique Sabater",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Coordinador de Licencias",
+      "startYear": 2012
+    }
+  ],
+  "summary": "Gonzalo Manrique Sabater es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Coordinador de Licencias. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000360",
+    "src_000560"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

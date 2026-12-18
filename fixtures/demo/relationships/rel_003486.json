@@ -1,0 +1,21 @@
+{
+  "id": "rel_003486",
+  "fromId": "per_000181",
+  "toId": "org_081",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2013-10-01",
+  "endDate": "2013-12-19",
+  "summary": "Vínculo sintético (empleado/a): Nicolás Mera Correa — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000304",
+    "src_000602",
+    "src_000675"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_002485",
+  "fromId": "per_000813",
+  "toId": "org_147",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2021-11-22",
+  "endDate": "2026-04-05",
+  "summary": "Vínculo sintético (militancia política): Ignacio Montoya Sánchez — Frente Ciudadano Claro (org_147). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000347",
+    "src_000355"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000908",
+  "fromId": "per_000174",
+  "toId": "per_000799",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2018-01-31",
+  "endDate": "2019-08-28",
+  "summary": "Vínculo sintético (familiar): Eugenia Rosell León — Eva Esparza González. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000205"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

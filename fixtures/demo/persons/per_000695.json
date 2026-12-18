@@ -1,0 +1,29 @@
+{
+  "id": "per_000695",
+  "fullName": "Juan Pizarro Cepeda",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "startYear": 2016
+    },
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_088",
+      "organizationName": "Instituto Estuario Sociedad Cooperativa",
+      "startYear": 2014
+    }
+  ],
+  "summary": "Juan Pizarro Cepeda es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vicepresidente Ejecutivo. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000082",
+    "src_000580"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

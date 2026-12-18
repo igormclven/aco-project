@@ -1,0 +1,17 @@
+{
+  "id": "rel_004279",
+  "fromId": "per_000703",
+  "toId": "org_003",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Emilio Puentes Lira — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000217"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

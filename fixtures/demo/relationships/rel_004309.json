@@ -1,0 +1,19 @@
+{
+  "id": "rel_004309",
+  "fromId": "per_000452",
+  "toId": "per_000627",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2023-02-24",
+  "summary": "Vínculo sintético (cónyuge): Gabriela Arias Moya — Jorge Ospina Rebollo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000126",
+    "src_000539"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

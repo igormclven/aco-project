@@ -1,0 +1,46 @@
+{
+  "id": "ACO-XX-2026-0139",
+  "title": "Licitación amañada de servicios de limpieza en el valle interior",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "revoked",
+  "statusDate": "2024-09-11",
+  "openedAt": "2021-05-28",
+  "actType": "public_procurement_fraud",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el valle interior. El expediente registra gravedad 4 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000519",
+    "src_000576",
+    "src_000585"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000267",
+      "role": "perpetrator",
+      "status": "revoked",
+      "statusDate": "2024-09-11",
+      "sourceIds": [
+        "src_000023",
+        "src_000125"
+      ]
+    },
+    {
+      "personId": "per_000268",
+      "role": "collaborator",
+      "status": "revoked",
+      "statusDate": "2024-09-11",
+      "sourceIds": [
+        "src_000034",
+        "src_000579",
+        "src_000715"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

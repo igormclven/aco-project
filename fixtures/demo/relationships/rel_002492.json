@@ -1,0 +1,19 @@
+{
+  "id": "rel_002492",
+  "fromId": "per_000448",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2014-02-02",
+  "endDate": "2014-04-08",
+  "summary": "Vínculo sintético (militancia política): Simón Fajardo Guerra — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000041"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "src_000587",
+  "type": "audit",
+  "tier": "A",
+  "title": "Informe de auditoría — src_000587",
+  "publisher": "Auditoría General de XX",
+  "url": "https://example.invalid/audit/src_000587",
+  "publishedAt": "2021-03-06",
+  "jurisdiction": "XX-N",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

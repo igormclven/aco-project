@@ -1,0 +1,18 @@
+{
+  "id": "rel_001048",
+  "fromId": "per_000006",
+  "toId": "per_000531",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2015-05-25",
+  "summary": "Vínculo sintético (familiar): Marcela Castellanos Verdejo — Mariana Vives Belmonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

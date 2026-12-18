@@ -1,0 +1,19 @@
+{
+  "id": "rel_001309",
+  "fromId": "org_116",
+  "toId": "org_103",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2019-01-27",
+  "summary": "Vínculo sintético (socio/a de negocio): Corporación Saltos de XX — Grupo Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000082",
+    "src_000180"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

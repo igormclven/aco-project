@@ -1,0 +1,55 @@
+{
+  "id": "ACO-XX-2026-0107",
+  "title": "Uso de cargo para trámite exprés en el corredor este",
+  "caseType": "administrative",
+  "jurisdiction": "XX-N",
+  "status": "final_conviction",
+  "statusDate": "2026-03-27",
+  "openedAt": "2022-06-19",
+  "actType": "abuse_of_function",
+  "severity": 2,
+  "summary": "Caso sintético de materia administrativa sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en el corredor este. El expediente registra gravedad 2 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000006",
+    "src_000706",
+    "src_000728"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000204",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2026-03-27",
+      "sourceIds": [
+        "src_000340",
+        "src_000438"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000205",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2026-03-27",
+      "sourceIds": [
+        "src_000155",
+        "src_000683"
+      ]
+    },
+    {
+      "personId": "per_000206",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2026-03-27",
+      "sourceIds": [
+        "src_000551"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

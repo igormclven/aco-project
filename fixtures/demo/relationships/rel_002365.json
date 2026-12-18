@@ -1,0 +1,20 @@
+{
+  "id": "rel_002365",
+  "fromId": "per_000793",
+  "toId": "org_037",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2020-01-27",
+  "caseId": "ACO-XX-2026-0110",
+  "summary": "Vínculo sintético (militancia política): Pablo Lasso Ortega — Frente Ciudadano Claro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000386",
+    "src_000459"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

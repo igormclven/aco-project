@@ -1,0 +1,16 @@
+{
+  "id": "src_000297",
+  "type": "audit",
+  "tier": "C",
+  "title": "Informe final de examen especial — src_000297",
+  "publisher": "Órgano de Control Interno Ficticio",
+  "url": "https://example.invalid/audit/src_000297",
+  "publishedAt": "2023-02-13",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

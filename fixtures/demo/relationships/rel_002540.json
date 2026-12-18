@@ -1,0 +1,19 @@
+{
+  "id": "rel_002540",
+  "fromId": "per_000008",
+  "toId": "per_000158",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2016-11-09",
+  "endDate": "2019-09-22",
+  "summary": "Vínculo sintético (equipo de campaña): Guillermo Samper Torres — Rodrigo Rosa Borbón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000140"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

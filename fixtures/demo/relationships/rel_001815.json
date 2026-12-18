@@ -1,0 +1,20 @@
+{
+  "id": "rel_001815",
+  "fromId": "per_000771",
+  "toId": "org_096",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-08-01",
+  "endDate": "2018-06-13",
+  "summary": "Vínculo sintético (empleado/a): Silvia Nava Maldonado — Transportes Torre del Sur de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000207",
+    "src_000628"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

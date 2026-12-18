@@ -1,0 +1,21 @@
+{
+  "id": "rel_001092",
+  "fromId": "per_000640",
+  "toId": "per_000365",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2019-09-10",
+  "endDate": "2020-11-17",
+  "caseId": "ACO-XX-2026-0191",
+  "summary": "Vínculo sintético (socio/a de negocio): Iván Quintero Iglesias — David Salinas Zárate. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000390",
+    "src_000589"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

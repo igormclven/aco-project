@@ -1,0 +1,16 @@
+{
+  "id": "rel_001419",
+  "fromId": "org_026",
+  "toId": "org_118",
+  "type": "shareholder",
+  "status": "active",
+  "sourceIds": [
+    "src_000569"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001569",
+  "fromId": "per_000374",
+  "toId": "org_074",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2024-05-09",
+  "endDate": "2026-11-17",
+  "sourceIds": [
+    "src_000221",
+    "src_000558"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

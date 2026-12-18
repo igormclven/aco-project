@@ -1,0 +1,19 @@
+{
+  "id": "rel_001913",
+  "fromId": "per_000844",
+  "toId": "org_119",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2017-06-24",
+  "summary": "Vínculo sintético (empleado/a): Josefina Esparza Mejía — Inversora Valle Norte de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000248",
+    "src_000356"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

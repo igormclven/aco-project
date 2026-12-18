@@ -1,0 +1,30 @@
+{
+  "id": "per_000940",
+  "fullName": "Catalina Páez Guerra",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Presidente del Consejo",
+      "organizationId": "org_132",
+      "organizationName": "Cooperativa Valle Norte de XX",
+      "startYear": 2013
+    },
+    {
+      "title": "Coordinador de Licencias",
+      "organizationId": "org_037",
+      "organizationName": "Frente Ciudadano Claro",
+      "startYear": 2010
+    }
+  ],
+  "summary": "Catalina Páez Guerra es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Presidente del Consejo en Cooperativa Valle Norte de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000150"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_004622",
+  "fromId": "per_000902",
+  "toId": "per_000827",
+  "type": "other",
+  "status": "disputed",
+  "summary": "Vínculo sintético (vínculo documentado): Emilia Aldana Hidalgo — Esteban Rueda Nava. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000180"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

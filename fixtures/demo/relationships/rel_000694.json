@@ -1,0 +1,20 @@
+{
+  "id": "rel_000694",
+  "fromId": "per_000932",
+  "toId": "per_000307",
+  "type": "child",
+  "status": "disputed",
+  "startDate": "2021-10-08",
+  "endDate": "2024-03-25",
+  "caseId": "ACO-XX-2026-0160",
+  "summary": "Vínculo sintético (hijo/a): Diego Sánchez Arias — Juan Grau Ávila. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000429"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

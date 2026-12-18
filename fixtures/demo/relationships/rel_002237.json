@@ -1,0 +1,18 @@
+{
+  "id": "rel_002237",
+  "fromId": "per_000872",
+  "toId": "org_072",
+  "type": "contractor",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0065",
+  "summary": "Vínculo sintético (contratista): Emilio Prieto Becerra — Consultora Costa Azul de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000471"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

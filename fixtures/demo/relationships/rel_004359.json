@@ -1,0 +1,17 @@
+{
+  "id": "rel_004359",
+  "fromId": "per_000117",
+  "toId": "per_000267",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Lidia Restrepo Valle — Ana Dorado Villalobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000072"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

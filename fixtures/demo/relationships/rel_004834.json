@@ -1,0 +1,20 @@
+{
+  "id": "rel_004834",
+  "fromId": "per_000688",
+  "toId": "org_063",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2021-05-24",
+  "endDate": "2022-05-14",
+  "summary": "Vínculo sintético (empleado/a): Rodrigo Cordero Miranda — Fondo Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000325",
+    "src_000671"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

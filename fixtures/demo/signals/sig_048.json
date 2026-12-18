@@ -1,0 +1,15 @@
+{
+  "id": "sig_048",
+  "targetId": "per_000988",
+  "title": "Señalamiento en foro público sobre Lucía Sanjuan Hernández",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Lucía Sanjuan Hernández.",
+  "sourceIds": [
+    "src_000223"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

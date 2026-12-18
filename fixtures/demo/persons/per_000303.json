@@ -1,0 +1,26 @@
+{
+  "id": "per_000303",
+  "fullName": "Gabriela Castro Henríquez",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Responsable de Adjudicaciones",
+      "organizationId": "org_083",
+      "organizationName": "Consultora Valle Norte S.L.",
+      "startYear": 2001
+    }
+  ],
+  "summary": "Gabriela Castro Henríquez es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Responsable de Adjudicaciones en Consultora Valle Norte S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000195",
+    "src_000213",
+    "src_000372"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

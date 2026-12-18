@@ -1,0 +1,17 @@
+{
+  "id": "rel_003843",
+  "fromId": "per_000739",
+  "toId": "per_000039",
+  "type": "sibling",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hermano/a): Francisco Camacho Velasco — Mariana Vélez Quiroga. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000708"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

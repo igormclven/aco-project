@@ -1,0 +1,18 @@
+{
+  "id": "rel_002564",
+  "fromId": "per_000830",
+  "toId": "per_001000",
+  "type": "campaign",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0168",
+  "summary": "Vínculo sintético (equipo de campaña): Cecilia Casado Barrios — Claudia Rivas Aguirre. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000165"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

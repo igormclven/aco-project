@@ -1,0 +1,18 @@
+{
+  "id": "rel_001049",
+  "fromId": "per_000011",
+  "toId": "per_000010",
+  "type": "relative",
+  "status": "disputed",
+  "summary": "Vínculo sintético (familiar): Gabriela Ayala Murillo — Gabriel Gallardo Alfaro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000099",
+    "src_000199"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

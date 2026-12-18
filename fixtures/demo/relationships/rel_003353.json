@@ -1,0 +1,19 @@
+{
+  "id": "rel_003353",
+  "fromId": "per_000208",
+  "toId": "per_000058",
+  "type": "child",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0022",
+  "summary": "Vínculo sintético (hijo/a): Gabriel Angulo Camargo — Bruno Rivera Segura. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000367",
+    "src_000696"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

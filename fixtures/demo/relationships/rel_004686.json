@@ -1,0 +1,20 @@
+{
+  "id": "rel_004686",
+  "fromId": "per_000215",
+  "toId": "org_090",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2022-11-12",
+  "endDate": "2022-12-13",
+  "caseId": "ACO-XX-2026-0111",
+  "summary": "Vínculo sintético (empleado/a): Elena Pérez Andrade — Constructora Puerto Nuevo Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000481"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

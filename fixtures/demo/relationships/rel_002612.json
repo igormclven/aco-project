@@ -1,0 +1,19 @@
+{
+  "id": "rel_002612",
+  "fromId": "per_000516",
+  "toId": "per_000291",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2015-11-03",
+  "summary": "Vínculo sintético (equipo de campaña): Ignacio Salas Marín — Lucía Oliva Mesa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000032",
+    "src_000737"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

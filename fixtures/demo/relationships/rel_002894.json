@@ -1,0 +1,18 @@
+{
+  "id": "rel_002894",
+  "fromId": "org_111",
+  "toId": "org_035",
+  "type": "other",
+  "status": "active",
+  "startDate": "2021-03-06",
+  "summary": "Vínculo sintético (vínculo documentado): Servicios Marisma S.L. — Inversora Colina S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000112"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

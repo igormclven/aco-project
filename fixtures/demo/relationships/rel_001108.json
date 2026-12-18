@@ -1,0 +1,19 @@
+{
+  "id": "rel_001108",
+  "fromId": "per_000408",
+  "toId": "per_000733",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2016-07-27",
+  "endDate": "2020-05-01",
+  "summary": "Vínculo sintético (socio/a de negocio): Josefina Cuéllar Suárez — Belén Galán Murillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000240"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

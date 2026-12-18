@@ -1,0 +1,20 @@
+{
+  "id": "rel_001417",
+  "fromId": "per_000146",
+  "toId": "org_146",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2020-07-25",
+  "endDate": "2021-05-28",
+  "summary": "Vínculo sintético (accionista): Lorena Sánchez Reina — Asociación Ribera de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000122",
+    "src_000482"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003256",
+  "fromId": "per_000755",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2018-08-25",
+  "endDate": "2019-11-27",
+  "summary": "Vínculo sintético (militancia política): Rosa Pascual Montiel — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000418"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

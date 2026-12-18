@@ -1,0 +1,17 @@
+{
+  "id": "org_049",
+  "name": "Tecnología Robledal de XX-E",
+  "kind": "other",
+  "jurisdiction": "XX-E",
+  "summary": "Organización sintética ficticia (entidad diversa) del ámbito de gestión de residuos con sede en Región Este de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000278",
+    "src_000482"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

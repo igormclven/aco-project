@@ -1,0 +1,18 @@
+{
+  "id": "rel_004737",
+  "fromId": "org_004",
+  "toId": "org_090",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2019-11-01",
+  "summary": "Vínculo sintético (accionista): Servicios Sendero Ciudadana — Constructora Puerto Nuevo Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000227"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

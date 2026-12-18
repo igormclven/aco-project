@@ -1,0 +1,20 @@
+{
+  "id": "rel_002471",
+  "fromId": "per_000889",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2012-04-13",
+  "caseId": "ACO-XX-2026-0232",
+  "summary": "Vínculo sintético (militancia política): Sofía Enríquez Matos — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000290",
+    "src_000329"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

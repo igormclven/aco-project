@@ -1,0 +1,16 @@
+{
+  "id": "sig_030",
+  "targetId": "per_000970",
+  "title": "Señalamiento en foro público sobre Víctor Ramos Grau",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Víctor Ramos Grau.",
+  "sourceIds": [
+    "src_000094",
+    "src_000533"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

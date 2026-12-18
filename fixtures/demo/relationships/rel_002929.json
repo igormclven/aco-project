@@ -1,0 +1,19 @@
+{
+  "id": "rel_002929",
+  "fromId": "per_000050",
+  "toId": "per_000075",
+  "type": "other",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0019",
+  "summary": "Vínculo sintético (vínculo documentado): Leandro Cervantes Tafur — Manuela Tovar Tobar. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000276",
+    "src_000295"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

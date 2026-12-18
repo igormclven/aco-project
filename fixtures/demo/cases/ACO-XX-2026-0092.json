@@ -1,0 +1,52 @@
+{
+  "id": "ACO-XX-2026-0092",
+  "title": "Contratación directa de parientes en la costa sur",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-C",
+  "status": "revoked",
+  "statusDate": "2023-01-20",
+  "openedAt": "2022-05-23",
+  "actType": "nepotism",
+  "severity": 5,
+  "summary": "Caso sintético de materia disciplinaria sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en la costa sur. El expediente registra gravedad 5 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000413",
+    "src_000592"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000181",
+      "role": "collaborator",
+      "status": "revoked",
+      "statusDate": "2023-01-20",
+      "sourceIds": [
+        "src_000660"
+      ]
+    },
+    {
+      "personId": "per_000182",
+      "role": "beneficiary",
+      "status": "revoked",
+      "statusDate": "2023-01-20",
+      "sourceIds": [
+        "src_000173",
+        "src_000495"
+      ]
+    },
+    {
+      "personId": "per_000183",
+      "role": "organizer",
+      "status": "revoked",
+      "statusDate": "2023-01-20",
+      "sourceIds": [
+        "src_000536"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

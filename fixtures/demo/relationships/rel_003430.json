@@ -1,0 +1,20 @@
+{
+  "id": "rel_003430",
+  "fromId": "per_000005",
+  "toId": "per_000189",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2017-12-21",
+  "summary": "Vínculo sintético (coimputado/a): Samuel Giménez Amaya — Lorenzo Mejía Ponce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000002",
+    "src_000317",
+    "src_000323"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

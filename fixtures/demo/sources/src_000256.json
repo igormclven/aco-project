@@ -1,0 +1,17 @@
+{
+  "id": "src_000256",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Serie especial de investigación — src_000256",
+  "publisher": "Revista Umbral (ficticia)",
+  "url": "https://example.invalid/media_investigation/src_000256",
+  "publishedAt": "2025-03-07",
+  "jurisdiction": "XX-S",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

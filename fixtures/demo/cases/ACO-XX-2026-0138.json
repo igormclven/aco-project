@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0138",
+  "title": "Fondos educativos derivados a cuentas privadas en la sierra baja",
+  "caseType": "audit",
+  "jurisdiction": "XX-N",
+  "status": "final_sanction",
+  "statusDate": "2021-08-14",
+  "openedAt": "2019-06-25",
+  "actType": "embezzlement",
+  "severity": 2,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en la sierra baja. El expediente registra gravedad 2 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000005",
+    "src_000118",
+    "src_000521"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000265",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2021-08-14",
+      "sourceIds": [
+        "src_000057",
+        "src_000315"
+      ]
+    },
+    {
+      "personId": "per_000266",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2021-08-14",
+      "sourceIds": [
+        "src_000299"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

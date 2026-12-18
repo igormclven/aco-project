@@ -1,0 +1,20 @@
+{
+  "id": "rel_004311",
+  "fromId": "per_000583",
+  "toId": "org_133",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2019-03-31",
+  "endDate": "2022-03-22",
+  "summary": "Vínculo sintético (empleado/a): Arturo Villegas Cáceres — Asociación Sendero Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000550",
+    "src_000712"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

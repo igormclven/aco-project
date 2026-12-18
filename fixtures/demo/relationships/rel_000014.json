@@ -1,0 +1,20 @@
+{
+  "id": "rel_000014",
+  "fromId": "per_000804",
+  "toId": "per_000014",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2017-02-24",
+  "endDate": "2021-03-30",
+  "summary": "Vínculo sintético (vínculo documentado): Lorenzo Bermúdez Alvarado — Héctor Reguera Ureña. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000029",
+    "src_000112"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

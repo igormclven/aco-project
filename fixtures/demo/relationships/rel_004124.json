@@ -1,0 +1,19 @@
+{
+  "id": "rel_004124",
+  "fromId": "per_000055",
+  "toId": "org_130",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-08-21",
+  "summary": "Vínculo sintético (empleado/a): Samuel Madrid Madrigal — Consultora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000064",
+    "src_000235"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

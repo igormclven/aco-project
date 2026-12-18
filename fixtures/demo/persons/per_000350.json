@@ -1,0 +1,18 @@
+{
+  "id": "per_000350",
+  "fullName": "Catalina Segovia Serrano",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Catalina Segovia Serrano es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000234",
+    "src_000320"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

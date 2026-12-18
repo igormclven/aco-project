@@ -1,0 +1,20 @@
+{
+  "id": "rel_003531",
+  "fromId": "per_000696",
+  "toId": "per_000821",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2021-03-01",
+  "endDate": "2025-05-30",
+  "caseId": "ACO-XX-2026-0240",
+  "summary": "Vínculo sintético (hermano/a): Pablo Torre Arriaga — David Pastor Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000342"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

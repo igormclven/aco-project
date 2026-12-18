@@ -1,0 +1,15 @@
+{
+  "id": "src_000638",
+  "type": "sanction_registry",
+  "tier": "A",
+  "title": "Inscripción de sanción firme — src_000638",
+  "publisher": "Sistema de Registro Disciplinario",
+  "url": "https://example.invalid/sanction_registry/src_000638",
+  "publishedAt": "2023-10-13",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

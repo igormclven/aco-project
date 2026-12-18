@@ -1,0 +1,27 @@
+{
+  "id": "per_000808",
+  "fullName": "Carmen Sandoval Núñez",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Directora Financiera",
+      "organizationId": "org_090",
+      "organizationName": "Constructora Puerto Nuevo Sociedad Cooperativa",
+      "startYear": 2000
+    },
+    {
+      "title": "Tesorero Regional"
+    }
+  ],
+  "summary": "Carmen Sandoval Núñez es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Directora Financiera en Constructora Puerto Nuevo Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000119"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_000665",
+  "fromId": "per_000524",
+  "toId": "per_000774",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Fabián Isaza Caballero — Miguel Vergara Arroyo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000467"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

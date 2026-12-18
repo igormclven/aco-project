@@ -1,0 +1,17 @@
+{
+  "id": "rel_003069",
+  "fromId": "per_000862",
+  "toId": "per_000662",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Ángela Ureña Quintana — Eva Olivares Cerdán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

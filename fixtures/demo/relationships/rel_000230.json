@@ -1,0 +1,21 @@
+{
+  "id": "rel_000230",
+  "fromId": "per_000788",
+  "toId": "per_000288",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2025-08-08",
+  "caseId": "ACO-XX-2026-0149",
+  "summary": "Vínculo sintético (cónyuge): María Fontana Borrego — Rubén Alfaro Cabrera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000229",
+    "src_000624",
+    "src_000660"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

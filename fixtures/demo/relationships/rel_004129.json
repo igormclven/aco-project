@@ -1,0 +1,18 @@
+{
+  "id": "rel_004129",
+  "fromId": "per_000987",
+  "toId": "per_000492",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2017-09-05",
+  "sourceIds": [
+    "src_000018",
+    "src_000426"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002403",
+  "fromId": "per_000559",
+  "toId": "org_137",
+  "type": "political_party",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0224",
+  "summary": "Vínculo sintético (militancia política): Valentina Ureña Ponce — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000195",
+    "src_000342"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

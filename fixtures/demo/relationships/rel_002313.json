@@ -1,0 +1,18 @@
+{
+  "id": "rel_002313",
+  "fromId": "per_000154",
+  "toId": "org_079",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2023-10-06",
+  "summary": "Vínculo sintético (contratista): Arturo Cano Baquero — Consultora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000459"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

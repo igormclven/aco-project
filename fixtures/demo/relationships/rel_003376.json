@@ -1,0 +1,19 @@
+{
+  "id": "rel_003376",
+  "fromId": "per_000413",
+  "toId": "per_000188",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2014-12-29",
+  "endDate": "2018-02-08",
+  "summary": "Vínculo sintético (familiar): Diego Murillo Crespo — Lucía Pascual Suárez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000526"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

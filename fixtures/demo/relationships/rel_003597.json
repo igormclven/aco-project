@@ -1,0 +1,20 @@
+{
+  "id": "rel_003597",
+  "fromId": "per_000004",
+  "toId": "per_000641",
+  "type": "child",
+  "status": "active",
+  "startDate": "2019-02-14",
+  "caseId": "ACO-XX-2026-0003",
+  "summary": "Vínculo sintético (hijo/a): Inés Rivas Gómez — Teresa Caballero Calvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332",
+    "src_000738"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

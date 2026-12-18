@@ -1,0 +1,17 @@
+{
+  "id": "rel_002183",
+  "fromId": "per_000463",
+  "toId": "org_113",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): María Sanabria Martín — Logística Estuario Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000410"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

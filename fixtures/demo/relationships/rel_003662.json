@@ -1,0 +1,18 @@
+{
+  "id": "rel_003662",
+  "fromId": "per_000310",
+  "toId": "per_000885",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2022-10-26",
+  "summary": "Vínculo sintético (socio/a de negocio): Antonio Ávila Correa — Guillermo Santa Ponce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000150"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

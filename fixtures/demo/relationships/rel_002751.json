@@ -1,0 +1,18 @@
+{
+  "id": "rel_002751",
+  "fromId": "per_000006",
+  "toId": "per_000238",
+  "type": "co_defendant",
+  "status": "disputed",
+  "startDate": "2014-09-10",
+  "sourceIds": [
+    "src_000370",
+    "src_000430"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

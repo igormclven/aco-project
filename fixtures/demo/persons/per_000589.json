@@ -1,0 +1,26 @@
+{
+  "id": "per_000589",
+  "fullName": "Ana Paz Terán",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_019",
+      "organizationName": "Comercializadora Puerto Nuevo de XX",
+      "startYear": 2008,
+      "endYear": 2008
+    }
+  ],
+  "summary": "Ana Paz Terán es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Comercializadora Puerto Nuevo de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000104",
+    "src_000625"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

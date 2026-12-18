@@ -1,0 +1,27 @@
+{
+  "id": "per_000315",
+  "fullName": "Mateo Ávila Lugo",
+  "aliases": [
+    "La Operadora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Jefe de Gabinete",
+      "organizationId": "org_016",
+      "organizationName": "Tecnología Marisma de XX",
+      "startYear": 2008
+    }
+  ],
+  "summary": "Mateo Ávila Lugo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefe de Gabinete en Tecnología Marisma de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000330",
+    "src_000387"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

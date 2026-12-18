@@ -1,0 +1,18 @@
+{
+  "id": "rel_002316",
+  "fromId": "per_000788",
+  "toId": "org_013",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): María Fontana Borrego — Logística Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000232",
+    "src_000675"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

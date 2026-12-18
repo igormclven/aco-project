@@ -1,0 +1,19 @@
+{
+  "id": "rel_000926",
+  "fromId": "per_000873",
+  "toId": "per_000723",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2025-10-27",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (familiar): Sandra Jaramillo Ponce — Federico Ospina Rosell. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000192"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

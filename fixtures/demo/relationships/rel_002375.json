@@ -1,0 +1,19 @@
+{
+  "id": "rel_002375",
+  "fromId": "per_000067",
+  "toId": "org_047",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2024-12-27",
+  "endDate": "2026-07-14",
+  "summary": "Vínculo sintético (militancia política): Raquel Bustamante Fuentes — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000227"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

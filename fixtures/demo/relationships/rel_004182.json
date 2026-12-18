@@ -1,0 +1,19 @@
+{
+  "id": "rel_004182",
+  "fromId": "per_000660",
+  "toId": "per_000310",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2025-01-19",
+  "endDate": "2025-11-24",
+  "summary": "Vínculo sintético (progenitor/a): Manuel Gaitán Garcés — Antonio Ávila Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000278"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

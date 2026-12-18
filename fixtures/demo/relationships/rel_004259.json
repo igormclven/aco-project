@@ -1,0 +1,19 @@
+{
+  "id": "rel_004259",
+  "fromId": "per_000125",
+  "toId": "org_150",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2019-05-03",
+  "endDate": "2023-09-18",
+  "sourceIds": [
+    "src_000145",
+    "src_000749"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

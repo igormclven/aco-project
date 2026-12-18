@@ -1,0 +1,19 @@
+{
+  "id": "rel_003833",
+  "fromId": "per_000188",
+  "toId": "org_088",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-12-30",
+  "summary": "Vínculo sintético (empleado/a): Lucía Pascual Suárez — Instituto Estuario Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000110",
+    "src_000140"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

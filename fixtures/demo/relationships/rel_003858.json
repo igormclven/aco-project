@@ -1,0 +1,18 @@
+{
+  "id": "rel_003858",
+  "fromId": "per_000070",
+  "toId": "org_095",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0015",
+  "summary": "Vínculo sintético (empleado/a): Irene Rodríguez Yáñez — Distribuidora Torre del Sur Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000692"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

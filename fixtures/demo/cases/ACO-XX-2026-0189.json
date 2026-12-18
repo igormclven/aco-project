@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0189",
+  "title": "Licitación amañada de servicios de limpieza en la sierra baja",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "investigation",
+  "statusDate": "2025-11-18",
+  "openedAt": "2024-12-26",
+  "actType": "public_procurement_fraud",
+  "severity": 5,
+  "summary": "Caso sintético de auditoría sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la sierra baja. El expediente registra gravedad 5 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000217",
+    "src_000610",
+    "src_000625"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000359",
+      "role": "organizer",
+      "status": "investigation",
+      "statusDate": "2025-11-18",
+      "sourceIds": [
+        "src_000217"
+      ]
+    },
+    {
+      "personId": "per_000360",
+      "role": "perpetrator",
+      "status": "investigation",
+      "statusDate": "2025-11-18",
+      "sourceIds": [
+        "src_000098",
+        "src_000609"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

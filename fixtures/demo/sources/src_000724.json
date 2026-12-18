@@ -1,0 +1,17 @@
+{
+  "id": "src_000724",
+  "type": "other",
+  "tier": "C",
+  "title": "Entrada de archivo — src_000724",
+  "publisher": "Repositorio Documental XX",
+  "url": "https://example.invalid/other/src_000724",
+  "publishedAt": "2023-11-27",
+  "retrievedAt": "2023-12-30",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003403",
+  "fromId": "org_097",
+  "toId": "org_042",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2019-03-04",
+  "endDate": "2020-05-21",
+  "summary": "Vínculo sintético (socio/a de negocio): Coalición Horizonte (org_097) — Servicios Estuario de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000355"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

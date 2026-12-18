@@ -1,0 +1,20 @@
+{
+  "id": "rel_002923",
+  "fromId": "per_000990",
+  "toId": "per_000820",
+  "type": "other",
+  "status": "active",
+  "startDate": "2014-06-15",
+  "caseId": "ACO-XX-2026-0213",
+  "summary": "Vínculo sintético (vínculo documentado): Iván Salas Ávila — Ruth Toledo Sarmiento. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000486",
+    "src_000557"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

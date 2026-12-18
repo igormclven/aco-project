@@ -1,0 +1,17 @@
+{
+  "id": "rel_002354",
+  "fromId": "per_000813",
+  "toId": "org_057",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Ignacio Montoya Sánchez — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000370"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

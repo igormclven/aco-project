@@ -1,0 +1,20 @@
+{
+  "id": "rel_003764",
+  "fromId": "per_000574",
+  "toId": "org_024",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2012-08-05",
+  "endDate": "2016-08-02",
+  "caseId": "ACO-XX-2026-0089",
+  "summary": "Vínculo sintético (cargo designado): Luisa Dávila Cárdenas — Instituto Canal Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000229"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

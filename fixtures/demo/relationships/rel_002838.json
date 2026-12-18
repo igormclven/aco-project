@@ -1,0 +1,20 @@
+{
+  "id": "rel_002838",
+  "fromId": "per_000445",
+  "toId": "per_000720",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2013-07-23",
+  "endDate": "2017-06-26",
+  "summary": "Vínculo sintético (coimputado/a): Ricardo Tovar Toledo — Felipe Nieves Polo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000041",
+    "src_000621"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_004603",
+  "fromId": "per_000006",
+  "toId": "org_047",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2012-12-16",
+  "summary": "Vínculo sintético (militancia política): Marcela Castellanos Verdejo — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000538"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

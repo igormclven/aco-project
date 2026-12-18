@@ -1,0 +1,17 @@
+{
+  "id": "rel_002682",
+  "fromId": "per_000255",
+  "toId": "org_080",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Enrique Fernández Vidal — Corporación Bahía Blanca Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000057"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

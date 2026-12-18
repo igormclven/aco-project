@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0212",
+  "title": "Transferencias fraccionadas por asesorías en el valle interior",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2019-03-18",
+  "openedAt": "2017-12-15",
+  "actType": "money_laundering",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en el valle interior. El expediente registra gravedad 4 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000154",
+    "src_000536",
+    "src_000682"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000404",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2019-03-18",
+      "sourceIds": [
+        "src_000737"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

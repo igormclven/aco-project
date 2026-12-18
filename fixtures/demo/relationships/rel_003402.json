@@ -1,0 +1,18 @@
+{
+  "id": "rel_003402",
+  "fromId": "per_000167",
+  "toId": "per_000962",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): César Torres Guerra — Ximena Bravo Contreras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000456",
+    "src_000745"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

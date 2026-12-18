@@ -1,0 +1,17 @@
+{
+  "id": "rel_000234",
+  "fromId": "per_000883",
+  "toId": "per_000783",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Estela Palma Soto — Lorenzo Parra Dávila. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

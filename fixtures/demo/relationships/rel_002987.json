@@ -1,0 +1,18 @@
+{
+  "id": "rel_002987",
+  "fromId": "org_078",
+  "toId": "org_039",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Tecnología Bosque S.L. — Cooperativa Estuario de XX-N. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000037",
+    "src_000512"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

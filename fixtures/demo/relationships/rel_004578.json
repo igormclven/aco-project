@@ -1,0 +1,19 @@
+{
+  "id": "rel_004578",
+  "fromId": "per_000806",
+  "toId": "org_106",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-08-03",
+  "endDate": "2017-10-27",
+  "summary": "Vínculo sintético (empleado/a): Sergio Madrigal Monge — Asociación Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000370"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

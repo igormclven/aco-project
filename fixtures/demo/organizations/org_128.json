@@ -1,0 +1,17 @@
+{
+  "id": "org_128",
+  "name": "Comercializadora Sierra Verde Sociedad Cooperativa",
+  "kind": "company",
+  "jurisdiction": "XX-E",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de servicios sociales con sede en Región Este de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000068",
+    "src_000454"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

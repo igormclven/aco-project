@@ -1,0 +1,19 @@
+{
+  "id": "rel_000898",
+  "fromId": "per_000296",
+  "toId": "per_000596",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2020-01-26",
+  "endDate": "2021-07-30",
+  "summary": "Vínculo sintético (familiar): Julián Ureña Patiño — Marta Rangel Téllez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000627"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

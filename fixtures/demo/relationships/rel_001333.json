@@ -1,0 +1,18 @@
+{
+  "id": "rel_001333",
+  "fromId": "per_000383",
+  "toId": "org_058",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2016-02-18",
+  "summary": "Vínculo sintético (accionista): Rafael Silva Zapata — Fundación Molino S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000482"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

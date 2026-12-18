@@ -1,0 +1,27 @@
+{
+  "id": "per_000583",
+  "fullName": "Arturo Villegas Cáceres",
+  "aliases": [
+    "La Coordinadora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "organizationId": "org_066",
+      "organizationName": "Fondo Saltos de XX",
+      "startYear": 2005
+    }
+  ],
+  "summary": "Arturo Villegas Cáceres es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vicepresidente Ejecutivo en Fondo Saltos de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000352",
+    "src_000727"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

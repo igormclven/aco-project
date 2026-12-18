@@ -1,0 +1,24 @@
+{
+  "id": "per_000105",
+  "fullName": "Mónica Carrasco Calvo",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Concejal de Hacienda",
+      "organizationId": "org_065",
+      "organizationName": "Editorial Alameda S.C.",
+      "startYear": 2020
+    }
+  ],
+  "summary": "Mónica Carrasco Calvo es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Concejal de Hacienda en Editorial Alameda S.C.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000418"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

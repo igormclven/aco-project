@@ -1,0 +1,23 @@
+{
+  "id": "per_000455",
+  "fullName": "Roberto Pacheco Bolaños",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "startYear": 2014,
+      "endYear": 2026
+    }
+  ],
+  "summary": "Roberto Pacheco Bolaños es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000308"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

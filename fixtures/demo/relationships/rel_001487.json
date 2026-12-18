@@ -1,0 +1,18 @@
+{
+  "id": "rel_001487",
+  "fromId": "per_000489",
+  "toId": "org_064",
+  "type": "director",
+  "status": "disputed",
+  "summary": "Vínculo sintético (director/a): Claudia Vallejo Flores — Tecnología Llano Grande Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000147",
+    "src_000252"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

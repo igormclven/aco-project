@@ -1,0 +1,55 @@
+{
+  "id": "ACO-XX-2026-0001",
+  "title": "Pago de contraprestaciones por adjudicaciones en la región norte",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2023-05-31",
+  "openedAt": "2021-06-23",
+  "actType": "bribery",
+  "severity": 1,
+  "summary": "Caso sintético de materia penal sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en la región norte. El expediente registra gravedad 1 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000386",
+    "src_000560",
+    "src_000658"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000001",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2023-05-31",
+      "sourceIds": [
+        "src_000246"
+      ]
+    },
+    {
+      "personId": "per_000002",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2023-05-31",
+      "sourceIds": [
+        "src_000270"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000003",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2023-05-31",
+      "sourceIds": [
+        "src_000061",
+        "src_000114",
+        "src_000255"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

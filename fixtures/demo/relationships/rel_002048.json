@@ -1,0 +1,19 @@
+{
+  "id": "rel_002048",
+  "fromId": "per_000917",
+  "toId": "org_067",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-07-25",
+  "summary": "Vínculo sintético (empleado/a): Lucía Pérez Nieto — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000170",
+    "src_000655"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

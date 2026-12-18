@@ -1,0 +1,77 @@
+{
+  "id": "ACO-XX-2026-0120",
+  "title": "Interés oculto en sociedad adjudicataria en la sierra baja",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2024-08-15",
+  "openedAt": "2023-09-29",
+  "actType": "conflict_of_interest",
+  "severity": 1,
+  "summary": "Caso sintético de auditoría sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en la sierra baja. El expediente registra gravedad 1 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000370",
+    "src_000739"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000233",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2024-08-15",
+      "sourceIds": [
+        "src_000041",
+        "src_000742"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000234",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2024-08-15",
+      "sourceIds": [
+        "src_000006"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000235",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2024-08-15",
+      "sourceIds": [
+        "src_000374",
+        "src_000548",
+        "src_000705"
+      ]
+    },
+    {
+      "personId": "per_000236",
+      "role": "collaborator",
+      "status": "trial",
+      "statusDate": "2024-08-15",
+      "sourceIds": [
+        "src_000129",
+        "src_000158"
+      ]
+    },
+    {
+      "personId": "per_000237",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2024-08-15",
+      "sourceIds": [
+        "src_000334",
+        "src_000459"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

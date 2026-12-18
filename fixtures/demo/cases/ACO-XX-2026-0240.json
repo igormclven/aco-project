@@ -1,0 +1,46 @@
+{
+  "id": "ACO-XX-2026-0240",
+  "title": "Apropiación de partidas de infraestructura en el valle interior",
+  "caseType": "audit",
+  "jurisdiction": "XX-N",
+  "status": "final_conviction",
+  "statusDate": "2024-01-20",
+  "openedAt": "2021-03-15",
+  "actType": "embezzlement",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el valle interior. El expediente registra gravedad 3 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000045",
+    "src_000077"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000045",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2024-01-20",
+      "sourceIds": [
+        "src_000247",
+        "src_000459"
+      ]
+    },
+    {
+      "personId": "per_000022",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2024-01-20",
+      "sourceIds": [
+        "src_000316",
+        "src_000326",
+        "src_000382"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

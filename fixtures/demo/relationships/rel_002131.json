@@ -1,0 +1,19 @@
+{
+  "id": "rel_002131",
+  "fromId": "per_000418",
+  "toId": "org_068",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2013-07-27",
+  "summary": "Vínculo sintético (empleado/a): Marcela Rueda Puentes — Cooperativa Fuente Vieja S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000118",
+    "src_000587"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

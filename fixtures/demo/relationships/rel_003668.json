@@ -1,0 +1,19 @@
+{
+  "id": "rel_003668",
+  "fromId": "per_000287",
+  "toId": "per_000062",
+  "type": "child",
+  "status": "active",
+  "startDate": "2013-09-15",
+  "summary": "Vínculo sintético (hijo/a): Rodrigo Giménez Río — Eloísa Ospina Serrano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000079",
+    "src_000600"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

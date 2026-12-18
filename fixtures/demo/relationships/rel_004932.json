@@ -1,0 +1,20 @@
+{
+  "id": "rel_004932",
+  "fromId": "per_000221",
+  "toId": "per_000396",
+  "type": "co_defendant",
+  "status": "disputed",
+  "startDate": "2025-11-04",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (coimputado/a): Carlos Becerra Mota — José Trejo Esquivel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000079",
+    "src_000735"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

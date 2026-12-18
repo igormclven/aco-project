@@ -1,0 +1,19 @@
+{
+  "id": "rel_003036",
+  "fromId": "per_000332",
+  "toId": "org_132",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Rosa Rodríguez Calvo — Cooperativa Valle Norte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000273",
+    "src_000610",
+    "src_000626"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

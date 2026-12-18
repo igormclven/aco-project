@@ -1,0 +1,29 @@
+{
+  "id": "per_000520",
+  "fullName": "Manuel Iturbe Río",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Concejal de Hacienda",
+      "organizationId": "org_091",
+      "organizationName": "Transportes Faro Sociedad Anónima",
+      "startYear": 2004
+    },
+    {
+      "title": "Coordinador de Licencias",
+      "organizationId": "org_064",
+      "organizationName": "Tecnología Llano Grande Ciudadana"
+    }
+  ],
+  "summary": "Manuel Iturbe Río es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Concejal de Hacienda en Transportes Faro Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000666"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

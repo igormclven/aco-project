@@ -1,0 +1,17 @@
+{
+  "id": "per_000036",
+  "fullName": "Fernanda Jaramillo Isaza",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [],
+  "summary": "Fernanda Jaramillo Isaza es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000721"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

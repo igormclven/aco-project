@@ -1,0 +1,20 @@
+{
+  "id": "rel_002645",
+  "fromId": "per_000249",
+  "toId": "org_099",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2024-03-10",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0023",
+  "summary": "Vínculo sintético (cargo designado): Rubén Marín Linares — Grupo Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000028"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

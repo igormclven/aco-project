@@ -1,0 +1,19 @@
+{
+  "id": "rel_003384",
+  "fromId": "per_000730",
+  "toId": "org_005",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2019-07-30",
+  "endDate": "2022-08-22",
+  "summary": "Vínculo sintético (empleado/a): Florencia Claros Losada — Inversora Saltos de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000697"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

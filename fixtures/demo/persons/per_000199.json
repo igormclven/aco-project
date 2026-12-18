@@ -1,0 +1,32 @@
+{
+  "id": "per_000199",
+  "fullName": "Rosa Segura Carvajal",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Auditor Interno",
+      "organizationId": "org_094",
+      "organizationName": "Corporación Monte Claro Ciudadana",
+      "startYear": 2013,
+      "endYear": 2017
+    },
+    {
+      "title": "Regidor Municipal",
+      "organizationId": "org_016",
+      "organizationName": "Tecnología Marisma de XX",
+      "startYear": 2010
+    }
+  ],
+  "summary": "Rosa Segura Carvajal es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Auditor Interno en Corporación Monte Claro Ciudadana. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000066",
+    "src_000231"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

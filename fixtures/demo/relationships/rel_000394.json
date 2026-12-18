@@ -1,0 +1,19 @@
+{
+  "id": "rel_000394",
+  "fromId": "per_000004",
+  "toId": "per_000184",
+  "type": "parent",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0003",
+  "summary": "Vínculo sintético (progenitor/a): Inés Rivas Gómez — Emilia Cifuentes Linares. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000626",
+    "src_000690"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001772",
+  "fromId": "per_000164",
+  "toId": "org_064",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-08-26",
+  "summary": "Vínculo sintético (empleado/a): Mario Rojas Nieves — Tecnología Llano Grande Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000387"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

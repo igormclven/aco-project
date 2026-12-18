@@ -1,0 +1,20 @@
+{
+  "id": "rel_003042",
+  "fromId": "org_082",
+  "toId": "org_050",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2015-08-04",
+  "endDate": "2019-02-07",
+  "summary": "Vínculo sintético (vínculo documentado): Transportes Faro de XX — Logística Torre del Sur S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000237",
+    "src_000306"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

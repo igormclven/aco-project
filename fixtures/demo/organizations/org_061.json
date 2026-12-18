@@ -1,0 +1,16 @@
+{
+  "id": "org_061",
+  "name": "Constructora Monte Claro S.L.",
+  "kind": "company",
+  "jurisdiction": "XX-C",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de servicios sociales con sede en Distrito Central de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000696"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

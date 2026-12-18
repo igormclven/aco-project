@@ -1,0 +1,18 @@
+{
+  "id": "rel_003838",
+  "fromId": "per_000638",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Arturo Pérez Maldonado — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000350",
+    "src_000557"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

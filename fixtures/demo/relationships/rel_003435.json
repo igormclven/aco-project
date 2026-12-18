@@ -1,0 +1,19 @@
+{
+  "id": "rel_003435",
+  "fromId": "per_000291",
+  "toId": "per_000691",
+  "type": "child",
+  "status": "active",
+  "startDate": "2016-10-11",
+  "summary": "Vínculo sintético (hijo/a): Lucía Oliva Mesa — Verónica Salinas Domínguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000188",
+    "src_000395"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

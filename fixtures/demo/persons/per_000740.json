@@ -1,0 +1,26 @@
+{
+  "id": "per_000740",
+  "fullName": "Amalia Henríquez Vásquez",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_129",
+      "organizationName": "Cooperativa Prado Sol de XX-E",
+      "startYear": 2010
+    }
+  ],
+  "summary": "Amalia Henríquez Vásquez es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Asesor de Gabinete en Cooperativa Prado Sol de XX-E. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000013",
+    "src_000170",
+    "src_000740"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

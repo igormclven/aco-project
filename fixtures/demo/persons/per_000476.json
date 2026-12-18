@@ -1,0 +1,17 @@
+{
+  "id": "per_000476",
+  "fullName": "Roberto Carrillo Escudero",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Roberto Carrillo Escudero es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000646"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

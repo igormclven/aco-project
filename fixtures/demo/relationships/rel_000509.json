@@ -1,0 +1,20 @@
+{
+  "id": "rel_000509",
+  "fromId": "per_000790",
+  "toId": "per_000015",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2019-12-16",
+  "endDate": "2022-04-12",
+  "summary": "Vínculo sintético (progenitor/a): Ignacio Montoya Puentes — Eduardo Roldán Castañeda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000073",
+    "src_000140"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

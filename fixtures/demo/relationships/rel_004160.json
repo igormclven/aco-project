@@ -1,0 +1,20 @@
+{
+  "id": "rel_004160",
+  "fromId": "per_000013",
+  "toId": "org_138",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2016-09-16",
+  "endDate": "2020-08-24",
+  "summary": "Vínculo sintético (cargo designado): Sandra Rangel Galindo — Logística Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000467",
+    "src_000571"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

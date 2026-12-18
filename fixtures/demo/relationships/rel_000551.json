@@ -1,0 +1,19 @@
+{
+  "id": "rel_000551",
+  "fromId": "per_000962",
+  "toId": "per_000667",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2012-10-16",
+  "caseId": "ACO-XX-2026-0077",
+  "summary": "Vínculo sintético (progenitor/a): Ximena Bravo Contreras — Sergio Cedano Cervantes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000087"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

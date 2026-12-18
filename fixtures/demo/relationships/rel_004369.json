@@ -1,0 +1,18 @@
+{
+  "id": "rel_004369",
+  "fromId": "per_000432",
+  "toId": "per_000407",
+  "type": "relative",
+  "status": "disputed",
+  "summary": "Vínculo sintético (familiar): Eloísa Cossío Amaya — Victoria Portillo Diez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000182",
+    "src_000468"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001216",
+  "fromId": "org_015",
+  "toId": "org_091",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2017-10-14",
+  "summary": "Vínculo sintético (socio/a de negocio): Holding Faro S.L. — Transportes Faro Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000077",
+    "src_000241"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

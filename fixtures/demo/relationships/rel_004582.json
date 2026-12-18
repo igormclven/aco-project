@@ -1,0 +1,20 @@
+{
+  "id": "rel_004582",
+  "fromId": "per_000630",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2023-08-16",
+  "caseId": "ACO-XX-2026-0183",
+  "summary": "Vínculo sintético (militancia política): Martín Ocaña Zorrilla — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000065",
+    "src_000691"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

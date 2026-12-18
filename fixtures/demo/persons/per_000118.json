@@ -1,0 +1,31 @@
+{
+  "id": "per_000118",
+  "fullName": "Mónica Gaitán Salazar",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Coordinador de Licencias",
+      "organizationId": "org_007",
+      "organizationName": "Alianza por el Distrito"
+    },
+    {
+      "title": "Delegado de Distrito",
+      "organizationId": "org_080",
+      "organizationName": "Corporación Bahía Blanca Sociedad Cooperativa",
+      "startYear": 2004
+    }
+  ],
+  "summary": "Mónica Gaitán Salazar es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Coordinador de Licencias en Alianza por el Distrito. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000070",
+    "src_000593",
+    "src_000631"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

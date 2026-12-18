@@ -1,0 +1,42 @@
+{
+  "id": "ACO-XX-2026-0065",
+  "title": "Votación sobre contrato de empresa familiar en el distrito central",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2020-11-21",
+  "openedAt": "2017-06-23",
+  "actType": "conflict_of_interest",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000431"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000068",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2020-11-21",
+      "sourceIds": [
+        "src_000358"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000139",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2020-11-21",
+      "sourceIds": [
+        "src_000182"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

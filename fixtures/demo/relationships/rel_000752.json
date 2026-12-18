@@ -1,0 +1,18 @@
+{
+  "id": "rel_000752",
+  "fromId": "per_000446",
+  "toId": "per_000821",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2014-04-22",
+  "summary": "Vínculo sintético (hermano/a): Gabriel Reyes Jiménez — David Pastor Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000319"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

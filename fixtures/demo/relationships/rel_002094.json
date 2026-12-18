@@ -1,0 +1,18 @@
+{
+  "id": "rel_002094",
+  "fromId": "per_000459",
+  "toId": "org_009",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2020-04-22",
+  "sourceIds": [
+    "src_000385",
+    "src_000520"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

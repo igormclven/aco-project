@@ -1,0 +1,17 @@
+{
+  "id": "rel_004697",
+  "fromId": "per_000096",
+  "toId": "org_121",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Mario Escudero Madrigal — Energía Canal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000366"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001163",
+  "fromId": "per_000077",
+  "toId": "per_000127",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2012-04-02",
+  "summary": "Vínculo sintético (socio/a de negocio): Pilar Gaitán Campillo — Patricia Sáenz Londoño. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000381"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

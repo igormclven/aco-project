@@ -1,0 +1,18 @@
+{
+  "id": "rel_001238",
+  "fromId": "per_000819",
+  "toId": "per_000594",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2018-09-08",
+  "summary": "Vínculo sintético (socio/a de negocio): Eloísa Fonseca Bolaños — Arturo Oliva Lasso. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000325"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

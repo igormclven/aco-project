@@ -1,0 +1,17 @@
+{
+  "id": "rel_000863",
+  "fromId": "per_000467",
+  "toId": "per_000292",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Andrea Sabater Cifuentes — Fabián Terán Rocha. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

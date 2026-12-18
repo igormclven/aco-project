@@ -1,0 +1,19 @@
+{
+  "id": "rel_000215",
+  "fromId": "per_000395",
+  "toId": "per_000545",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2020-03-01",
+  "summary": "Vínculo sintético (cónyuge): Pedro Uribe Márquez — Alejandra Valle Albornoz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000291",
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

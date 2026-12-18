@@ -1,0 +1,19 @@
+{
+  "id": "rel_004785",
+  "fromId": "per_000837",
+  "toId": "per_000737",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2019-12-03",
+  "summary": "Vínculo sintético (progenitor/a): Susana Gallardo Cuadrado — Felipe Tapia Coronado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000487",
+    "src_000539"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

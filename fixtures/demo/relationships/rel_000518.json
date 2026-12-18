@@ -1,0 +1,18 @@
+{
+  "id": "rel_000518",
+  "fromId": "per_000231",
+  "toId": "per_000756",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2025-12-14",
+  "summary": "Vínculo sintético (progenitor/a): Rafael Ruiz Alarcón — Martín Isaza Lerma. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000306"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

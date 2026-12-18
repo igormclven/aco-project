@@ -1,0 +1,17 @@
+{
+  "id": "rel_000600",
+  "fromId": "per_000375",
+  "toId": "per_000175",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Ignacio Colmenares Redondo — Simón Cerdán Arroyo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000145"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

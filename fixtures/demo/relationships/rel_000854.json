@@ -1,0 +1,19 @@
+{
+  "id": "rel_000854",
+  "fromId": "per_000337",
+  "toId": "per_000512",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2020-07-21",
+  "caseId": "ACO-XX-2026-0179",
+  "summary": "Vínculo sintético (hermano/a): Fernando Oliva Ayala — Natalia Hernández Matos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000067"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000070",
+  "fromId": "per_000860",
+  "toId": "per_000070",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2024-02-02",
+  "caseId": "ACO-XX-2026-0029",
+  "summary": "Vínculo sintético (hermano/a): Josefina Madrid Velasco — Irene Rodríguez Yáñez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000441",
+    "src_000681"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

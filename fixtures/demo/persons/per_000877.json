@@ -1,0 +1,27 @@
+{
+  "id": "per_000877",
+  "fullName": "Julia Casado Silva",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Responsable de Adjudicaciones",
+      "startYear": 2018
+    },
+    {
+      "title": "Concejal de Hacienda",
+      "startYear": 2017
+    }
+  ],
+  "summary": "Julia Casado Silva es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Responsable de Adjudicaciones. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000117",
+    "src_000505"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

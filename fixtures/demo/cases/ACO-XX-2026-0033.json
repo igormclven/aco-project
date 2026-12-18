@@ -1,0 +1,53 @@
+{
+  "id": "ACO-XX-2026-0033",
+  "title": "Sobornos en licitación de obra pública en el valle interior",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2019-05-08",
+  "openedAt": "2016-11-19",
+  "actType": "bribery",
+  "severity": 4,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el valle interior. El expediente registra gravedad 4 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000372"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000077",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2019-05-08",
+      "sourceIds": [
+        "src_000042",
+        "src_000265"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000078",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2019-05-08",
+      "sourceIds": [
+        "src_000269"
+      ]
+    },
+    {
+      "personId": "per_000061",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2018-07-31",
+      "sourceIds": [
+        "src_000146"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

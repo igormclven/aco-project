@@ -1,0 +1,19 @@
+{
+  "id": "rel_004137",
+  "fromId": "per_000744",
+  "toId": "org_019",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2019-07-20",
+  "endDate": "2020-12-15",
+  "summary": "Vínculo sintético (empleado/a): Marcela Cabrera Manrique — Comercializadora Puerto Nuevo de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000549"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

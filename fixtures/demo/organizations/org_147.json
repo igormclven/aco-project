@@ -1,0 +1,17 @@
+{
+  "id": "org_147",
+  "name": "Frente Ciudadano Claro (org_147)",
+  "kind": "political_party",
+  "jurisdiction": "XX-S",
+  "summary": "Organización sintética ficticia (partido político) del ámbito de consultoría con sede en Región Sur de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000070",
+    "src_000464"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_004921",
+  "fromId": "per_000459",
+  "toId": "org_109",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Francisco Iriarte Barrantes — Consultora Fuente Vieja de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000418",
+    "src_000616"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

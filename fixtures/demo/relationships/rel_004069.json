@@ -1,0 +1,22 @@
+{
+  "id": "rel_004069",
+  "fromId": "per_000815",
+  "toId": "org_065",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2020-04-26",
+  "endDate": "2023-12-22",
+  "caseId": "ACO-XX-2026-0130",
+  "summary": "Vínculo sintético (empleado/a): Amalia Nava Monroy — Editorial Alameda S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000164",
+    "src_000352",
+    "src_000401"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

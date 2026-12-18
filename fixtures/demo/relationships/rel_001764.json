@@ -1,0 +1,19 @@
+{
+  "id": "rel_001764",
+  "fromId": "per_000989",
+  "toId": "org_069",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-03-15",
+  "caseId": "ACO-XX-2026-0234",
+  "summary": "Vínculo sintético (empleado/a): Víctor Zavala Cordero — Constructora Monte Claro de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000595"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

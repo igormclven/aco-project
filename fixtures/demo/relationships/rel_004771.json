@@ -1,0 +1,19 @@
+{
+  "id": "rel_004771",
+  "fromId": "per_000029",
+  "toId": "per_000504",
+  "type": "child",
+  "status": "active",
+  "startDate": "2025-12-11",
+  "summary": "Vínculo sintético (hijo/a): José Escudero Lira — Héctor Hidalgo Pascual. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000227",
+    "src_000666"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

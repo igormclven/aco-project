@@ -1,0 +1,20 @@
+{
+  "id": "rel_002640",
+  "fromId": "per_000397",
+  "toId": "per_000847",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2023-12-26",
+  "endDate": "2026-03-08",
+  "summary": "Vínculo sintético (equipo de campaña): Rodrigo Ayala Segura — Eugenia Zamora Isaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000321",
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "ACO-XX-2026-0013",
+  "title": "Sociedades interpuestas en el exterior en el distrito central",
+  "caseType": "administrative",
+  "jurisdiction": "XX-S",
+  "status": "charges",
+  "statusDate": "2026-08-16",
+  "openedAt": "2026-02-01",
+  "actType": "asset_concealment",
+  "severity": 1,
+  "summary": "Caso sintético de materia administrativa sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el distrito central. El expediente registra gravedad 1 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000065",
+    "src_000209",
+    "src_000716"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000035",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2026-08-16",
+      "sourceIds": [
+        "src_000450"
+      ]
+    },
+    {
+      "personId": "per_000036",
+      "role": "beneficiary",
+      "status": "dismissed",
+      "statusDate": "2026-02-19",
+      "sourceIds": [
+        "src_000160"
+      ]
+    },
+    {
+      "personId": "per_000037",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2026-08-16",
+      "sourceIds": [
+        "src_000066",
+        "src_000172"
+      ]
+    },
+    {
+      "personId": "per_000038",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2026-08-16",
+      "sourceIds": [
+        "src_000226",
+        "src_000391",
+        "src_000564"
+      ]
+    },
+    {
+      "personId": "per_000039",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2026-08-16",
+      "sourceIds": [
+        "src_000107"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000772",
+  "fromId": "per_000362",
+  "toId": "per_000937",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2020-01-26",
+  "caseId": "ACO-XX-2026-0190",
+  "summary": "Vínculo sintético (hermano/a): Carlos Iriarte Castellanos — Carla Zúñiga Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000417"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

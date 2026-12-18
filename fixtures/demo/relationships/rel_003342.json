@@ -1,0 +1,18 @@
+{
+  "id": "rel_003342",
+  "fromId": "per_000604",
+  "toId": "per_000004",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2017-10-15",
+  "summary": "Vínculo sintético (progenitor/a): Pablo Rivas Somoza — Inés Rivas Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000556"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

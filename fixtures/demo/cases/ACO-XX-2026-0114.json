@@ -1,0 +1,56 @@
+{
+  "id": "ACO-XX-2026-0114",
+  "title": "Sociedades interpuestas en el exterior en la costa sur",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2025-03-21",
+  "openedAt": "2023-10-04",
+  "actType": "asset_concealment",
+  "severity": 5,
+  "summary": "Caso sintético de materia penal sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en la costa sur. El expediente registra gravedad 5 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000240",
+    "src_000337"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000220",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2025-03-21",
+      "sourceIds": [
+        "src_000486",
+        "src_000567"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000221",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2025-03-21",
+      "sourceIds": [
+        "src_000156",
+        "src_000445"
+      ]
+    },
+    {
+      "personId": "per_000222",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2025-03-21",
+      "sourceIds": [
+        "src_000118",
+        "src_000536",
+        "src_000723"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

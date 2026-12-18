@@ -1,0 +1,20 @@
+{
+  "id": "rel_002813",
+  "fromId": "per_000009",
+  "toId": "per_000386",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2020-05-23",
+  "endDate": "2022-10-24",
+  "summary": "Vínculo sintético (coimputado/a): Jorge Valencia Prieto — Raúl Rey Arenas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000684",
+    "src_000741"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_003565",
+  "fromId": "per_000737",
+  "toId": "org_037",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-02-19",
+  "summary": "Vínculo sintético (empleado/a): Felipe Tapia Coronado — Frente Ciudadano Claro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000152"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

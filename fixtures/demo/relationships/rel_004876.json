@@ -1,0 +1,20 @@
+{
+  "id": "rel_004876",
+  "fromId": "per_000587",
+  "toId": "org_087",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2021-08-20",
+  "endDate": "2022-02-15",
+  "caseId": "ACO-XX-2026-0232",
+  "summary": "Vínculo sintético (vínculo documentado): Verónica Solano Salgado — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000545"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

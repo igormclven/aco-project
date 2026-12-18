@@ -1,0 +1,20 @@
+{
+  "id": "per_000465",
+  "fullName": "Rosa Ávila Bermúdez",
+  "aliases": [
+    "La Asesora"
+  ],
+  "jurisdiction": "XX-S",
+  "publicRoles": [],
+  "summary": "Rosa Ávila Bermúdez es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000072",
+    "src_000311"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

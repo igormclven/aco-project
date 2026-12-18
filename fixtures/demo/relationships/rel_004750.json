@@ -1,0 +1,19 @@
+{
+  "id": "rel_004750",
+  "fromId": "per_000213",
+  "toId": "org_138",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-01-01",
+  "endDate": "2020-08-12",
+  "summary": "Vínculo sintético (empleado/a): Dolores Vega Angulo — Logística Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000342"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

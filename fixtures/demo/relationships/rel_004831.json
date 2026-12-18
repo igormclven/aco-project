@@ -1,0 +1,17 @@
+{
+  "id": "rel_004831",
+  "fromId": "per_000816",
+  "toId": "per_000091",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Gonzalo Madrid Esquivel — Isabel Plaza Barrios. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000746"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_004488",
+  "fromId": "per_000872",
+  "toId": "org_047",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2015-03-27",
+  "summary": "Vínculo sintético (militancia política): Emilio Prieto Becerra — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000229",
+    "src_000540"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

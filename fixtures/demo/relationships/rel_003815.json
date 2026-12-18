@@ -1,0 +1,20 @@
+{
+  "id": "rel_003815",
+  "fromId": "per_000685",
+  "toId": "per_000535",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2023-01-30",
+  "endDate": "2024-11-04",
+  "summary": "Vínculo sintético (cónyuge): Ricardo Urbina Grau — Diego Santa Vera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000322",
+    "src_000527"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

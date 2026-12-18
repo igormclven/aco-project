@@ -1,0 +1,55 @@
+{
+  "id": "ACO-XX-2026-0060",
+  "title": "Facturación simulada de servicios en el distrito central",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2026-03-17",
+  "openedAt": "2024-12-26",
+  "actType": "money_laundering",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en el distrito central. El expediente registra gravedad 4 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000458"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000128",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2026-03-17",
+      "sourceIds": [
+        "src_000163",
+        "src_000202",
+        "src_000700"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000129",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2026-03-17",
+      "sourceIds": [
+        "src_000456",
+        "src_000507"
+      ]
+    },
+    {
+      "personId": "per_000130",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2026-03-17",
+      "sourceIds": [
+        "src_000004",
+        "src_000449"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

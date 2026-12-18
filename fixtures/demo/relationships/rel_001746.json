@@ -1,0 +1,20 @@
+{
+  "id": "rel_001746",
+  "fromId": "per_000032",
+  "toId": "org_057",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-02-11",
+  "caseId": "ACO-XX-2026-0086",
+  "summary": "Vínculo sintético (empleado/a): Fernanda Alvarado Lobo — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000501",
+    "src_000559"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

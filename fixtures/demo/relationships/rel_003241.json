@@ -1,0 +1,18 @@
+{
+  "id": "rel_003241",
+  "fromId": "per_000576",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Raúl Almendros Galindo — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000306",
+    "src_000381"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

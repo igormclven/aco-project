@@ -1,0 +1,19 @@
+{
+  "id": "rel_003692",
+  "fromId": "per_000539",
+  "toId": "org_114",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-08-20",
+  "endDate": "2020-12-20",
+  "summary": "Vínculo sintético (empleado/a): Clara Becerra Mesa — Consultora Sendero Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000138"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

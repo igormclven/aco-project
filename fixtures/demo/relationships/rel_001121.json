@@ -1,0 +1,17 @@
+{
+  "id": "rel_001121",
+  "fromId": "per_000262",
+  "toId": "per_000937",
+  "type": "business_partner",
+  "status": "disputed",
+  "summary": "Vínculo sintético (socio/a de negocio): Yolanda Borbón Montalvo — Carla Zúñiga Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000317"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

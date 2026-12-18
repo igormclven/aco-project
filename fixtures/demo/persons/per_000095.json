@@ -1,0 +1,19 @@
+{
+  "id": "per_000095",
+  "fullName": "Fernando Mota Domingo",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Fernando Mota Domingo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000410",
+    "src_000412",
+    "src_000741"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

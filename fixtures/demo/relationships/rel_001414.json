@@ -1,0 +1,21 @@
+{
+  "id": "rel_001414",
+  "fromId": "org_072",
+  "toId": "org_128",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2025-01-10",
+  "endDate": "2026-07-08",
+  "summary": "Vínculo sintético (accionista): Consultora Costa Azul de XX-S — Comercializadora Sierra Verde Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000003",
+    "src_000135",
+    "src_000209"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

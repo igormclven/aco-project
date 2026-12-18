@@ -1,0 +1,30 @@
+{
+  "id": "per_000169",
+  "fullName": "Martín Nieto Fajardo",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Jefa de Compras",
+      "organizationId": "org_103",
+      "organizationName": "Grupo Nieve Alta S.L.",
+      "startYear": 2009
+    },
+    {
+      "title": "Vicepresidente Ejecutivo",
+      "organizationId": "org_082",
+      "organizationName": "Transportes Faro de XX",
+      "startYear": 2011
+    }
+  ],
+  "summary": "Martín Nieto Fajardo es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefa de Compras en Grupo Nieve Alta S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000540"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

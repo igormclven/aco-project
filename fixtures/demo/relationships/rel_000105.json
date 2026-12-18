@@ -1,0 +1,18 @@
+{
+  "id": "rel_000105",
+  "fromId": "per_000895",
+  "toId": "per_000105",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2018-07-16",
+  "summary": "Vínculo sintético (hermano/a): Gonzalo Mota Giménez — Mónica Carrasco Calvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000340"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

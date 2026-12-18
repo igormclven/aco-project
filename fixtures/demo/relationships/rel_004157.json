@@ -1,0 +1,20 @@
+{
+  "id": "rel_004157",
+  "fromId": "per_000021",
+  "toId": "org_096",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-11-27",
+  "summary": "Vínculo sintético (empleado/a): César Santiago Calvo — Transportes Torre del Sur de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000422",
+    "src_000492",
+    "src_000726"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

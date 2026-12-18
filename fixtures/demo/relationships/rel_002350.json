@@ -1,0 +1,19 @@
+{
+  "id": "rel_002350",
+  "fromId": "per_000809",
+  "toId": "org_067",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2016-03-08",
+  "endDate": "2018-11-06",
+  "summary": "Vínculo sintético (militancia política): Ruth Valero Matos — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000199"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

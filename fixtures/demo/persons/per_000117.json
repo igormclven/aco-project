@@ -1,0 +1,25 @@
+{
+  "id": "per_000117",
+  "fullName": "Lidia Restrepo Valle",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Auditor Interno",
+      "organizationId": "org_040",
+      "organizationName": "Fundación Ribera Ltda.",
+      "startYear": 2008,
+      "endYear": 2015
+    }
+  ],
+  "summary": "Lidia Restrepo Valle es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Auditor Interno en Fundación Ribera Ltda.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000559"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

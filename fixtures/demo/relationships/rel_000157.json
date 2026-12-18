@@ -1,0 +1,17 @@
+{
+  "id": "rel_000157",
+  "fromId": "per_000967",
+  "toId": "per_000157",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Margarita Barrantes Camacho — Hugo Gómez Flores. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000386"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

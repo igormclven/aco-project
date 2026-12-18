@@ -1,0 +1,20 @@
+{
+  "id": "rel_001385",
+  "fromId": "per_000381",
+  "toId": "org_031",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2024-03-18",
+  "caseId": "ACO-XX-2026-0062",
+  "summary": "Vínculo sintético (accionista): Lucas Restrepo Mesa — Asociación Colina Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266",
+    "src_000301"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

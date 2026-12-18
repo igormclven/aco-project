@@ -1,0 +1,17 @@
+{
+  "id": "rel_000931",
+  "fromId": "per_000298",
+  "toId": "per_000748",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Fernando Claros Reguera — Esteban Betancourt Valero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000586"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

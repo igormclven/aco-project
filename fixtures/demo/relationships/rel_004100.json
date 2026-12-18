@@ -1,0 +1,19 @@
+{
+  "id": "rel_004100",
+  "fromId": "org_051",
+  "toId": "org_097",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2012-05-02",
+  "summary": "Vínculo sintético (contratista): Instituto Torre del Sur S.L. — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000282",
+    "src_000702"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

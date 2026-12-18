@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0101",
+  "title": "Sobreprecios en contrato de equipamiento en la región norte",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "dismissed",
+  "statusDate": "2025-11-23",
+  "openedAt": "2024-04-27",
+  "actType": "public_procurement_fraud",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la región norte. El expediente registra gravedad 3 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000130",
+    "src_000532",
+    "src_000639"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000197",
+      "role": "beneficiary",
+      "status": "dismissed",
+      "statusDate": "2025-11-23",
+      "sourceIds": [
+        "src_000437",
+        "src_000606"
+      ]
+    },
+    {
+      "personId": "per_000198",
+      "role": "organizer",
+      "status": "dismissed",
+      "statusDate": "2025-11-23",
+      "sourceIds": [
+        "src_000098"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

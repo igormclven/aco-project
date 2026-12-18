@@ -1,0 +1,19 @@
+{
+  "id": "rel_000690",
+  "fromId": "per_000240",
+  "toId": "per_000290",
+  "type": "child",
+  "status": "active",
+  "startDate": "2020-02-03",
+  "summary": "Vínculo sintético (hijo/a): Sebastián León Cobos — Tomás Velasco Sabater. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000279",
+    "src_000698"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0192",
+  "title": "Presión sobre funcionarios de mesa en la costa sur",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2026-01-19",
+  "openedAt": "2025-01-13",
+  "actType": "influence_peddling",
+  "severity": 2,
+  "summary": "Caso sintético de materia disciplinaria sobre tráfico de influencias: intermediación indebida para obtener decisiones favorables de autoridad en la costa sur. El expediente registra gravedad 2 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000095",
+    "src_000516"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000368",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2026-01-19",
+      "sourceIds": [
+        "src_000089",
+        "src_000148",
+        "src_000244"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000369",
+      "role": "collaborator",
+      "status": "trial",
+      "statusDate": "2026-01-19",
+      "sourceIds": [
+        "src_000081"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

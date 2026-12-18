@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0245",
+  "title": "Participación en licitación de firma vinculada en el valle interior",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2023-07-21",
+  "openedAt": "2020-02-21",
+  "actType": "conflict_of_interest",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el valle interior. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000576"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000456",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2023-07-21",
+      "sourceIds": [
+        "src_000022",
+        "src_000053"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000457",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2023-07-21",
+      "sourceIds": [
+        "src_000112",
+        "src_000472"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_001640",
+  "fromId": "per_000007",
+  "toId": "org_107",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2025-08-30",
+  "caseId": "ACO-XX-2026-0004",
+  "summary": "Vínculo sintético (empleado/a): Nora Parra Carrillo — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000620",
+    "src_000647"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

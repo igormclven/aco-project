@@ -1,0 +1,19 @@
+{
+  "id": "rel_000113",
+  "fromId": "per_000903",
+  "toId": "per_000113",
+  "type": "co_defendant",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0054",
+  "summary": "Vínculo sintético (coimputado/a): Elena Sevilla Vives — Rodrigo Somoza Herrera. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000259",
+    "src_000392"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

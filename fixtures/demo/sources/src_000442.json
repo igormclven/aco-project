@@ -1,0 +1,16 @@
+{
+  "id": "src_000442",
+  "type": "media",
+  "tier": "B",
+  "title": "Nota informativa — src_000442",
+  "publisher": "Diario Vespertino Ficticio",
+  "url": "https://example.invalid/media/src_000442",
+  "publishedAt": "2021-06-03",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

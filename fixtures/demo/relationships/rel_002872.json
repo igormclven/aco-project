@@ -1,0 +1,18 @@
+{
+  "id": "rel_002872",
+  "fromId": "per_000183",
+  "toId": "per_000058",
+  "type": "other",
+  "status": "active",
+  "startDate": "2016-03-20",
+  "summary": "Vínculo sintético (vínculo documentado): Jorge Madrigal Vergara — Bruno Rivera Segura. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000407"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

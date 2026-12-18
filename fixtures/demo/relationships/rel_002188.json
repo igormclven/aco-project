@@ -1,0 +1,18 @@
+{
+  "id": "rel_002188",
+  "fromId": "per_000073",
+  "toId": "org_123",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Joaquín Sandoval Maldonado — Servicios Fuente Vieja Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000531",
+    "src_000615"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

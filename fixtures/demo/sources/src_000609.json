@@ -1,0 +1,17 @@
+{
+  "id": "src_000609",
+  "type": "official_gazette",
+  "tier": "A",
+  "title": "Anuncio de licitación — src_000609",
+  "publisher": "Gaceta Oficial de XX (ficticia)",
+  "url": "https://example.invalid/official_gazette/src_000609",
+  "publishedAt": "2020-02-02",
+  "retrievedAt": "2020-02-02",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

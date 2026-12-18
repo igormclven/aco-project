@@ -1,0 +1,20 @@
+{
+  "id": "rel_002570",
+  "fromId": "per_000389",
+  "toId": "per_000214",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2012-08-31",
+  "endDate": "2015-03-17",
+  "summary": "Vínculo sintético (equipo de campaña): Emilia Vera Franco — Manuela Castellanos Zorrilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000321",
+    "src_000670"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

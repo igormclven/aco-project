@@ -1,0 +1,18 @@
+{
+  "id": "rel_000682",
+  "fromId": "per_000741",
+  "toId": "per_000091",
+  "type": "child",
+  "status": "active",
+  "startDate": "2015-07-31",
+  "summary": "Vínculo sintético (hijo/a): Silvia Guzmán Miranda — Isabel Plaza Barrios. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000020"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

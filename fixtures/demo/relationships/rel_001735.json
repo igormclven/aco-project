@@ -1,0 +1,20 @@
+{
+  "id": "rel_001735",
+  "fromId": "per_000908",
+  "toId": "org_108",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-05-16",
+  "caseId": "ACO-XX-2026-0230",
+  "summary": "Vínculo sintético (empleado/a): Ángela Pascual Aragón — Consultora Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000059",
+    "src_000505"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

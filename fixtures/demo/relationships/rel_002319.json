@@ -1,0 +1,20 @@
+{
+  "id": "rel_002319",
+  "fromId": "per_000986",
+  "toId": "org_141",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2018-06-13",
+  "endDate": "2019-07-01",
+  "summary": "Vínculo sintético (contratista): Lucas Montero Solís — Editorial Molino Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000347",
+    "src_000584"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

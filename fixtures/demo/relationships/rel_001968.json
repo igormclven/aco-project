@@ -1,0 +1,20 @@
+{
+  "id": "rel_001968",
+  "fromId": "per_000033",
+  "toId": "org_083",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2024-12-03",
+  "caseId": "ACO-XX-2026-0170",
+  "summary": "Vínculo sintético (empleado/a): Ricardo Chacón Tovar — Consultora Valle Norte S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000188",
+    "src_000326"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

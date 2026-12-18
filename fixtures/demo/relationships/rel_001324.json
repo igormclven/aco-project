@@ -1,0 +1,19 @@
+{
+  "id": "rel_001324",
+  "fromId": "per_000556",
+  "toId": "per_000706",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2025-08-26",
+  "summary": "Vínculo sintético (socio/a de negocio): Rosario Cuadrado Ramos — Martín Palma Vallejo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000238",
+    "src_000545"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

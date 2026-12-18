@@ -1,0 +1,18 @@
+{
+  "id": "rel_001545",
+  "fromId": "per_000585",
+  "toId": "org_035",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Guillermo Prieto Vidal — Inversora Colina S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000641",
+    "src_000680"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

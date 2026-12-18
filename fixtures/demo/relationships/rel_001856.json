@@ -1,0 +1,19 @@
+{
+  "id": "rel_001856",
+  "fromId": "per_000424",
+  "toId": "org_099",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-06-06",
+  "summary": "Vínculo sintético (empleado/a): Susana Rey Torre — Grupo Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000050",
+    "src_000263"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

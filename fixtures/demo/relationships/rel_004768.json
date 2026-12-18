@@ -1,0 +1,17 @@
+{
+  "id": "rel_004768",
+  "fromId": "per_000428",
+  "toId": "org_078",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Fernando Castillo Paz — Tecnología Bosque S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000358"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000084",
+  "fromId": "per_000874",
+  "toId": "per_000084",
+  "type": "other",
+  "status": "active",
+  "startDate": "2015-06-07",
+  "summary": "Vínculo sintético (vínculo documentado): Antonia Jaramillo Rubio — Héctor Díaz Cuadrado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000211"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

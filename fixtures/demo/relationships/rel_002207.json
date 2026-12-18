@@ -1,0 +1,17 @@
+{
+  "id": "rel_002207",
+  "fromId": "per_000385",
+  "toId": "org_110",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Roberto Ocaña Heredia — Constructora Nieve Alta Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000295"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

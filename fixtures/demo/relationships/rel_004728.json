@@ -1,0 +1,20 @@
+{
+  "id": "rel_004728",
+  "fromId": "per_000337",
+  "toId": "org_087",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2017-04-19",
+  "endDate": "2018-05-28",
+  "summary": "Vínculo sintético (empleado/a): Fernando Oliva Ayala — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000098",
+    "src_000112"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_002777",
+  "fromId": "per_000595",
+  "toId": "per_000070",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2015-11-22",
+  "endDate": "2017-07-30",
+  "caseId": "ACO-XX-2026-0029",
+  "summary": "Vínculo sintético (coimputado/a): Irene Valdivia Ávila — Irene Rodríguez Yáñez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000691",
+    "src_000701"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

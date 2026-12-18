@@ -1,0 +1,18 @@
+{
+  "id": "rel_000971",
+  "fromId": "per_000707",
+  "toId": "per_000032",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2015-10-01",
+  "summary": "Vínculo sintético (familiar): Juan Pizarro Zúñiga — Fernanda Alvarado Lobo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000236"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

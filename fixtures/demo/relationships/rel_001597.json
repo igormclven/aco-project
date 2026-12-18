@@ -1,0 +1,20 @@
+{
+  "id": "rel_001597",
+  "fromId": "per_000126",
+  "toId": "org_026",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2019-07-04",
+  "endDate": "2022-04-09",
+  "summary": "Vínculo sintético (director/a): Magdalena Enríquez Reguera — Asociación Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000280",
+    "src_000522"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

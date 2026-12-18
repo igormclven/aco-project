@@ -1,0 +1,18 @@
+{
+  "id": "rel_001344",
+  "fromId": "per_000606",
+  "toId": "org_056",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2021-09-20",
+  "summary": "Vínculo sintético (accionista): Nora Duarte Sandoval — Holding Sierra Verde de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000020"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

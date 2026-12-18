@@ -1,0 +1,21 @@
+{
+  "id": "rel_002890",
+  "fromId": "per_000410",
+  "toId": "per_000610",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2018-05-01",
+  "endDate": "2022-02-12",
+  "summary": "Vínculo sintético (vínculo documentado): Simón Galindo Fontana — Rebeca Santana Portillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000138",
+    "src_000420",
+    "src_000714"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "per_000240",
+  "fullName": "Sebastián León Cobos",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Gerente General",
+      "organizationId": "org_040",
+      "organizationName": "Fundación Ribera Ltda."
+    },
+    {
+      "title": "Responsable de Adjudicaciones",
+      "organizationId": "org_088",
+      "organizationName": "Instituto Estuario Sociedad Cooperativa",
+      "startYear": 2013
+    }
+  ],
+  "summary": "Sebastián León Cobos es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Gerente General en Fundación Ribera Ltda.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000095",
+    "src_000202"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

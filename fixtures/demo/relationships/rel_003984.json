@@ -1,0 +1,21 @@
+{
+  "id": "rel_003984",
+  "fromId": "per_000450",
+  "toId": "per_000800",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2014-07-08",
+  "endDate": "2018-08-17",
+  "summary": "Vínculo sintético (socio/a de negocio): Fernando Juárez Torre — Andrea Esparza Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000283",
+    "src_000491",
+    "src_000667"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

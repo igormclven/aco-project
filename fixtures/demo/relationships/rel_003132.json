@@ -1,0 +1,20 @@
+{
+  "id": "rel_003132",
+  "fromId": "per_000009",
+  "toId": "per_000799",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2017-04-22",
+  "endDate": "2019-04-14",
+  "summary": "Vínculo sintético (hermano/a): Jorge Valencia Prieto — Eva Esparza González. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008",
+    "src_000037"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

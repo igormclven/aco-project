@@ -1,0 +1,20 @@
+{
+  "id": "rel_003476",
+  "fromId": "per_000773",
+  "toId": "per_000573",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2017-09-21",
+  "caseId": "ACO-XX-2026-0220",
+  "summary": "Vínculo sintético (hermano/a): Enrique Hoyos Arce — Ruth Paz Casas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000059",
+    "src_000199"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

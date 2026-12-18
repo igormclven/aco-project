@@ -1,0 +1,22 @@
+{
+  "id": "per_000525",
+  "fullName": "Julián Cerdán Gaitán",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Jefe de Gabinete",
+      "startYear": 2008
+    }
+  ],
+  "summary": "Julián Cerdán Gaitán es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefe de Gabinete. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000692"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

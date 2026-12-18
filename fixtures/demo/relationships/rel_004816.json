@@ -1,0 +1,19 @@
+{
+  "id": "rel_004816",
+  "fromId": "per_000031",
+  "toId": "org_106",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-09-10",
+  "summary": "Vínculo sintético (empleado/a): Arturo Macías Guillén — Asociación Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000168",
+    "src_000316"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_004025",
+  "fromId": "per_000719",
+  "toId": "org_069",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2025-03-24",
+  "endDate": "2026-01-28",
+  "summary": "Vínculo sintético (empleado/a): Virginia Lara Chamorro — Constructora Monte Claro de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000196"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

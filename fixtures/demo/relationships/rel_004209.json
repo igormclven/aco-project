@@ -1,0 +1,20 @@
+{
+  "id": "rel_004209",
+  "fromId": "per_000004",
+  "toId": "per_000125",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2015-08-02",
+  "caseId": "ACO-XX-2026-0135",
+  "summary": "Vínculo sintético (cónyuge): Inés Rivas Gómez — Teresa Prado Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000147",
+    "src_000269"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

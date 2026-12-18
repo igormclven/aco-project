@@ -1,0 +1,19 @@
+{
+  "id": "rel_004509",
+  "fromId": "per_000725",
+  "toId": "org_100",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2022-09-14",
+  "summary": "Vínculo sintético (contratista): Manuel Ballesteros Lobo — Asociación Canal Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000188",
+    "src_000218"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

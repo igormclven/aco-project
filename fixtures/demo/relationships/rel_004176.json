@@ -1,0 +1,20 @@
+{
+  "id": "rel_004176",
+  "fromId": "per_000657",
+  "toId": "org_107",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-12-12",
+  "endDate": "2019-11-19",
+  "summary": "Vínculo sintético (empleado/a): Héctor Salcedo Calvo — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000117",
+    "src_000379"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

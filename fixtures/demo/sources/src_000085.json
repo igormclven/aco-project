@@ -1,0 +1,16 @@
+{
+  "id": "src_000085",
+  "type": "prosecution",
+  "tier": "A",
+  "title": "Dictamen de acusación — src_000085",
+  "publisher": "Fiscalía Especializada Sintética",
+  "url": "https://example.invalid/prosecution/src_000085",
+  "publishedAt": "2018-05-21",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004252",
+  "fromId": "per_000805",
+  "toId": "per_000705",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2024-05-15",
+  "endDate": "2026-05-25",
+  "summary": "Vínculo sintético (cónyuge): Valeria Montero Soto — Roberto Salazar Plaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000552",
+    "src_000651"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

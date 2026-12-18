@@ -1,0 +1,54 @@
+{
+  "id": "ACO-XX-2026-0153",
+  "title": "Compra de voluntades en comisión técnica en el puerto viejo",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2026-01-10",
+  "openedAt": "2024-09-20",
+  "actType": "bribery",
+  "severity": 4,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el puerto viejo. El expediente registra gravedad 4 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000696"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000295",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2026-01-10",
+      "sourceIds": [
+        "src_000249",
+        "src_000598"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000296",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2026-01-10",
+      "sourceIds": [
+        "src_000556"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000297",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2026-01-10",
+      "sourceIds": [
+        "src_000398",
+        "src_000705"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003962",
+  "fromId": "per_000201",
+  "toId": "org_001",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2013-09-24",
+  "endDate": "2014-11-07",
+  "summary": "Vínculo sintético (vínculo documentado): Fernando Cordero Dorado — Holding Saltos Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000078",
+    "src_000456"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

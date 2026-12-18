@@ -1,0 +1,18 @@
+{
+  "id": "rel_004814",
+  "fromId": "org_089",
+  "toId": "org_030",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Cooperativa Colina de XX — Logística Sierra Verde Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000211",
+    "src_000708"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

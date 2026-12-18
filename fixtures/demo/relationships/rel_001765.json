@@ -1,0 +1,18 @@
+{
+  "id": "rel_001765",
+  "fromId": "per_000143",
+  "toId": "org_118",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2017-04-14",
+  "summary": "Vínculo sintético (empleado/a): Juan Solís Montero — Instituto Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000712"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

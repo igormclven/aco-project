@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0030",
+  "title": "Sobreprecios en contrato de equipamiento en el distrito central",
+  "caseType": "administrative",
+  "jurisdiction": "XX-S",
+  "status": "revoked",
+  "statusDate": "2021-09-02",
+  "openedAt": "2021-03-22",
+  "actType": "public_procurement_fraud",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000188"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000071",
+      "role": "beneficiary",
+      "status": "revoked",
+      "statusDate": "2021-09-02",
+      "sourceIds": [
+        "src_000009",
+        "src_000091"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_003600",
+  "fromId": "per_000767",
+  "toId": "per_000417",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Bruno Díaz Salgado — Mónica Villalobos Franco. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000421"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

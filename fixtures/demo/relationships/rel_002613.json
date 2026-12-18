@@ -1,0 +1,20 @@
+{
+  "id": "rel_002613",
+  "fromId": "per_000797",
+  "toId": "per_000272",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2025-09-06",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (equipo de campaña): Valentina Urbina Robledo — Héctor Martínez Lagos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000157",
+    "src_000180"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

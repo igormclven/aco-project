@@ -1,0 +1,21 @@
+{
+  "id": "rel_000889",
+  "fromId": "per_000020",
+  "toId": "per_000520",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2017-10-17",
+  "endDate": "2018-04-21",
+  "caseId": "ACO-XX-2026-0006",
+  "summary": "Vínculo sintético (hermano/a): Raquel Trejo Peralta — Manuel Iturbe Río. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000539",
+    "src_000602"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

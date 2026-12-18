@@ -1,0 +1,19 @@
+{
+  "id": "rel_003232",
+  "fromId": "per_000267",
+  "toId": "per_000667",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2014-02-24",
+  "summary": "Vínculo sintético (progenitor/a): Ana Dorado Villalobos — Sergio Cedano Cervantes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000347",
+    "src_000383"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "ACO-XX-2026-0199",
+  "title": "Desvío de fondos de programas sociales en el valle interior",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2024-10-05",
+  "openedAt": "2022-08-23",
+  "actType": "embezzlement",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el valle interior. El expediente registra gravedad 3 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000101",
+    "src_000321",
+    "src_000721"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000380",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2024-10-05",
+      "sourceIds": [
+        "src_000071",
+        "src_000319"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000381",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2024-10-05",
+      "sourceIds": [
+        "src_000184",
+        "src_000227"
+      ]
+    },
+    {
+      "personId": "per_000382",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2024-10-05",
+      "sourceIds": [
+        "src_000432"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

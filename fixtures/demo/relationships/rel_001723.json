@@ -1,0 +1,18 @@
+{
+  "id": "rel_001723",
+  "fromId": "per_000340",
+  "toId": "org_115",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Raúl Arroyo Vélez — Fondo Puerto Nuevo S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000222",
+    "src_000407"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

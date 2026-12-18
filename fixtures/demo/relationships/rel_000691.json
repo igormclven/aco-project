@@ -1,0 +1,18 @@
+{
+  "id": "rel_000691",
+  "fromId": "per_000397",
+  "toId": "per_000847",
+  "type": "child",
+  "status": "active",
+  "startDate": "2013-01-04",
+  "summary": "Vínculo sintético (hijo/a): Rodrigo Ayala Segura — Eugenia Zamora Isaza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000632"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000792",
+  "fromId": "per_000041",
+  "toId": "per_000266",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Natalia Cuadrado Amaya — Rebeca Alcázar Salcedo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000189",
+    "src_000236"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

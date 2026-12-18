@@ -1,0 +1,20 @@
+{
+  "id": "rel_004635",
+  "fromId": "per_000620",
+  "toId": "per_000595",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2024-12-28",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (socio/a de negocio): Mario Iglesias Padilla — Irene Valdivia Ávila. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000620",
+    "src_000739"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

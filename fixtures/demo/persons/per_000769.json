@@ -1,0 +1,22 @@
+{
+  "id": "per_000769",
+  "fullName": "Iván Ortiz Montero",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Responsable de Adjudicaciones",
+      "startYear": 2018
+    }
+  ],
+  "summary": "Iván Ortiz Montero es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Responsable de Adjudicaciones. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000481"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

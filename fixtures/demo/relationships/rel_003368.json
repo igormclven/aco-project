@@ -1,0 +1,20 @@
+{
+  "id": "rel_003368",
+  "fromId": "per_000988",
+  "toId": "per_000743",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2021-06-27",
+  "summary": "Vínculo sintético (socio/a de negocio): Lucía Sanjuan Hernández — Javier Tejada Casas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000018",
+    "src_000143",
+    "src_000237"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_001350",
+  "fromId": "per_000126",
+  "toId": "org_126",
+  "type": "shareholder",
+  "status": "disputed",
+  "summary": "Vínculo sintético (accionista): Magdalena Enríquez Reguera — Comercializadora Horizonte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000028"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

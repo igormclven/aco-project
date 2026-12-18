@@ -1,0 +1,19 @@
+{
+  "id": "rel_002081",
+  "fromId": "per_000827",
+  "toId": "org_127",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2013-12-17",
+  "summary": "Vínculo sintético (empleado/a): Esteban Rueda Nava — Frente Ciudadano Claro (org_127). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000188",
+    "src_000210"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002525",
+  "fromId": "per_000684",
+  "toId": "per_000359",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2015-02-26",
+  "summary": "Vínculo sintético (equipo de campaña): Simón Portillo Sanabria — Beatriz Mejía Robles. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000501"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

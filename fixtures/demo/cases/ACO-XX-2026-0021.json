@@ -1,0 +1,53 @@
+{
+  "id": "ACO-XX-2026-0021",
+  "title": "Uso irregular de recursos de emergencia en el valle interior",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2025-02-11",
+  "openedAt": "2024-07-30",
+  "actType": "embezzlement",
+  "severity": 2,
+  "summary": "Caso sintético de materia penal sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el valle interior. El expediente registra gravedad 2 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000426",
+    "src_000482"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000054",
+      "role": "collaborator",
+      "status": "trial",
+      "statusDate": "2025-02-11",
+      "sourceIds": [
+        "src_000228"
+      ]
+    },
+    {
+      "personId": "per_000025",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2025-02-11",
+      "sourceIds": [
+        "src_000691",
+        "src_000721"
+      ]
+    },
+    {
+      "personId": "per_000055",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2025-02-11",
+      "sourceIds": [
+        "src_000050",
+        "src_000633"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

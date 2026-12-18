@@ -1,0 +1,18 @@
+{
+  "id": "rel_001549",
+  "fromId": "per_000885",
+  "toId": "org_085",
+  "type": "director",
+  "status": "active",
+  "startDate": "2017-07-12",
+  "summary": "Vínculo sintético (director/a): Guillermo Santa Ponce — Cooperativa Monte Claro S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000662"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

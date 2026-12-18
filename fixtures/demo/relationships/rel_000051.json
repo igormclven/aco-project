@@ -1,0 +1,18 @@
+{
+  "id": "rel_000051",
+  "fromId": "per_000841",
+  "toId": "per_000050",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2021-09-12",
+  "summary": "Vínculo sintético (familiar): David Miranda Monge — Leandro Cervantes Tafur. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000698"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

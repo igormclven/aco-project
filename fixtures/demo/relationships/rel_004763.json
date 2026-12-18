@@ -1,0 +1,17 @@
+{
+  "id": "rel_004763",
+  "fromId": "per_000113",
+  "toId": "per_000813",
+  "type": "co_defendant",
+  "status": "disputed",
+  "summary": "Vínculo sintético (coimputado/a): Rodrigo Somoza Herrera — Ignacio Montoya Sánchez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000160"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

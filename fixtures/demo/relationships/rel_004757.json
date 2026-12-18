@@ -1,0 +1,19 @@
+{
+  "id": "rel_004757",
+  "fromId": "per_000660",
+  "toId": "org_135",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2020-05-13",
+  "summary": "Vínculo sintético (contratista): Manuel Gaitán Garcés — Constructora Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000158",
+    "src_000199"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

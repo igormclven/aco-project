@@ -1,0 +1,18 @@
+{
+  "id": "rel_002983",
+  "fromId": "per_000609",
+  "toId": "org_084",
+  "type": "other",
+  "status": "active",
+  "startDate": "2025-03-08",
+  "summary": "Vínculo sintético (vínculo documentado): Alicia Pineda Soto — Instituto Sierra Verde Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000066"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

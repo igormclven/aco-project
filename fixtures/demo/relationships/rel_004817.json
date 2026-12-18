@@ -1,0 +1,18 @@
+{
+  "id": "rel_004817",
+  "fromId": "per_000621",
+  "toId": "per_000546",
+  "type": "relative",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0186",
+  "summary": "Vínculo sintético (familiar): Rebeca Lasso Lara — Óscar Calderón Bermúdez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000211"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

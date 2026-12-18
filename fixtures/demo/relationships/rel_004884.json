@@ -1,0 +1,18 @@
+{
+  "id": "rel_004884",
+  "fromId": "per_000729",
+  "toId": "org_129",
+  "type": "director",
+  "status": "active",
+  "startDate": "2023-09-25",
+  "sourceIds": [
+    "src_000657",
+    "src_000708"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

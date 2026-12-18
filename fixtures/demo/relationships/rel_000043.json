@@ -1,0 +1,17 @@
+{
+  "id": "rel_000043",
+  "fromId": "per_000833",
+  "toId": "per_000043",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Bruno Salas Lira — Sergio Fajardo Belmonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000146"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

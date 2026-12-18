@@ -1,0 +1,20 @@
+{
+  "id": "rel_002633",
+  "fromId": "per_000781",
+  "toId": "per_000106",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2014-03-07",
+  "endDate": "2016-05-27",
+  "summary": "Vínculo sintético (equipo de campaña): Carla Valero Manrique — Rodrigo Nieves Carvajal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000179",
+    "src_000679"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001673",
+  "fromId": "per_000500",
+  "toId": "org_050",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2017-12-12",
+  "summary": "Vínculo sintético (empleado/a): Nicolás Martínez Fonseca — Logística Torre del Sur S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000385"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

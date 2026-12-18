@@ -1,0 +1,20 @@
+{
+  "id": "rel_001093",
+  "fromId": "per_000259",
+  "toId": "per_000184",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2019-03-16",
+  "endDate": "2021-06-07",
+  "caseId": "ACO-XX-2026-0093",
+  "summary": "Vínculo sintético (socio/a de negocio): Rafael Fonseca Palacios — Emilia Cifuentes Linares. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000379"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003305",
+  "fromId": "per_000011",
+  "toId": "per_000193",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2014-02-22",
+  "summary": "Vínculo sintético (hermano/a): Gabriela Ayala Murillo — Silvia Solís Chaparro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000045",
+    "src_000676"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

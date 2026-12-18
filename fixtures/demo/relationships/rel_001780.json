@@ -1,0 +1,18 @@
+{
+  "id": "rel_001780",
+  "fromId": "per_000379",
+  "toId": "org_104",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Sebastián Paz Macías — Instituto Puerto Nuevo Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000359",
+    "src_000464"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

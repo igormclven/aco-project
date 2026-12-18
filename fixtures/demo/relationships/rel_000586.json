@@ -1,0 +1,18 @@
+{
+  "id": "rel_000586",
+  "fromId": "per_000108",
+  "toId": "per_000433",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2023-05-10",
+  "summary": "Vínculo sintético (progenitor/a): Belén Soria Osorio — Raúl Enríquez Zúñiga. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000507"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

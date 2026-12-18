@@ -1,0 +1,19 @@
+{
+  "id": "rel_000172",
+  "fromId": "per_000982",
+  "toId": "per_000172",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2012-05-29",
+  "endDate": "2016-05-29",
+  "summary": "Vínculo sintético (socio/a de negocio): Sergio Pizarro Lobo — Manuel Aparicio Valdivia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000328"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001187",
+  "fromId": "org_149",
+  "toId": "org_074",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2012-03-14",
+  "endDate": "2013-03-03",
+  "summary": "Vínculo sintético (socio/a de negocio): Holding Torre del Sur de XX-C — Inversora Valle Norte Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000655"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

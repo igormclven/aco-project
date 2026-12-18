@@ -1,0 +1,20 @@
+{
+  "id": "rel_004570",
+  "fromId": "per_000224",
+  "toId": "org_049",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2016-11-23",
+  "endDate": "2017-08-04",
+  "summary": "Vínculo sintético (empleado/a): Eduardo Maldonado Patiño — Tecnología Robledal de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000489",
+    "src_000545"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

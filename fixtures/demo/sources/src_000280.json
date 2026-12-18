@@ -1,0 +1,17 @@
+{
+  "id": "src_000280",
+  "type": "legislature",
+  "tier": "A",
+  "title": "Sesión de control político — src_000280",
+  "publisher": "Comisión Parlamentaria Sintética",
+  "url": "https://example.invalid/legislature/src_000280",
+  "publishedAt": "2019-01-22",
+  "retrievedAt": "2019-02-06",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

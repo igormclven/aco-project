@@ -1,0 +1,18 @@
+{
+  "id": "rel_000244",
+  "fromId": "per_000192",
+  "toId": "per_000892",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2024-07-15",
+  "summary": "Vínculo sintético (cónyuge): Luis Iglesias Giraldo — Hugo Velasco Gallardo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000627"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

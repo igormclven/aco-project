@@ -1,0 +1,19 @@
+{
+  "id": "rel_003165",
+  "fromId": "per_000318",
+  "toId": "per_000963",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2021-12-09",
+  "endDate": "2024-02-17",
+  "summary": "Vínculo sintético (progenitor/a): Fabián Suárez Grau — Sebastián Roca Enríquez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000285"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002344",
+  "fromId": "per_000298",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Fernando Claros Reguera — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000310",
+    "src_000563"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

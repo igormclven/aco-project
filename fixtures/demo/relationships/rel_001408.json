@@ -1,0 +1,20 @@
+{
+  "id": "rel_001408",
+  "fromId": "per_000309",
+  "toId": "org_134",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2022-01-12",
+  "endDate": "2025-03-09",
+  "summary": "Vínculo sintético (accionista): Raquel Herrera Roca — Transportes Llano Grande Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000300",
+    "src_000572"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

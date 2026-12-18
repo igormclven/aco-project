@@ -1,0 +1,43 @@
+{
+  "id": "ACO-XX-2026-0040",
+  "title": "Compra de voluntades en comisión técnica en el distrito central",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-C",
+  "status": "final_sanction",
+  "statusDate": "2020-10-12",
+  "openedAt": "2017-08-03",
+  "actType": "bribery",
+  "severity": 3,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000218",
+    "src_000648"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000087",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2020-10-12",
+      "sourceIds": [
+        "src_000172"
+      ]
+    },
+    {
+      "personId": "per_000088",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2020-10-12",
+      "sourceIds": [
+        "src_000235",
+        "src_000342"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

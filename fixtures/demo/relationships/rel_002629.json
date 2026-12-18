@@ -1,0 +1,19 @@
+{
+  "id": "rel_002629",
+  "fromId": "per_000833",
+  "toId": "per_000008",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2014-01-28",
+  "summary": "Vínculo sintético (equipo de campaña): Bruno Salas Lira — Guillermo Samper Torres. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000092",
+    "src_000617"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

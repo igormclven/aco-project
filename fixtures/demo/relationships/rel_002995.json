@@ -1,0 +1,19 @@
+{
+  "id": "rel_002995",
+  "fromId": "per_000152",
+  "toId": "per_000827",
+  "type": "other",
+  "status": "active",
+  "startDate": "2016-12-21",
+  "summary": "Vínculo sintético (vínculo documentado): Esteban Torralba Lobo — Esteban Rueda Nava. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000010",
+    "src_000672"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

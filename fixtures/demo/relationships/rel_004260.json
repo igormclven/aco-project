@@ -1,0 +1,19 @@
+{
+  "id": "rel_004260",
+  "fromId": "per_000410",
+  "toId": "org_060",
+  "type": "director",
+  "status": "active",
+  "startDate": "2023-07-01",
+  "summary": "Vínculo sintético (director/a): Simón Galindo Fontana — Constructora Saltos S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000308",
+    "src_000678"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

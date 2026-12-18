@@ -1,0 +1,19 @@
+{
+  "id": "rel_000942",
+  "fromId": "per_000299",
+  "toId": "per_000624",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2020-07-09",
+  "summary": "Vínculo sintético (familiar): María Reyes Sevilla — Patricia Carrillo Vives. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000079",
+    "src_000102"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

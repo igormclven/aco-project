@@ -1,0 +1,20 @@
+{
+  "id": "rel_000424",
+  "fromId": "per_000719",
+  "toId": "per_000769",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2020-04-20",
+  "endDate": "2024-03-14",
+  "summary": "Vínculo sintético (progenitor/a): Virginia Lara Chamorro — Iván Ortiz Montero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000071",
+    "src_000726"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

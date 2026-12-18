@@ -1,0 +1,54 @@
+{
+  "id": "ACO-XX-2026-0226",
+  "title": "Expediente complementario de control en el corredor este",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2025-08-25",
+  "openedAt": "2022-08-13",
+  "actType": "other",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el corredor este. El expediente registra gravedad 4 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000346",
+    "src_000631"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000066",
+      "role": "organizer",
+      "status": "trial",
+      "statusDate": "2025-08-25",
+      "sourceIds": [
+        "src_000596"
+      ]
+    },
+    {
+      "personId": "per_000013",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2025-08-25",
+      "sourceIds": [
+        "src_000749"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000429",
+      "role": "collaborator",
+      "status": "trial",
+      "statusDate": "2025-08-25",
+      "sourceIds": [
+        "src_000101",
+        "src_000599"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

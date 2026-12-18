@@ -1,0 +1,21 @@
+{
+  "id": "rel_004825",
+  "fromId": "per_000990",
+  "toId": "per_000645",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2024-10-05",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (socio/a de negocio): Iván Salas Ávila — Valentina Belmonte González. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000422",
+    "src_000532",
+    "src_000743"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

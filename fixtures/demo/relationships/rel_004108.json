@@ -1,0 +1,20 @@
+{
+  "id": "rel_004108",
+  "fromId": "org_116",
+  "toId": "org_017",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2016-09-02",
+  "caseId": "ACO-XX-2026-0057",
+  "summary": "Vínculo sintético (contratista): Corporación Saltos de XX — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000012",
+    "src_000120"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_002731",
+  "fromId": "per_000456",
+  "toId": "per_000856",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2025-05-29",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (coimputado/a): Luisa Polo Macías — Jorge Romo Somoza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000095",
+    "src_000682"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

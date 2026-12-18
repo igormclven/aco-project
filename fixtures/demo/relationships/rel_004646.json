@@ -1,0 +1,19 @@
+{
+  "id": "rel_004646",
+  "fromId": "per_000314",
+  "toId": "org_039",
+  "type": "director",
+  "status": "active",
+  "startDate": "2017-12-29",
+  "summary": "Vínculo sintético (director/a): Rubén Sarmiento Iglesias — Cooperativa Estuario de XX-N. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000037",
+    "src_000278"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

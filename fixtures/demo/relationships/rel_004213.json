@@ -1,0 +1,20 @@
+{
+  "id": "rel_004213",
+  "fromId": "per_000907",
+  "toId": "org_032",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-04-09",
+  "caseId": "ACO-XX-2026-0083",
+  "summary": "Vínculo sintético (empleado/a): Belén Vallejo Roldán — Distribuidora Nieve Alta de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000379",
+    "src_000492"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

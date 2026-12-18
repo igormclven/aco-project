@@ -1,0 +1,16 @@
+{
+  "id": "src_000419",
+  "type": "official_gazette",
+  "tier": "B",
+  "title": "Decreto administrativo sintético — src_000419",
+  "publisher": "Boletín Oficial de XX",
+  "url": "https://example.invalid/official_gazette/src_000419",
+  "publishedAt": "2023-07-24",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_003635",
+  "fromId": "per_000086",
+  "toId": "per_000436",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Ariadna Flores Haro — Marco Gálvez Salcedo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000152",
+    "src_000576"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

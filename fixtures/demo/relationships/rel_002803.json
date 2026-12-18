@@ -1,0 +1,19 @@
+{
+  "id": "rel_002803",
+  "fromId": "per_000916",
+  "toId": "per_000116",
+  "type": "co_defendant",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0055",
+  "summary": "Vínculo sintético (coimputado/a): Lorena Dorado Mendoza — Camila Haro Rueda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000392",
+    "src_000681"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

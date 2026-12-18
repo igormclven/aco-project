@@ -1,0 +1,17 @@
+{
+  "id": "rel_000604",
+  "fromId": "per_000729",
+  "toId": "per_000404",
+  "type": "child",
+  "status": "active",
+  "summary": "Vínculo sintético (hijo/a): Graciela Santos Posada — Inés Verdejo Morales. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000252"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

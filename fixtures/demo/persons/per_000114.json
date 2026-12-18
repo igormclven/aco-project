@@ -1,0 +1,28 @@
+{
+  "id": "per_000114",
+  "fullName": "Eva Cepeda Coronado",
+  "aliases": [
+    "La Mediadora"
+  ],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Delegado de Distrito",
+      "organizationId": "org_120",
+      "organizationName": "Logística Faro Ltda.",
+      "startYear": 1998,
+      "endYear": 2022
+    }
+  ],
+  "summary": "Eva Cepeda Coronado es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Delegado de Distrito en Logística Faro Ltda.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000007",
+    "src_000712"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

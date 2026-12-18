@@ -1,0 +1,20 @@
+{
+  "id": "rel_001928",
+  "fromId": "per_000195",
+  "toId": "org_020",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2024-01-03",
+  "caseId": "ACO-XX-2026-0210",
+  "summary": "Vínculo sintético (empleado/a): Simón Guerra Alarcón — Cooperativa Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000075",
+    "src_000328"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

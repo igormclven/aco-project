@@ -1,0 +1,21 @@
+{
+  "id": "per_000629",
+  "fullName": "Óscar Cortés Reina",
+  "aliases": [
+    "El Consejero"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Óscar Cortés Reina es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000028",
+    "src_000183",
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

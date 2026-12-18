@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0088",
+  "title": "Rutas de efectivo en sociedades pantalla en el puerto viejo",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "investigation",
+  "statusDate": "2025-11-05",
+  "openedAt": "2022-06-23",
+  "actType": "money_laundering",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en el puerto viejo. El expediente registra gravedad 4 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000265",
+    "src_000670"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000009",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2025-11-05",
+      "sourceIds": [
+        "src_000407"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000175",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2025-11-05",
+      "sourceIds": [
+        "src_000711"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

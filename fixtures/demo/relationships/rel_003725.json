@@ -1,0 +1,18 @@
+{
+  "id": "rel_003725",
+  "fromId": "per_000564",
+  "toId": "org_089",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Virginia Paz Dorado — Cooperativa Colina de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000660",
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

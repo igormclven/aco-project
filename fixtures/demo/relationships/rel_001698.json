@@ -1,0 +1,20 @@
+{
+  "id": "rel_001698",
+  "fromId": "per_000203",
+  "toId": "org_028",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2018-09-29",
+  "endDate": "2019-06-22",
+  "summary": "Vínculo sintético (empleado/a): Bruno Santos Núñez — Servicios Valle Norte S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000075",
+    "src_000635"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

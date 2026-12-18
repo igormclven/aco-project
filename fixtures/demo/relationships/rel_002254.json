@@ -1,0 +1,21 @@
+{
+  "id": "rel_002254",
+  "fromId": "per_000280",
+  "toId": "org_130",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2025-08-16",
+  "endDate": "2026-11-21",
+  "caseId": "ACO-XX-2026-0144",
+  "summary": "Vínculo sintético (contratista): Estela Monge Quintero — Consultora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000595",
+    "src_000601"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

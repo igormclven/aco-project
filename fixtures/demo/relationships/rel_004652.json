@@ -1,0 +1,20 @@
+{
+  "id": "rel_004652",
+  "fromId": "per_000910",
+  "toId": "per_000885",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2018-12-30",
+  "summary": "Vínculo sintético (hermano/a): Carmen Robles Ureña — Guillermo Santa Ponce. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000378",
+    "src_000507",
+    "src_000706"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

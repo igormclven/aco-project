@@ -1,0 +1,53 @@
+{
+  "id": "ACO-XX-2026-0066",
+  "title": "Acceso indebido a información reservada en el valle interior",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2026-01-22",
+  "openedAt": "2022-11-12",
+  "actType": "abuse_of_function",
+  "severity": 4,
+  "summary": "Caso sintético de materia disciplinaria sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en el valle interior. El expediente registra gravedad 4 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000089",
+    "src_000220"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000044",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2026-01-22",
+      "sourceIds": [
+        "src_000312"
+      ]
+    },
+    {
+      "personId": "per_000140",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2026-01-22",
+      "sourceIds": [
+        "src_000510"
+      ]
+    },
+    {
+      "personId": "per_000141",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2026-01-22",
+      "sourceIds": [
+        "src_000012",
+        "src_000687"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

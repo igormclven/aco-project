@@ -1,0 +1,16 @@
+{
+  "id": "src_000016",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Reportaje de datos — src_000016",
+  "publisher": "Revista Umbral (ficticia)",
+  "url": "https://example.invalid/media_investigation/src_000016",
+  "publishedAt": "2020-12-02",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000849",
+  "fromId": "per_000004",
+  "toId": "per_000514",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2020-02-12",
+  "summary": "Vínculo sintético (hermano/a): Inés Rivas Gómez — Sandra Rivas Garzón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000425"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

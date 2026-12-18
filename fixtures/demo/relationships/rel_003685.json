@@ -1,0 +1,20 @@
+{
+  "id": "rel_003685",
+  "fromId": "per_000807",
+  "toId": "per_000157",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2021-07-02",
+  "endDate": "2025-03-08",
+  "caseId": "ACO-XX-2026-0076",
+  "summary": "Vínculo sintético (vínculo documentado): Yolanda Vélez Uribe — Hugo Gómez Flores. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000596"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

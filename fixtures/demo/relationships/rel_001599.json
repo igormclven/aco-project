@@ -1,0 +1,17 @@
+{
+  "id": "rel_001599",
+  "fromId": "per_000375",
+  "toId": "org_050",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Ignacio Colmenares Redondo — Logística Torre del Sur S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000099"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

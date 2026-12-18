@@ -1,0 +1,20 @@
+{
+  "id": "rel_004223",
+  "fromId": "per_000018",
+  "toId": "org_118",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0006",
+  "summary": "Vínculo sintético (empleado/a): Rafael Borrego Castellanos — Instituto Vega Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000124",
+    "src_000519",
+    "src_000597"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

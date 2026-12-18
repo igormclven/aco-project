@@ -1,0 +1,15 @@
+{
+  "id": "sig_028",
+  "targetId": "per_000968",
+  "title": "Mención anónima sin verificar sobre Martín Casas Vergara",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Martín Casas Vergara.",
+  "sourceIds": [
+    "src_000074"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

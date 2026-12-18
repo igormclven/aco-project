@@ -1,0 +1,17 @@
+{
+  "id": "rel_000999",
+  "fromId": "per_000732",
+  "toId": "per_000857",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Ariadna Casado Salazar — Victoria Chacón Cordero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000175"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

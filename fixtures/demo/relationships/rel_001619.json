@@ -1,0 +1,21 @@
+{
+  "id": "rel_001619",
+  "fromId": "per_000362",
+  "toId": "org_137",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2020-07-10",
+  "endDate": "2022-08-27",
+  "caseId": "ACO-XX-2026-0190",
+  "summary": "Vínculo sintético (empleado/a): Carlos Iriarte Castellanos — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000249",
+    "src_000388"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

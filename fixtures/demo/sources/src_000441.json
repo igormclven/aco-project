@@ -1,0 +1,16 @@
+{
+  "id": "src_000441",
+  "type": "court",
+  "tier": "A",
+  "title": "Acta de audiencia — src_000441",
+  "publisher": "Sala de Apelaciones Ficticia",
+  "url": "https://example.invalid/court/src_000441",
+  "publishedAt": "2021-03-21",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

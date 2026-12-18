@@ -1,0 +1,18 @@
+{
+  "id": "rel_001443",
+  "fromId": "org_007",
+  "toId": "org_052",
+  "type": "shareholder",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0090",
+  "summary": "Vínculo sintético (accionista): Alianza por el Distrito — Asociación Torre del Sur de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000525"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

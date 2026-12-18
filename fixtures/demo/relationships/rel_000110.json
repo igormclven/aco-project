@@ -1,0 +1,20 @@
+{
+  "id": "rel_000110",
+  "fromId": "per_000900",
+  "toId": "per_000110",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2013-10-08",
+  "endDate": "2017-05-25",
+  "summary": "Vínculo sintético (hermano/a): Felipe Miralles Lira — Magdalena Zúñiga Pineda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000050",
+    "src_000310"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

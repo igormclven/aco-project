@@ -1,0 +1,17 @@
+{
+  "id": "rel_003558",
+  "fromId": "per_000175",
+  "toId": "org_100",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Simón Cerdán Arroyo — Asociación Canal Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000668"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

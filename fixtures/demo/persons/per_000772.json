@@ -1,0 +1,24 @@
+{
+  "id": "per_000772",
+  "fullName": "Daniela Serna Belmonte",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Responsable de Adjudicaciones",
+      "organizationId": "org_029",
+      "organizationName": "Ingeniería Cumbre de XX",
+      "startYear": 2012
+    }
+  ],
+  "summary": "Daniela Serna Belmonte es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Responsable de Adjudicaciones en Ingeniería Cumbre de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000530"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

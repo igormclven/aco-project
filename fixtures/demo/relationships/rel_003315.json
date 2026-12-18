@@ -1,0 +1,18 @@
+{
+  "id": "rel_003315",
+  "fromId": "per_000562",
+  "toId": "org_087",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Manuela Alcázar Romo — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000014",
+    "src_000491"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

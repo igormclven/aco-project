@@ -1,0 +1,18 @@
+{
+  "id": "rel_002129",
+  "fromId": "per_000143",
+  "toId": "org_143",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2012-08-07",
+  "summary": "Vínculo sintético (empleado/a): Juan Solís Montero — Instituto Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000157"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

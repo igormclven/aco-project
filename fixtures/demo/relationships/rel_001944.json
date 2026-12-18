@@ -1,0 +1,18 @@
+{
+  "id": "rel_001944",
+  "fromId": "per_000998",
+  "toId": "org_028",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-04-19",
+  "summary": "Vínculo sintético (empleado/a): Camila Santamaría Pastor — Servicios Valle Norte S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000702"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

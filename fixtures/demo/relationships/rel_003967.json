@@ -1,0 +1,19 @@
+{
+  "id": "rel_003967",
+  "fromId": "per_000476",
+  "toId": "org_101",
+  "type": "director",
+  "status": "active",
+  "startDate": "2024-07-05",
+  "caseId": "ACO-XX-2026-0175",
+  "summary": "Vínculo sintético (director/a): Roberto Carrillo Escudero — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000092"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001103",
+  "fromId": "org_033",
+  "toId": "org_041",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2022-08-15",
+  "sourceIds": [
+    "src_000160",
+    "src_000425"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

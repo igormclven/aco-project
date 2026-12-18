@@ -1,0 +1,20 @@
+{
+  "id": "rel_003304",
+  "fromId": "per_000311",
+  "toId": "per_000811",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2014-06-05",
+  "endDate": "2016-09-22",
+  "caseId": "ACO-XX-2026-0162",
+  "summary": "Vínculo sintético (socio/a de negocio): Francisco Dávila Gutiérrez — José Prado Rojas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000075"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

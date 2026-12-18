@@ -1,0 +1,20 @@
+{
+  "id": "rel_003437",
+  "fromId": "per_000721",
+  "toId": "org_071",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2020-08-13",
+  "caseId": "ACO-XX-2026-0061",
+  "summary": "Vínculo sintético (empleado/a): Paula Coronado Soto — Fondo Nieve Alta S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000617",
+    "src_000637"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

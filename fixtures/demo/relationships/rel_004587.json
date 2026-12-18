@@ -1,0 +1,18 @@
+{
+  "id": "rel_004587",
+  "fromId": "per_000166",
+  "toId": "org_116",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Antonio Valle Reina — Corporación Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000174",
+    "src_000508"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000956",
+  "fromId": "per_000572",
+  "toId": "per_000597",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2019-10-11",
+  "summary": "Vínculo sintético (familiar): Florencia Nava Lira — Vicente Madrid Segovia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000207",
+    "src_000390"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

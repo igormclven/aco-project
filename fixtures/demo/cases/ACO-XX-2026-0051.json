@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0051",
+  "title": "Fondos educativos derivados a cuentas privadas en el distrito central",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2026-04-08",
+  "openedAt": "2024-06-27",
+  "actType": "embezzlement",
+  "severity": 4,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el distrito central. El expediente registra gravedad 4 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000637"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000107",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2026-04-08",
+      "sourceIds": [
+        "src_000116",
+        "src_000342"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000865",
+  "fromId": "per_000806",
+  "toId": "per_000406",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Sergio Madrigal Monge — Alba Rincón Jerez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000382",
+    "src_000643"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

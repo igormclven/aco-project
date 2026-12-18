@@ -1,0 +1,25 @@
+{
+  "id": "per_000224",
+  "fullName": "Eduardo Maldonado Patiño",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Vocal de la Comisión",
+      "organizationId": "org_130",
+      "organizationName": "Consultora Monte Claro S.L.",
+      "startYear": 2005
+    }
+  ],
+  "summary": "Eduardo Maldonado Patiño es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vocal de la Comisión en Consultora Monte Claro S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000026",
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

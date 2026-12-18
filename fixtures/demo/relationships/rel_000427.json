@@ -1,0 +1,18 @@
+{
+  "id": "rel_000427",
+  "fromId": "per_000003",
+  "toId": "per_000915",
+  "type": "parent",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0208",
+  "summary": "Vínculo sintético (progenitor/a): Nora Sosa Carrasco — Paula Bravo Tapia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000639"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

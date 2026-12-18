@@ -1,0 +1,20 @@
+{
+  "id": "rel_001482",
+  "fromId": "per_000412",
+  "toId": "org_012",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2024-11-23",
+  "endDate": "2026-10-05",
+  "summary": "Vínculo sintético (director/a): Adriana Cervantes Chamorro — Comercializadora Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000277",
+    "src_000631"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

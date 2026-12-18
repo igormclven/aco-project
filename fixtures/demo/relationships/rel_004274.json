@@ -1,0 +1,17 @@
+{
+  "id": "rel_004274",
+  "fromId": "per_000017",
+  "toId": "org_092",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Sofía Correa Rosell — Constructora Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000001"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

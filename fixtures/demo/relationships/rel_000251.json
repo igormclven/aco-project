@@ -1,0 +1,19 @@
+{
+  "id": "rel_000251",
+  "fromId": "per_000354",
+  "toId": "per_000679",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2018-05-04",
+  "summary": "Vínculo sintético (cónyuge): Gabriela Manrique Rangel — Carla Barajas Garzón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000317",
+    "src_000598"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

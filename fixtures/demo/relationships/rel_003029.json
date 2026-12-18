@@ -1,0 +1,17 @@
+{
+  "id": "rel_003029",
+  "fromId": "per_000987",
+  "toId": "org_042",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Leandro Quiroga Pérez — Servicios Estuario de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000512"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

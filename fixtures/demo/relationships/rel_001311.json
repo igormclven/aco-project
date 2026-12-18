@@ -1,0 +1,18 @@
+{
+  "id": "rel_001311",
+  "fromId": "per_000183",
+  "toId": "per_000658",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2013-12-12",
+  "summary": "Vínculo sintético (socio/a de negocio): Jorge Madrigal Vergara — Silvia Sierra Rosales. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000291"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

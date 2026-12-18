@@ -1,0 +1,19 @@
+{
+  "id": "per_000894",
+  "fullName": "Simón Urbina Rosell",
+  "aliases": [
+    "El Tesorero"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Simón Urbina Rosell es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000245"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "per_000871",
+  "fullName": "Ignacio Ávila Quintero",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Presidente del Consejo",
+      "startYear": 2006
+    },
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_012",
+      "organizationName": "Comercializadora Vega de XX",
+      "startYear": 2018,
+      "endYear": 2026
+    }
+  ],
+  "summary": "Ignacio Ávila Quintero es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Presidente del Consejo. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000512"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

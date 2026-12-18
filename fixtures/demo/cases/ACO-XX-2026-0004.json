@@ -1,0 +1,63 @@
+{
+  "id": "ACO-XX-2026-0004",
+  "title": "Autorizaciones fuera de procedimiento en el distrito central",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "dismissed",
+  "statusDate": "2021-02-10",
+  "openedAt": "2020-01-22",
+  "actType": "abuse_of_function",
+  "severity": 4,
+  "summary": "Caso sintético de materia disciplinaria sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en el distrito central. El expediente registra gravedad 4 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000117",
+    "src_000539"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000007",
+      "role": "perpetrator",
+      "status": "dismissed",
+      "statusDate": "2021-02-10",
+      "sourceIds": [
+        "src_000170",
+        "src_000447"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000008",
+      "role": "collaborator",
+      "status": "dismissed",
+      "statusDate": "2021-02-10",
+      "sourceIds": [
+        "src_000627"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000009",
+      "role": "beneficiary",
+      "status": "dismissed",
+      "statusDate": "2021-02-10",
+      "sourceIds": [
+        "src_000395"
+      ]
+    },
+    {
+      "personId": "per_000010",
+      "role": "organizer",
+      "status": "dismissed",
+      "statusDate": "2021-02-10",
+      "sourceIds": [
+        "src_000469"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

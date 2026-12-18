@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0143",
+  "title": "Votación sobre contrato de empresa familiar en el valle interior",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2020-03-16",
+  "openedAt": "2017-06-18",
+  "actType": "conflict_of_interest",
+  "severity": 2,
+  "summary": "Caso sintético de materia administrativa sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el valle interior. El expediente registra gravedad 2 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000716"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000278",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2020-03-16",
+      "sourceIds": [
+        "src_000235"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

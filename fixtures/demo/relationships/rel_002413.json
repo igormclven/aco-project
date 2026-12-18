@@ -1,0 +1,18 @@
+{
+  "id": "rel_002413",
+  "fromId": "per_000105",
+  "toId": "org_097",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2019-08-21",
+  "summary": "Vínculo sintético (militancia política): Mónica Carrasco Calvo — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000538"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

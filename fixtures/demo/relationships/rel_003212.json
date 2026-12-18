@@ -1,0 +1,17 @@
+{
+  "id": "rel_003212",
+  "fromId": "per_000752",
+  "toId": "per_000177",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Roberto Claros Bonilla — Daniel Rubio Segovia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000662"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

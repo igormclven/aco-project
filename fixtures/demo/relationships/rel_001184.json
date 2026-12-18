@@ -1,0 +1,18 @@
+{
+  "id": "rel_001184",
+  "fromId": "per_000704",
+  "toId": "per_000429",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2020-10-10",
+  "summary": "Vínculo sintético (socio/a de negocio): Fátima Mota Tejada — Lucas Osorio Núñez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000325"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

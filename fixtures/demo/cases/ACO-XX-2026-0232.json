@@ -1,0 +1,43 @@
+{
+  "id": "ACO-XX-2026-0232",
+  "title": "Contratación directa de parientes en el corredor este",
+  "caseType": "administrative",
+  "jurisdiction": "XX-S",
+  "status": "final_acquittal",
+  "statusDate": "2023-12-24",
+  "openedAt": "2023-08-14",
+  "actType": "nepotism",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en el corredor este. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000188"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000438",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2023-12-24",
+      "sourceIds": [
+        "src_000189",
+        "src_000669"
+      ]
+    },
+    {
+      "personId": "per_000439",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2023-12-24",
+      "sourceIds": [
+        "src_000356",
+        "src_000682"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

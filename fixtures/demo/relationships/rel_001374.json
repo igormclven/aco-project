@@ -1,0 +1,18 @@
+{
+  "id": "rel_001374",
+  "fromId": "per_000373",
+  "toId": "org_098",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2023-10-09",
+  "summary": "Vínculo sintético (accionista): Lidia Heredia Prat — Comercializadora Horizonte S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000545"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000115",
+  "fromId": "per_000905",
+  "toId": "per_000115",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Carolina Vera Espinosa — Francisco Martín Pantoja. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000488",
+    "src_000746"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

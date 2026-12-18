@@ -1,0 +1,36 @@
+{
+  "id": "ACO-XX-2026-0242",
+  "title": "Votación sobre contrato de empresa familiar en la costa sur",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2019-10-23",
+  "openedAt": "2017-08-26",
+  "actType": "conflict_of_interest",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en la costa sur. El expediente registra gravedad 4 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000190",
+    "src_000521",
+    "src_000626"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000453",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2019-10-23",
+      "sourceIds": [
+        "src_000160",
+        "src_000654"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

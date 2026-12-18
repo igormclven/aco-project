@@ -1,0 +1,17 @@
+{
+  "id": "src_000694",
+  "type": "other",
+  "tier": "C",
+  "title": "Documento filtrado sin verificar — src_000694",
+  "publisher": "Repositorio Documental XX",
+  "url": "https://example.invalid/other/src_000694",
+  "publishedAt": "2025-05-18",
+  "retrievedAt": "2025-06-12",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

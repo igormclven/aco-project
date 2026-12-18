@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0225",
+  "title": "Compra de voluntades en comisión técnica en el llano grande",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2026-06-18",
+  "openedAt": "2025-12-29",
+  "actType": "bribery",
+  "severity": 5,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el llano grande. El expediente registra gravedad 5 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000207",
+    "src_000292",
+    "src_000379"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000428",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2026-06-18",
+      "sourceIds": [
+        "src_000125",
+        "src_000345"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004310",
+  "fromId": "per_000847",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2012-05-19",
+  "endDate": "2014-06-20",
+  "summary": "Vínculo sintético (militancia política): Eugenia Zamora Isaza — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000226",
+    "src_000677"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

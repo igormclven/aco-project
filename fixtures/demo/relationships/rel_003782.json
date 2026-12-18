@@ -1,0 +1,19 @@
+{
+  "id": "rel_003782",
+  "fromId": "per_000756",
+  "toId": "org_056",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2017-07-16",
+  "endDate": "2021-11-14",
+  "summary": "Vínculo sintético (director/a): Martín Isaza Lerma — Holding Sierra Verde de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000685"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

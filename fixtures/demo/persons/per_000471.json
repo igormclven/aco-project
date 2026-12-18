@@ -1,0 +1,26 @@
+{
+  "id": "per_000471",
+  "fullName": "Samuel Falcón Garrido",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Comisionado de Servicios",
+      "organizationId": "org_074",
+      "organizationName": "Inversora Valle Norte Ciudadana",
+      "startYear": 2018,
+      "endYear": 2026
+    }
+  ],
+  "summary": "Samuel Falcón Garrido es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Comisionado de Servicios en Inversora Valle Norte Ciudadana. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000350",
+    "src_000750"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

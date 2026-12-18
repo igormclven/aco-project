@@ -1,0 +1,18 @@
+{
+  "id": "src_000621",
+  "type": "court",
+  "tier": "A",
+  "title": "Acta de audiencia — src_000621",
+  "publisher": "Sala de Apelaciones Ficticia",
+  "url": "https://example.invalid/court/src_000621",
+  "publishedAt": "2024-07-04",
+  "retrievedAt": "2024-07-25",
+  "jurisdiction": "XX-C",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

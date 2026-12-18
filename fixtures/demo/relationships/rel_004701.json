@@ -1,0 +1,17 @@
+{
+  "id": "rel_004701",
+  "fromId": "per_000817",
+  "toId": "per_000392",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Lucía Fernández Valero — Roberto Mena Cepeda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000062"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

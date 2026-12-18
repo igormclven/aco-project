@@ -1,0 +1,18 @@
+{
+  "id": "rel_001841",
+  "fromId": "per_000615",
+  "toId": "org_115",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Nicolás Posada Muro — Fondo Puerto Nuevo S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000230",
+    "src_000430"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

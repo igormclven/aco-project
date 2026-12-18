@@ -1,0 +1,25 @@
+{
+  "id": "per_000814",
+  "fullName": "Carolina Prieto Ramos",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_085",
+      "organizationName": "Cooperativa Monte Claro S.A.",
+      "startYear": 2003,
+      "endYear": 2024
+    }
+  ],
+  "summary": "Carolina Prieto Ramos es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Cooperativa Monte Claro S.A.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000529"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

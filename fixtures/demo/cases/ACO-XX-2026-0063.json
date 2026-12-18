@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0063",
+  "title": "Transferencias fraccionadas por asesorías en la región norte",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2023-08-20",
+  "openedAt": "2019-11-08",
+  "actType": "money_laundering",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en la región norte. El expediente registra gravedad 3 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000236",
+    "src_000559",
+    "src_000722"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000136",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2023-08-20",
+      "sourceIds": [
+        "src_000272",
+        "src_000689"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

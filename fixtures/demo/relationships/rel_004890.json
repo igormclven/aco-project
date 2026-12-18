@@ -1,0 +1,20 @@
+{
+  "id": "rel_004890",
+  "fromId": "per_000159",
+  "toId": "org_084",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-01-06",
+  "endDate": "2019-05-03",
+  "summary": "Vínculo sintético (empleado/a): Laura Sierra Carballo — Instituto Sierra Verde Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000047",
+    "src_000480"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

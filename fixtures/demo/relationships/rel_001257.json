@@ -1,0 +1,17 @@
+{
+  "id": "rel_001257",
+  "fromId": "per_000023",
+  "toId": "per_000148",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Teresa Ayala Paz — Daniela Iriarte Espinosa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000325"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_003544",
+  "fromId": "per_000780",
+  "toId": "org_080",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2022-03-03",
+  "endDate": "2025-05-25",
+  "summary": "Vínculo sintético (cargo designado): Manuel Salcedo Pizarro — Corporación Bahía Blanca Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000358",
+    "src_000405"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "per_000444",
+  "fullName": "Ángela Peralta Cobos",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_057",
+      "organizationName": "Partido del Bien Común",
+      "startYear": 2005
+    },
+    {
+      "title": "Auditor Interno",
+      "organizationId": "org_047",
+      "organizationName": "Unión Democrática Local",
+      "startYear": 2021,
+      "endYear": 2024
+    }
+  ],
+  "summary": "Ángela Peralta Cobos es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Asesor de Gabinete en Partido del Bien Común. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000255",
+    "src_000524",
+    "src_000598"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

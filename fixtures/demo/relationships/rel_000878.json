@@ -1,0 +1,18 @@
+{
+  "id": "rel_000878",
+  "fromId": "per_000672",
+  "toId": "per_000322",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2016-03-13",
+  "summary": "Vínculo sintético (hermano/a): Julián Iriarte Esquivel — Luis Medina Chacón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000680"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

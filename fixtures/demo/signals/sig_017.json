@@ -1,0 +1,16 @@
+{
+  "id": "sig_017",
+  "targetId": "per_000957",
+  "title": "Señalamiento en foro público sobre Alicia Godoy Castillo",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Alicia Godoy Castillo.",
+  "sourceIds": [
+    "src_000474",
+    "src_000563"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

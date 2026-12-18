@@ -1,0 +1,17 @@
+{
+  "id": "rel_003545",
+  "fromId": "per_000096",
+  "toId": "per_000771",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Mario Escudero Madrigal — Silvia Nava Maldonado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000252"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "per_000627",
+  "fullName": "Jorge Ospina Rebollo",
+  "aliases": [],
+  "jurisdiction": "XX-C",
+  "publicRoles": [],
+  "summary": "Jorge Ospina Rebollo es una persona ficticia del Distrito Central de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000242"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

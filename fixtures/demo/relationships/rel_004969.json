@@ -1,0 +1,19 @@
+{
+  "id": "rel_004969",
+  "fromId": "per_000552",
+  "toId": "per_000427",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2022-11-13",
+  "summary": "Vínculo sintético (hermano/a): Patricia Barral Santa — Fernanda Redondo Ávila. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000139",
+    "src_000312"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

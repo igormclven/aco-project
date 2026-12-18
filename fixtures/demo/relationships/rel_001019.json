@@ -1,0 +1,19 @@
+{
+  "id": "rel_001019",
+  "fromId": "per_000007",
+  "toId": "per_000112",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2016-04-30",
+  "endDate": "2016-09-08",
+  "summary": "Vínculo sintético (familiar): Nora Parra Carrillo — David Ramos Roca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000197"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

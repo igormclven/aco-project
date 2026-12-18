@@ -1,0 +1,20 @@
+{
+  "id": "rel_000138",
+  "fromId": "per_000928",
+  "toId": "per_000138",
+  "type": "co_defendant",
+  "status": "disputed",
+  "startDate": "2018-01-09",
+  "endDate": "2018-10-02",
+  "summary": "Vínculo sintético (coimputado/a): Diego Galindo Peña — Cristina Vera Domínguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000032",
+    "src_000072"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

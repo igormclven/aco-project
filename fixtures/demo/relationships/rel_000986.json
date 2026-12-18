@@ -1,0 +1,19 @@
+{
+  "id": "rel_000986",
+  "fromId": "per_000969",
+  "toId": "per_000024",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2025-06-17",
+  "summary": "Vínculo sintético (familiar): Irene Betancourt Campos — Tomás Ponce Domínguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000376",
+    "src_000711"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

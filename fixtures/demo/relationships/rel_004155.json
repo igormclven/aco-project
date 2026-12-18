@@ -1,0 +1,18 @@
+{
+  "id": "rel_004155",
+  "fromId": "per_000611",
+  "toId": "per_000761",
+  "type": "relative",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0233",
+  "summary": "Vínculo sintético (familiar): Clara Dávila Díaz — Miguel Haro Soria. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000145"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

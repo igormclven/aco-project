@@ -1,0 +1,20 @@
+{
+  "id": "rel_004792",
+  "fromId": "per_000806",
+  "toId": "org_131",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2017-05-19",
+  "endDate": "2019-08-24",
+  "summary": "Vínculo sintético (empleado/a): Sergio Madrigal Monge — Transportes Sierra Verde S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000078",
+    "src_000512"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

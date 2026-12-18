@@ -1,0 +1,17 @@
+{
+  "id": "src_000637",
+  "type": "audit",
+  "tier": "A",
+  "title": "Informe de auditoría — src_000637",
+  "publisher": "Órgano de Control Interno Ficticio",
+  "url": "https://example.invalid/audit/src_000637",
+  "publishedAt": "2021-03-17",
+  "retrievedAt": "2021-04-16",
+  "jurisdiction": "XX-N",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

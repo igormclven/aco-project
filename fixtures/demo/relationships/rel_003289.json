@@ -1,0 +1,17 @@
+{
+  "id": "rel_003289",
+  "fromId": "per_000512",
+  "toId": "org_112",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Natalia Hernández Matos — Energía Sendero de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000342"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

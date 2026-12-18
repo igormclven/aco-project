@@ -1,0 +1,19 @@
+{
+  "id": "rel_002223",
+  "fromId": "per_000280",
+  "toId": "org_105",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2025-02-22",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (contratista): Estela Monge Quintero — Fondo Faro Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000735"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000797",
+  "fromId": "per_000524",
+  "toId": "per_000124",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2015-04-02",
+  "endDate": "2017-09-17",
+  "summary": "Vínculo sintético (hermano/a): Fabián Isaza Caballero — Eduardo Pedroza Cedano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000520"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_003514",
+  "fromId": "per_000461",
+  "toId": "org_136",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2021-05-27",
+  "endDate": "2022-02-04",
+  "summary": "Vínculo sintético (director/a): Graciela Soria Soto — Tecnología Nieve Alta de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000211",
+    "src_000416",
+    "src_000521"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

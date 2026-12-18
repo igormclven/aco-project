@@ -1,0 +1,17 @@
+{
+  "id": "rel_002027",
+  "fromId": "per_000612",
+  "toId": "org_137",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Arturo Becerra León — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000055"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

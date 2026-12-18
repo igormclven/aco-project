@@ -1,0 +1,19 @@
+{
+  "id": "rel_003944",
+  "fromId": "per_000791",
+  "toId": "org_041",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2024-02-08",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (contratista): Tomás Ortiz Cuadrado — Energía Vega S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000648"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

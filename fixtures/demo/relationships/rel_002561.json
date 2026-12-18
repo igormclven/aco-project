@@ -1,0 +1,19 @@
+{
+  "id": "rel_002561",
+  "fromId": "per_000709",
+  "toId": "per_000184",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2014-03-06",
+  "caseId": "ACO-XX-2026-0093",
+  "summary": "Vínculo sintético (equipo de campaña): Ramón Madrigal Contreras — Emilia Cifuentes Linares. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000187"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

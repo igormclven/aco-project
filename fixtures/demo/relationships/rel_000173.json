@@ -1,0 +1,20 @@
+{
+  "id": "rel_000173",
+  "fromId": "per_000983",
+  "toId": "per_000173",
+  "type": "co_defendant",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0008",
+  "summary": "Vínculo sintético (coimputado/a): Sofía Barral Rodríguez — Gloria González Colmenares. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000180",
+    "src_000653",
+    "src_000709"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

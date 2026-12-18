@@ -1,0 +1,21 @@
+{
+  "id": "rel_002360",
+  "fromId": "per_000163",
+  "toId": "org_127",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2018-03-06",
+  "endDate": "2018-09-03",
+  "caseId": "ACO-XX-2026-0079",
+  "summary": "Vínculo sintético (militancia política): Alejandro Otero Calderón — Frente Ciudadano Claro (org_127). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000395",
+    "src_000672"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

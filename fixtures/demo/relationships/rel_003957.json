@@ -1,0 +1,19 @@
+{
+  "id": "rel_003957",
+  "fromId": "org_019",
+  "toId": "org_141",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2020-04-24",
+  "caseId": "ACO-XX-2026-0209",
+  "summary": "Vínculo sintético (accionista): Comercializadora Puerto Nuevo de XX — Editorial Molino Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000195"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

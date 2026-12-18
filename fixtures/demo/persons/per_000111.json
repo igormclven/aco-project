@@ -1,0 +1,25 @@
+{
+  "id": "per_000111",
+  "fullName": "Lucas Salcedo Caballero",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Jefe de Gabinete",
+      "organizationId": "org_062",
+      "organizationName": "Instituto Piedra Alta de XX",
+      "startYear": 2006,
+      "endYear": 2010
+    }
+  ],
+  "summary": "Lucas Salcedo Caballero es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefe de Gabinete en Instituto Piedra Alta de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000636"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

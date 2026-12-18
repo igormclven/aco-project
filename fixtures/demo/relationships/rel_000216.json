@@ -1,0 +1,20 @@
+{
+  "id": "rel_000216",
+  "fromId": "per_000012",
+  "toId": "per_000128",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2016-08-25",
+  "endDate": "2017-04-19",
+  "summary": "Vínculo sintético (cónyuge): Magdalena Mora Arroyo — Eloísa Manrique Urbina. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000656",
+    "src_000688"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

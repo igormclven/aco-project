@@ -1,0 +1,18 @@
+{
+  "id": "rel_000804",
+  "fromId": "per_000094",
+  "toId": "per_000194",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Sergio Polo Prieto — Beatriz Pascual Giraldo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000019",
+    "src_000596"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

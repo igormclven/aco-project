@@ -1,0 +1,20 @@
+{
+  "id": "rel_003375",
+  "fromId": "per_000765",
+  "toId": "org_115",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2021-06-09",
+  "endDate": "2025-03-12",
+  "caseId": "ACO-XX-2026-0019",
+  "sourceIds": [
+    "src_000460",
+    "src_000747"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "ACO-XX-2026-0005",
+  "title": "Expediente complementario de control en la región norte",
+  "caseType": "other",
+  "jurisdiction": "XX-E",
+  "status": "trial",
+  "statusDate": "2026-03-20",
+  "openedAt": "2024-04-12",
+  "actType": "other",
+  "severity": 5,
+  "summary": "Caso sintético de materia diversa sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en la región norte. El expediente registra gravedad 5 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000029",
+    "src_000102",
+    "src_000633"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000011",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2026-03-20",
+      "sourceIds": [
+        "src_000036",
+        "src_000609"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000012",
+      "role": "collaborator",
+      "status": "trial",
+      "statusDate": "2026-03-20",
+      "sourceIds": [
+        "src_000016"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000013",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2026-03-20",
+      "sourceIds": [
+        "src_000549"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000014",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2025-03-07",
+      "sourceIds": [
+        "src_000292",
+        "src_000516"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000015",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2026-03-20",
+      "sourceIds": [
+        "src_000547"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

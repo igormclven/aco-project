@@ -1,0 +1,32 @@
+{
+  "id": "per_000662",
+  "fullName": "Eva Olivares Cerdán",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_031",
+      "organizationName": "Asociación Colina Sociedad Anónima",
+      "startYear": 2013
+    },
+    {
+      "title": "Inspector de Obras",
+      "organizationId": "org_108",
+      "organizationName": "Consultora Ribera Ltda.",
+      "startYear": 2020,
+      "endYear": 2022
+    }
+  ],
+  "summary": "Eva Olivares Cerdán es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Director de Contratación en Asociación Colina Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000192",
+    "src_000667"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

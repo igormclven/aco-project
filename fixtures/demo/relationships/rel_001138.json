@@ -1,0 +1,18 @@
+{
+  "id": "rel_001138",
+  "fromId": "per_000508",
+  "toId": "per_000408",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2018-09-24",
+  "caseId": "ACO-XX-2026-0215",
+  "sourceIds": [
+    "src_000526"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

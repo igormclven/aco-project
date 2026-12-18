@@ -1,0 +1,18 @@
+{
+  "id": "src_000084",
+  "type": "other",
+  "tier": "C",
+  "title": "Entrada de archivo — src_000084",
+  "publisher": "Blog de denuncias sintético",
+  "url": "https://example.invalid/other/src_000084",
+  "publishedAt": "2019-07-20",
+  "retrievedAt": "2019-08-21",
+  "jurisdiction": "XX-N",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

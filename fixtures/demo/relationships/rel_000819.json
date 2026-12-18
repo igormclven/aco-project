@@ -1,0 +1,17 @@
+{
+  "id": "rel_000819",
+  "fromId": "per_000764",
+  "toId": "per_000414",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Elena Vidal Polo — Sergio Balboa Madrid. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000109"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

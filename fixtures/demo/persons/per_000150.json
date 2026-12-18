@@ -1,0 +1,30 @@
+{
+  "id": "per_000150",
+  "fullName": "Patricia Sarmiento Cerdán",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Auditor Interno",
+      "organizationId": "org_139",
+      "organizationName": "Constructora Colina de XX",
+      "startYear": 2022,
+      "endYear": 2022
+    },
+    {
+      "title": "Delegado de Distrito",
+      "organizationId": "org_070",
+      "organizationName": "Ingeniería Bahía Blanca Sociedad Anónima"
+    }
+  ],
+  "summary": "Patricia Sarmiento Cerdán es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Auditor Interno en Constructora Colina de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000296"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

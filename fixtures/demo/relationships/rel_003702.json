@@ -1,0 +1,19 @@
+{
+  "id": "rel_003702",
+  "fromId": "per_000453",
+  "toId": "org_028",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-09-17",
+  "caseId": "ACO-XX-2026-0242",
+  "summary": "Vínculo sintético (empleado/a): Ricardo Aparicio Garzón — Servicios Valle Norte S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000371"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

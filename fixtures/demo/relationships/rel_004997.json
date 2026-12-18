@@ -1,0 +1,20 @@
+{
+  "id": "rel_004997",
+  "fromId": "per_000582",
+  "toId": "org_107",
+  "type": "director",
+  "status": "active",
+  "startDate": "2016-06-06",
+  "caseId": "ACO-XX-2026-0061",
+  "summary": "Vínculo sintético (director/a): Alba Salas Quintero — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000031",
+    "src_000188"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

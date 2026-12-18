@@ -1,0 +1,26 @@
+{
+  "id": "per_000800",
+  "fullName": "Andrea Esparza Correa",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Concejal de Hacienda",
+      "organizationId": "org_119",
+      "organizationName": "Inversora Valle Norte de XX-E",
+      "startYear": 2017,
+      "endYear": 2020
+    }
+  ],
+  "summary": "Andrea Esparza Correa es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Concejal de Hacienda en Inversora Valle Norte de XX-E. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000450",
+    "src_000720"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

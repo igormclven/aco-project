@@ -1,0 +1,19 @@
+{
+  "id": "rel_003556",
+  "fromId": "per_000765",
+  "toId": "org_115",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2012-03-06",
+  "endDate": "2015-01-17",
+  "summary": "Vínculo sintético (accionista): Iván Naranjo Fernández — Fondo Puerto Nuevo S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000590"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

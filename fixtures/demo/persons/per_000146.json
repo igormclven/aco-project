@@ -1,0 +1,24 @@
+{
+  "id": "per_000146",
+  "fullName": "Lorena Sánchez Reina",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Comisionado de Servicios",
+      "organizationId": "org_131",
+      "organizationName": "Transportes Sierra Verde S.A."
+    }
+  ],
+  "summary": "Lorena Sánchez Reina es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Comisionado de Servicios en Transportes Sierra Verde S.A.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000526",
+    "src_000611"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

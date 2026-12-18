@@ -1,0 +1,21 @@
+{
+  "id": "rel_004680",
+  "fromId": "per_000770",
+  "toId": "org_020",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2013-06-11",
+  "endDate": "2014-06-16",
+  "caseId": "ACO-XX-2026-0188",
+  "summary": "Vínculo sintético (empleado/a): Diego Padilla Aranda — Cooperativa Ribera Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000221",
+    "src_000716"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

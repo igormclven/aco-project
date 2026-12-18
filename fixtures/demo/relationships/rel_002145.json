@@ -1,0 +1,17 @@
+{
+  "id": "rel_002145",
+  "fromId": "per_000676",
+  "toId": "org_026",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Natalia Pedroza Becerra — Asociación Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000552"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

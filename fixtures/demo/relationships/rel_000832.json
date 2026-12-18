@@ -1,0 +1,18 @@
+{
+  "id": "rel_000832",
+  "fromId": "per_000917",
+  "toId": "per_000742",
+  "type": "sibling",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0121",
+  "summary": "Vínculo sintético (hermano/a): Lucía Pérez Nieto — Sergio Salinas Vergara. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000170"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

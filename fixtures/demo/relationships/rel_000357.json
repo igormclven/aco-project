@@ -1,0 +1,17 @@
+{
+  "id": "rel_000357",
+  "fromId": "per_000092",
+  "toId": "per_000492",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2018-09-18",
+  "sourceIds": [
+    "src_000055"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

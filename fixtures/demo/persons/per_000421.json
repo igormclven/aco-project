@@ -1,0 +1,25 @@
+{
+  "id": "per_000421",
+  "fullName": "Emilio Cervantes Morales",
+  "aliases": [
+    "La Coordinadora"
+  ],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Inspector de Obras",
+      "organizationId": "org_057",
+      "organizationName": "Partido del Bien Común"
+    }
+  ],
+  "summary": "Emilio Cervantes Morales es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Inspector de Obras en Partido del Bien Común. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000041"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

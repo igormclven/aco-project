@@ -1,0 +1,19 @@
+{
+  "id": "rel_001529",
+  "fromId": "per_000432",
+  "toId": "org_132",
+  "type": "director",
+  "status": "active",
+  "startDate": "2014-06-25",
+  "summary": "Vínculo sintético (director/a): Eloísa Cossío Amaya — Cooperativa Valle Norte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000176",
+    "src_000177"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004983",
+  "fromId": "per_000102",
+  "toId": "per_000552",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2014-01-19",
+  "endDate": "2015-05-18",
+  "summary": "Vínculo sintético (hermano/a): Lorena Huerta Betancourt — Patricia Barral Santa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000094",
+    "src_000246"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

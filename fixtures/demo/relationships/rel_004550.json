@@ -1,0 +1,20 @@
+{
+  "id": "rel_004550",
+  "fromId": "per_000252",
+  "toId": "org_102",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2020-11-19",
+  "endDate": "2023-10-01",
+  "caseId": "ACO-XX-2026-0210",
+  "sourceIds": [
+    "src_000256",
+    "src_000291"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

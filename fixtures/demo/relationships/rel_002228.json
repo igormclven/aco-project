@@ -1,0 +1,19 @@
+{
+  "id": "rel_002228",
+  "fromId": "per_000531",
+  "toId": "org_081",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2013-02-15",
+  "summary": "Vínculo sintético (contratista): Mariana Vives Belmonte — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000367",
+    "src_000698"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

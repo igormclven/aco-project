@@ -1,0 +1,19 @@
+{
+  "id": "rel_002895",
+  "fromId": "per_000131",
+  "toId": "per_000531",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2018-01-18",
+  "endDate": "2018-12-13",
+  "summary": "Vínculo sintético (vínculo documentado): Bruno Fonseca Velasco — Mariana Vives Belmonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000220"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

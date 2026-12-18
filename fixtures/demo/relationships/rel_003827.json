@@ -1,0 +1,19 @@
+{
+  "id": "rel_003827",
+  "fromId": "per_000605",
+  "toId": "per_000455",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2018-05-10",
+  "summary": "Vínculo sintético (hermano/a): Leticia Durán Sáenz — Roberto Pacheco Bolaños. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000176",
+    "src_000692"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

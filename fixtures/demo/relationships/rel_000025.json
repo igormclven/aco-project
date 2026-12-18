@@ -1,0 +1,19 @@
+{
+  "id": "rel_000025",
+  "fromId": "per_000815",
+  "toId": "per_000025",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2020-09-04",
+  "endDate": "2023-08-13",
+  "sourceIds": [
+    "src_000072",
+    "src_000496"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

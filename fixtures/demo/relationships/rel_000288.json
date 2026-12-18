@@ -1,0 +1,18 @@
+{
+  "id": "rel_000288",
+  "fromId": "per_000557",
+  "toId": "per_000857",
+  "type": "spouse",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0076",
+  "summary": "Vínculo sintético (cónyuge): Pilar Mota Paredes — Victoria Chacón Cordero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000540"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

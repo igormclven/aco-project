@@ -1,0 +1,20 @@
+{
+  "id": "rel_004694",
+  "fromId": "per_000539",
+  "toId": "org_014",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2024-01-03",
+  "endDate": "2024-08-07",
+  "summary": "Vínculo sintético (empleado/a): Clara Becerra Mesa — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000018",
+    "src_000562"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

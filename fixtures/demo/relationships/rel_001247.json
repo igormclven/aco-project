@@ -1,0 +1,17 @@
+{
+  "id": "rel_001247",
+  "fromId": "per_000009",
+  "toId": "per_000623",
+  "type": "business_partner",
+  "status": "disputed",
+  "summary": "Vínculo sintético (socio/a de negocio): Jorge Valencia Prieto — Claudia Cervantes Amaya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000237"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

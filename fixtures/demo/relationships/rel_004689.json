@@ -1,0 +1,17 @@
+{
+  "id": "rel_004689",
+  "fromId": "per_000015",
+  "toId": "org_140",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Eduardo Roldán Castañeda — Grupo Estuario S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000525"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001926",
+  "fromId": "per_000839",
+  "toId": "org_114",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0083",
+  "summary": "Vínculo sintético (empleado/a): Federico Peralta Real — Consultora Sendero Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000355",
+    "src_000464"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

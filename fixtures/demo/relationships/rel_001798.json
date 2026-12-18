@@ -1,0 +1,21 @@
+{
+  "id": "rel_001798",
+  "fromId": "per_000799",
+  "toId": "org_049",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2021-07-13",
+  "endDate": "2024-01-21",
+  "caseId": "ACO-XX-2026-0076",
+  "summary": "Vínculo sintético (empleado/a): Eva Esparza González — Tecnología Robledal de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000238",
+    "src_000570"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

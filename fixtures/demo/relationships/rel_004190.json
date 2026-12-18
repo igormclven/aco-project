@@ -1,0 +1,19 @@
+{
+  "id": "rel_004190",
+  "fromId": "per_000009",
+  "toId": "per_000021",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2016-09-27",
+  "summary": "Vínculo sintético (hermano/a): Jorge Valencia Prieto — César Santiago Calvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000322",
+    "src_000719"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000636",
+  "fromId": "per_000324",
+  "toId": "per_000299",
+  "type": "child",
+  "status": "active",
+  "startDate": "2021-06-16",
+  "summary": "Vínculo sintético (hijo/a): Mónica Fernández Garcés — María Reyes Sevilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000072",
+    "src_000278"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

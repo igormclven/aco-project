@@ -1,0 +1,19 @@
+{
+  "id": "rel_002757",
+  "fromId": "per_000921",
+  "toId": "per_000821",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2013-10-14",
+  "summary": "Vínculo sintético (coimputado/a): Carmen Rivero Jerez — David Pastor Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000592",
+    "src_000595"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

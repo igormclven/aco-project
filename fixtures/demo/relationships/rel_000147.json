@@ -1,0 +1,19 @@
+{
+  "id": "rel_000147",
+  "fromId": "per_000937",
+  "toId": "per_000147",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2022-07-11",
+  "endDate": "2024-12-13",
+  "caseId": "ACO-XX-2026-0071",
+  "sourceIds": [
+    "src_000599"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

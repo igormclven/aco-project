@@ -1,0 +1,19 @@
+{
+  "id": "rel_000566",
+  "fromId": "per_000155",
+  "toId": "per_000505",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2015-09-28",
+  "caseId": "ACO-XX-2026-0074",
+  "summary": "Vínculo sintético (progenitor/a): Iván Peña Muñoz — Óscar Santana Torralba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000591"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

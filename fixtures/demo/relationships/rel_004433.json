@@ -1,0 +1,20 @@
+{
+  "id": "rel_004433",
+  "fromId": "per_000093",
+  "toId": "org_043",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2023-07-09",
+  "endDate": "2026-05-09",
+  "summary": "Vínculo sintético (empleado/a): Enrique Martín Escudero — Asociación Piedra Alta Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000561",
+    "src_000747"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

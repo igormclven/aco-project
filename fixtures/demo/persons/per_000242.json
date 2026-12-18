@@ -1,0 +1,25 @@
+{
+  "id": "per_000242",
+  "fullName": "Guillermo Ávila Alcázar",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Inspector de Obras",
+      "organizationId": "org_119",
+      "organizationName": "Inversora Valle Norte de XX-E",
+      "startYear": 2007,
+      "endYear": 2023
+    }
+  ],
+  "summary": "Guillermo Ávila Alcázar es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Inspector de Obras en Inversora Valle Norte de XX-E. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000588"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

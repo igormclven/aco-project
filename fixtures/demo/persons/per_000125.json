@@ -1,0 +1,19 @@
+{
+  "id": "per_000125",
+  "fullName": "Teresa Prado Correa",
+  "aliases": [
+    "La Administradora"
+  ],
+  "jurisdiction": "XX-S",
+  "publicRoles": [],
+  "summary": "Teresa Prado Correa es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000138"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_003784",
+  "fromId": "per_000304",
+  "toId": "org_104",
+  "type": "appointee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cargo designado): Eduardo López Cobos — Instituto Puerto Nuevo Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000237"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

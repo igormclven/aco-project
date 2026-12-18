@@ -1,0 +1,32 @@
+{
+  "id": "per_000071",
+  "fullName": "Emilio Giraldo Monge",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Delegado de Distrito",
+      "organizationId": "org_013",
+      "organizationName": "Logística Robledal S.C.",
+      "startYear": 2015,
+      "endYear": 2021
+    },
+    {
+      "title": "Concejal de Hacienda",
+      "organizationId": "org_009",
+      "organizationName": "Constructora Valle Norte de XX",
+      "startYear": 2009
+    }
+  ],
+  "summary": "Emilio Giraldo Monge es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Delegado de Distrito en Logística Robledal S.C.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000112",
+    "src_000537"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

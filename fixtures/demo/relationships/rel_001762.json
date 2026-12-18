@@ -1,0 +1,19 @@
+{
+  "id": "rel_001762",
+  "fromId": "per_000858",
+  "toId": "org_033",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2023-10-27",
+  "endDate": "2026-10-28",
+  "summary": "Vínculo sintético (empleado/a): Lidia Lira Patiño — Distribuidora Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000301"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_001911",
+  "fromId": "per_000190",
+  "toId": "org_065",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Alba Albornoz Castañeda — Editorial Alameda S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000015"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

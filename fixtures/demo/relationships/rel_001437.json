@@ -1,0 +1,20 @@
+{
+  "id": "rel_001437",
+  "fromId": "org_102",
+  "toId": "org_130",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2013-01-18",
+  "endDate": "2016-11-15",
+  "summary": "Vínculo sintético (accionista): Distribuidora Faro de XX-C — Consultora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000041",
+    "src_000462"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

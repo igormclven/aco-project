@@ -1,0 +1,17 @@
+{
+  "id": "rel_001652",
+  "fromId": "per_000873",
+  "toId": "org_148",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Sandra Jaramillo Ponce — Servicios Valle Norte S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000372"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

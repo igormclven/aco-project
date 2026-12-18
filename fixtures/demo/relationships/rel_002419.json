@@ -1,0 +1,18 @@
+{
+  "id": "rel_002419",
+  "fromId": "per_000804",
+  "toId": "org_007",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Lorenzo Bermúdez Alvarado — Alianza por el Distrito. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000165",
+    "src_000166"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

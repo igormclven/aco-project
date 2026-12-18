@@ -1,0 +1,17 @@
+{
+  "id": "rel_003464",
+  "fromId": "per_000747",
+  "toId": "org_072",
+  "type": "appointee",
+  "status": "active",
+  "summary": "Vínculo sintético (cargo designado): Joaquín Nava Hoyos — Consultora Costa Azul de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000561"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

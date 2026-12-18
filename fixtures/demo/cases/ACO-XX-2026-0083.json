@@ -1,0 +1,36 @@
+{
+  "id": "ACO-XX-2026-0083",
+  "title": "Participación en licitación de firma vinculada en la costa sur",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2025-03-24",
+  "openedAt": "2023-09-07",
+  "actType": "conflict_of_interest",
+  "severity": 2,
+  "summary": "Caso sintético de materia disciplinaria sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en la costa sur. El expediente registra gravedad 2 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000156",
+    "src_000401",
+    "src_000468",
+    "src_000494"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000169",
+      "role": "perpetrator",
+      "status": "final_conviction",
+      "statusDate": "2025-03-24",
+      "sourceIds": [
+        "src_000201"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

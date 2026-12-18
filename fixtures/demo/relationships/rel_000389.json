@@ -1,0 +1,19 @@
+{
+  "id": "rel_000389",
+  "fromId": "per_000180",
+  "toId": "per_000580",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2020-05-27",
+  "endDate": "2022-05-06",
+  "summary": "Vínculo sintético (progenitor/a): Iván Salcedo Baquero — Luis Serna Moreno. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000586"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

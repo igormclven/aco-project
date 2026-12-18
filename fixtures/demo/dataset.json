@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "slug": "demo-xx",
+  "title": "Observatorio Anticorrupción — Dataset sintético de demostración (XX)",
+  "description": "Dataset sintético de demostración del Observatorio Anticorrupción: personas, organizaciones, casos, relaciones, fuentes y señalamientos enteramente ficticios, generados de forma determinista con jurisdicción ficticia XX. Cualquier parecido con personas o entidades reales es coincidencia.",
+  "synthetic": true,
+  "jurisdiction": "XX",
+  "asOf": "2026-12-18"
+}

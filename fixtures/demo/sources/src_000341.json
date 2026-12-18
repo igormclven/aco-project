@@ -1,0 +1,16 @@
+{
+  "id": "src_000341",
+  "type": "court",
+  "tier": "A",
+  "title": "Auto de procesamiento — src_000341",
+  "publisher": "Sala de Apelaciones Ficticia",
+  "url": "https://example.invalid/court/src_000341",
+  "publishedAt": "2020-12-06",
+  "retrievedAt": "2021-01-18",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

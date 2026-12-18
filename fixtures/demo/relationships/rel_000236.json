@@ -1,0 +1,20 @@
+{
+  "id": "rel_000236",
+  "fromId": "per_000596",
+  "toId": "per_000046",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2021-03-11",
+  "caseId": "ACO-XX-2026-0169",
+  "summary": "Vínculo sintético (cónyuge): Marta Rangel Téllez — Santiago Galindo Cantos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000469",
+    "src_000627"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

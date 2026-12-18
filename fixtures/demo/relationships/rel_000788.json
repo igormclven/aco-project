@@ -1,0 +1,18 @@
+{
+  "id": "rel_000788",
+  "fromId": "per_000857",
+  "toId": "per_000657",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2017-09-24",
+  "summary": "Vínculo sintético (hermano/a): Victoria Chacón Cordero — Héctor Salcedo Calvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000592"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

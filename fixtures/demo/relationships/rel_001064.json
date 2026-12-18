@@ -1,0 +1,21 @@
+{
+  "id": "rel_001064",
+  "fromId": "per_000008",
+  "toId": "per_000670",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2022-04-06",
+  "endDate": "2026-01-20",
+  "caseId": "ACO-XX-2026-0004",
+  "summary": "Vínculo sintético (familiar): Guillermo Samper Torres — Paula Cobos Segovia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000407",
+    "src_000702"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

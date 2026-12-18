@@ -1,0 +1,21 @@
+{
+  "id": "rel_004551",
+  "fromId": "per_000534",
+  "toId": "per_000584",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2014-02-18",
+  "endDate": "2016-03-03",
+  "caseId": "ACO-XX-2026-0068",
+  "summary": "Vínculo sintético (coimputado/a): Camila Arriaga Reina — Rosario Silva Gálvez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000207",
+    "src_000292"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

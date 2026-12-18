@@ -1,0 +1,15 @@
+{
+  "id": "src_000228",
+  "type": "sanction_registry",
+  "tier": "B",
+  "title": "Ficha de registro sancionador — src_000228",
+  "publisher": "Sistema de Registro Disciplinario",
+  "url": "https://example.invalid/sanction_registry/src_000228",
+  "publishedAt": "2024-03-08",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

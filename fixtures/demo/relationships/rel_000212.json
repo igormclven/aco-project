@@ -1,0 +1,21 @@
+{
+  "id": "rel_000212",
+  "fromId": "per_000001",
+  "toId": "per_000623",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2013-01-20",
+  "endDate": "2013-02-19",
+  "summary": "Vínculo sintético (cónyuge): Ramón Zamora Díaz — Claudia Cervantes Amaya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000043",
+    "src_000369",
+    "src_000740"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

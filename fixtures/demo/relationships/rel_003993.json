@@ -1,0 +1,20 @@
+{
+  "id": "rel_003993",
+  "fromId": "per_000850",
+  "toId": "org_125",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2021-10-01",
+  "caseId": "ACO-XX-2026-0017",
+  "summary": "Vínculo sintético (accionista): Nora Ramos Fernández — Instituto Mirador S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000407",
+    "src_000595"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

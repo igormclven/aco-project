@@ -1,0 +1,64 @@
+{
+  "id": "ACO-XX-2026-0237",
+  "title": "Interés oculto en sociedad adjudicataria en el corredor este",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2026-02-14",
+  "openedAt": "2022-12-21",
+  "actType": "conflict_of_interest",
+  "severity": 5,
+  "summary": "Caso sintético de auditoría sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el corredor este. El expediente registra gravedad 5 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000097",
+    "src_000186"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000447",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2026-02-14",
+      "sourceIds": [
+        "src_000141"
+      ]
+    },
+    {
+      "personId": "per_000448",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2026-02-14",
+      "sourceIds": [
+        "src_000011",
+        "src_000475"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000449",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2026-02-14",
+      "sourceIds": [
+        "src_000556",
+        "src_000589"
+      ]
+    },
+    {
+      "personId": "per_000450",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2026-02-14",
+      "sourceIds": [
+        "src_000049",
+        "src_000343"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

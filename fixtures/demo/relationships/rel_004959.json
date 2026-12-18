@@ -1,0 +1,20 @@
+{
+  "id": "rel_004959",
+  "fromId": "per_000801",
+  "toId": "per_000451",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2022-05-07",
+  "endDate": "2023-01-02",
+  "summary": "Vínculo sintético (familiar): Irene Vergara Pineda — Miguel Mora Prado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000519",
+    "src_000547"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000644",
+  "fromId": "per_000973",
+  "toId": "per_000603",
+  "type": "child",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hijo/a): Florencia Navarro Robledo — Enrique Alfaro Villalba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000562",
+    "src_000640"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

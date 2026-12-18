@@ -1,0 +1,23 @@
+{
+  "id": "per_000443",
+  "fullName": "Clara Morales Fonseca",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Directora Financiera",
+      "organizationId": "org_113",
+      "organizationName": "Logística Estuario Sociedad Anónima"
+    }
+  ],
+  "summary": "Clara Morales Fonseca es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Directora Financiera en Logística Estuario Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000220"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

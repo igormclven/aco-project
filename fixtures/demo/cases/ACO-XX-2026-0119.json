@@ -1,0 +1,63 @@
+{
+  "id": "ACO-XX-2026-0119",
+  "title": "Adquisición de inmuebles con fondos opacos en la región norte",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2021-02-18",
+  "openedAt": "2020-07-16",
+  "actType": "money_laundering",
+  "severity": 1,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en la región norte. El expediente registra gravedad 1 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000677"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000230",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2021-02-18",
+      "sourceIds": [
+        "src_000200",
+        "src_000365"
+      ]
+    },
+    {
+      "personId": "per_000231",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2021-02-18",
+      "sourceIds": [
+        "src_000333",
+        "src_000637"
+      ]
+    },
+    {
+      "personId": "per_000232",
+      "role": "perpetrator",
+      "status": "final_sanction",
+      "statusDate": "2021-02-18",
+      "sourceIds": [
+        "src_000382",
+        "src_000669"
+      ]
+    },
+    {
+      "personId": "per_000025",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2021-02-18",
+      "sourceIds": [
+        "src_000135",
+        "src_000138"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

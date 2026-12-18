@@ -1,0 +1,17 @@
+{
+  "id": "rel_003502",
+  "fromId": "per_000468",
+  "toId": "per_000318",
+  "type": "campaign",
+  "status": "active",
+  "summary": "Vínculo sintético (equipo de campaña): Roberto Redondo Figueroa — Fabián Suárez Grau. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000359"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003169",
+  "fromId": "per_000912",
+  "toId": "org_137",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2018-05-25",
+  "endDate": "2022-04-15",
+  "summary": "Vínculo sintético (director/a): Fernanda Franco Saucedo — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000342"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

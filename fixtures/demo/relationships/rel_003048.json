@@ -1,0 +1,18 @@
+{
+  "id": "rel_003048",
+  "fromId": "org_070",
+  "toId": "org_143",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2016-09-21",
+  "summary": "Vínculo sintético (accionista): Ingeniería Bahía Blanca Sociedad Anónima — Instituto Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000381"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

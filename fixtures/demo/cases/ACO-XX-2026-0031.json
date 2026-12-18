@@ -1,0 +1,42 @@
+{
+  "id": "ACO-XX-2026-0031",
+  "title": "Intermediación ante autoridad contratante en el distrito central",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-E",
+  "status": "charges",
+  "statusDate": "2026-12-16",
+  "openedAt": "2024-04-20",
+  "actType": "influence_peddling",
+  "severity": 4,
+  "summary": "Caso sintético de materia disciplinaria sobre tráfico de influencias: intermediación indebida para obtener decisiones favorables de autoridad en el distrito central. El expediente registra gravedad 4 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000157",
+    "src_000709"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000072",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2026-12-16",
+      "sourceIds": [
+        "src_000072"
+      ]
+    },
+    {
+      "personId": "per_000073",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2026-12-16",
+      "sourceIds": [
+        "src_000655"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

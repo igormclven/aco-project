@@ -1,0 +1,21 @@
+{
+  "id": "rel_003167",
+  "fromId": "per_000767",
+  "toId": "per_000067",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2017-05-06",
+  "endDate": "2018-07-15",
+  "caseId": "ACO-XX-2026-0027",
+  "summary": "Vínculo sintético (socio/a de negocio): Bruno Díaz Salgado — Raquel Bustamante Fuentes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000228",
+    "src_000310"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

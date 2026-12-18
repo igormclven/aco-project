@@ -1,0 +1,19 @@
+{
+  "id": "rel_000127",
+  "fromId": "per_000917",
+  "toId": "per_000127",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2025-05-29",
+  "summary": "Vínculo sintético (socio/a de negocio): Lucía Pérez Nieto — Patricia Sáenz Londoño. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000142",
+    "src_000375"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

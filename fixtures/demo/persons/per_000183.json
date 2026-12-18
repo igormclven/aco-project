@@ -1,0 +1,23 @@
+{
+  "id": "per_000183",
+  "fullName": "Jorge Madrigal Vergara",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Secretaria de Planificación",
+      "organizationId": "org_013",
+      "organizationName": "Logística Robledal S.C."
+    }
+  ],
+  "summary": "Jorge Madrigal Vergara es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Secretaria de Planificación en Logística Robledal S.C.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000148"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

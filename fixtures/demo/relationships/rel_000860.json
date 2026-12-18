@@ -1,0 +1,17 @@
+{
+  "id": "rel_000860",
+  "fromId": "per_000788",
+  "toId": "per_000388",
+  "type": "sibling",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hermano/a): María Fontana Borrego — Gonzalo Manrique Sabater. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000005"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

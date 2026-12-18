@@ -1,0 +1,42 @@
+{
+  "id": "ACO-XX-2026-0054",
+  "title": "Pliego a medida en concurso público en la costa sur",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2023-07-09",
+  "openedAt": "2023-04-10",
+  "actType": "public_procurement_fraud",
+  "severity": 1,
+  "summary": "Caso sintético de auditoría sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la costa sur. El expediente registra gravedad 1 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000059"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000113",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2023-07-09",
+      "sourceIds": [
+        "src_000546"
+      ]
+    },
+    {
+      "personId": "per_000114",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2023-07-09",
+      "sourceIds": [
+        "src_000312",
+        "src_000560"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001812",
+  "fromId": "per_000572",
+  "toId": "org_047",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-09-21",
+  "summary": "Vínculo sintético (empleado/a): Florencia Nava Lira — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000021",
+    "src_000558"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

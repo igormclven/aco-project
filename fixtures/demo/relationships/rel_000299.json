@@ -1,0 +1,18 @@
+{
+  "id": "rel_000299",
+  "fromId": "per_000687",
+  "toId": "per_000937",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Rubén Porras Vera — Carla Zúñiga Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000111",
+    "src_000278"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

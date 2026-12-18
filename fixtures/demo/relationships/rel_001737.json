@@ -1,0 +1,17 @@
+{
+  "id": "rel_001737",
+  "fromId": "per_000729",
+  "toId": "org_029",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Graciela Santos Posada — Ingeniería Cumbre de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000476"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

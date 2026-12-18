@@ -1,0 +1,19 @@
+{
+  "id": "rel_000011",
+  "fromId": "per_000801",
+  "toId": "per_000011",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2024-02-27",
+  "endDate": "2025-03-10",
+  "summary": "Vínculo sintético (familiar): Irene Vergara Pineda — Gabriela Ayala Murillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000538"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_004537",
+  "fromId": "per_000239",
+  "toId": "org_139",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-09-13",
+  "summary": "Vínculo sintético (empleado/a): Paula Vega Fonseca — Constructora Colina de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000026"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

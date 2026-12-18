@@ -1,0 +1,17 @@
+{
+  "id": "rel_003321",
+  "fromId": "per_000024",
+  "toId": "org_024",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Tomás Ponce Domínguez — Instituto Canal Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000610"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

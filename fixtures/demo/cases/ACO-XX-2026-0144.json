@@ -1,0 +1,45 @@
+{
+  "id": "ACO-XX-2026-0144",
+  "title": "Adjudicaciones dirigidas en obra vial en la sierra baja",
+  "caseType": "criminal",
+  "jurisdiction": "XX-N",
+  "status": "investigation",
+  "statusDate": "2025-10-25",
+  "openedAt": "2023-04-11",
+  "actType": "public_procurement_fraud",
+  "severity": 1,
+  "summary": "Caso sintético de materia penal sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la sierra baja. El expediente registra gravedad 1 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000079",
+    "src_000315"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000279",
+      "role": "perpetrator",
+      "status": "investigation",
+      "statusDate": "2025-10-25",
+      "sourceIds": [
+        "src_000225",
+        "src_000349"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000280",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2025-10-25",
+      "sourceIds": [
+        "src_000067",
+        "src_000476"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

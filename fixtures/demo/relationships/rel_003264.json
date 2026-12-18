@@ -1,0 +1,19 @@
+{
+  "id": "rel_003264",
+  "fromId": "per_000261",
+  "toId": "org_086",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2012-10-14",
+  "endDate": "2015-10-12",
+  "summary": "Vínculo sintético (empleado/a): Sofía Montiel Ocaña — Fundación Sendero de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000280"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

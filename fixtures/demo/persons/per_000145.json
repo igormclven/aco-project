@@ -1,0 +1,26 @@
+{
+  "id": "per_000145",
+  "fullName": "Martín Pantoja Salas",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_127",
+      "organizationName": "Frente Ciudadano Claro (org_127)",
+      "startYear": 2002,
+      "endYear": 2006
+    }
+  ],
+  "summary": "Martín Pantoja Salas es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Frente Ciudadano Claro (org_127). Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000327",
+    "src_000392"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

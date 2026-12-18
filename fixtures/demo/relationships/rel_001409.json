@@ -1,0 +1,18 @@
+{
+  "id": "rel_001409",
+  "fromId": "per_000177",
+  "toId": "org_102",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2016-01-30",
+  "summary": "Vínculo sintético (accionista): Daniel Rubio Segovia — Distribuidora Faro de XX-C. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000128"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

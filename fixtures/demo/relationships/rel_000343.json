@@ -1,0 +1,19 @@
+{
+  "id": "rel_000343",
+  "fromId": "per_000866",
+  "toId": "per_000266",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2023-03-02",
+  "summary": "Vínculo sintético (cónyuge): José Campillo Mejía — Rebeca Alcázar Salcedo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000206",
+    "src_000407"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

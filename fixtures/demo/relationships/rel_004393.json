@@ -1,0 +1,19 @@
+{
+  "id": "rel_004393",
+  "fromId": "per_000740",
+  "toId": "org_015",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2020-07-14",
+  "summary": "Vínculo sintético (director/a): Amalia Henríquez Vásquez — Holding Faro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000212",
+    "src_000602"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

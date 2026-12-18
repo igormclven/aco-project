@@ -1,0 +1,18 @@
+{
+  "id": "rel_004291",
+  "fromId": "per_000579",
+  "toId": "org_029",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Sofía Posada Merino — Ingeniería Cumbre de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000156",
+    "src_000592"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

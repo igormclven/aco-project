@@ -1,0 +1,19 @@
+{
+  "id": "rel_004317",
+  "fromId": "per_000693",
+  "toId": "per_000393",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2022-03-07",
+  "endDate": "2022-05-09",
+  "summary": "Vínculo sintético (hermano/a): Estela Montalvo Manrique — Magdalena Cobos Domingo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000251"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

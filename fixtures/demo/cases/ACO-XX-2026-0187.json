@@ -1,0 +1,65 @@
+{
+  "id": "ACO-XX-2026-0187",
+  "title": "Desvío de fondos de programas sociales en la región norte",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "investigation",
+  "statusDate": "2025-08-14",
+  "openedAt": "2022-04-11",
+  "actType": "embezzlement",
+  "severity": 2,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en la región norte. El expediente registra gravedad 2 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000435",
+    "src_000597",
+    "src_000661"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000354",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2025-08-14",
+      "sourceIds": [
+        "src_000231",
+        "src_000276"
+      ]
+    },
+    {
+      "personId": "per_000355",
+      "role": "organizer",
+      "status": "investigation",
+      "statusDate": "2025-08-14",
+      "sourceIds": [
+        "src_000065",
+        "src_000675"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000356",
+      "role": "perpetrator",
+      "status": "investigation",
+      "statusDate": "2025-08-14",
+      "sourceIds": [
+        "src_000182"
+      ]
+    },
+    {
+      "personId": "per_000357",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2025-08-14",
+      "sourceIds": [
+        "src_000321",
+        "src_000621"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004642",
+  "fromId": "per_000522",
+  "toId": "org_137",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2016-12-19",
+  "endDate": "2017-12-27",
+  "summary": "Vínculo sintético (militancia política): Laura Villalobos Londoño — Movimiento Vecinal Unido (org_137). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000217",
+    "src_000728"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

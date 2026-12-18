@@ -1,0 +1,21 @@
+{
+  "id": "rel_001563",
+  "fromId": "per_000843",
+  "toId": "org_068",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2022-09-09",
+  "endDate": "2025-10-13",
+  "caseId": "ACO-XX-2026-0203",
+  "summary": "Vínculo sintético (director/a): Luisa Cedano Mora — Cooperativa Fuente Vieja S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000150",
+    "src_000385"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

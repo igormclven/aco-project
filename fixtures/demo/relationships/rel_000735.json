@@ -1,0 +1,18 @@
+{
+  "id": "rel_000735",
+  "fromId": "per_000553",
+  "toId": "per_000028",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2021-08-11",
+  "summary": "Vínculo sintético (hermano/a): Emilio Figueroa Cobos — Ana Galindo Nieto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000477"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

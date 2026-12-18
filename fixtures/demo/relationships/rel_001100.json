@@ -1,0 +1,19 @@
+{
+  "id": "rel_001100",
+  "fromId": "per_000473",
+  "toId": "per_000648",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2012-06-21",
+  "caseId": "ACO-XX-2026-0175",
+  "summary": "Vínculo sintético (socio/a de negocio): Clara Murillo Miranda — Mateo Arroyo Morales. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000030"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

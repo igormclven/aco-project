@@ -1,0 +1,17 @@
+{
+  "id": "rel_002362",
+  "fromId": "per_000693",
+  "toId": "org_097",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2025-05-30",
+  "sourceIds": [
+    "src_000257"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

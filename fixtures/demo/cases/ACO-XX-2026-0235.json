@@ -1,0 +1,36 @@
+{
+  "id": "ACO-XX-2026-0235",
+  "title": "Pago de contraprestaciones por adjudicaciones en el distrito central",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2026-03-23",
+  "openedAt": "2025-05-24",
+  "actType": "bribery",
+  "severity": 3,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000415",
+    "src_000709",
+    "src_000725"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000445",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2026-03-23",
+      "sourceIds": [
+        "src_000265",
+        "src_000726"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

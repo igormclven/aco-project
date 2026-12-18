@@ -1,0 +1,19 @@
+{
+  "id": "rel_000852",
+  "fromId": "per_000420",
+  "toId": "per_000520",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2012-08-11",
+  "caseId": "ACO-XX-2026-0220",
+  "summary": "Vínculo sintético (hermano/a): Martín Rosell Suárez — Manuel Iturbe Río. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000041"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002488",
+  "fromId": "per_000424",
+  "toId": "org_097",
+  "type": "political_party",
+  "status": "active",
+  "startDate": "2025-11-01",
+  "summary": "Vínculo sintético (militancia política): Susana Rey Torre — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

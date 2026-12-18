@@ -1,0 +1,15 @@
+{
+  "id": "src_000010",
+  "type": "legislature",
+  "tier": "A",
+  "title": "Sesión de control político — src_000010",
+  "publisher": "Comisión Parlamentaria Sintética",
+  "url": "https://example.invalid/legislature/src_000010",
+  "publishedAt": "2018-09-11",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

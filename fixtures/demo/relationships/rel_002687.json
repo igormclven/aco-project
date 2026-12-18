@@ -1,0 +1,19 @@
+{
+  "id": "rel_002687",
+  "fromId": "per_000110",
+  "toId": "org_035",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2017-02-25",
+  "summary": "Vínculo sintético (cargo designado): Magdalena Zúñiga Pineda — Inversora Colina S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000511",
+    "src_000736"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

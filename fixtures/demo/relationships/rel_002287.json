@@ -1,0 +1,18 @@
+{
+  "id": "rel_002287",
+  "fromId": "org_125",
+  "toId": "org_112",
+  "type": "contractor",
+  "status": "disputed",
+  "summary": "Vínculo sintético (contratista): Instituto Mirador S.C. — Energía Sendero de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000336",
+    "src_000495"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

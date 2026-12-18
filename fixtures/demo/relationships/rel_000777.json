@@ -1,0 +1,21 @@
+{
+  "id": "rel_000777",
+  "fromId": "per_000061",
+  "toId": "per_000086",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2023-05-26",
+  "endDate": "2025-03-18",
+  "caseId": "ACO-XX-2026-0024",
+  "summary": "Vínculo sintético (hermano/a): Eugenia Pizarro Paz — Ariadna Flores Haro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000342",
+    "src_000348"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

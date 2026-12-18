@@ -1,0 +1,18 @@
+{
+  "id": "rel_001466",
+  "fromId": "per_000157",
+  "toId": "org_082",
+  "type": "director",
+  "status": "active",
+  "startDate": "2012-07-19",
+  "summary": "Vínculo sintético (director/a): Hugo Gómez Flores — Transportes Faro de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000238"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

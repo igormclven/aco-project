@@ -1,0 +1,18 @@
+{
+  "id": "rel_002192",
+  "fromId": "org_081",
+  "toId": "org_057",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2013-10-12",
+  "summary": "Vínculo sintético (contratista): Transportes Bahía Blanca Ltda. — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000029"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000548",
+  "fromId": "per_000842",
+  "toId": "per_000392",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2020-05-13",
+  "caseId": "ACO-XX-2026-0205",
+  "summary": "Vínculo sintético (progenitor/a): Emilio Nogueira Vargas — Roberto Mena Cepeda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000550",
+    "src_000611"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

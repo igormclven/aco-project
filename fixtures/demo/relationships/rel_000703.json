@@ -1,0 +1,19 @@
+{
+  "id": "rel_000703",
+  "fromId": "per_000284",
+  "toId": "per_000009",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2022-11-13",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (hijo/a): Héctor Garcés Vallejo — Jorge Valencia Prieto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000478"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

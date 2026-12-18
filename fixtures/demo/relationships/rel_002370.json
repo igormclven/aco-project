@@ -1,0 +1,19 @@
+{
+  "id": "rel_002370",
+  "fromId": "per_000167",
+  "toId": "org_087",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2022-10-30",
+  "endDate": "2025-06-27",
+  "summary": "Vínculo sintético (militancia política): César Torres Guerra — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000289"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

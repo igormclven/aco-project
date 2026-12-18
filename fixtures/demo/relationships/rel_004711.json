@@ -1,0 +1,18 @@
+{
+  "id": "rel_004711",
+  "fromId": "per_000246",
+  "toId": "org_046",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-10-16",
+  "summary": "Vínculo sintético (empleado/a): Miguel Mota Murillo — Logística Bosque de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000271"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

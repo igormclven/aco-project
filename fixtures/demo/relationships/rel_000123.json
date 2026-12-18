@@ -1,0 +1,20 @@
+{
+  "id": "rel_000123",
+  "fromId": "per_000913",
+  "toId": "per_000123",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2014-12-10",
+  "caseId": "ACO-XX-2026-0145",
+  "summary": "Vínculo sintético (coimputado/a): Samuel Ortiz Miranda — Olga Rey Sanjuan. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000246",
+    "src_000400"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_004902",
+  "fromId": "org_061",
+  "toId": "org_104",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2017-10-31",
+  "endDate": "2021-04-28",
+  "summary": "Vínculo sintético (socio/a de negocio): Constructora Monte Claro S.L. — Instituto Puerto Nuevo Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000741"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

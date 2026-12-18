@@ -1,0 +1,18 @@
+{
+  "id": "rel_001275",
+  "fromId": "per_000554",
+  "toId": "per_000154",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Fernando Solís Rivera — Arturo Cano Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000250",
+    "src_000348"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

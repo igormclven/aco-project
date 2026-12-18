@@ -1,0 +1,18 @@
+{
+  "id": "rel_004233",
+  "fromId": "per_000853",
+  "toId": "org_003",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Sofía Villalobos Villalba — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000011",
+    "src_000311"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

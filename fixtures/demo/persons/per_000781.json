@@ -1,0 +1,18 @@
+{
+  "id": "per_000781",
+  "fullName": "Carla Valero Manrique",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [],
+  "summary": "Carla Valero Manrique es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000039",
+    "src_000353"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

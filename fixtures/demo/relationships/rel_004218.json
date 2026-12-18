@@ -1,0 +1,19 @@
+{
+  "id": "rel_004218",
+  "fromId": "per_000213",
+  "toId": "org_017",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2020-08-26",
+  "summary": "Vínculo sintético (militancia política): Dolores Vega Angulo — Movimiento Vecinal Unido. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000479",
+    "src_000690"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

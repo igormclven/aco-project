@@ -1,0 +1,17 @@
+{
+  "id": "org_069",
+  "name": "Constructora Monte Claro de XX",
+  "kind": "other",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (entidad diversa) del ámbito de energía con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000420",
+    "src_000672"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

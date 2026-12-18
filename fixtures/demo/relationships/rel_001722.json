@@ -1,0 +1,18 @@
+{
+  "id": "rel_001722",
+  "fromId": "per_000567",
+  "toId": "org_142",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0164",
+  "summary": "Vínculo sintético (empleado/a): Lucas Salgado Rueda — Tecnología Campo Real de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000078"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

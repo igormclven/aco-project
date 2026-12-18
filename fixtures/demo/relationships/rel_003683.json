@@ -1,0 +1,19 @@
+{
+  "id": "rel_003683",
+  "fromId": "per_000472",
+  "toId": "per_000222",
+  "type": "sibling",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0114",
+  "summary": "Vínculo sintético (hermano/a): Magdalena Rivera Galán — José Palma Porras. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000256",
+    "src_000309"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

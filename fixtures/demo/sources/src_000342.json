@@ -1,0 +1,16 @@
+{
+  "id": "src_000342",
+  "type": "media",
+  "tier": "B",
+  "title": "Reporte regional — src_000342",
+  "publisher": "Agencia Noticias XX (ficticia)",
+  "url": "https://example.invalid/media/src_000342",
+  "publishedAt": "2022-07-01",
+  "retrievedAt": "2022-08-06",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

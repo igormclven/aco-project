@@ -1,0 +1,20 @@
+{
+  "id": "rel_003949",
+  "fromId": "per_000192",
+  "toId": "org_067",
+  "type": "director",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0097",
+  "summary": "Vínculo sintético (director/a): Luis Iglesias Giraldo — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000186",
+    "src_000305",
+    "src_000517"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

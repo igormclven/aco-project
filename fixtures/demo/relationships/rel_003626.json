@@ -1,0 +1,20 @@
+{
+  "id": "rel_003626",
+  "fromId": "per_000834",
+  "toId": "per_000309",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2013-08-03",
+  "endDate": "2014-10-28",
+  "summary": "Vínculo sintético (hermano/a): Verónica Arce Segura — Raquel Herrera Roca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000271",
+    "src_000579"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

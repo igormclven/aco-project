@@ -1,0 +1,18 @@
+{
+  "id": "rel_001771",
+  "fromId": "per_000288",
+  "toId": "org_088",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-09-03",
+  "summary": "Vínculo sintético (empleado/a): Rubén Alfaro Cabrera — Instituto Estuario Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

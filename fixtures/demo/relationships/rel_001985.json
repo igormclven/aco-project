@@ -1,0 +1,18 @@
+{
+  "id": "rel_001985",
+  "fromId": "per_000551",
+  "toId": "org_001",
+  "type": "employee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (empleado/a): Carlos Iriarte Rivero — Holding Saltos Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000298",
+    "src_000396"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

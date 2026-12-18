@@ -1,0 +1,27 @@
+{
+  "id": "per_000937",
+  "fullName": "Carla Zúñiga Baquero",
+  "aliases": [
+    "El Arquitecto"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Secretaria de Planificación",
+      "organizationId": "org_101",
+      "organizationName": "Asociación Molino Sociedad Anónima",
+      "startYear": 2013
+    }
+  ],
+  "summary": "Carla Zúñiga Baquero es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Secretaria de Planificación en Asociación Molino Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000179",
+    "src_000647"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

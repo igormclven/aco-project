@@ -1,0 +1,19 @@
+{
+  "id": "rel_001510",
+  "fromId": "per_000052",
+  "toId": "org_002",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2013-12-18",
+  "endDate": "2017-11-20",
+  "sourceIds": [
+    "src_000349",
+    "src_000460"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

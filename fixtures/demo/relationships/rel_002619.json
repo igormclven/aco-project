@@ -1,0 +1,18 @@
+{
+  "id": "rel_002619",
+  "fromId": "per_000873",
+  "toId": "per_000398",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2020-07-13",
+  "summary": "Vínculo sintético (equipo de campaña): Sandra Jaramillo Ponce — Isabel Vargas Aragón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000457"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

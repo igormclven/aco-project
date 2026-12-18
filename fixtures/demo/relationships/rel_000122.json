@@ -1,0 +1,18 @@
+{
+  "id": "rel_000122",
+  "fromId": "per_000912",
+  "toId": "per_000122",
+  "type": "business_partner",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0058",
+  "summary": "Vínculo sintético (socio/a de negocio): Fernanda Franco Saucedo — Julia Montalvo Casas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000701"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

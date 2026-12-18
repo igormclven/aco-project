@@ -1,0 +1,19 @@
+{
+  "id": "rel_000047",
+  "fromId": "per_000837",
+  "toId": "per_000046",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2013-09-12",
+  "caseId": "ACO-XX-2026-0017",
+  "summary": "Vínculo sintético (socio/a de negocio): Susana Gallardo Cuadrado — Santiago Galindo Cantos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000370"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

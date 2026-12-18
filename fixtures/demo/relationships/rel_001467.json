@@ -1,0 +1,19 @@
+{
+  "id": "rel_001467",
+  "fromId": "per_000058",
+  "toId": "org_008",
+  "type": "director",
+  "status": "active",
+  "startDate": "2024-01-15",
+  "summary": "Vínculo sintético (director/a): Bruno Rivera Segura — Consultora Llano Grande Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000111",
+    "src_000258"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

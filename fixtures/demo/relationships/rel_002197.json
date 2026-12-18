@@ -1,0 +1,18 @@
+{
+  "id": "rel_002197",
+  "fromId": "per_000261",
+  "toId": "org_011",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2023-03-06",
+  "summary": "Vínculo sintético (contratista): Sofía Montiel Ocaña — Comercializadora Faro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000586"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001831",
+  "fromId": "per_000226",
+  "toId": "org_001",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2012-11-12",
+  "summary": "Vínculo sintético (empleado/a): Fátima Dávila Cossío — Holding Saltos Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000171",
+    "src_000228"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

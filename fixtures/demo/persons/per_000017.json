@@ -1,0 +1,32 @@
+{
+  "id": "per_000017",
+  "fullName": "Sofía Correa Rosell",
+  "aliases": [
+    "El Enlace"
+  ],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Gerente General",
+      "organizationId": "org_147",
+      "organizationName": "Frente Ciudadano Claro (org_147)"
+    },
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_007",
+      "organizationName": "Alianza por el Distrito",
+      "startYear": 2015,
+      "endYear": 2026
+    }
+  ],
+  "summary": "Sofía Correa Rosell es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Gerente General en Frente Ciudadano Claro (org_147). Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000151"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

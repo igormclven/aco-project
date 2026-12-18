@@ -1,0 +1,21 @@
+{
+  "id": "rel_004844",
+  "fromId": "per_000096",
+  "toId": "per_000546",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2018-04-16",
+  "endDate": "2022-04-05",
+  "caseId": "ACO-XX-2026-0044",
+  "summary": "Vínculo sintético (vínculo documentado): Mario Escudero Madrigal — Óscar Calderón Bermúdez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000149",
+    "src_000586"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

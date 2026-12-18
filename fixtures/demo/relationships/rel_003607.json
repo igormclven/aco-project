@@ -1,0 +1,19 @@
+{
+  "id": "rel_003607",
+  "fromId": "per_000864",
+  "toId": "per_000239",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2012-08-11",
+  "caseId": "ACO-XX-2026-0121",
+  "summary": "Vínculo sintético (equipo de campaña): César Prado Calderón — Paula Vega Fonseca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000355"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

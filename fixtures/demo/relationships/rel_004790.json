@@ -1,0 +1,18 @@
+{
+  "id": "rel_004790",
+  "fromId": "per_000462",
+  "toId": "org_087",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Valeria Escobar Mejía — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000142",
+    "src_000190"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

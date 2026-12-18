@@ -1,0 +1,17 @@
+{
+  "id": "rel_004797",
+  "fromId": "per_000068",
+  "toId": "org_018",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): José Jaramillo Monge — Fundación Robledal Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000696"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_004405",
+  "fromId": "per_000567",
+  "toId": "org_092",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2012-04-07",
+  "summary": "Vínculo sintético (empleado/a): Lucas Salgado Rueda — Constructora Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000129",
+    "src_000355"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

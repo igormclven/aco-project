@@ -1,0 +1,20 @@
+{
+  "id": "rel_004077",
+  "fromId": "per_000682",
+  "toId": "per_000507",
+  "type": "child",
+  "status": "active",
+  "startDate": "2020-12-04",
+  "summary": "Vínculo sintético (hijo/a): Esteban Carballo Muñoz — Hugo Juárez Zamora. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000028",
+    "src_000226",
+    "src_000294"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

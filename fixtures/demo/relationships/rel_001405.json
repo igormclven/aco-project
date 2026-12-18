@@ -1,0 +1,18 @@
+{
+  "id": "rel_001405",
+  "fromId": "per_000405",
+  "toId": "org_130",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2015-12-29",
+  "summary": "Vínculo sintético (accionista): Camila Marín Linares — Consultora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000295"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

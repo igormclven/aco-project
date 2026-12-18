@@ -1,0 +1,18 @@
+{
+  "id": "rel_000405",
+  "fromId": "per_000936",
+  "toId": "per_000536",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Julián Cordero Martínez — Eugenia Téllez Terán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000072",
+    "src_000717"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002605",
+  "fromId": "per_000489",
+  "toId": "per_000089",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2020-10-20",
+  "summary": "Vínculo sintético (equipo de campaña): Claudia Vallejo Flores — Elena Rayo Gaitán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000556",
+    "src_000576"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

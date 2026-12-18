@@ -1,0 +1,25 @@
+{
+  "id": "per_000524",
+  "fullName": "Fabián Isaza Caballero",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Coordinador de Licencias",
+      "organizationId": "org_150",
+      "organizationName": "Holding Horizonte S.C.",
+      "startYear": 2003
+    }
+  ],
+  "summary": "Fabián Isaza Caballero es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Coordinador de Licencias en Holding Horizonte S.C.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000320",
+    "src_000522"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

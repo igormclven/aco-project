@@ -1,0 +1,19 @@
+{
+  "id": "rel_000596",
+  "fromId": "per_000487",
+  "toId": "per_000512",
+  "type": "child",
+  "status": "active",
+  "startDate": "2023-09-12",
+  "summary": "Vínculo sintético (hijo/a): Héctor Gallardo Sosa — Natalia Hernández Matos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000186",
+    "src_000601"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

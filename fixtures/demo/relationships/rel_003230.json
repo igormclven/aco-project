@@ -1,0 +1,17 @@
+{
+  "id": "rel_003230",
+  "fromId": "per_000010",
+  "toId": "per_000503",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): Gabriel Gallardo Alfaro — Teresa Zorrilla Alfaro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000459"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

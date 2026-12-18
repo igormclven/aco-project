@@ -1,0 +1,18 @@
+{
+  "id": "rel_003263",
+  "fromId": "per_000936",
+  "toId": "per_000981",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Julián Cordero Martínez — José Prieto Pedraza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000110",
+    "src_000375"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_004698",
+  "fromId": "per_000416",
+  "toId": "per_000516",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2017-05-04",
+  "summary": "Vínculo sintético (cónyuge): Emilio Paz Urbina — Ignacio Salas Marín. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000303",
+    "src_000316",
+    "src_000458"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

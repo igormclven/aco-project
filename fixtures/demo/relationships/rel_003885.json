@@ -1,0 +1,20 @@
+{
+  "id": "rel_003885",
+  "fromId": "per_000757",
+  "toId": "org_007",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2020-11-12",
+  "endDate": "2022-11-16",
+  "summary": "Vínculo sintético (director/a): Roberto Montoya Valdés — Alianza por el Distrito. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000282",
+    "src_000398"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

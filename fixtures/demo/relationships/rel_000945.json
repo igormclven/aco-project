@@ -1,0 +1,18 @@
+{
+  "id": "rel_000945",
+  "fromId": "per_000853",
+  "toId": "per_000553",
+  "type": "relative",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0168",
+  "summary": "Vínculo sintético (familiar): Sofía Villalobos Villalba — Emilio Figueroa Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000562"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

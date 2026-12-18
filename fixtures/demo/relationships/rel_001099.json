@@ -1,0 +1,17 @@
+{
+  "id": "rel_001099",
+  "fromId": "per_000075",
+  "toId": "per_000450",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Manuela Tovar Tobar — Fernando Juárez Torre. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000532"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

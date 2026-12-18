@@ -1,0 +1,17 @@
+{
+  "id": "src_000612",
+  "type": "media",
+  "tier": "C",
+  "title": "Nota informativa — src_000612",
+  "publisher": "Noticiero Regional XX",
+  "url": "https://example.invalid/media/src_000612",
+  "publishedAt": "2019-01-28",
+  "retrievedAt": "2019-02-07",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

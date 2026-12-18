@@ -1,0 +1,20 @@
+{
+  "id": "rel_001345",
+  "fromId": "per_000524",
+  "toId": "org_049",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2020-12-01",
+  "endDate": "2022-11-17",
+  "summary": "Vínculo sintético (accionista): Fabián Isaza Caballero — Tecnología Robledal de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000032",
+    "src_000095"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

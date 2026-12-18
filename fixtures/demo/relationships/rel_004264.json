@@ -1,0 +1,18 @@
+{
+  "id": "rel_004264",
+  "fromId": "per_000473",
+  "toId": "per_000968",
+  "type": "co_defendant",
+  "status": "disputed",
+  "summary": "Vínculo sintético (coimputado/a): Clara Murillo Miranda — Martín Casas Vergara. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000055",
+    "src_000516"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

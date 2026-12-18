@@ -1,0 +1,18 @@
+{
+  "id": "per_000727",
+  "fullName": "Samuel Domínguez Rey",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [],
+  "summary": "Samuel Domínguez Rey es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000157",
+    "src_000232"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

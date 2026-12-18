@@ -1,0 +1,20 @@
+{
+  "id": "rel_003985",
+  "fromId": "per_000185",
+  "toId": "org_135",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2021-08-21",
+  "endDate": "2024-10-28",
+  "summary": "Vínculo sintético (empleado/a): Manuel Ureña Cuevas — Constructora Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000011",
+    "src_000152"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

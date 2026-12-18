@@ -1,0 +1,20 @@
+{
+  "id": "rel_003485",
+  "fromId": "per_000005",
+  "toId": "per_000567",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2012-12-08",
+  "endDate": "2013-07-22",
+  "summary": "Vínculo sintético (cónyuge): Samuel Giménez Amaya — Lucas Salgado Rueda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000378",
+    "src_000538"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

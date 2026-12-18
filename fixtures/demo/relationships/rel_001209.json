@@ -1,0 +1,20 @@
+{
+  "id": "rel_001209",
+  "fromId": "per_000543",
+  "toId": "per_000218",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2021-07-23",
+  "caseId": "ACO-XX-2026-0112",
+  "summary": "Vínculo sintético (socio/a de negocio): Verónica Camacho Jiménez — Raquel Bonilla Rangel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000129",
+    "src_000625"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

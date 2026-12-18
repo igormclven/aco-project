@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0011",
+  "title": "Contratación directa de parientes en la región norte",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-S",
+  "status": "final_acquittal",
+  "statusDate": "2023-11-08",
+  "openedAt": "2021-05-17",
+  "actType": "nepotism",
+  "severity": 1,
+  "summary": "Caso sintético de materia disciplinaria sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en la región norte. El expediente registra gravedad 1 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000446"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000031",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2023-11-08",
+      "sourceIds": [
+        "src_000481",
+        "src_000592"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

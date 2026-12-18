@@ -1,0 +1,16 @@
+{
+  "id": "rel_000130",
+  "fromId": "per_000920",
+  "toId": "per_000130",
+  "type": "sibling",
+  "status": "disputed",
+  "sourceIds": [
+    "src_000698"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

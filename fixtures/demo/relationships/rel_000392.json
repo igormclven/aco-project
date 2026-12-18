@@ -1,0 +1,20 @@
+{
+  "id": "rel_000392",
+  "fromId": "per_000367",
+  "toId": "per_000192",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2017-01-21",
+  "endDate": "2019-10-04",
+  "summary": "Vínculo sintético (progenitor/a): Rafael Santamaría Gómez — Luis Iglesias Giraldo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000285",
+    "src_000375"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

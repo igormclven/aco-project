@@ -1,0 +1,21 @@
+{
+  "id": "rel_002153",
+  "fromId": "per_000938",
+  "toId": "org_088",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2012-01-22",
+  "endDate": "2014-11-23",
+  "caseId": "ACO-XX-2026-0248",
+  "summary": "Vínculo sintético (empleado/a): Silvia Téllez Montalvo — Instituto Estuario Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000032",
+    "src_000411"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

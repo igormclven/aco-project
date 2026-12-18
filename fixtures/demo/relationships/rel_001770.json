@@ -1,0 +1,20 @@
+{
+  "id": "rel_001770",
+  "fromId": "per_000187",
+  "toId": "org_037",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-09-18",
+  "endDate": "2018-07-27",
+  "summary": "Vínculo sintético (empleado/a): Antonio Manrique Alonso — Frente Ciudadano Claro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000076",
+    "src_000178"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

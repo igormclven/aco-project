@@ -1,0 +1,18 @@
+{
+  "id": "rel_001306",
+  "fromId": "per_000268",
+  "toId": "per_000643",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2019-05-01",
+  "summary": "Vínculo sintético (socio/a de negocio): Alejandro Delgado Tapia — Mario Escobar Mena. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000321"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

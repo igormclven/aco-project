@@ -1,0 +1,16 @@
+{
+  "id": "src_000066",
+  "type": "media_investigation",
+  "tier": "B",
+  "title": "Investigación periodística — src_000066",
+  "publisher": "Portal Faro Abierto (ficticio)",
+  "url": "https://example.invalid/media_investigation/src_000066",
+  "publishedAt": "2018-10-19",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

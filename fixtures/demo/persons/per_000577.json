@@ -1,0 +1,28 @@
+{
+  "id": "per_000577",
+  "fullName": "Luis Ramos Prieto",
+  "aliases": [
+    "La Socia"
+  ],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Directora Financiera",
+      "organizationId": "org_045",
+      "organizationName": "Constructora Fuente Vieja Sociedad Cooperativa",
+      "startYear": 2022,
+      "endYear": 2023
+    }
+  ],
+  "summary": "Luis Ramos Prieto es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Directora Financiera en Constructora Fuente Vieja Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000589",
+    "src_000746"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

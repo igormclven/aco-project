@@ -1,0 +1,18 @@
+{
+  "id": "rel_002088",
+  "fromId": "per_000821",
+  "toId": "org_121",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2025-08-20",
+  "summary": "Vínculo sintético (empleado/a): David Pastor Cobos — Energía Canal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000369"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

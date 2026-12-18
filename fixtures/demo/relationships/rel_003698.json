@@ -1,0 +1,18 @@
+{
+  "id": "rel_003698",
+  "fromId": "per_000307",
+  "toId": "per_000632",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2022-01-19",
+  "sourceIds": [
+    "src_000677",
+    "src_000683"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

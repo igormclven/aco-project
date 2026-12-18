@@ -1,0 +1,19 @@
+{
+  "id": "rel_001111",
+  "fromId": "per_000682",
+  "toId": "per_000307",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2016-02-21",
+  "endDate": "2017-08-14",
+  "summary": "Vínculo sintético (socio/a de negocio): Esteban Carballo Muñoz — Juan Grau Ávila. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000395"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

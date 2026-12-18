@@ -1,0 +1,17 @@
+{
+  "id": "rel_000576",
+  "fromId": "per_000606",
+  "toId": "per_000656",
+  "type": "parent",
+  "status": "disputed",
+  "summary": "Vínculo sintético (progenitor/a): Nora Duarte Sandoval — Beatriz Verdejo Ureña. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000660"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

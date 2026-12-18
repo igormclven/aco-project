@@ -1,0 +1,20 @@
+{
+  "id": "rel_000145",
+  "fromId": "per_000935",
+  "toId": "per_000145",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2020-11-28",
+  "endDate": "2021-10-16",
+  "summary": "Vínculo sintético (hermano/a): Hugo Guerra Guerra — Martín Pantoja Salas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000116",
+    "src_000402"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

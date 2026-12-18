@@ -1,0 +1,46 @@
+{
+  "id": "ACO-XX-2026-0182",
+  "title": "Expediente complementario de control en la costa sur",
+  "caseType": "audit",
+  "jurisdiction": "XX-C",
+  "status": "charges",
+  "statusDate": "2025-04-07",
+  "openedAt": "2021-12-18",
+  "actType": "other",
+  "severity": 5,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en la costa sur. El expediente registra gravedad 5 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000238",
+    "src_000298",
+    "src_000503",
+    "src_000508"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000344",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2025-04-07",
+      "sourceIds": [
+        "src_000075",
+        "src_000342"
+      ]
+    },
+    {
+      "personId": "per_000345",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2025-04-07",
+      "sourceIds": [
+        "src_000391",
+        "src_000478"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "per_000782",
+  "fullName": "Verónica Medina Hernández",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Secretaria de Planificación",
+      "organizationId": "org_098",
+      "organizationName": "Comercializadora Horizonte S.L.",
+      "startYear": 2010
+    }
+  ],
+  "summary": "Verónica Medina Hernández es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Secretaria de Planificación en Comercializadora Horizonte S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000512",
+    "src_000527",
+    "src_000683"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

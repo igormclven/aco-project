@@ -1,0 +1,20 @@
+{
+  "id": "rel_004242",
+  "fromId": "per_000894",
+  "toId": "per_000169",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2016-12-20",
+  "endDate": "2019-02-02",
+  "summary": "Vínculo sintético (hijo/a): Simón Urbina Rosell — Martín Nieto Fajardo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000389",
+    "src_000727"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

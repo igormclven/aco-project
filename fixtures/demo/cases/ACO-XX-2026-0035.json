@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0035",
+  "title": "Participación en licitación de firma vinculada en la sierra baja",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2025-12-23",
+  "openedAt": "2025-07-31",
+  "actType": "conflict_of_interest",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en la sierra baja. El expediente registra gravedad 3 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000292",
+    "src_000420"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000038",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2025-12-23",
+      "sourceIds": [
+        "src_000695"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

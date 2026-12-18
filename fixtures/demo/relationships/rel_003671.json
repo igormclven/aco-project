@@ -1,0 +1,19 @@
+{
+  "id": "rel_003671",
+  "fromId": "per_000218",
+  "toId": "per_000393",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2016-12-25",
+  "summary": "Vínculo sintético (socio/a de negocio): Raquel Bonilla Rangel — Magdalena Cobos Domingo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000005",
+    "src_000025"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

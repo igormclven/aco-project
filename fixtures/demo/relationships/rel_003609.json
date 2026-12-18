@@ -1,0 +1,19 @@
+{
+  "id": "rel_003609",
+  "fromId": "per_000687",
+  "toId": "per_000937",
+  "type": "other",
+  "status": "active",
+  "startDate": "2021-09-16",
+  "summary": "Vínculo sintético (vínculo documentado): Rubén Porras Vera — Carla Zúñiga Baquero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000007",
+    "src_000469"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

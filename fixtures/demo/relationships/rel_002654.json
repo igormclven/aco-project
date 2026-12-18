@@ -1,0 +1,18 @@
+{
+  "id": "rel_002654",
+  "fromId": "per_000575",
+  "toId": "org_100",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2016-03-18",
+  "summary": "Vínculo sintético (cargo designado): Ángela Diez Ayala — Asociación Canal Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000490"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

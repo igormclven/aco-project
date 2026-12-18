@@ -1,0 +1,17 @@
+{
+  "id": "rel_001251",
+  "fromId": "per_000522",
+  "toId": "per_000967",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Laura Villalobos Londoño — Margarita Barrantes Camacho. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000197"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

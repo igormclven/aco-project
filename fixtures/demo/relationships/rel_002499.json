@@ -1,0 +1,19 @@
+{
+  "id": "rel_002499",
+  "fromId": "per_000635",
+  "toId": "org_037",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2023-01-24",
+  "endDate": "2023-06-25",
+  "summary": "Vínculo sintético (militancia política): Raúl Zárate Galán — Frente Ciudadano Claro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000159"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

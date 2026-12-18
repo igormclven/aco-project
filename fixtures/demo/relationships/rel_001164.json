@@ -1,0 +1,19 @@
+{
+  "id": "rel_001164",
+  "fromId": "per_000796",
+  "toId": "per_000221",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2024-08-26",
+  "caseId": "ACO-XX-2026-0114",
+  "summary": "Vínculo sintético (socio/a de negocio): Manuel Zúñiga Palacios — Carlos Becerra Mota. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000112"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

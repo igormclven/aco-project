@@ -1,0 +1,17 @@
+{
+  "id": "src_000155",
+  "type": "prosecution",
+  "tier": "A",
+  "title": "Requerimiento fiscal — src_000155",
+  "publisher": "Fiscalía Especializada Sintética",
+  "url": "https://example.invalid/prosecution/src_000155",
+  "publishedAt": "2025-03-03",
+  "jurisdiction": "XX",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

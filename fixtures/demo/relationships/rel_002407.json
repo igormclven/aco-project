@@ -1,0 +1,18 @@
+{
+  "id": "rel_002407",
+  "fromId": "per_000915",
+  "toId": "org_003",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Paula Bravo Tapia — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000272",
+    "src_000468"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

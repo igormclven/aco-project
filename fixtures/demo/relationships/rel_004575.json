@@ -1,0 +1,20 @@
+{
+  "id": "rel_004575",
+  "fromId": "per_000230",
+  "toId": "org_030",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2013-06-12",
+  "caseId": "ACO-XX-2026-0119",
+  "summary": "Vínculo sintético (empleado/a): Eduardo Zúñiga Gil — Logística Sierra Verde Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000550",
+    "src_000567"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

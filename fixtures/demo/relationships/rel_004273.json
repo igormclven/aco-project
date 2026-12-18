@@ -1,0 +1,20 @@
+{
+  "id": "rel_004273",
+  "fromId": "per_000476",
+  "toId": "per_000401",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2022-05-21",
+  "endDate": "2022-06-26",
+  "summary": "Vínculo sintético (coimputado/a): Roberto Carrillo Escudero — Fernando Garcés Segovia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000127",
+    "src_000556"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

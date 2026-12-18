@@ -1,0 +1,19 @@
+{
+  "id": "rel_001211",
+  "fromId": "per_000562",
+  "toId": "per_000862",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2013-03-10",
+  "endDate": "2013-09-11",
+  "sourceIds": [
+    "src_000476",
+    "src_000712"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

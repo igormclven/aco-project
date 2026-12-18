@@ -1,0 +1,84 @@
+{
+  "id": "ACO-XX-2026-0198",
+  "title": "Contraprestación ilícita en contrato de servicios en el puerto viejo",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "revoked",
+  "statusDate": "2025-09-10",
+  "openedAt": "2024-10-17",
+  "actType": "bribery",
+  "severity": 3,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el puerto viejo. El expediente registra gravedad 3 de 5 y se encuentra en estado de resolución revocada; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000061",
+    "src_000172"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000374",
+      "role": "organizer",
+      "status": "revoked",
+      "statusDate": "2025-09-10",
+      "sourceIds": [
+        "src_000081"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000375",
+      "role": "perpetrator",
+      "status": "revoked",
+      "statusDate": "2025-09-10",
+      "sourceIds": [
+        "src_000397",
+        "src_000499"
+      ]
+    },
+    {
+      "personId": "per_000376",
+      "role": "collaborator",
+      "status": "revoked",
+      "statusDate": "2025-09-10",
+      "sourceIds": [
+        "src_000048"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000377",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2025-04-13",
+      "sourceIds": [
+        "src_000218",
+        "src_000332"
+      ]
+    },
+    {
+      "personId": "per_000378",
+      "role": "organizer",
+      "status": "revoked",
+      "statusDate": "2025-09-10",
+      "sourceIds": [
+        "src_000586"
+      ]
+    },
+    {
+      "personId": "per_000379",
+      "role": "perpetrator",
+      "status": "revoked",
+      "statusDate": "2025-09-10",
+      "sourceIds": [
+        "src_000087",
+        "src_000438"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

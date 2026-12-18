@@ -1,0 +1,16 @@
+{
+  "id": "src_000104",
+  "type": "other",
+  "tier": "C",
+  "title": "Entrada de archivo — src_000104",
+  "publisher": "Repositorio Documental XX",
+  "url": "https://example.invalid/other/src_000104",
+  "publishedAt": "2026-07-11",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

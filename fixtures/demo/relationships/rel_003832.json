@@ -1,0 +1,18 @@
+{
+  "id": "rel_003832",
+  "fromId": "per_000345",
+  "toId": "per_000645",
+  "type": "other",
+  "status": "active",
+  "startDate": "2024-06-09",
+  "summary": "Vínculo sintético (vínculo documentado): Laura Vega Cobos — Valentina Belmonte González. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000057"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

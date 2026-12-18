@@ -1,0 +1,18 @@
+{
+  "id": "rel_001291",
+  "fromId": "per_000878",
+  "toId": "per_000928",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2019-09-22",
+  "summary": "Vínculo sintético (socio/a de negocio): Alejandro Cantos Prat — Diego Galindo Peña. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

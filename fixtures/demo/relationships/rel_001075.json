@@ -1,0 +1,18 @@
+{
+  "id": "rel_001075",
+  "fromId": "per_000189",
+  "toId": "per_000614",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Lorenzo Mejía Ponce — Eloísa Linares Aguirre. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000382",
+    "src_000512"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

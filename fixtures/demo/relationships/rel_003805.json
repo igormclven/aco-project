@@ -1,0 +1,18 @@
+{
+  "id": "rel_003805",
+  "fromId": "per_000458",
+  "toId": "per_000283",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2021-12-02",
+  "summary": "Vínculo sintético (socio/a de negocio): Verónica Fuentes Macías — Víctor Sanjuan Zorrilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000546"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

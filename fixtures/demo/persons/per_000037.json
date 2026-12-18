@@ -1,0 +1,23 @@
+{
+  "id": "per_000037",
+  "fullName": "José Camacho Bustamante",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Secretaria de Planificación",
+      "organizationId": "org_036",
+      "organizationName": "Fondo Río Sereno de XX-S"
+    }
+  ],
+  "summary": "José Camacho Bustamante es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Secretaria de Planificación en Fondo Río Sereno de XX-S. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000696"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

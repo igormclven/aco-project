@@ -1,0 +1,18 @@
+{
+  "id": "rel_003459",
+  "fromId": "per_000799",
+  "toId": "per_000574",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Eva Esparza González — Luisa Dávila Cárdenas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000052",
+    "src_000351"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

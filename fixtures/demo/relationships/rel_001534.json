@@ -1,0 +1,20 @@
+{
+  "id": "rel_001534",
+  "fromId": "per_000026",
+  "toId": "org_101",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2012-06-09",
+  "endDate": "2013-09-16",
+  "summary": "Vínculo sintético (director/a): Felipe Torre Valencia — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000205",
+    "src_000585"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

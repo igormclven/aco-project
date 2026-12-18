@@ -1,0 +1,17 @@
+{
+  "id": "org_005",
+  "name": "Inversora Saltos de XX-S",
+  "kind": "other",
+  "jurisdiction": "XX-S",
+  "summary": "Organización sintética ficticia (entidad diversa) del ámbito de tecnología con sede en Región Sur de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000589",
+    "src_000592"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "src_000615",
+  "type": "prosecution",
+  "tier": "A",
+  "title": "Requerimiento fiscal — src_000615",
+  "publisher": "Ministerio Público Ficticio",
+  "url": "https://example.invalid/prosecution/src_000615",
+  "publishedAt": "2018-12-13",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

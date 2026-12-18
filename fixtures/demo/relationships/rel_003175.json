@@ -1,0 +1,18 @@
+{
+  "id": "rel_003175",
+  "fromId": "per_000577",
+  "toId": "org_077",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Luis Ramos Prieto — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000436",
+    "src_000457"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

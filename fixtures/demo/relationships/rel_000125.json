@@ -1,0 +1,19 @@
+{
+  "id": "rel_000125",
+  "fromId": "per_000915",
+  "toId": "per_000125",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2016-04-22",
+  "summary": "Vínculo sintético (hermano/a): Paula Bravo Tapia — Teresa Prado Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000051",
+    "src_000588"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

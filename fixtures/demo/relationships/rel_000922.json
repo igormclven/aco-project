@@ -1,0 +1,18 @@
+{
+  "id": "rel_000922",
+  "fromId": "per_000780",
+  "toId": "per_000480",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2024-05-15",
+  "summary": "Vínculo sintético (familiar): Manuel Salcedo Pizarro — Miguel Báez Maldonado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000672"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

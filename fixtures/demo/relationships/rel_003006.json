@@ -1,0 +1,18 @@
+{
+  "id": "rel_003006",
+  "fromId": "per_000244",
+  "toId": "org_094",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Gloria Espinosa Montero — Corporación Monte Claro Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000245",
+    "src_000562"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

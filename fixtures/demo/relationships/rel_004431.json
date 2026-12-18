@@ -1,0 +1,19 @@
+{
+  "id": "rel_004431",
+  "fromId": "per_000187",
+  "toId": "org_087",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2014-07-11",
+  "summary": "Vínculo sintético (cargo designado): Antonio Manrique Alonso — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000441",
+    "src_000480"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

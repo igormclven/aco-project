@@ -1,0 +1,19 @@
+{
+  "id": "rel_004067",
+  "fromId": "per_000672",
+  "toId": "org_097",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2016-06-01",
+  "summary": "Vínculo sintético (contratista): Julián Iriarte Esquivel — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000061",
+    "src_000260"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

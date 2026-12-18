@@ -1,0 +1,18 @@
+{
+  "id": "rel_004524",
+  "fromId": "per_000010",
+  "toId": "per_000485",
+  "type": "campaign",
+  "status": "active",
+  "summary": "Vínculo sintético (equipo de campaña): Gabriel Gallardo Alfaro — Daniel Cano Toledo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000402",
+    "src_000575"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

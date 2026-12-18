@@ -1,0 +1,18 @@
+{
+  "id": "rel_003275",
+  "fromId": "per_000272",
+  "toId": "org_097",
+  "type": "other",
+  "status": "active",
+  "startDate": "2025-11-20",
+  "summary": "Vínculo sintético (vínculo documentado): Héctor Martínez Lagos — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000362"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

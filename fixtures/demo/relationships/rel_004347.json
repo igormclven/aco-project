@@ -1,0 +1,19 @@
+{
+  "id": "rel_004347",
+  "fromId": "per_000339",
+  "toId": "org_064",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-09-26",
+  "summary": "Vínculo sintético (empleado/a): Esteban Gordillo Paredes — Tecnología Llano Grande Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000098",
+    "src_000408"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

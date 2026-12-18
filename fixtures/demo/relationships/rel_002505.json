@@ -1,0 +1,18 @@
+{
+  "id": "rel_002505",
+  "fromId": "per_000881",
+  "toId": "org_147",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Clara Peña Arenas — Frente Ciudadano Claro (org_147). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000117",
+    "src_000627"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_001302",
+  "fromId": "per_000892",
+  "toId": "per_000842",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Hugo Velasco Gallardo — Emilio Nogueira Vargas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000101",
+    "src_000224"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

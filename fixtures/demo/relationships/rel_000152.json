@@ -1,0 +1,19 @@
+{
+  "id": "rel_000152",
+  "fromId": "per_000962",
+  "toId": "per_000152",
+  "type": "business_partner",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0073",
+  "summary": "Vínculo sintético (socio/a de negocio): Ximena Bravo Contreras — Esteban Torralba Lobo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000302",
+    "src_000311"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

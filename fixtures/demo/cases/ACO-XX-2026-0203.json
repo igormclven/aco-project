@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0203",
+  "title": "Asesoría simultánea a entidad contratista en el valle interior",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX-N",
+  "status": "investigation",
+  "statusDate": "2026-08-09",
+  "openedAt": "2025-03-30",
+  "actType": "conflict_of_interest",
+  "severity": 5,
+  "summary": "Caso sintético de materia disciplinaria sobre conflicto de intereses: decisión pública influida por intereses privados no declarados en el valle interior. El expediente registra gravedad 5 de 5 y se encuentra en estado de investigación abierta; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000236",
+    "src_000555"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000387",
+      "role": "collaborator",
+      "status": "investigation",
+      "statusDate": "2026-08-09",
+      "sourceIds": [
+        "src_000139",
+        "src_000525"
+      ]
+    },
+    {
+      "personId": "per_000049",
+      "role": "beneficiary",
+      "status": "investigation",
+      "statusDate": "2026-08-09",
+      "sourceIds": [
+        "src_000080",
+        "src_000242"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

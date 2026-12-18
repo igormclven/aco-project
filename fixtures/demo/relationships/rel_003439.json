@@ -1,0 +1,18 @@
+{
+  "id": "rel_003439",
+  "fromId": "per_000597",
+  "toId": "org_047",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2020-08-26",
+  "summary": "Vínculo sintético (empleado/a): Vicente Madrid Segovia — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000375"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

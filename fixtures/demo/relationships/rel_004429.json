@@ -1,0 +1,17 @@
+{
+  "id": "rel_004429",
+  "fromId": "per_000496",
+  "toId": "per_000596",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): César Pastor Puga — Marta Rangel Téllez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000636"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

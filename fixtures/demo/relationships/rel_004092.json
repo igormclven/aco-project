@@ -1,0 +1,19 @@
+{
+  "id": "rel_004092",
+  "fromId": "per_000005",
+  "toId": "per_000396",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2018-04-03",
+  "endDate": "2019-02-24",
+  "summary": "Vínculo sintético (hermano/a): Samuel Giménez Amaya — José Trejo Esquivel. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000082"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

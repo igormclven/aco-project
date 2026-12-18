@@ -1,0 +1,20 @@
+{
+  "id": "rel_003222",
+  "fromId": "org_059",
+  "toId": "org_112",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2012-07-27",
+  "endDate": "2015-07-18",
+  "summary": "Vínculo sintético (socio/a de negocio): Inversora Bahía Blanca de XX-N — Energía Sendero de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000595",
+    "src_000749"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

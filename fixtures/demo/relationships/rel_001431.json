@@ -1,0 +1,19 @@
+{
+  "id": "rel_001431",
+  "fromId": "org_139",
+  "toId": "org_096",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2020-09-22",
+  "endDate": "2022-08-14",
+  "caseId": "ACO-XX-2026-0201",
+  "sourceIds": [
+    "src_000206"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

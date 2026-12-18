@@ -1,0 +1,17 @@
+{
+  "id": "rel_004073",
+  "fromId": "per_000191",
+  "toId": "per_000016",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Daniela Zavala Salas — Marta Isaza Ortiz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000148"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

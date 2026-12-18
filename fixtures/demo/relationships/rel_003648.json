@@ -1,0 +1,18 @@
+{
+  "id": "rel_003648",
+  "fromId": "per_000588",
+  "toId": "org_113",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2018-09-28",
+  "summary": "Vínculo sintético (empleado/a): Óscar Colmenares Farías — Logística Estuario Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000086"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

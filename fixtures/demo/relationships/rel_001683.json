@@ -1,0 +1,18 @@
+{
+  "id": "rel_001683",
+  "fromId": "per_000575",
+  "toId": "org_125",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-04-09",
+  "summary": "Vínculo sintético (empleado/a): Ángela Diez Ayala — Instituto Mirador S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000286"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

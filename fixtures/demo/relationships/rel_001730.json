@@ -1,0 +1,20 @@
+{
+  "id": "rel_001730",
+  "fromId": "per_000699",
+  "toId": "org_149",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2014-02-23",
+  "endDate": "2014-07-08",
+  "summary": "Vínculo sintético (empleado/a): Ignacio Farías Sosa — Holding Torre del Sur de XX-C. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000231",
+    "src_000417"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

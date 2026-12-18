@@ -1,0 +1,18 @@
+{
+  "id": "rel_001511",
+  "fromId": "per_000292",
+  "toId": "org_092",
+  "type": "director",
+  "status": "active",
+  "startDate": "2017-01-24",
+  "summary": "Vínculo sintético (director/a): Fabián Terán Rocha — Constructora Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000115"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

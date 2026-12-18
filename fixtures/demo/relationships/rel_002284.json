@@ -1,0 +1,19 @@
+{
+  "id": "rel_002284",
+  "fromId": "per_000322",
+  "toId": "org_072",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2016-07-06",
+  "summary": "Vínculo sintético (contratista): Luis Medina Chacón — Consultora Costa Azul de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000337",
+    "src_000526"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002975",
+  "fromId": "per_000278",
+  "toId": "per_000878",
+  "type": "other",
+  "status": "active",
+  "startDate": "2015-02-03",
+  "caseId": "ACO-XX-2026-0143",
+  "summary": "Vínculo sintético (vínculo documentado): Víctor Cuadrado Rosa — Alejandro Cantos Prat. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000166"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

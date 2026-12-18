@@ -1,0 +1,20 @@
+{
+  "id": "rel_004313",
+  "fromId": "per_000363",
+  "toId": "per_000713",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2025-12-07",
+  "endDate": "2026-07-15",
+  "summary": "Vínculo sintético (cónyuge): Ruth Caballero Silva — Mateo Olmedo Falcón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000371",
+    "src_000708"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

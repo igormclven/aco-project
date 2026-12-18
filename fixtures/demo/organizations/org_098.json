@@ -1,0 +1,17 @@
+{
+  "id": "org_098",
+  "name": "Comercializadora Horizonte S.L.",
+  "kind": "company",
+  "jurisdiction": "XX-N",
+  "summary": "Organización sintética ficticia (empresa privada) del ámbito de obras públicas con sede en Región Norte de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000222",
+    "src_000648"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

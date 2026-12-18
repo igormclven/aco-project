@@ -1,0 +1,19 @@
+{
+  "id": "rel_000004",
+  "fromId": "per_000794",
+  "toId": "per_000004",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2018-01-22",
+  "endDate": "2019-01-28",
+  "summary": "Vínculo sintético (vínculo documentado): Guillermo Tapia Monroy — Inés Rivas Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000667"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

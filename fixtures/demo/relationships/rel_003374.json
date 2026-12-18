@@ -1,0 +1,19 @@
+{
+  "id": "rel_003374",
+  "fromId": "per_000308",
+  "toId": "per_000158",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2025-05-05",
+  "endDate": "2025-12-06",
+  "sourceIds": [
+    "src_000389",
+    "src_000452"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

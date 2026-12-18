@@ -1,0 +1,32 @@
+{
+  "id": "ACO-XX-2026-0177",
+  "title": "Uso de cargo para trámite exprés en el llano grande",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2024-10-30",
+  "openedAt": "2022-11-29",
+  "actType": "abuse_of_function",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en el llano grande. El expediente registra gravedad 4 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000375"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000334",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2024-10-30",
+      "sourceIds": [
+        "src_000360"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

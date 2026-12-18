@@ -1,0 +1,19 @@
+{
+  "id": "rel_001249",
+  "fromId": "per_000832",
+  "toId": "per_000282",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2024-04-04",
+  "caseId": "ACO-XX-2026-0146",
+  "summary": "Vínculo sintético (socio/a de negocio): Clara Ramos Pedroza — Mateo Nieto Roldán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000052",
+  "fromId": "per_000842",
+  "toId": "per_000051",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2024-03-19",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0019",
+  "summary": "Vínculo sintético (socio/a de negocio): Emilio Nogueira Vargas — Eduardo Contreras Báez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000387"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

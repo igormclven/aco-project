@@ -1,0 +1,19 @@
+{
+  "id": "rel_001042",
+  "fromId": "per_000838",
+  "toId": "per_000588",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2012-07-21",
+  "summary": "Vínculo sintético (familiar): Luisa Samper Dorado — Óscar Colmenares Farías. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000041",
+    "src_000465"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

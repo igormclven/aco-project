@@ -1,0 +1,17 @@
+{
+  "id": "rel_001561",
+  "fromId": "per_000617",
+  "toId": "org_142",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Irene Miranda Montero — Tecnología Campo Real de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000012"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

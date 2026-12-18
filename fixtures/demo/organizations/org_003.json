@@ -1,0 +1,16 @@
+{
+  "id": "org_003",
+  "name": "Partido Cívico Renovación",
+  "kind": "political_party",
+  "jurisdiction": "XX-E",
+  "summary": "Organización sintética ficticia (partido político) del ámbito de servicios sociales con sede en Región Este de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000551"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

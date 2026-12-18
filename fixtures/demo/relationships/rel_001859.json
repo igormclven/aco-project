@@ -1,0 +1,18 @@
+{
+  "id": "rel_001859",
+  "fromId": "per_000355",
+  "toId": "org_005",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-09-23",
+  "summary": "Vínculo sintético (empleado/a): Martín Alarcón Merino — Inversora Saltos de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000727"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

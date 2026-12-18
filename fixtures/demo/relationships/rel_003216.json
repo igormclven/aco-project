@@ -1,0 +1,21 @@
+{
+  "id": "rel_003216",
+  "fromId": "per_000442",
+  "toId": "org_067",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2021-06-23",
+  "endDate": "2024-09-12",
+  "caseId": "ACO-XX-2026-0234",
+  "summary": "Vínculo sintético (empleado/a): Fernanda Bernal Mejía — Coalición Horizonte. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000505",
+    "src_000625"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

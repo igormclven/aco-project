@@ -1,0 +1,30 @@
+{
+  "id": "per_000848",
+  "fullName": "Emilio Escudero Castillo",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Jefa de Compras",
+      "organizationId": "org_111",
+      "organizationName": "Servicios Marisma S.L.",
+      "startYear": 2004
+    },
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_020",
+      "organizationName": "Cooperativa Ribera Ltda.",
+      "startYear": 2021
+    }
+  ],
+  "summary": "Emilio Escudero Castillo es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefa de Compras en Servicios Marisma S.L.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000409"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

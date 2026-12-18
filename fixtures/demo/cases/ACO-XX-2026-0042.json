@@ -1,0 +1,55 @@
+{
+  "id": "ACO-XX-2026-0042",
+  "title": "Pago de contraprestaciones por adjudicaciones en la sierra baja",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2024-11-30",
+  "openedAt": "2023-07-28",
+  "actType": "bribery",
+  "severity": 4,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en la sierra baja. El expediente registra gravedad 4 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000240",
+    "src_000289",
+    "src_000537"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000091",
+      "role": "collaborator",
+      "status": "trial",
+      "statusDate": "2024-11-30",
+      "sourceIds": [
+        "src_000054",
+        "src_000151"
+      ]
+    },
+    {
+      "personId": "per_000092",
+      "role": "beneficiary",
+      "status": "trial",
+      "statusDate": "2024-11-30",
+      "sourceIds": [
+        "src_000341"
+      ]
+    },
+    {
+      "personId": "per_000093",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2023-08-01",
+      "sourceIds": [
+        "src_000250",
+        "src_000557"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

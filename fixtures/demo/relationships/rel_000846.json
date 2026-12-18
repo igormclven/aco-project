@@ -1,0 +1,17 @@
+{
+  "id": "rel_000846",
+  "fromId": "per_000012",
+  "toId": "per_000487",
+  "type": "sibling",
+  "status": "active",
+  "summary": "Vínculo sintético (hermano/a): Magdalena Mora Arroyo — Héctor Gallardo Sosa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000017"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

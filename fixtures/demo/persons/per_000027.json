@@ -1,0 +1,22 @@
+{
+  "id": "per_000027",
+  "fullName": "Sandra Río Zúñiga",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Secretaria de Planificación",
+      "startYear": 2004
+    }
+  ],
+  "summary": "Sandra Río Zúñiga es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Secretaria de Planificación. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000476"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

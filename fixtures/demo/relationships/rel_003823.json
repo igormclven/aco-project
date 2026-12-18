@@ -1,0 +1,20 @@
+{
+  "id": "rel_003823",
+  "fromId": "per_000431",
+  "toId": "per_000481",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2018-10-27",
+  "endDate": "2022-09-04",
+  "summary": "Vínculo sintético (hijo/a): Carlos Cifuentes Ferrer — Marta Villanueva Zárate. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000300",
+    "src_000646"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

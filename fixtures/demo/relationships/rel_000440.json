@@ -1,0 +1,17 @@
+{
+  "id": "rel_000440",
+  "fromId": "per_000751",
+  "toId": "per_000001",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Antonia Arriaga Lozano — Ramón Zamora Díaz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000146"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

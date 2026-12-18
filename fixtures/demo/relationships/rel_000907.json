@@ -1,0 +1,18 @@
+{
+  "id": "rel_000907",
+  "fromId": "per_000626",
+  "toId": "per_000901",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2016-11-08",
+  "summary": "Vínculo sintético (familiar): Daniel Tafur Castañeda — Leticia Escalante Martín. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000652"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

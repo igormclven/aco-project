@@ -1,0 +1,21 @@
+{
+  "id": "rel_001603",
+  "fromId": "per_000572",
+  "toId": "org_097",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2020-11-04",
+  "endDate": "2023-07-11",
+  "summary": "Vínculo sintético (empleado/a): Florencia Nava Lira — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000164",
+    "src_000441",
+    "src_000602"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

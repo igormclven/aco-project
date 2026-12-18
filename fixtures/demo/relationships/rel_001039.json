@@ -1,0 +1,21 @@
+{
+  "id": "rel_001039",
+  "fromId": "per_000488",
+  "toId": "per_000638",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2013-07-26",
+  "endDate": "2016-11-12",
+  "summary": "Vínculo sintético (familiar): Adriana Cifuentes Gómez — Arturo Pérez Maldonado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000281",
+    "src_000292",
+    "src_000401"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

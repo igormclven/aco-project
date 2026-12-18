@@ -1,0 +1,20 @@
+{
+  "id": "rel_000227",
+  "fromId": "per_000733",
+  "toId": "per_000683",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2025-08-22",
+  "endDate": "2026-04-27",
+  "summary": "Vínculo sintético (cónyuge): Belén Galán Murillo — Eva Cifuentes Castañeda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000169",
+    "src_000559"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

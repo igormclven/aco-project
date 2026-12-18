@@ -1,0 +1,17 @@
+{
+  "id": "src_000202",
+  "type": "media",
+  "tier": "B",
+  "title": "Crónica judicial — src_000202",
+  "publisher": "Noticiero Regional XX",
+  "url": "https://example.invalid/media/src_000202",
+  "publishedAt": "2018-08-17",
+  "retrievedAt": "2018-09-10",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

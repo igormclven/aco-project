@@ -1,0 +1,18 @@
+{
+  "id": "rel_003428",
+  "fromId": "per_000127",
+  "toId": "org_052",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2014-11-11",
+  "summary": "Vínculo sintético (empleado/a): Patricia Sáenz Londoño — Asociación Torre del Sur de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000318"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

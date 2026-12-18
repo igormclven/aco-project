@@ -1,0 +1,16 @@
+{
+  "id": "src_000170",
+  "type": "legislature",
+  "tier": "A",
+  "title": "Acta de comisión — src_000170",
+  "publisher": "Asamblea Legislativa Ficticia de XX",
+  "url": "https://example.invalid/legislature/src_000170",
+  "publishedAt": "2018-11-04",
+  "jurisdiction": "XX",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000914",
+  "fromId": "per_000002",
+  "toId": "per_000677",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2022-02-22",
+  "endDate": "2024-07-21",
+  "summary": "Vínculo sintético (familiar): Joaquín Andrade Gordillo — Enrique Guzmán Parra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000367",
+    "src_000700"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

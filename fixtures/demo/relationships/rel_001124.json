@@ -1,0 +1,17 @@
+{
+  "id": "rel_001124",
+  "fromId": "per_000387",
+  "toId": "per_000337",
+  "type": "business_partner",
+  "status": "disputed",
+  "summary": "Vínculo sintético (socio/a de negocio): Emilia Galindo García — Fernando Oliva Ayala. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000307"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

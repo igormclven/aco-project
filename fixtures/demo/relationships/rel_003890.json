@@ -1,0 +1,19 @@
+{
+  "id": "rel_003890",
+  "fromId": "org_122",
+  "toId": "org_092",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2014-04-29",
+  "endDate": "2014-11-06",
+  "summary": "Vínculo sintético (accionista): Corporación Valle Norte de XX — Constructora Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000667"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

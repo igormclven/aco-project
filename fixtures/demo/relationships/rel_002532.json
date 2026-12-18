@@ -1,0 +1,20 @@
+{
+  "id": "rel_002532",
+  "fromId": "per_000890",
+  "toId": "per_000290",
+  "type": "campaign",
+  "status": "disputed",
+  "startDate": "2015-12-14",
+  "endDate": "2016-05-30",
+  "summary": "Vínculo sintético (equipo de campaña): Tomás Isaza Escalante — Tomás Velasco Sabater. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000025",
+    "src_000287"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

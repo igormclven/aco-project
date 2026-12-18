@@ -1,0 +1,19 @@
+{
+  "id": "rel_004900",
+  "fromId": "per_000569",
+  "toId": "org_044",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2025-07-11",
+  "summary": "Vínculo sintético (empleado/a): Lorenzo Quintana Esparza — Instituto Robledal Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000512",
+    "src_000685"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

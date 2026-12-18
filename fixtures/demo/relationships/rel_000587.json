@@ -1,0 +1,18 @@
+{
+  "id": "rel_000587",
+  "fromId": "per_000001",
+  "toId": "per_000491",
+  "type": "parent",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0048",
+  "summary": "Vínculo sintético (progenitor/a): Ramón Zamora Díaz — Daniela Maroto Río. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000487"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

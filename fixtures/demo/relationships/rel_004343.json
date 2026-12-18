@@ -1,0 +1,17 @@
+{
+  "id": "rel_004343",
+  "fromId": "per_000707",
+  "toId": "per_000407",
+  "type": "campaign",
+  "status": "active",
+  "summary": "Vínculo sintético (equipo de campaña): Juan Pizarro Zúñiga — Victoria Portillo Diez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000266"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003274",
+  "fromId": "per_000237",
+  "toId": "per_000362",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2013-04-14",
+  "summary": "Vínculo sintético (progenitor/a): Simón Balboa Galindo — Carlos Iriarte Castellanos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000189",
+    "src_000457"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

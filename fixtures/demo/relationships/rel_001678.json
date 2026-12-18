@@ -1,0 +1,19 @@
+{
+  "id": "rel_001678",
+  "fromId": "per_000995",
+  "toId": "org_100",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2025-09-30",
+  "summary": "Vínculo sintético (empleado/a): Arturo Miranda Serrano — Asociación Canal Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000062",
+    "src_000379"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

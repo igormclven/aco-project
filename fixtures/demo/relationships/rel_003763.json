@@ -1,0 +1,20 @@
+{
+  "id": "rel_003763",
+  "fromId": "per_000924",
+  "toId": "per_000349",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2017-01-23",
+  "endDate": "2017-10-25",
+  "summary": "Vínculo sintético (vínculo documentado): Sandra Sanjuan Fuentes — Ariadna Martínez Pacheco. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000006",
+    "src_000336"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

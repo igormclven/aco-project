@@ -1,0 +1,17 @@
+{
+  "id": "rel_002545",
+  "fromId": "per_000010",
+  "toId": "per_000631",
+  "type": "campaign",
+  "status": "active",
+  "summary": "Vínculo sintético (equipo de campaña): Gabriel Gallardo Alfaro — Isabel Haro Méndez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000306"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

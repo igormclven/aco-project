@@ -1,0 +1,17 @@
+{
+  "id": "rel_001330",
+  "fromId": "per_000937",
+  "toId": "per_000982",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Carla Zúñiga Baquero — Sergio Pizarro Lobo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000285"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

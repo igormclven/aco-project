@@ -1,0 +1,19 @@
+{
+  "id": "rel_004515",
+  "fromId": "per_000005",
+  "toId": "per_000722",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2025-03-10",
+  "endDate": "2026-03-04",
+  "summary": "Vínculo sintético (hermano/a): Samuel Giménez Amaya — Francisco Montero Rubio. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000088"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

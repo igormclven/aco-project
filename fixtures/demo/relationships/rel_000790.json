@@ -1,0 +1,18 @@
+{
+  "id": "rel_000790",
+  "fromId": "per_000337",
+  "toId": "per_000287",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2013-09-03",
+  "summary": "Vínculo sintético (hermano/a): Fernando Oliva Ayala — Rodrigo Giménez Río. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000749"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

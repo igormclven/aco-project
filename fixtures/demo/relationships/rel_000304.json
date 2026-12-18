@@ -1,0 +1,20 @@
+{
+  "id": "rel_000304",
+  "fromId": "per_000331",
+  "toId": "per_000781",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2016-05-31",
+  "endDate": "2017-12-11",
+  "caseId": "ACO-XX-2026-0175",
+  "summary": "Vínculo sintético (cónyuge): Roberto Lara Pinto — Carla Valero Manrique. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000539"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

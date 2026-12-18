@@ -1,0 +1,20 @@
+{
+  "id": "rel_002879",
+  "fromId": "per_000325",
+  "toId": "org_075",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2024-09-16",
+  "endDate": "2026-01-26",
+  "caseId": "ACO-XX-2026-0172",
+  "summary": "Vínculo sintético (vínculo documentado): Eloísa Téllez Río — Consultora Fuente Vieja S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000302"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

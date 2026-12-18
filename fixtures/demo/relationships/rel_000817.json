@@ -1,0 +1,19 @@
+{
+  "id": "rel_000817",
+  "fromId": "per_000429",
+  "toId": "per_000854",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2012-03-05",
+  "endDate": "2013-01-29",
+  "summary": "Vínculo sintético (hermano/a): Lucas Osorio Núñez — Florencia Gómez Pizarro. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000616"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

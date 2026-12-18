@@ -1,0 +1,21 @@
+{
+  "id": "rel_003229",
+  "fromId": "per_000930",
+  "toId": "org_005",
+  "type": "director",
+  "status": "active",
+  "startDate": "2025-08-30",
+  "caseId": "ACO-XX-2026-0147",
+  "summary": "Vínculo sintético (director/a): Valeria Domínguez Olivares — Inversora Saltos de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000063",
+    "src_000099",
+    "src_000232"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

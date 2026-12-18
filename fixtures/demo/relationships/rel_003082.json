@@ -1,0 +1,18 @@
+{
+  "id": "rel_003082",
+  "fromId": "per_000628",
+  "toId": "org_078",
+  "type": "director",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0131",
+  "summary": "Vínculo sintético (director/a): Lorena Roca Vidal — Tecnología Bosque S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000196"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

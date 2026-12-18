@@ -1,0 +1,19 @@
+{
+  "id": "rel_004832",
+  "fromId": "per_000837",
+  "toId": "org_012",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2020-01-07",
+  "endDate": "2020-09-09",
+  "summary": "Vínculo sintético (director/a): Susana Gallardo Cuadrado — Comercializadora Vega de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000458"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

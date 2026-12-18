@@ -1,0 +1,17 @@
+{
+  "id": "org_079",
+  "name": "Consultora Llano Grande de XX-S",
+  "kind": "other",
+  "jurisdiction": "XX-S",
+  "summary": "Organización sintética ficticia (entidad diversa) del ámbito de transporte con sede en Región Sur de XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000289",
+    "src_000291"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

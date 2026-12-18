@@ -1,0 +1,21 @@
+{
+  "id": "rel_004738",
+  "fromId": "per_000626",
+  "toId": "org_101",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2016-09-09",
+  "endDate": "2017-11-12",
+  "caseId": "ACO-XX-2026-0177",
+  "summary": "Vínculo sintético (empleado/a): Daniel Tafur Castañeda — Asociación Molino Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000246",
+    "src_000549"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

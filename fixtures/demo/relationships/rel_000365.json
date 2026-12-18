@@ -1,0 +1,17 @@
+{
+  "id": "rel_000365",
+  "fromId": "per_000162",
+  "toId": "per_000212",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2015-05-14",
+  "sourceIds": [
+    "src_000397"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

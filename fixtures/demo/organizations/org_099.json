@@ -1,0 +1,16 @@
+{
+  "id": "org_099",
+  "name": "Grupo Bosque de XX",
+  "kind": "other",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (entidad diversa) del ámbito de logística con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000737"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_001393",
+  "fromId": "per_000157",
+  "toId": "org_032",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2015-11-27",
+  "endDate": "2019-10-10",
+  "caseId": "ACO-XX-2026-0076",
+  "sourceIds": [
+    "src_000256",
+    "src_000495"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

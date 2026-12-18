@@ -1,0 +1,18 @@
+{
+  "id": "rel_004788",
+  "fromId": "per_000010",
+  "toId": "per_000119",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2014-09-22",
+  "summary": "Vínculo sintético (coimputado/a): Gabriel Gallardo Alfaro — María Salcedo Villalba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000631"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

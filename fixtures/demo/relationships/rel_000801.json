@@ -1,0 +1,18 @@
+{
+  "id": "rel_000801",
+  "fromId": "per_000926",
+  "toId": "per_000501",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2023-02-09",
+  "summary": "Vínculo sintético (hermano/a): Santiago Sevilla Casado — Inés Delgado Matos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

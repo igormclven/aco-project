@@ -1,0 +1,20 @@
+{
+  "id": "rel_002402",
+  "fromId": "per_000434",
+  "toId": "org_027",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2025-11-01",
+  "endDate": "2026-07-11",
+  "summary": "Vínculo sintético (militancia política): Pedro Rincón Vargas — Partido Federal Nuevo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000479",
+    "src_000666"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "org_056",
+  "name": "Holding Sierra Verde de XX",
+  "kind": "public_body",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (organismo público) del ámbito de energía con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000369",
+    "src_000557"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

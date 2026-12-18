@@ -1,0 +1,18 @@
+{
+  "id": "rel_004948",
+  "fromId": "per_000161",
+  "toId": "per_000811",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2015-06-19",
+  "summary": "Vínculo sintético (cónyuge): Josefina Ortega Tafur — José Prado Rojas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000450"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

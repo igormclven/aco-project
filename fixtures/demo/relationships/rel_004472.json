@@ -1,0 +1,19 @@
+{
+  "id": "rel_004472",
+  "fromId": "per_000058",
+  "toId": "per_000858",
+  "type": "relative",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0022",
+  "summary": "Vínculo sintético (familiar): Bruno Rivera Segura — Lidia Lira Patiño. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000462",
+    "src_000672"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

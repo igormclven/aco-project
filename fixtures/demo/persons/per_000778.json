@@ -1,0 +1,29 @@
+{
+  "id": "per_000778",
+  "fullName": "Felipe Santos Losada",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Concejal de Hacienda",
+      "organizationId": "org_021",
+      "organizationName": "Distribuidora Canal Sociedad Anónima"
+    },
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_076",
+      "organizationName": "Transportes Ribera de XX",
+      "startYear": 1998
+    }
+  ],
+  "summary": "Felipe Santos Losada es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Concejal de Hacienda en Distribuidora Canal Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000666"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

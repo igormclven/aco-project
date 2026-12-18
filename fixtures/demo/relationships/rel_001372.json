@@ -1,0 +1,17 @@
+{
+  "id": "rel_001372",
+  "fromId": "per_000179",
+  "toId": "org_104",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Julián Claros Navarro — Instituto Puerto Nuevo Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000530"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000001",
+  "fromId": "per_000791",
+  "toId": "per_000001",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2013-07-18",
+  "summary": "Vínculo sintético (familiar): Tomás Ortiz Cuadrado — Ramón Zamora Díaz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000442"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

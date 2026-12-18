@@ -1,0 +1,18 @@
+{
+  "id": "rel_000490",
+  "fromId": "per_000709",
+  "toId": "per_000659",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2024-11-18",
+  "summary": "Vínculo sintético (progenitor/a): Ramón Madrigal Contreras — José Rueda Madrigal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000669"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

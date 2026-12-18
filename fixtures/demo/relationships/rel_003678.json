@@ -1,0 +1,20 @@
+{
+  "id": "rel_003678",
+  "fromId": "per_000613",
+  "toId": "per_000138",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2017-03-06",
+  "summary": "Vínculo sintético (hermano/a): Graciela Montalvo Coronado — Cristina Vera Domínguez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000171",
+    "src_000213",
+    "src_000231"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

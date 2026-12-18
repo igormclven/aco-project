@@ -1,0 +1,18 @@
+{
+  "id": "rel_000292",
+  "fromId": "per_000796",
+  "toId": "per_000546",
+  "type": "spouse",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cónyuge): Manuel Zúñiga Palacios — Óscar Calderón Bermúdez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000501",
+    "src_000642"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

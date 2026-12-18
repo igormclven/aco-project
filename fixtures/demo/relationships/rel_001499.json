@@ -1,0 +1,20 @@
+{
+  "id": "rel_001499",
+  "fromId": "per_000826",
+  "toId": "org_051",
+  "type": "director",
+  "status": "active",
+  "startDate": "2014-10-21",
+  "caseId": "ACO-XX-2026-0102",
+  "summary": "Vínculo sintético (director/a): Clara Lara Peralta — Instituto Torre del Sur S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000002",
+    "src_000011"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

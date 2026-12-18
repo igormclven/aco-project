@@ -1,0 +1,19 @@
+{
+  "id": "rel_001136",
+  "fromId": "per_000728",
+  "toId": "per_000903",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2014-05-07",
+  "summary": "Vínculo sintético (socio/a de negocio): Rodrigo Monroy Durán — Elena Sevilla Vives. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000068",
+    "src_000075"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

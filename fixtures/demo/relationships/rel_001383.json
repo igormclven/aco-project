@@ -1,0 +1,18 @@
+{
+  "id": "rel_001383",
+  "fromId": "org_107",
+  "toId": "org_116",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2019-02-03",
+  "summary": "Vínculo sintético (accionista): Partido Cívico Renovación (org_107) — Corporación Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000536"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

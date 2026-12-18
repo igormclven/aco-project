@@ -1,0 +1,25 @@
+{
+  "id": "per_000543",
+  "fullName": "Verónica Camacho Jiménez",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_123",
+      "organizationName": "Servicios Fuente Vieja Sociedad Cooperativa",
+      "startYear": 2006
+    }
+  ],
+  "summary": "Verónica Camacho Jiménez es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Asesor de Gabinete en Servicios Fuente Vieja Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000491",
+    "src_000587"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

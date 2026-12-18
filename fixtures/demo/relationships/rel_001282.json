@@ -1,0 +1,19 @@
+{
+  "id": "rel_001282",
+  "fromId": "org_077",
+  "toId": "org_034",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2021-02-11",
+  "summary": "Vínculo sintético (socio/a de negocio): Unión Democrática Local (org_077) — Instituto Alameda Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000276",
+    "src_000707"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_000821",
+  "fromId": "per_000716",
+  "toId": "per_000666",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2023-07-24",
+  "summary": "Vínculo sintético (hermano/a): Rebeca Rincón Lobo — Ignacio Borbón Maldonado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000291"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

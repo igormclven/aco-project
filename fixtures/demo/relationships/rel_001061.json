@@ -1,0 +1,18 @@
+{
+  "id": "rel_001061",
+  "fromId": "per_000714",
+  "toId": "per_000889",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2015-03-15",
+  "summary": "Vínculo sintético (familiar): Fátima Samper Núñez — Sofía Enríquez Matos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000691"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

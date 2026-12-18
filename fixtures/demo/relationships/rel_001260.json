@@ -1,0 +1,20 @@
+{
+  "id": "rel_001260",
+  "fromId": "per_000503",
+  "toId": "per_000603",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2013-07-11",
+  "endDate": "2014-09-07",
+  "summary": "Vínculo sintético (socio/a de negocio): Teresa Zorrilla Alfaro — Enrique Alfaro Villalba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000511",
+    "src_000631"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

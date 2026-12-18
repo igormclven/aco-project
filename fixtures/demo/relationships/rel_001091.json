@@ -1,0 +1,17 @@
+{
+  "id": "rel_001091",
+  "fromId": "per_000251",
+  "toId": "per_000876",
+  "type": "business_partner",
+  "status": "active",
+  "summary": "Vínculo sintético (socio/a de negocio): Leandro Villalobos Ospina — Francisco Arroyo Angulo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000455"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

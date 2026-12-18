@@ -1,0 +1,18 @@
+{
+  "id": "rel_004532",
+  "fromId": "per_000146",
+  "toId": "org_046",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2022-08-12",
+  "sourceIds": [
+    "src_000027",
+    "src_000437"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

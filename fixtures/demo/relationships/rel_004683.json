@@ -1,0 +1,18 @@
+{
+  "id": "rel_004683",
+  "fromId": "per_000863",
+  "toId": "org_113",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-09-28",
+  "summary": "Vínculo sintético (empleado/a): Guillermo Prieto Rebollo — Logística Estuario Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000689"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

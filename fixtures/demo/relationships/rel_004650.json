@@ -1,0 +1,18 @@
+{
+  "id": "rel_004650",
+  "fromId": "per_000217",
+  "toId": "per_000962",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2018-01-11",
+  "caseId": "ACO-XX-2026-0112",
+  "sourceIds": [
+    "src_000231"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

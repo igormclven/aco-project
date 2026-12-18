@@ -1,0 +1,18 @@
+{
+  "id": "rel_001993",
+  "fromId": "per_000038",
+  "toId": "org_038",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2023-08-26",
+  "summary": "Vínculo sintético (empleado/a): Victoria Martínez Rubio — Fundación Prado Sol S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000606"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

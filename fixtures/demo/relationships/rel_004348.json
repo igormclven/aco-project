@@ -1,0 +1,18 @@
+{
+  "id": "rel_004348",
+  "fromId": "per_000511",
+  "toId": "org_111",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2020-03-08",
+  "summary": "Vínculo sintético (empleado/a): Gabriel Bolaños Lerma — Servicios Marisma S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000708"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

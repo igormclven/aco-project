@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0096",
+  "title": "Uso de cargo para trámite exprés en el valle interior",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2021-05-01",
+  "openedAt": "2019-02-20",
+  "actType": "abuse_of_function",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre abuso de función: ejercicio desviado de atribuciones públicas en beneficio propio o ajeno en el valle interior. El expediente registra gravedad 4 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000210",
+    "src_000712"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000191",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2021-05-01",
+      "sourceIds": [
+        "src_000395",
+        "src_000450"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

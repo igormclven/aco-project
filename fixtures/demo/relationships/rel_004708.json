@@ -1,0 +1,18 @@
+{
+  "id": "rel_004708",
+  "fromId": "per_000629",
+  "toId": "per_000999",
+  "type": "co_defendant",
+  "status": "active",
+  "summary": "Vínculo sintético (coimputado/a): Óscar Cortés Reina — Belén Arenas Cedano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000182",
+    "src_000691"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

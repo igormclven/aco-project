@@ -1,0 +1,19 @@
+{
+  "id": "rel_002616",
+  "fromId": "per_000320",
+  "toId": "per_000770",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2020-08-16",
+  "endDate": "2022-06-19",
+  "summary": "Vínculo sintético (equipo de campaña): Fátima Cabrera Montiel — Diego Padilla Aranda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000152"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002607",
+  "fromId": "per_000620",
+  "toId": "per_000570",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2024-07-23",
+  "summary": "Vínculo sintético (equipo de campaña): Mario Iglesias Padilla — David Carrillo Cuadrado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000295",
+    "src_000310"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

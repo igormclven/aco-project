@@ -1,0 +1,20 @@
+{
+  "id": "rel_002196",
+  "fromId": "per_000607",
+  "toId": "org_057",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2018-07-07",
+  "endDate": "2018-08-12",
+  "summary": "Vínculo sintético (contratista): Gonzalo Gómez Prado — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000515",
+    "src_000665"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

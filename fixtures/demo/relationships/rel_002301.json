@@ -1,0 +1,17 @@
+{
+  "id": "rel_002301",
+  "fromId": "per_000184",
+  "toId": "org_059",
+  "type": "contractor",
+  "status": "disputed",
+  "summary": "Vínculo sintético (contratista): Emilia Cifuentes Linares — Inversora Bahía Blanca de XX-N. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000671"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

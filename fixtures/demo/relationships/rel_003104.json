@@ -1,0 +1,17 @@
+{
+  "id": "rel_003104",
+  "fromId": "per_000815",
+  "toId": "org_015",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Amalia Nava Monroy — Holding Faro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000369"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

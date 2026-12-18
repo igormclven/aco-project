@@ -1,0 +1,18 @@
+{
+  "id": "rel_000980",
+  "fromId": "per_000494",
+  "toId": "per_000989",
+  "type": "relative",
+  "status": "active",
+  "summary": "Vínculo sintético (familiar): César Montalvo Donoso — Víctor Zavala Cordero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000149",
+    "src_000287"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

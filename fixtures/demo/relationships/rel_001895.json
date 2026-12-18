@@ -1,0 +1,19 @@
+{
+  "id": "rel_001895",
+  "fromId": "per_000542",
+  "toId": "org_117",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2024-11-04",
+  "summary": "Vínculo sintético (empleado/a): Belén Belmonte Río — Unión Democrática Local (org_117). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000247",
+    "src_000537"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

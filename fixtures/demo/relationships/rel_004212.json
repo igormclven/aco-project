@@ -1,0 +1,18 @@
+{
+  "id": "rel_004212",
+  "fromId": "per_000204",
+  "toId": "org_104",
+  "type": "employee",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0107",
+  "summary": "Vínculo sintético (empleado/a): Margarita Naranjo Paredes — Instituto Puerto Nuevo Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000202"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

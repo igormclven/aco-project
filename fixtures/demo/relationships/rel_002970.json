@@ -1,0 +1,19 @@
+{
+  "id": "rel_002970",
+  "fromId": "per_000735",
+  "toId": "per_000360",
+  "type": "other",
+  "status": "active",
+  "startDate": "2014-05-17",
+  "summary": "Vínculo sintético (vínculo documentado): Leandro Hidalgo Jiménez — Marco Rendón Cárdenas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000446",
+    "src_000616"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

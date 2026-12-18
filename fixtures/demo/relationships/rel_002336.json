@@ -1,0 +1,19 @@
+{
+  "id": "rel_002336",
+  "fromId": "per_000246",
+  "toId": "org_007",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2023-06-17",
+  "endDate": "2025-01-11",
+  "summary": "Vínculo sintético (militancia política): Miguel Mota Murillo — Alianza por el Distrito. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000121"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003389",
+  "fromId": "per_000979",
+  "toId": "org_059",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2023-07-14",
+  "caseId": "ACO-XX-2026-0115",
+  "summary": "Vínculo sintético (accionista): Sebastián Quiroga Cuesta — Inversora Bahía Blanca de XX-N. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000305"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

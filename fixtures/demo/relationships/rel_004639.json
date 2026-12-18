@@ -1,0 +1,19 @@
+{
+  "id": "rel_004639",
+  "fromId": "per_000294",
+  "toId": "per_000894",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2019-01-23",
+  "caseId": "ACO-XX-2026-0093",
+  "summary": "Vínculo sintético (equipo de campaña): Martín Carrasco Sanabria — Simón Urbina Rosell. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000037"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

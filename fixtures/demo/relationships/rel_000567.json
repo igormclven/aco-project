@@ -1,0 +1,19 @@
+{
+  "id": "rel_000567",
+  "fromId": "per_000348",
+  "toId": "per_000673",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2013-08-31",
+  "endDate": "2015-06-26",
+  "summary": "Vínculo sintético (progenitor/a): Eloísa Cáceres Santamaría — Sofía Garay Fernández. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000629"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

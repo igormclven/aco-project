@@ -1,0 +1,18 @@
+{
+  "id": "rel_000473",
+  "fromId": "per_000264",
+  "toId": "per_000789",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2017-08-31",
+  "summary": "Vínculo sintético (progenitor/a): Cecilia Salcedo Moya — Julia Sánchez Rocha. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000627"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

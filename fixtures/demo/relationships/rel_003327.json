@@ -1,0 +1,19 @@
+{
+  "id": "rel_003327",
+  "fromId": "per_000429",
+  "toId": "org_047",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2019-09-13",
+  "endDate": "2019-10-25",
+  "summary": "Vínculo sintético (militancia política): Lucas Osorio Núñez — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000366"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

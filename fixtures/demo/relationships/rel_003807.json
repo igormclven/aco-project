@@ -1,0 +1,17 @@
+{
+  "id": "rel_003807",
+  "fromId": "per_000195",
+  "toId": "org_120",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Simón Guerra Alarcón — Logística Faro Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000747"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

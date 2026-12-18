@@ -1,0 +1,18 @@
+{
+  "id": "rel_002557",
+  "fromId": "per_000113",
+  "toId": "per_000313",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2019-07-20",
+  "summary": "Vínculo sintético (equipo de campaña): Rodrigo Somoza Herrera — Patricio Aranda Valdés. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000182"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

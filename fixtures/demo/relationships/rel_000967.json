@@ -1,0 +1,20 @@
+{
+  "id": "rel_000967",
+  "fromId": "per_000893",
+  "toId": "per_000318",
+  "type": "relative",
+  "status": "ended",
+  "startDate": "2025-08-18",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (familiar): Salvador Reguera Yáñez — Fabián Suárez Grau. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000426",
+    "src_000716"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

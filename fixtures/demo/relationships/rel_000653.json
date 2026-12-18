@@ -1,0 +1,20 @@
+{
+  "id": "rel_000653",
+  "fromId": "per_001000",
+  "toId": "per_000530",
+  "type": "child",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0116",
+  "summary": "Vínculo sintético (hijo/a): Claudia Rivas Aguirre — Laura Olivares Parra. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000153",
+    "src_000319",
+    "src_000671"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

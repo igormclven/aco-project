@@ -1,0 +1,16 @@
+{
+  "id": "src_000397",
+  "type": "audit",
+  "tier": "A",
+  "title": "Hallazgo de control — src_000397",
+  "publisher": "Auditoría General de XX",
+  "url": "https://example.invalid/audit/src_000397",
+  "publishedAt": "2024-11-21",
+  "jurisdiction": "XX-N",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

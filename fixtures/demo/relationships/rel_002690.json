@@ -1,0 +1,19 @@
+{
+  "id": "rel_002690",
+  "fromId": "per_000306",
+  "toId": "org_131",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2021-07-29",
+  "summary": "Vínculo sintético (cargo designado): Magdalena Diez Pulido — Transportes Sierra Verde S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000125",
+    "src_000479"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

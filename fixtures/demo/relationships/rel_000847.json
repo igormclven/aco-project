@@ -1,0 +1,20 @@
+{
+  "id": "rel_000847",
+  "fromId": "per_000006",
+  "toId": "per_000744",
+  "type": "sibling",
+  "status": "ended",
+  "startDate": "2024-12-22",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (hermano/a): Marcela Castellanos Verdejo — Marcela Cabrera Manrique. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000082",
+    "src_000345"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

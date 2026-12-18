@@ -1,0 +1,18 @@
+{
+  "id": "rel_004113",
+  "fromId": "per_000015",
+  "toId": "org_115",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2014-10-24",
+  "summary": "Vínculo sintético (accionista): Eduardo Roldán Castañeda — Fondo Puerto Nuevo S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000385"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

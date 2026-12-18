@@ -1,0 +1,18 @@
+{
+  "id": "per_000616",
+  "fullName": "José Marín Mesa",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [],
+  "summary": "José Marín Mesa es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000639",
+    "src_000728"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "per_000424",
+  "fullName": "Susana Rey Torre",
+  "aliases": [
+    "La Mediadora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Coordinador de Licencias",
+      "organizationId": "org_140",
+      "organizationName": "Grupo Estuario S.A.",
+      "startYear": 2006,
+      "endYear": 2023
+    }
+  ],
+  "summary": "Susana Rey Torre es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Coordinador de Licencias en Grupo Estuario S.A.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000103",
+    "src_000128"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000296",
+  "fromId": "per_000535",
+  "toId": "per_000910",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2012-03-15",
+  "summary": "Vínculo sintético (cónyuge): Diego Santa Vera — Carmen Robles Ureña. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000265",
+    "src_000287"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

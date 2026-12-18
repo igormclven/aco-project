@@ -1,0 +1,21 @@
+{
+  "id": "rel_004255",
+  "fromId": "per_000728",
+  "toId": "org_097",
+  "type": "political_party",
+  "status": "ended",
+  "startDate": "2016-06-05",
+  "endDate": "2016-08-03",
+  "caseId": "ACO-XX-2026-0155",
+  "summary": "Vínculo sintético (militancia política): Rodrigo Monroy Durán — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000077",
+    "src_000716"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

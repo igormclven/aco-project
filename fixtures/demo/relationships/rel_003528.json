@@ -1,0 +1,20 @@
+{
+  "id": "rel_003528",
+  "fromId": "per_000829",
+  "toId": "per_000529",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2015-12-14",
+  "endDate": "2017-07-26",
+  "summary": "Vínculo sintético (hijo/a): Leandro Saavedra Jerez — Diego Brenes Galán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000289",
+    "src_000487"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

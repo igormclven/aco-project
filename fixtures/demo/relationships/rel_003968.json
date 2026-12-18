@@ -1,0 +1,18 @@
+{
+  "id": "rel_003968",
+  "fromId": "per_000214",
+  "toId": "org_139",
+  "type": "director",
+  "status": "active",
+  "summary": "Vínculo sintético (director/a): Manuela Castellanos Zorrilla — Constructora Colina de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000391",
+    "src_000635"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

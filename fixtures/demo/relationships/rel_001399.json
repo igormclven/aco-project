@@ -1,0 +1,18 @@
+{
+  "id": "rel_001399",
+  "fromId": "per_000074",
+  "toId": "org_049",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2023-11-29",
+  "summary": "Vínculo sintético (accionista): Arturo Falcón Campos — Tecnología Robledal de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000442"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

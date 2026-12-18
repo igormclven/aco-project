@@ -1,0 +1,18 @@
+{
+  "id": "rel_002199",
+  "fromId": "per_000446",
+  "toId": "org_121",
+  "type": "contractor",
+  "status": "active",
+  "summary": "Vínculo sintético (contratista): Gabriel Reyes Jiménez — Energía Canal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000152",
+    "src_000348"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

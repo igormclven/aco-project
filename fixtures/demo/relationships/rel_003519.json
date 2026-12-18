@@ -1,0 +1,19 @@
+{
+  "id": "rel_003519",
+  "fromId": "per_000170",
+  "toId": "per_000965",
+  "type": "spouse",
+  "status": "disputed",
+  "startDate": "2012-01-07",
+  "caseId": "ACO-XX-2026-0084",
+  "summary": "Vínculo sintético (cónyuge): Andrés López Donoso — Lorenzo Domingo Huerta. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000058"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

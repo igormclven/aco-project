@@ -1,0 +1,20 @@
+{
+  "id": "rel_000454",
+  "fromId": "per_000408",
+  "toId": "per_000808",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2022-06-22",
+  "endDate": "2026-08-19",
+  "summary": "Vínculo sintético (progenitor/a): Josefina Cuéllar Suárez — Carmen Sandoval Núñez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000347",
+    "src_000415"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

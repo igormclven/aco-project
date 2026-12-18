@@ -1,0 +1,19 @@
+{
+  "id": "rel_000404",
+  "fromId": "per_000661",
+  "toId": "per_000461",
+  "type": "parent",
+  "status": "disputed",
+  "startDate": "2020-03-06",
+  "summary": "Vínculo sintético (progenitor/a): Javier Santos Gómez — Graciela Soria Soto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000265",
+    "src_000270"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0067",
+  "title": "Compra de voluntades en comisión técnica en el valle interior",
+  "caseType": "criminal",
+  "jurisdiction": "XX-C",
+  "status": "final_acquittal",
+  "statusDate": "2019-03-04",
+  "openedAt": "2016-05-04",
+  "actType": "bribery",
+  "severity": 5,
+  "summary": "Caso sintético de materia penal sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el valle interior. El expediente registra gravedad 5 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000160",
+    "src_000190",
+    "src_000610"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000040",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2019-03-04",
+      "sourceIds": [
+        "src_000139"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

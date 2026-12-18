@@ -1,0 +1,20 @@
+{
+  "id": "rel_001348",
+  "fromId": "per_000787",
+  "toId": "org_112",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2021-03-01",
+  "endDate": "2025-03-23",
+  "summary": "Vínculo sintético (accionista): Teresa Sandoval Terán — Energía Sendero de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000477",
+    "src_000528"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

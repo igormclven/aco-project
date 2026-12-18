@@ -1,0 +1,25 @@
+{
+  "id": "per_000133",
+  "fullName": "Manuela Madrid Mansilla",
+  "aliases": [],
+  "jurisdiction": "XX-N",
+  "publicRoles": [
+    {
+      "title": "Secretaria de Planificación",
+      "organizationId": "org_065",
+      "organizationName": "Editorial Alameda S.C.",
+      "startYear": 2013,
+      "endYear": 2019
+    }
+  ],
+  "summary": "Manuela Madrid Mansilla es una persona ficticia del Región Norte de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Secretaria de Planificación en Editorial Alameda S.C.. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000327"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

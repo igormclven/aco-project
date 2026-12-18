@@ -1,0 +1,20 @@
+{
+  "id": "rel_002596",
+  "fromId": "per_000202",
+  "toId": "per_000802",
+  "type": "campaign",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0105",
+  "summary": "Vínculo sintético (equipo de campaña): Tomás Salgado Sanabria — Ricardo Téllez Gómez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000094",
+    "src_000387",
+    "src_000575"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

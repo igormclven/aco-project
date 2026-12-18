@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0010",
+  "title": "Rutas de efectivo en sociedades pantalla en el distrito central",
+  "caseType": "criminal",
+  "jurisdiction": "XX-E",
+  "status": "dismissed",
+  "statusDate": "2026-04-11",
+  "openedAt": "2022-08-25",
+  "actType": "money_laundering",
+  "severity": 3,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000061",
+    "src_000328",
+    "src_000627"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000029",
+      "role": "organizer",
+      "status": "dismissed",
+      "statusDate": "2026-04-11",
+      "sourceIds": [
+        "src_000149"
+      ]
+    },
+    {
+      "personId": "per_000030",
+      "role": "perpetrator",
+      "status": "dismissed",
+      "statusDate": "2026-04-11",
+      "sourceIds": [
+        "src_000332"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "org_027",
+  "name": "Partido Federal Nuevo",
+  "kind": "political_party",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (partido político) del ámbito de educación con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000691"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

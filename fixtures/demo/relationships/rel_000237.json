@@ -1,0 +1,19 @@
+{
+  "id": "rel_000237",
+  "fromId": "per_000062",
+  "toId": "per_000012",
+  "type": "spouse",
+  "status": "disputed",
+  "caseId": "ACO-XX-2026-0148",
+  "summary": "Vínculo sintético (cónyuge): Eloísa Ospina Serrano — Magdalena Mora Arroyo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000023",
+    "src_000341"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

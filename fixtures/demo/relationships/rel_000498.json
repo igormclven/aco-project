@@ -1,0 +1,19 @@
+{
+  "id": "rel_000498",
+  "fromId": "per_000154",
+  "toId": "per_000704",
+  "type": "parent",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0074",
+  "summary": "Vínculo sintético (progenitor/a): Arturo Cano Baquero — Fátima Mota Tejada. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000185",
+    "src_000677"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "ACO-XX-2026-0248",
+  "title": "Adjudicaciones dirigidas en obra vial en la sierra baja",
+  "caseType": "administrative",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2020-09-10",
+  "openedAt": "2017-08-10",
+  "actType": "public_procurement_fraud",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la sierra baja. El expediente registra gravedad 3 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000368"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000459",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2020-09-10",
+      "sourceIds": [
+        "src_000377",
+        "src_000715"
+      ]
+    },
+    {
+      "personId": "per_000460",
+      "role": "perpetrator",
+      "status": "final_sanction",
+      "statusDate": "2020-09-10",
+      "sourceIds": [
+        "src_000395"
+      ]
+    },
+    {
+      "personId": "per_000049",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2020-09-10",
+      "sourceIds": [
+        "src_000129",
+        "src_000150"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000461",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2019-08-09",
+      "sourceIds": [
+        "src_000282"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000462",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2020-09-10",
+      "sourceIds": [
+        "src_000222"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

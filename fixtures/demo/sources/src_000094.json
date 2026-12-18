@@ -1,0 +1,15 @@
+{
+  "id": "src_000094",
+  "type": "other",
+  "tier": "C",
+  "title": "Entrada de archivo — src_000094",
+  "publisher": "Blog de denuncias sintético",
+  "url": "https://example.invalid/other/src_000094",
+  "publishedAt": "2021-05-24",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

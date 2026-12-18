@@ -1,0 +1,19 @@
+{
+  "id": "per_000261",
+  "fullName": "Sofía Montiel Ocaña",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [],
+  "summary": "Sofía Montiel Ocaña es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000045",
+    "src_000173",
+    "src_000188"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

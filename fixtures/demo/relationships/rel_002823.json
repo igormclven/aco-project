@@ -1,0 +1,21 @@
+{
+  "id": "rel_002823",
+  "fromId": "per_000657",
+  "toId": "per_000382",
+  "type": "co_defendant",
+  "status": "disputed",
+  "startDate": "2024-01-29",
+  "endDate": "2026-04-12",
+  "caseId": "ACO-XX-2026-0199",
+  "summary": "Vínculo sintético (coimputado/a): Héctor Salcedo Calvo — Andrés Gil Flores. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000117",
+    "src_000374"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

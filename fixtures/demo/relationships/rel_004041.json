@@ -1,0 +1,20 @@
+{
+  "id": "rel_004041",
+  "fromId": "per_000421",
+  "toId": "org_021",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2019-04-27",
+  "endDate": "2022-09-27",
+  "summary": "Vínculo sintético (director/a): Emilio Cervantes Morales — Distribuidora Canal Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000308",
+    "src_000679"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

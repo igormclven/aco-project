@@ -1,0 +1,19 @@
+{
+  "id": "rel_004071",
+  "fromId": "per_000461",
+  "toId": "org_061",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2023-08-05",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (empleado/a): Graciela Soria Soto — Constructora Monte Claro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000550"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_001336",
+  "fromId": "per_000869",
+  "toId": "org_069",
+  "type": "shareholder",
+  "status": "active",
+  "summary": "Vínculo sintético (accionista): Vicente Sabater Betancourt — Constructora Monte Claro de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000307"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

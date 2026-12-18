@@ -1,0 +1,20 @@
+{
+  "id": "rel_004401",
+  "fromId": "per_000377",
+  "toId": "org_027",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2019-03-04",
+  "endDate": "2019-11-24",
+  "summary": "Vínculo sintético (empleado/a): Alba Fontana Valencia — Partido Federal Nuevo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000177",
+    "src_000735"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

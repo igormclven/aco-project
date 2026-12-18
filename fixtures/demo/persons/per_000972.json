@@ -1,0 +1,25 @@
+{
+  "id": "per_000972",
+  "fullName": "Lucía Posada Flores",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_144",
+      "organizationName": "Fondo Monte Claro Ciudadana",
+      "startYear": 2007
+    }
+  ],
+  "summary": "Lucía Posada Flores es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Fondo Monte Claro Ciudadana. Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000323",
+    "src_000398"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

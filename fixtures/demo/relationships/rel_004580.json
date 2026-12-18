@@ -1,0 +1,18 @@
+{
+  "id": "rel_004580",
+  "fromId": "per_000877",
+  "toId": "org_052",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2022-05-12",
+  "summary": "Vínculo sintético (empleado/a): Julia Casado Silva — Asociación Torre del Sur de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000658"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

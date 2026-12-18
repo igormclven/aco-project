@@ -1,0 +1,20 @@
+{
+  "id": "rel_002999",
+  "fromId": "per_000426",
+  "toId": "per_000971",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2013-03-05",
+  "endDate": "2013-10-28",
+  "summary": "Vínculo sintético (vínculo documentado): Víctor Ramos Haro — Florencia Giraldo Betancourt. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000485",
+    "src_000608"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

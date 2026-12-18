@@ -1,0 +1,20 @@
+{
+  "id": "rel_003864",
+  "fromId": "per_000242",
+  "toId": "per_000542",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2016-03-05",
+  "endDate": "2019-07-01",
+  "summary": "Vínculo sintético (cónyuge): Guillermo Ávila Alcázar — Belén Belmonte Río. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000078",
+    "src_000138"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

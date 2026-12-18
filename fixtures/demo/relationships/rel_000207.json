@@ -1,0 +1,20 @@
+{
+  "id": "rel_000207",
+  "fromId": "per_000104",
+  "toId": "per_000604",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2022-12-14",
+  "endDate": "2023-03-21",
+  "caseId": "ACO-XX-2026-0048",
+  "summary": "Vínculo sintético (cónyuge): Julián Domingo Rodríguez — Pablo Rivas Somoza. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000010"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

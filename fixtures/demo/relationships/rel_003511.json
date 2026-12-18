@@ -1,0 +1,21 @@
+{
+  "id": "rel_003511",
+  "fromId": "per_000599",
+  "toId": "per_000499",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2020-07-03",
+  "caseId": "ACO-XX-2026-0061",
+  "summary": "Vínculo sintético (hermano/a): Fátima Reyes Paz — Olga Alcázar Enríquez. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000323",
+    "src_000499",
+    "src_000549"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

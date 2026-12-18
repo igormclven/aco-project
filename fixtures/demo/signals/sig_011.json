@@ -1,0 +1,15 @@
+{
+  "id": "sig_011",
+  "targetId": "per_000951",
+  "title": "Sospecha difundida en redes sobre Rafael Duarte Cepeda",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Rafael Duarte Cepeda.",
+  "sourceIds": [
+    "src_000344"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

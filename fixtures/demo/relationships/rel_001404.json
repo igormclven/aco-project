@@ -1,0 +1,20 @@
+{
+  "id": "rel_001404",
+  "fromId": "per_000128",
+  "toId": "org_028",
+  "type": "shareholder",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0060",
+  "summary": "Vínculo sintético (accionista): Eloísa Manrique Urbina — Servicios Valle Norte S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000347",
+    "src_000502",
+    "src_000676"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

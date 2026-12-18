@@ -1,0 +1,19 @@
+{
+  "id": "rel_004381",
+  "fromId": "per_000591",
+  "toId": "org_066",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2024-08-14",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (cargo designado): Hugo Soria Baquero — Fondo Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_002520",
+  "fromId": "per_000408",
+  "toId": "org_047",
+  "type": "political_party",
+  "status": "disputed",
+  "summary": "Vínculo sintético (militancia política): Josefina Cuéllar Suárez — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000580"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

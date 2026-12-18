@@ -1,0 +1,18 @@
+{
+  "id": "rel_001716",
+  "fromId": "per_000284",
+  "toId": "org_034",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-09-04",
+  "summary": "Vínculo sintético (empleado/a): Héctor Garcés Vallejo — Instituto Alameda Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000561"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

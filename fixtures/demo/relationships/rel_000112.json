@@ -1,0 +1,20 @@
+{
+  "id": "rel_000112",
+  "fromId": "per_000902",
+  "toId": "per_000112",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2023-09-25",
+  "caseId": "ACO-XX-2026-0053",
+  "summary": "Vínculo sintético (socio/a de negocio): Emilia Aldana Hidalgo — David Ramos Roca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000275",
+    "src_000361"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

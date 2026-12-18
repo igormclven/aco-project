@@ -1,0 +1,17 @@
+{
+  "id": "rel_000151",
+  "fromId": "per_000961",
+  "toId": "per_000151",
+  "type": "relative",
+  "status": "disputed",
+  "summary": "Vínculo sintético (familiar): Mateo Pantoja Verdejo — Pablo Cedano Tapia. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000136"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

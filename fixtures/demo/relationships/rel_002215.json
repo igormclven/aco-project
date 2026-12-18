@@ -1,0 +1,20 @@
+{
+  "id": "rel_002215",
+  "fromId": "per_000817",
+  "toId": "org_092",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2022-09-24",
+  "endDate": "2024-06-04",
+  "summary": "Vínculo sintético (contratista): Lucía Fernández Valero — Constructora Saltos de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000491",
+    "src_000652"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

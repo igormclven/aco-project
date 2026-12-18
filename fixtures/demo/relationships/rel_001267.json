@@ -1,0 +1,20 @@
+{
+  "id": "rel_001267",
+  "fromId": "per_000121",
+  "toId": "per_000221",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2016-09-10",
+  "summary": "Vínculo sintético (socio/a de negocio): Federico Santana Durán — Carlos Becerra Mota. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000253",
+    "src_000652",
+    "src_000681"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

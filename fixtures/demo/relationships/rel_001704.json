@@ -1,0 +1,18 @@
+{
+  "id": "rel_001704",
+  "fromId": "per_000382",
+  "toId": "org_107",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2018-02-10",
+  "summary": "Vínculo sintético (empleado/a): Andrés Gil Flores — Partido Cívico Renovación (org_107). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000640"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

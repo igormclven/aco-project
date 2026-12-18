@@ -1,0 +1,18 @@
+{
+  "id": "rel_002989",
+  "fromId": "per_000006",
+  "toId": "per_000831",
+  "type": "other",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0202",
+  "summary": "Vínculo sintético (vínculo documentado): Marcela Castellanos Verdejo — Enrique Rojas Macías. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000066"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

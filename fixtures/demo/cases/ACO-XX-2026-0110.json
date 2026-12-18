@@ -1,0 +1,44 @@
+{
+  "id": "ACO-XX-2026-0110",
+  "title": "Licitación amañada de servicios de limpieza en la costa sur",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2022-08-01",
+  "openedAt": "2021-02-02",
+  "actType": "public_procurement_fraud",
+  "severity": 4,
+  "summary": "Caso sintético de materia penal sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la costa sur. El expediente registra gravedad 4 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000230",
+    "src_000566",
+    "src_000629"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000211",
+      "role": "collaborator",
+      "status": "final_conviction",
+      "statusDate": "2022-08-01",
+      "sourceIds": [
+        "src_000017"
+      ],
+      "notes": "Participación ficticia en calidad de colaborador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000212",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2022-08-01",
+      "sourceIds": [
+        "src_000478"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

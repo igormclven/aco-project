@@ -1,0 +1,17 @@
+{
+  "id": "rel_003588",
+  "fromId": "org_082",
+  "toId": "org_071",
+  "type": "business_partner",
+  "status": "disputed",
+  "sourceIds": [
+    "src_000160",
+    "src_000489"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

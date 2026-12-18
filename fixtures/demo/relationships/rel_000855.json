@@ -1,0 +1,17 @@
+{
+  "id": "rel_000855",
+  "fromId": "per_000277",
+  "toId": "per_000577",
+  "type": "sibling",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hermano/a): Estela Zárate Vásquez — Luis Ramos Prieto. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000636"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

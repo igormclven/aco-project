@@ -1,0 +1,30 @@
+{
+  "id": "per_000292",
+  "fullName": "Fabián Terán Rocha",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Jefe de Gabinete",
+      "organizationId": "org_022",
+      "organizationName": "Corporación Campo Real de XX"
+    },
+    {
+      "title": "Asesor de Gabinete",
+      "organizationId": "org_052",
+      "organizationName": "Asociación Torre del Sur de XX-E",
+      "startYear": 2019
+    }
+  ],
+  "summary": "Fabián Terán Rocha es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefe de Gabinete en Corporación Campo Real de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000275",
+    "src_000362"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

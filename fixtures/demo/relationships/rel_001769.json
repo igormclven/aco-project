@@ -1,0 +1,17 @@
+{
+  "id": "rel_001769",
+  "fromId": "per_000931",
+  "toId": "org_081",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Rafael Bravo Huerta — Transportes Bahía Blanca Ltda.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000501"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

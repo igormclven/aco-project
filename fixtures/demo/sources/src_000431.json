@@ -1,0 +1,15 @@
+{
+  "id": "src_000431",
+  "type": "court",
+  "tier": "B",
+  "title": "Acta de audiencia — src_000431",
+  "publisher": "Juzgado Ficticio de Primera Instancia",
+  "url": "https://example.invalid/court/src_000431",
+  "publishedAt": "2024-05-04",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ACO-XX-2026-0152",
+  "title": "Declaración jurada incompleta en el corredor este",
+  "caseType": "administrative",
+  "jurisdiction": "XX-S",
+  "status": "dismissed",
+  "statusDate": "2022-03-24",
+  "openedAt": "2019-11-15",
+  "actType": "asset_concealment",
+  "severity": 4,
+  "summary": "Caso sintético de materia administrativa sobre ocultación de bienes: bienes o intereses económicos omitidos en declaraciones obligatorias en el corredor este. El expediente registra gravedad 4 de 5 y se encuentra en estado de archivo definitivo; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000488"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000294",
+      "role": "collaborator",
+      "status": "dismissed",
+      "statusDate": "2022-03-24",
+      "sourceIds": [
+        "src_000262"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

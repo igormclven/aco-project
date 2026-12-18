@@ -1,0 +1,19 @@
+{
+  "id": "rel_000442",
+  "fromId": "per_000003",
+  "toId": "per_000240",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2018-09-06",
+  "caseId": "ACO-XX-2026-0124",
+  "summary": "Vínculo sintético (progenitor/a): Nora Sosa Carrasco — Sebastián León Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000525"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

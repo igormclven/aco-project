@@ -1,0 +1,20 @@
+{
+  "id": "rel_004064",
+  "fromId": "per_000833",
+  "toId": "org_008",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2013-10-17",
+  "endDate": "2014-10-14",
+  "summary": "Vínculo sintético (empleado/a): Bruno Salas Lira — Consultora Llano Grande Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000302",
+    "src_000497"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

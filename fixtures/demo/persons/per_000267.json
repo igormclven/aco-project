@@ -1,0 +1,25 @@
+{
+  "id": "per_000267",
+  "fullName": "Ana Dorado Villalobos",
+  "aliases": [],
+  "jurisdiction": "XX-S",
+  "publicRoles": [
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_080",
+      "organizationName": "Corporación Bahía Blanca Sociedad Cooperativa",
+      "startYear": 2012
+    }
+  ],
+  "summary": "Ana Dorado Villalobos es una persona ficticia del Región Sur de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Director de Contratación en Corporación Bahía Blanca Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000283",
+    "src_000289"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

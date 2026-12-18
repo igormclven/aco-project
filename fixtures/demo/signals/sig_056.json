@@ -1,0 +1,16 @@
+{
+  "id": "sig_056",
+  "targetId": "per_000996",
+  "title": "Sospecha difundida en redes sobre Antonia Mesa Borrego",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Antonia Mesa Borrego.",
+  "sourceIds": [
+    "src_000474",
+    "src_000713"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

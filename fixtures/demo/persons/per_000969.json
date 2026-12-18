@@ -1,0 +1,27 @@
+{
+  "id": "per_000969",
+  "fullName": "Irene Betancourt Campos",
+  "aliases": [
+    "La Administradora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Secretaria de Planificación",
+      "organizationId": "org_146",
+      "organizationName": "Asociación Ribera de XX",
+      "startYear": 2000,
+      "endYear": 2003
+    }
+  ],
+  "summary": "Irene Betancourt Campos es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Secretaria de Planificación en Asociación Ribera de XX. Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000550"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

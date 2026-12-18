@@ -1,0 +1,17 @@
+{
+  "id": "org_124",
+  "name": "Constructora Fuente Vieja Ciudadana",
+  "kind": "ngo",
+  "jurisdiction": "XX",
+  "summary": "Organización sintética ficticia (organización ciudadana) del ámbito de gestión de residuos con sede en Territorio XX. Se incluye en el dataset de demostración para ilustrar vínculos institucionales, societarios y de contratación; no representa a ninguna entidad real.",
+  "sourceIds": [
+    "src_000427",
+    "src_000433"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_000647",
+  "fromId": "per_000625",
+  "toId": "per_000375",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2021-10-26",
+  "endDate": "2023-04-02",
+  "summary": "Vínculo sintético (hijo/a): Gabriela Sáenz Hoyos — Ignacio Colmenares Redondo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000577"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

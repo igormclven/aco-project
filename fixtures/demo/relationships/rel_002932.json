@@ -1,0 +1,20 @@
+{
+  "id": "rel_002932",
+  "fromId": "per_000082",
+  "toId": "org_057",
+  "type": "other",
+  "status": "active",
+  "startDate": "2022-04-30",
+  "caseId": "ACO-XX-2026-0037",
+  "summary": "Vínculo sintético (vínculo documentado): Yolanda Paredes Campillo — Partido del Bien Común. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000309",
+    "src_000718"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

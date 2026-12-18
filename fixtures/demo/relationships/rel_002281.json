@@ -1,0 +1,18 @@
+{
+  "id": "rel_002281",
+  "fromId": "per_000406",
+  "toId": "org_006",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2025-11-27",
+  "sourceIds": [
+    "src_000249",
+    "src_000322"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

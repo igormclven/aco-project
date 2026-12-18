@@ -1,0 +1,19 @@
+{
+  "id": "rel_004675",
+  "fromId": "per_000206",
+  "toId": "per_000181",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2020-11-23",
+  "summary": "Vínculo sintético (hermano/a): Andrea Camargo Ochoa — Nicolás Mera Correa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000512",
+    "src_000710"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

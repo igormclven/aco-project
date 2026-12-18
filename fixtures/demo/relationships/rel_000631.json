@@ -1,0 +1,18 @@
+{
+  "id": "rel_000631",
+  "fromId": "per_000581",
+  "toId": "per_000756",
+  "type": "child",
+  "status": "active",
+  "startDate": "2020-10-13",
+  "summary": "Vínculo sintético (hijo/a): Roberto Rosa Arenas — Martín Isaza Lerma. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000336"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

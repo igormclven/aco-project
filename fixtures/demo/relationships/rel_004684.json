@@ -1,0 +1,20 @@
+{
+  "id": "rel_004684",
+  "fromId": "org_012",
+  "toId": "org_143",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2025-06-03",
+  "endDate": "2026-12-18",
+  "caseId": "ACO-XX-2026-0035",
+  "summary": "Vínculo sintético (accionista): Comercializadora Vega de XX — Instituto Colina Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000091"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

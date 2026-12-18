@@ -1,0 +1,20 @@
+{
+  "id": "rel_001718",
+  "fromId": "per_000918",
+  "toId": "org_068",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-06-23",
+  "endDate": "2015-08-02",
+  "summary": "Vínculo sintético (empleado/a): Iván Mejía Peña — Cooperativa Fuente Vieja S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000255",
+    "src_000358"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

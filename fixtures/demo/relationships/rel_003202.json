@@ -1,0 +1,19 @@
+{
+  "id": "rel_003202",
+  "fromId": "per_000999",
+  "toId": "per_000904",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2025-01-30",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (socio/a de negocio): Belén Arenas Cedano — Luis Ulloa Ballesteros. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000146"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

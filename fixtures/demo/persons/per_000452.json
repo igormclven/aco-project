@@ -1,0 +1,27 @@
+{
+  "id": "per_000452",
+  "fullName": "Gabriela Arias Moya",
+  "aliases": [
+    "La Coordinadora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Jefe de Gabinete",
+      "organizationId": "org_100",
+      "organizationName": "Asociación Canal Sociedad Anónima",
+      "startYear": 2009
+    }
+  ],
+  "summary": "Gabriela Arias Moya es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Jefe de Gabinete en Asociación Canal Sociedad Anónima. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000205",
+    "src_000662"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

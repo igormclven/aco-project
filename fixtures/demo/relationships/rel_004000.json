@@ -1,0 +1,19 @@
+{
+  "id": "rel_004000",
+  "fromId": "per_000036",
+  "toId": "per_000911",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2022-01-20",
+  "endDate": "2026-01-03",
+  "summary": "Vínculo sintético (socio/a de negocio): Fernanda Jaramillo Isaza — Sandra Blanco Guerrero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000152"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

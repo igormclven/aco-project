@@ -1,0 +1,19 @@
+{
+  "id": "rel_004647",
+  "fromId": "per_000571",
+  "toId": "org_146",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2018-07-05",
+  "summary": "Vínculo sintético (empleado/a): Pablo Urbina Haro — Asociación Ribera de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000398",
+    "src_000500"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

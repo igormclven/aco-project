@@ -1,0 +1,17 @@
+{
+  "id": "rel_003377",
+  "fromId": "per_000437",
+  "toId": "org_087",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Lidia Castro Lerma — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000130"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

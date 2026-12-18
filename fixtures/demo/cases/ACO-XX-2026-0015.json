@@ -1,0 +1,76 @@
+{
+  "id": "ACO-XX-2026-0015",
+  "title": "Hechos adicionales en el expediente en el valle interior",
+  "caseType": "audit",
+  "jurisdiction": "XX",
+  "status": "charges",
+  "statusDate": "2024-08-20",
+  "openedAt": "2021-02-16",
+  "actType": "other",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre irregularidades diversas: hechos conexos que no encajan en una categoría específica en el valle interior. El expediente registra gravedad 3 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000127",
+    "src_000166",
+    "src_000360"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000041",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2024-08-20",
+      "sourceIds": [
+        "src_000509"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000042",
+      "role": "perpetrator",
+      "status": "charges",
+      "statusDate": "2024-08-20",
+      "sourceIds": [
+        "src_000499",
+        "src_000526"
+      ],
+      "notes": "Participación ficticia en calidad de autor/a material dentro del caso sintético."
+    },
+    {
+      "personId": "per_000043",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2024-08-20",
+      "sourceIds": [
+        "src_000369"
+      ]
+    },
+    {
+      "personId": "per_000044",
+      "role": "beneficiary",
+      "status": "charges",
+      "statusDate": "2024-08-20",
+      "sourceIds": [
+        "src_000559",
+        "src_000660"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000061",
+      "role": "organizer",
+      "status": "charges",
+      "statusDate": "2024-08-20",
+      "sourceIds": [
+        "src_000396",
+        "src_000421"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

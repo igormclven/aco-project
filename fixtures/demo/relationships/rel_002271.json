@@ -1,0 +1,20 @@
+{
+  "id": "rel_002271",
+  "fromId": "org_053",
+  "toId": "org_070",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2014-11-06",
+  "endDate": "2016-11-02",
+  "summary": "Vínculo sintético (contratista): Asociación Prado Sol S.L. — Ingeniería Bahía Blanca Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000430",
+    "src_000512"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

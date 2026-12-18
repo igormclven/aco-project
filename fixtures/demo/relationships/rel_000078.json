@@ -1,0 +1,18 @@
+{
+  "id": "rel_000078",
+  "fromId": "per_000868",
+  "toId": "per_000078",
+  "type": "co_defendant",
+  "status": "disputed",
+  "startDate": "2025-10-03",
+  "summary": "Vínculo sintético (coimputado/a): Jorge Madrid Trejo — Mariana Escobar Ferrer. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000598"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

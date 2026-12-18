@@ -1,0 +1,35 @@
+{
+  "id": "ACO-XX-2026-0080",
+  "title": "Facturación simulada de servicios en el distrito central",
+  "caseType": "criminal",
+  "jurisdiction": "XX",
+  "status": "final_acquittal",
+  "statusDate": "2022-10-12",
+  "openedAt": "2020-02-29",
+  "actType": "money_laundering",
+  "severity": 5,
+  "summary": "Caso sintético de materia penal sobre blanqueo de capitales: operaciones destinadas a dar apariencia lícita a fondos de origen ilícito en el distrito central. El expediente registra gravedad 5 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000621",
+    "src_000670"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000164",
+      "role": "organizer",
+      "status": "final_acquittal",
+      "statusDate": "2022-10-12",
+      "sourceIds": [
+        "src_000538",
+        "src_000633",
+        "src_000659"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

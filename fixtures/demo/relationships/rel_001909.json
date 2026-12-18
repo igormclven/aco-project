@@ -1,0 +1,20 @@
+{
+  "id": "rel_001909",
+  "fromId": "per_000656",
+  "toId": "org_031",
+  "type": "employee",
+  "status": "ended",
+  "startDate": "2015-06-08",
+  "endDate": "2018-09-01",
+  "summary": "Vínculo sintético (empleado/a): Beatriz Verdejo Ureña — Asociación Colina Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000306",
+    "src_000428"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

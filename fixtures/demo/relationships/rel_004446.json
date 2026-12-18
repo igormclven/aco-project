@@ -1,0 +1,19 @@
+{
+  "id": "rel_004446",
+  "fromId": "per_000591",
+  "toId": "per_000866",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2012-07-20",
+  "summary": "Vínculo sintético (socio/a de negocio): Hugo Soria Baquero — José Campillo Mejía. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000436",
+    "src_000746"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "sig_025",
+  "targetId": "per_000965",
+  "title": "Mención anónima sin verificar sobre Lorenzo Domingo Huerta",
+  "description": "Señalamiento no verificado difundido en redes sociales o foros ciudadanos. No constituye un caso, no crea aristas en el grafo y no altera la conducta propia ni la exposición de entorno; requiere contraste editorial independiente. Objetivo del señalamiento: Lorenzo Domingo Huerta.",
+  "sourceIds": [
+    "src_000573"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

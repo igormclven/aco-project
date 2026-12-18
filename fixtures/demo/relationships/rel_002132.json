@@ -1,0 +1,18 @@
+{
+  "id": "rel_002132",
+  "fromId": "per_000839",
+  "toId": "org_064",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Federico Peralta Real — Tecnología Llano Grande Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000236",
+    "src_000316"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

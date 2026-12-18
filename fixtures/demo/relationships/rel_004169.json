@@ -1,0 +1,20 @@
+{
+  "id": "rel_004169",
+  "fromId": "per_000624",
+  "toId": "org_074",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2020-02-19",
+  "endDate": "2022-06-04",
+  "summary": "Vínculo sintético (empleado/a): Patricia Carrillo Vives — Inversora Valle Norte Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000028",
+    "src_000691"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

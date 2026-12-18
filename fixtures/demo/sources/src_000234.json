@@ -1,0 +1,17 @@
+{
+  "id": "src_000234",
+  "type": "other",
+  "tier": "C",
+  "title": "Documento filtrado sin verificar — src_000234",
+  "publisher": "Blog de denuncias sintético",
+  "url": "https://example.invalid/other/src_000234",
+  "publishedAt": "2022-12-06",
+  "retrievedAt": "2022-12-17",
+  "jurisdiction": "XX-E",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

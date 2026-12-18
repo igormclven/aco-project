@@ -1,0 +1,18 @@
+{
+  "id": "rel_000739",
+  "fromId": "per_000845",
+  "toId": "per_000720",
+  "type": "sibling",
+  "status": "disputed",
+  "startDate": "2021-05-09",
+  "summary": "Vínculo sintético (hermano/a): Joaquín Bustamante Porras — Felipe Nieves Polo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000342"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003246",
+  "fromId": "per_000429",
+  "toId": "org_054",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2019-04-29",
+  "summary": "Vínculo sintético (empleado/a): Lucas Osorio Núñez — Fundación Canal Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000427",
+    "src_000635"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

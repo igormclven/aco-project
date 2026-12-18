@@ -1,0 +1,20 @@
+{
+  "id": "rel_003348",
+  "fromId": "per_000979",
+  "toId": "per_000359",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2012-03-01",
+  "summary": "Vínculo sintético (hermano/a): Sebastián Quiroga Cuesta — Beatriz Mejía Robles. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000303",
+    "src_000467",
+    "src_000669"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

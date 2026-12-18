@@ -1,0 +1,20 @@
+{
+  "id": "rel_001439",
+  "fromId": "per_000175",
+  "toId": "org_100",
+  "type": "shareholder",
+  "status": "ended",
+  "startDate": "2024-05-16",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (accionista): Simón Cerdán Arroyo — Asociación Canal Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000105",
+    "src_000331"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

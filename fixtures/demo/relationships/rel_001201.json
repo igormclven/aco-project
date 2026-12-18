@@ -1,0 +1,19 @@
+{
+  "id": "rel_001201",
+  "fromId": "per_000002",
+  "toId": "per_000111",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2015-02-21",
+  "summary": "Vínculo sintético (socio/a de negocio): Joaquín Andrade Gordillo — Lucas Salcedo Caballero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000059",
+    "src_000642"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

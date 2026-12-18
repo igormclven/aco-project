@@ -1,0 +1,18 @@
+{
+  "id": "rel_000459",
+  "fromId": "per_000004",
+  "toId": "per_000300",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Inés Rivas Gómez — Elena Contreras Otero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000446",
+    "src_000626"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

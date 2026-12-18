@@ -1,0 +1,20 @@
+{
+  "id": "rel_004373",
+  "fromId": "per_000608",
+  "toId": "per_000258",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2025-04-13",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (equipo de campaña): Ángela Silva Díaz — Margarita Madrigal Castillo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000055",
+    "src_000489"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

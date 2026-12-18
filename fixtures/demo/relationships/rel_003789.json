@@ -1,0 +1,19 @@
+{
+  "id": "rel_003789",
+  "fromId": "per_000680",
+  "toId": "per_000605",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2012-09-10",
+  "endDate": "2014-10-30",
+  "summary": "Vínculo sintético (equipo de campaña): Cristina Rey Báez — Leticia Durán Sáenz. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000528"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

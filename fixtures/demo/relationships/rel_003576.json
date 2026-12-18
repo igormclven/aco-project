@@ -1,0 +1,19 @@
+{
+  "id": "rel_003576",
+  "fromId": "per_000005",
+  "toId": "per_000041",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2024-10-06",
+  "endDate": "2025-08-06",
+  "summary": "Vínculo sintético (cónyuge): Samuel Giménez Amaya — Natalia Cuadrado Amaya. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000569"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

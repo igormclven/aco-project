@@ -1,0 +1,19 @@
+{
+  "id": "rel_001326",
+  "fromId": "org_039",
+  "toId": "org_003",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2024-04-23",
+  "caseId": "ACO-XX-2026-0009",
+  "summary": "Vínculo sintético (socio/a de negocio): Cooperativa Estuario de XX-N — Partido Cívico Renovación. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000331"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

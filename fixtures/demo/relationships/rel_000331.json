@@ -1,0 +1,20 @@
+{
+  "id": "rel_000331",
+  "fromId": "per_000582",
+  "toId": "per_000557",
+  "type": "spouse",
+  "status": "ended",
+  "startDate": "2023-09-23",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (cónyuge): Alba Salas Quintero — Pilar Mota Paredes. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000136",
+    "src_000616"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

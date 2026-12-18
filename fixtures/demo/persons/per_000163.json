@@ -1,0 +1,20 @@
+{
+  "id": "per_000163",
+  "fullName": "Alejandro Otero Calderón",
+  "aliases": [
+    "La Asesora"
+  ],
+  "jurisdiction": "XX",
+  "publicRoles": [],
+  "summary": "Alejandro Otero Calderón es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Sin cargo público registrado en este dataset sintético. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000491",
+    "src_000635"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

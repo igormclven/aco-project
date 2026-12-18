@@ -1,0 +1,20 @@
+{
+  "id": "rel_000672",
+  "fromId": "per_000369",
+  "toId": "per_000519",
+  "type": "child",
+  "status": "disputed",
+  "startDate": "2012-02-21",
+  "caseId": "ACO-XX-2026-0192",
+  "summary": "Vínculo sintético (hijo/a): Fernando Bermúdez Betancourt — Alba Restrepo Terán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000063",
+    "src_000257"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

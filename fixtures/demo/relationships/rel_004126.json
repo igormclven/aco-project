@@ -1,0 +1,20 @@
+{
+  "id": "rel_004126",
+  "fromId": "per_000327",
+  "toId": "org_002",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2013-04-16",
+  "endDate": "2015-07-12",
+  "summary": "Vínculo sintético (empleado/a): Gonzalo Cárdenas Camargo — Inversora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000038",
+    "src_000215"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

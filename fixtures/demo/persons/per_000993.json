@@ -1,0 +1,26 @@
+{
+  "id": "per_000993",
+  "fullName": "Rosa Sanjuan Rendón",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_103",
+      "organizationName": "Grupo Nieve Alta S.L.",
+      "startYear": 2022,
+      "endYear": 2023
+    }
+  ],
+  "summary": "Rosa Sanjuan Rendón es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Director de Contratación en Grupo Nieve Alta S.L.. Aparece únicamente como objetivo de señalamientos no verificados. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000562",
+    "src_000707"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

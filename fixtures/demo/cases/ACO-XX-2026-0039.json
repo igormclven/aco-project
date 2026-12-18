@@ -1,0 +1,34 @@
+{
+  "id": "ACO-XX-2026-0039",
+  "title": "Pago de contraprestaciones por adjudicaciones en el valle interior",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "trial",
+  "statusDate": "2025-11-09",
+  "openedAt": "2022-08-25",
+  "actType": "bribery",
+  "severity": 2,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el valle interior. El expediente registra gravedad 2 de 5 y se encuentra en estado de juicio en curso; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000087",
+    "src_000211"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000086",
+      "role": "perpetrator",
+      "status": "trial",
+      "statusDate": "2025-11-09",
+      "sourceIds": [
+        "src_000047",
+        "src_000507"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

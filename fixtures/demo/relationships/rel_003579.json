@@ -1,0 +1,19 @@
+{
+  "id": "rel_003579",
+  "fromId": "per_000904",
+  "toId": "org_104",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-08-06",
+  "summary": "Vínculo sintético (empleado/a): Luis Ulloa Ballesteros — Instituto Puerto Nuevo Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000559",
+    "src_000707"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

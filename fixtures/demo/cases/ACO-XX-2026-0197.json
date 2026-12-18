@@ -1,0 +1,42 @@
+{
+  "id": "ACO-XX-2026-0197",
+  "title": "Pliego a medida en concurso público en la costa sur",
+  "caseType": "administrative",
+  "jurisdiction": "XX-N",
+  "status": "final_acquittal",
+  "statusDate": "2021-12-13",
+  "openedAt": "2020-10-11",
+  "actType": "public_procurement_fraud",
+  "severity": 3,
+  "summary": "Caso sintético de materia administrativa sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la costa sur. El expediente registra gravedad 3 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000382"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000066",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2021-12-13",
+      "sourceIds": [
+        "src_000135",
+        "src_000695"
+      ]
+    },
+    {
+      "personId": "per_000067",
+      "role": "beneficiary",
+      "status": "dismissed",
+      "statusDate": "2021-02-03",
+      "sourceIds": [
+        "src_000200"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

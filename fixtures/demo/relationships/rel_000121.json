@@ -1,0 +1,20 @@
+{
+  "id": "rel_000121",
+  "fromId": "per_000911",
+  "toId": "per_000121",
+  "type": "relative",
+  "status": "active",
+  "startDate": "2023-02-06",
+  "summary": "Vínculo sintético (familiar): Sandra Blanco Guerrero — Federico Santana Durán. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000062",
+    "src_000254",
+    "src_000376"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

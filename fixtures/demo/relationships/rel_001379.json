@@ -1,0 +1,18 @@
+{
+  "id": "rel_001379",
+  "fromId": "per_000095",
+  "toId": "org_020",
+  "type": "shareholder",
+  "status": "disputed",
+  "startDate": "2023-07-07",
+  "endDate": "2024-09-10",
+  "sourceIds": [
+    "src_000009"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

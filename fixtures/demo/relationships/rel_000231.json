@@ -1,0 +1,19 @@
+{
+  "id": "rel_000231",
+  "fromId": "per_000057",
+  "toId": "per_000977",
+  "type": "spouse",
+  "status": "active",
+  "startDate": "2020-07-02",
+  "caseId": "ACO-XX-2026-0132",
+  "summary": "Vínculo sintético (cónyuge): Sebastián Mesa Sierra — Isabel Zúñiga Sabater. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000301"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

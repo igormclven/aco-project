@@ -1,0 +1,16 @@
+{
+  "id": "src_000422",
+  "type": "media",
+  "tier": "B",
+  "title": "Nota informativa — src_000422",
+  "publisher": "Noticiero Regional XX",
+  "url": "https://example.invalid/media/src_000422",
+  "publishedAt": "2020-05-04",
+  "jurisdiction": "XX-C",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

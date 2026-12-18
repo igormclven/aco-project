@@ -1,0 +1,43 @@
+{
+  "id": "ACO-XX-2026-0162",
+  "title": "Contraprestación ilícita en contrato de servicios en el valle interior",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_conviction",
+  "statusDate": "2021-09-23",
+  "openedAt": "2019-05-09",
+  "actType": "bribery",
+  "severity": 5,
+  "summary": "Caso sintético de materia disciplinaria sobre cohecho: pagos o ventajas indebidas entregados a cambio de decisiones públicas en el valle interior. El expediente registra gravedad 5 de 5 y se encuentra en estado de condena firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000311"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000051",
+      "role": "beneficiary",
+      "status": "final_conviction",
+      "statusDate": "2021-09-23",
+      "sourceIds": [
+        "src_000375"
+      ],
+      "notes": "Participación ficticia en calidad de beneficiario/a dentro del caso sintético."
+    },
+    {
+      "personId": "per_000311",
+      "role": "organizer",
+      "status": "final_conviction",
+      "statusDate": "2021-09-23",
+      "sourceIds": [
+        "src_000065",
+        "src_000648"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

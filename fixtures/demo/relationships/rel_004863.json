@@ -1,0 +1,20 @@
+{
+  "id": "rel_004863",
+  "fromId": "per_000992",
+  "toId": "org_047",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2016-03-10",
+  "endDate": "2017-08-10",
+  "summary": "Vínculo sintético (director/a): Daniela Quintana Sanjuan — Unión Democrática Local. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000316",
+    "src_000319"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

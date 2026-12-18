@@ -1,0 +1,20 @@
+{
+  "id": "rel_004984",
+  "fromId": "per_000258",
+  "toId": "per_000283",
+  "type": "parent",
+  "status": "ended",
+  "startDate": "2020-07-14",
+  "endDate": "2023-01-15",
+  "caseId": "ACO-XX-2026-0146",
+  "summary": "Vínculo sintético (progenitor/a): Margarita Madrigal Castillo — Víctor Sanjuan Zorrilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000715"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

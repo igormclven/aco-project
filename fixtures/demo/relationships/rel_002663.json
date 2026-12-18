@@ -1,0 +1,19 @@
+{
+  "id": "rel_002663",
+  "fromId": "per_000217",
+  "toId": "org_092",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2025-09-03",
+  "caseId": "ACO-XX-2026-0112",
+  "sourceIds": [
+    "src_000407",
+    "src_000638"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

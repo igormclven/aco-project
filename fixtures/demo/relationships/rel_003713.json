@@ -1,0 +1,18 @@
+{
+  "id": "rel_003713",
+  "fromId": "per_000803",
+  "toId": "per_000178",
+  "type": "parent",
+  "status": "active",
+  "summary": "Vínculo sintético (progenitor/a): Gabriel Báez Nieves — Marco Rubio Restrepo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000065",
+    "src_000690"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

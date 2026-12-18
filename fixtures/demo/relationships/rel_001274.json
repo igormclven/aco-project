@@ -1,0 +1,18 @@
+{
+  "id": "rel_001274",
+  "fromId": "per_000543",
+  "toId": "per_000568",
+  "type": "business_partner",
+  "status": "disputed",
+  "startDate": "2020-02-29",
+  "summary": "Vínculo sintético (socio/a de negocio): Verónica Camacho Jiménez — Fernanda Grau González. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000748"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

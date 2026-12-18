@@ -1,0 +1,20 @@
+{
+  "id": "rel_001412",
+  "fromId": "per_000584",
+  "toId": "org_009",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2018-10-06",
+  "caseId": "ACO-XX-2026-0223",
+  "summary": "Vínculo sintético (accionista): Rosario Silva Gálvez — Constructora Valle Norte de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000528",
+    "src_000580"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

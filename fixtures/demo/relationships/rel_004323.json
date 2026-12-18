@@ -1,0 +1,19 @@
+{
+  "id": "rel_004323",
+  "fromId": "per_000474",
+  "toId": "org_074",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-10-28",
+  "caseId": "ACO-XX-2026-0193",
+  "summary": "Vínculo sintético (empleado/a): Diana Dávila Sarmiento — Inversora Valle Norte Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000422"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "rel_003352",
+  "fromId": "per_000746",
+  "toId": "per_000421",
+  "type": "campaign",
+  "status": "disputed",
+  "summary": "Vínculo sintético (equipo de campaña): Gloria Rivas Porras — Emilio Cervantes Morales. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000028"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

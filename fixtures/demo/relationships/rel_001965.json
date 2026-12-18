@@ -1,0 +1,17 @@
+{
+  "id": "rel_001965",
+  "fromId": "per_000636",
+  "toId": "org_136",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Camila Peña Montero — Tecnología Nieve Alta de XX-E. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000002"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

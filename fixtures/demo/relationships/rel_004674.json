@@ -1,0 +1,18 @@
+{
+  "id": "rel_004674",
+  "fromId": "per_000141",
+  "toId": "per_000291",
+  "type": "sibling",
+  "status": "active",
+  "startDate": "2023-10-21",
+  "summary": "Vínculo sintético (hermano/a): Rosario Toledo Garrido — Lucía Oliva Mesa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000257"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

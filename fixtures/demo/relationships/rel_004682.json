@@ -1,0 +1,20 @@
+{
+  "id": "rel_004682",
+  "fromId": "per_000965",
+  "toId": "org_095",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2014-08-31",
+  "endDate": "2018-01-14",
+  "summary": "Vínculo sintético (vínculo documentado): Lorenzo Domingo Huerta — Distribuidora Torre del Sur Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000428",
+    "src_000602"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

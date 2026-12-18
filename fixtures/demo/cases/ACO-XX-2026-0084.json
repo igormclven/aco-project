@@ -1,0 +1,54 @@
+{
+  "id": "ACO-XX-2026-0084",
+  "title": "Nombramientos de familiares en secretarías en el distrito central",
+  "caseType": "disciplinary",
+  "jurisdiction": "XX",
+  "status": "final_sanction",
+  "statusDate": "2025-11-18",
+  "openedAt": "2023-11-28",
+  "actType": "nepotism",
+  "severity": 4,
+  "summary": "Caso sintético de materia disciplinaria sobre nepotismo: nombramientos o contrataciones que favorecen a familiares o allegados en el distrito central. El expediente registra gravedad 4 de 5 y se encuentra en estado de sanción firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000182",
+    "src_000456"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000064",
+      "role": "collaborator",
+      "status": "final_sanction",
+      "statusDate": "2025-11-18",
+      "sourceIds": [
+        "src_000148",
+        "src_000601"
+      ]
+    },
+    {
+      "personId": "per_000170",
+      "role": "beneficiary",
+      "status": "final_sanction",
+      "statusDate": "2025-11-18",
+      "sourceIds": [
+        "src_000603",
+        "src_000616"
+      ]
+    },
+    {
+      "personId": "per_000027",
+      "role": "organizer",
+      "status": "final_sanction",
+      "statusDate": "2025-11-18",
+      "sourceIds": [
+        "src_000159"
+      ],
+      "notes": "Participación ficticia en calidad de organizador/a dentro del caso sintético."
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

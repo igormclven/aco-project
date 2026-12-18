@@ -1,0 +1,20 @@
+{
+  "id": "rel_004901",
+  "fromId": "per_000670",
+  "toId": "org_045",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2015-08-05",
+  "caseId": "ACO-XX-2026-0156",
+  "summary": "Vínculo sintético (empleado/a): Paula Cobos Segovia — Constructora Fuente Vieja Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000211",
+    "src_000526"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

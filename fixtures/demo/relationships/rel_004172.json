@@ -1,0 +1,20 @@
+{
+  "id": "rel_004172",
+  "fromId": "per_000414",
+  "toId": "org_014",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2023-07-10",
+  "endDate": "2025-07-21",
+  "summary": "Vínculo sintético (vínculo documentado): Sergio Balboa Madrid — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000007",
+    "src_000046"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

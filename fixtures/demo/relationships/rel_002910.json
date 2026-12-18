@@ -1,0 +1,20 @@
+{
+  "id": "rel_002910",
+  "fromId": "per_000008",
+  "toId": "per_000837",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2021-12-19",
+  "endDate": "2022-12-04",
+  "summary": "Vínculo sintético (vínculo documentado): Guillermo Samper Torres — Susana Gallardo Cuadrado. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000020",
+    "src_000632"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

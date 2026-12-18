@@ -1,0 +1,19 @@
+{
+  "id": "rel_002176",
+  "fromId": "per_000602",
+  "toId": "org_102",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2017-01-30",
+  "summary": "Vínculo sintético (contratista): Ramón Puga Ochoa — Distribuidora Faro de XX-C. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000008",
+    "src_000687"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

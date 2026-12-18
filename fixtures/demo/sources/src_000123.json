@@ -1,0 +1,17 @@
+{
+  "id": "src_000123",
+  "type": "social_media",
+  "tier": "C",
+  "title": "Comentario difundido — src_000123",
+  "publisher": "Foro Vecinal Sintético",
+  "url": "https://example.invalid/social_media/src_000123",
+  "publishedAt": "2020-03-04",
+  "retrievedAt": "2020-04-11",
+  "jurisdiction": "XX-S",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002778",
+  "fromId": "per_000014",
+  "toId": "per_000214",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2025-08-21",
+  "summary": "Vínculo sintético (coimputado/a): Héctor Reguera Ureña — Manuela Castellanos Zorrilla. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000011",
+    "src_000321"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001073",
+  "fromId": "per_000393",
+  "toId": "per_000368",
+  "type": "business_partner",
+  "status": "active",
+  "startDate": "2025-08-04",
+  "summary": "Vínculo sintético (socio/a de negocio): Magdalena Cobos Domingo — Cecilia Maldonado Santana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000036",
+    "src_000207"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rel_000993",
+  "fromId": "per_000503",
+  "toId": "per_000453",
+  "type": "relative",
+  "status": "disputed",
+  "startDate": "2025-06-05",
+  "caseId": "ACO-XX-2026-0242",
+  "summary": "Vínculo sintético (familiar): Teresa Zorrilla Alfaro — Ricardo Aparicio Garzón. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000119",
+    "src_000669"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "per_000435",
+  "fullName": "Mercedes Reyes Salcedo",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Director de Contratación",
+      "organizationId": "org_122",
+      "organizationName": "Corporación Valle Norte de XX",
+      "startYear": 2001
+    }
+  ],
+  "summary": "Mercedes Reyes Salcedo es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Director de Contratación en Corporación Valle Norte de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000583",
+    "src_000676"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_003253",
+  "fromId": "per_000642",
+  "toId": "org_042",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2020-10-04",
+  "summary": "Vínculo sintético (contratista): José Giraldo Pacheco — Servicios Estuario de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000576"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

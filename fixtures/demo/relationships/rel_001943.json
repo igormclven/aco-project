@@ -1,0 +1,17 @@
+{
+  "id": "rel_001943",
+  "fromId": "per_000320",
+  "toId": "org_070",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Fátima Cabrera Montiel — Ingeniería Bahía Blanca Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000172"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

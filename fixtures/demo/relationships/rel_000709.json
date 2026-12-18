@@ -1,0 +1,20 @@
+{
+  "id": "rel_000709",
+  "fromId": "per_000356",
+  "toId": "per_000081",
+  "type": "child",
+  "status": "ended",
+  "startDate": "2025-08-12",
+  "endDate": "2026-12-18",
+  "summary": "Vínculo sintético (hijo/a): Julia Posada Aguirre — Iván Salas Cano. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000332",
+    "src_000461"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

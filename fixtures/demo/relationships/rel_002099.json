@@ -1,0 +1,17 @@
+{
+  "id": "rel_002099",
+  "fromId": "per_000898",
+  "toId": "org_073",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Rubén Cobos Iriarte — Tecnología Bosque Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000271"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

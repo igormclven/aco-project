@@ -1,0 +1,20 @@
+{
+  "id": "rel_002066",
+  "fromId": "per_000146",
+  "toId": "org_146",
+  "type": "employee",
+  "status": "disputed",
+  "startDate": "2012-08-22",
+  "endDate": "2013-09-06",
+  "caseId": "ACO-XX-2026-0070",
+  "summary": "Vínculo sintético (empleado/a): Lorena Sánchez Reina — Asociación Ribera de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000402"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

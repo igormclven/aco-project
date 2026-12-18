@@ -1,0 +1,52 @@
+{
+  "id": "ACO-XX-2026-0220",
+  "title": "Pliego a medida en concurso público en la sierra baja",
+  "caseType": "audit",
+  "jurisdiction": "XX-S",
+  "status": "final_acquittal",
+  "statusDate": "2021-01-28",
+  "openedAt": "2018-10-27",
+  "actType": "public_procurement_fraud",
+  "severity": 2,
+  "summary": "Caso sintético de auditoría sobre fraude en contratación pública: manipulación de pliegos, precios o evaluación de ofertas públicas en la sierra baja. El expediente registra gravedad 2 de 5 y se encuentra en estado de absolución firme; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000397"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000419",
+      "role": "perpetrator",
+      "status": "final_acquittal",
+      "statusDate": "2021-01-28",
+      "sourceIds": [
+        "src_000498"
+      ]
+    },
+    {
+      "personId": "per_000420",
+      "role": "collaborator",
+      "status": "final_acquittal",
+      "statusDate": "2021-01-28",
+      "sourceIds": [
+        "src_000232",
+        "src_000595"
+      ]
+    },
+    {
+      "personId": "per_000421",
+      "role": "beneficiary",
+      "status": "final_acquittal",
+      "statusDate": "2021-01-28",
+      "sourceIds": [
+        "src_000117",
+        "src_000345"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002914",
+  "fromId": "per_000251",
+  "toId": "per_000626",
+  "type": "other",
+  "status": "ended",
+  "startDate": "2023-09-21",
+  "endDate": "2025-09-05",
+  "summary": "Vínculo sintético (vínculo documentado): Leandro Villalobos Ospina — Daniel Tafur Castañeda. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000250"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

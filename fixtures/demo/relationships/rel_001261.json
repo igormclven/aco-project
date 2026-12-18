@@ -1,0 +1,21 @@
+{
+  "id": "rel_001261",
+  "fromId": "per_000313",
+  "toId": "per_000938",
+  "type": "business_partner",
+  "status": "ended",
+  "startDate": "2020-10-07",
+  "endDate": "2024-08-19",
+  "caseId": "ACO-XX-2026-0163",
+  "summary": "Vínculo sintético (socio/a de negocio): Patricio Aranda Valdés — Silvia Téllez Montalvo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000228",
+    "src_000741"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

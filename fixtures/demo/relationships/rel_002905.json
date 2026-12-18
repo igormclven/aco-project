@@ -1,0 +1,17 @@
+{
+  "id": "rel_002905",
+  "fromId": "per_000622",
+  "toId": "per_000992",
+  "type": "other",
+  "status": "active",
+  "summary": "Vínculo sintético (vínculo documentado): Rodrigo Olivares Huerta — Daniela Quintana Sanjuan. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000537"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

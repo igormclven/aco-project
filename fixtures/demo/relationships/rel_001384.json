@@ -1,0 +1,19 @@
+{
+  "id": "rel_001384",
+  "fromId": "per_000777",
+  "toId": "org_127",
+  "type": "shareholder",
+  "status": "active",
+  "startDate": "2014-10-17",
+  "summary": "Vínculo sintético (accionista): Emilia Godoy Hernández — Frente Ciudadano Claro (org_127). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000125",
+    "src_000610"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_003919",
+  "fromId": "per_000345",
+  "toId": "per_000370",
+  "type": "spouse",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cónyuge): Laura Vega Cobos — Iván Fontana Barral. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000256",
+    "src_000313",
+    "src_000631"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

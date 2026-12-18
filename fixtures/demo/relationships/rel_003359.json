@@ -1,0 +1,19 @@
+{
+  "id": "rel_003359",
+  "fromId": "per_000440",
+  "toId": "org_090",
+  "type": "appointee",
+  "status": "ended",
+  "startDate": "2017-01-20",
+  "endDate": "2018-09-30",
+  "sourceIds": [
+    "src_000146",
+    "src_000160"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

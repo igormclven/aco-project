@@ -1,0 +1,19 @@
+{
+  "id": "rel_004026",
+  "fromId": "per_000139",
+  "toId": "org_014",
+  "type": "director",
+  "status": "ended",
+  "startDate": "2015-03-10",
+  "endDate": "2016-12-02",
+  "summary": "Vínculo sintético (director/a): David Cossío Padilla — Energía Prado Sol Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000038"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

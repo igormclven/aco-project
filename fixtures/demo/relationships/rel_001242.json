@@ -1,0 +1,18 @@
+{
+  "id": "rel_001242",
+  "fromId": "per_000833",
+  "toId": "per_000383",
+  "type": "business_partner",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0200",
+  "summary": "Vínculo sintético (socio/a de negocio): Bruno Salas Lira — Rafael Silva Zapata. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000742"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

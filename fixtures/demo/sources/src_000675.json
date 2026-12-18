@@ -1,0 +1,17 @@
+{
+  "id": "src_000675",
+  "type": "prosecution",
+  "tier": "A",
+  "title": "Requerimiento fiscal — src_000675",
+  "publisher": "Ministerio Público Ficticio",
+  "url": "https://example.invalid/prosecution/src_000675",
+  "publishedAt": "2020-02-16",
+  "retrievedAt": "2020-03-09",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

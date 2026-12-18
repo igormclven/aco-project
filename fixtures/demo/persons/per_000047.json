@@ -1,0 +1,27 @@
+{
+  "id": "per_000047",
+  "fullName": "Patricio Esquivel Tafur",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Director de Contratación"
+    },
+    {
+      "title": "Regidor Municipal",
+      "organizationId": "org_002",
+      "organizationName": "Inversora Llano Grande de XX-S",
+      "startYear": 2022
+    }
+  ],
+  "summary": "Patricio Esquivel Tafur es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Director de Contratación. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000136"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

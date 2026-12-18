@@ -1,0 +1,18 @@
+{
+  "id": "rel_002210",
+  "fromId": "per_000075",
+  "toId": "org_125",
+  "type": "contractor",
+  "status": "disputed",
+  "startDate": "2019-07-30",
+  "summary": "Vínculo sintético (contratista): Manuela Tovar Tobar — Instituto Mirador S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000031"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

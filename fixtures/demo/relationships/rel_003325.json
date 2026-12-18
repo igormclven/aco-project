@@ -1,0 +1,19 @@
+{
+  "id": "rel_003325",
+  "fromId": "per_000891",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "active",
+  "summary": "Vínculo sintético (militancia política): Paula Verdejo Mena — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000228",
+    "src_000503",
+    "src_000726"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

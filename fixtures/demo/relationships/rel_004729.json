@@ -1,0 +1,18 @@
+{
+  "id": "rel_004729",
+  "fromId": "org_064",
+  "toId": "org_139",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2019-05-21",
+  "endDate": "2022-06-01",
+  "sourceIds": [
+    "src_000146"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

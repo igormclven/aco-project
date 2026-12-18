@@ -1,0 +1,18 @@
+{
+  "id": "rel_001634",
+  "fromId": "per_000415",
+  "toId": "org_140",
+  "type": "employee",
+  "status": "active",
+  "summary": "Vínculo sintético (empleado/a): Vicente Palacios Ballesteros — Grupo Estuario S.A.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000089",
+    "src_000265"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

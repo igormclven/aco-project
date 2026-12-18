@@ -1,0 +1,20 @@
+{
+  "id": "rel_003691",
+  "fromId": "per_000835",
+  "toId": "org_110",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2018-05-31",
+  "summary": "Vínculo sintético (empleado/a): Manuela Pascual Cáceres — Constructora Nieve Alta Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000146",
+    "src_000416",
+    "src_000606"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

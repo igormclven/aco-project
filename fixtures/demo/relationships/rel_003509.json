@@ -1,0 +1,18 @@
+{
+  "id": "rel_003509",
+  "fromId": "per_000741",
+  "toId": "org_077",
+  "type": "political_party",
+  "status": "disputed",
+  "startDate": "2014-04-26",
+  "summary": "Vínculo sintético (militancia política): Silvia Guzmán Miranda — Unión Democrática Local (org_077). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000251"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

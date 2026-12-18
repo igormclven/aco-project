@@ -1,0 +1,17 @@
+{
+  "id": "rel_002647",
+  "fromId": "per_000637",
+  "toId": "org_087",
+  "type": "appointee",
+  "status": "disputed",
+  "summary": "Vínculo sintético (cargo designado): Gloria Reguera Rivas — Partido Cívico Renovación (org_087). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000037"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

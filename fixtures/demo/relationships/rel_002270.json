@@ -1,0 +1,19 @@
+{
+  "id": "rel_002270",
+  "fromId": "per_000497",
+  "toId": "org_097",
+  "type": "contractor",
+  "status": "active",
+  "startDate": "2013-03-07",
+  "summary": "Vínculo sintético (contratista): Virginia Vélez Márquez — Coalición Horizonte (org_097). Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000201",
+    "src_000428"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

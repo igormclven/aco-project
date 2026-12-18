@@ -1,0 +1,19 @@
+{
+  "id": "rel_002684",
+  "fromId": "per_000455",
+  "toId": "org_030",
+  "type": "appointee",
+  "status": "active",
+  "startDate": "2023-01-21",
+  "summary": "Vínculo sintético (cargo designado): Roberto Pacheco Bolaños — Logística Sierra Verde Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000027",
+    "src_000348"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

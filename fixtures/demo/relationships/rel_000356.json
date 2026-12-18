@@ -1,0 +1,17 @@
+{
+  "id": "rel_000356",
+  "fromId": "per_000578",
+  "toId": "per_000628",
+  "type": "spouse",
+  "status": "active",
+  "summary": "Vínculo sintético (cónyuge): Gloria Fuentes Mena — Lorena Roca Vidal. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000202"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

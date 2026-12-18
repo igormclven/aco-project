@@ -1,0 +1,18 @@
+{
+  "id": "rel_003067",
+  "fromId": "per_000011",
+  "toId": "per_000879",
+  "type": "sibling",
+  "status": "disputed",
+  "summary": "Vínculo sintético (hermano/a): Gabriela Ayala Murillo — Sara Calvo Verdejo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000252",
+    "src_000278"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_002979",
+  "fromId": "org_002",
+  "toId": "org_113",
+  "type": "other",
+  "status": "active",
+  "startDate": "2014-03-09",
+  "summary": "Vínculo sintético (vínculo documentado): Inversora Llano Grande de XX-S — Logística Estuario Sociedad Anónima. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000236"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002538",
+  "fromId": "per_000053",
+  "toId": "per_000973",
+  "type": "campaign",
+  "status": "active",
+  "startDate": "2017-04-10",
+  "caseId": "ACO-XX-2026-0224",
+  "summary": "Vínculo sintético (equipo de campaña): Eva Contreras Bravo — Florencia Navarro Robledo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000020"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

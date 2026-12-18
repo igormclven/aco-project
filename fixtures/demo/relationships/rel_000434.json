@@ -1,0 +1,18 @@
+{
+  "id": "rel_000434",
+  "fromId": "per_000171",
+  "toId": "per_000821",
+  "type": "parent",
+  "status": "active",
+  "startDate": "2015-02-08",
+  "summary": "Vínculo sintético (progenitor/a): Raúl Guerrero Gaitán — David Pastor Cobos. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000078"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

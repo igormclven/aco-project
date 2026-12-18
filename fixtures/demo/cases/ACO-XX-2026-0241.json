@@ -1,0 +1,33 @@
+{
+  "id": "ACO-XX-2026-0241",
+  "title": "Fondos educativos derivados a cuentas privadas en el distrito central",
+  "caseType": "audit",
+  "jurisdiction": "XX-E",
+  "status": "charges",
+  "statusDate": "2024-10-10",
+  "openedAt": "2023-11-03",
+  "actType": "embezzlement",
+  "severity": 3,
+  "summary": "Caso sintético de auditoría sobre malversación: fondos o bienes públicos sustraídos o aplicados a fines ajenos en el distrito central. El expediente registra gravedad 3 de 5 y se encuentra en estado de acusación formal; las personas y entidades implicadas son ficticias y no corresponden a hechos reales.",
+  "sourceIds": [
+    "src_000580",
+    "src_000626"
+  ],
+  "involvements": [
+    {
+      "personId": "per_000452",
+      "role": "collaborator",
+      "status": "charges",
+      "statusDate": "2024-10-10",
+      "sourceIds": [
+        "src_000622"
+      ]
+    }
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

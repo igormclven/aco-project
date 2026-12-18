@@ -1,0 +1,20 @@
+{
+  "id": "rel_004161",
+  "fromId": "per_000321",
+  "toId": "per_000296",
+  "type": "other",
+  "status": "disputed",
+  "startDate": "2013-12-04",
+  "caseId": "ACO-XX-2026-0214",
+  "summary": "Vínculo sintético (vínculo documentado): Lucía Reina Bolaños — Julián Ureña Patiño. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000568",
+    "src_000701"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

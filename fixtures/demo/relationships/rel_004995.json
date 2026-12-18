@@ -1,0 +1,18 @@
+{
+  "id": "rel_004995",
+  "fromId": "per_000662",
+  "toId": "per_000112",
+  "type": "relative",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0053",
+  "summary": "Vínculo sintético (familiar): Eva Olivares Cerdán — David Ramos Roca. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000536"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rel_003079",
+  "fromId": "per_000006",
+  "toId": "per_000866",
+  "type": "other",
+  "status": "disputed",
+  "summary": "Vínculo sintético (vínculo documentado): Marcela Castellanos Verdejo — José Campillo Mejía. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000155",
+    "src_000192"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_001660",
+  "fromId": "per_000796",
+  "toId": "org_146",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2021-01-25",
+  "caseId": "ACO-XX-2026-0196",
+  "summary": "Vínculo sintético (empleado/a): Manuel Zúñiga Palacios — Asociación Ribera de XX. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000005"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rel_002175",
+  "fromId": "per_000440",
+  "toId": "org_015",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2019-04-14",
+  "endDate": "2020-06-29",
+  "summary": "Vínculo sintético (contratista): José Esparza Rueda — Holding Faro S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000577"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

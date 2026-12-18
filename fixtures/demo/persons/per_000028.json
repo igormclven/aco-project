@@ -1,0 +1,25 @@
+{
+  "id": "per_000028",
+  "fullName": "Ana Galindo Nieto",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_010",
+      "organizationName": "Ingeniería Campo Real Sociedad Cooperativa",
+      "startYear": 2014,
+      "endYear": 2015
+    }
+  ],
+  "summary": "Ana Galindo Nieto es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Ingeniería Campo Real Sociedad Cooperativa. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000460"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

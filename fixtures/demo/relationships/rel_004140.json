@@ -1,0 +1,20 @@
+{
+  "id": "rel_004140",
+  "fromId": "per_000168",
+  "toId": "per_000768",
+  "type": "co_defendant",
+  "status": "ended",
+  "startDate": "2013-07-30",
+  "endDate": "2016-03-23",
+  "summary": "Vínculo sintético (coimputado/a): José Tejada Rincón — Marta Verdejo Villegas. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000320",
+    "src_000367"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

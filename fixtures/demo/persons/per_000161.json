@@ -1,0 +1,24 @@
+{
+  "id": "per_000161",
+  "fullName": "Josefina Ortega Tafur",
+  "aliases": [],
+  "jurisdiction": "XX",
+  "publicRoles": [
+    {
+      "title": "Tesorero Regional",
+      "organizationId": "org_017",
+      "organizationName": "Movimiento Vecinal Unido"
+    }
+  ],
+  "summary": "Josefina Ortega Tafur es una persona ficticia del Territorio XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Tesorero Regional en Movimiento Vecinal Unido. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000082",
+    "src_000305"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

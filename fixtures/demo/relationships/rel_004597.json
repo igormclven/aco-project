@@ -1,0 +1,19 @@
+{
+  "id": "rel_004597",
+  "fromId": "per_000894",
+  "toId": "per_000989",
+  "type": "child",
+  "status": "active",
+  "startDate": "2015-09-12",
+  "summary": "Vínculo sintético (hijo/a): Simón Urbina Rosell — Víctor Zavala Cordero. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000189",
+    "src_000716"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

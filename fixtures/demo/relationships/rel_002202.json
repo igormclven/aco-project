@@ -1,0 +1,19 @@
+{
+  "id": "rel_002202",
+  "fromId": "org_076",
+  "toId": "org_145",
+  "type": "contractor",
+  "status": "ended",
+  "startDate": "2025-08-25",
+  "endDate": "2026-11-03",
+  "summary": "Vínculo sintético (contratista): Transportes Ribera de XX — Logística Marisma Sociedad Cooperativa. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000629"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

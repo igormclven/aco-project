@@ -1,0 +1,20 @@
+{
+  "id": "rel_003351",
+  "fromId": "per_000879",
+  "toId": "org_054",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2013-10-02",
+  "endDate": "2014-07-02",
+  "summary": "Vínculo sintético (director/a): Sara Calvo Verdejo — Fundación Canal Ciudadana. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000082",
+    "src_000433"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

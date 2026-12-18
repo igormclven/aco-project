@@ -1,0 +1,19 @@
+{
+  "id": "rel_001515",
+  "fromId": "per_000690",
+  "toId": "org_115",
+  "type": "director",
+  "status": "disputed",
+  "startDate": "2024-06-26",
+  "endDate": "2025-11-16",
+  "summary": "Vínculo sintético (director/a): Valeria Somoza Fajardo — Fondo Puerto Nuevo S.L.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000142"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "per_000392",
+  "fullName": "Roberto Mena Cepeda",
+  "aliases": [],
+  "jurisdiction": "XX-E",
+  "publicRoles": [
+    {
+      "title": "Vocal de la Comisión",
+      "organizationId": "org_142",
+      "organizationName": "Tecnología Campo Real de XX"
+    }
+  ],
+  "summary": "Roberto Mena Cepeda es una persona ficticia del Región Este de XX incluida en el dataset sintético de demostración. Ha ocupado el cargo ficticio de Vocal de la Comisión en Tecnología Campo Real de XX. Perfil ficticio creado únicamente para la demostración del Observatorio Anticorrupción; cualquier parecido con personas reales es coincidencia.",
+  "sourceIds": [
+    "src_000121",
+    "src_000721"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

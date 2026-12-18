@@ -1,0 +1,19 @@
+{
+  "id": "rel_002562",
+  "fromId": "per_000795",
+  "toId": "per_000045",
+  "type": "campaign",
+  "status": "ended",
+  "startDate": "2022-10-01",
+  "endDate": "2023-08-18",
+  "summary": "Vínculo sintético (equipo de campaña): Patricio Páez Escalante — Gonzalo Mansilla Torralba. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000070"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

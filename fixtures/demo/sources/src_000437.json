@@ -1,0 +1,15 @@
+{
+  "id": "src_000437",
+  "type": "audit",
+  "tier": "A",
+  "title": "Informe de auditoría — src_000437",
+  "publisher": "Contraloría Sintética",
+  "url": "https://example.invalid/audit/src_000437",
+  "publishedAt": "2022-06-25",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

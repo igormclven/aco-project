@@ -1,0 +1,18 @@
+{
+  "id": "rel_002124",
+  "fromId": "per_000483",
+  "toId": "org_033",
+  "type": "employee",
+  "status": "active",
+  "caseId": "ACO-XX-2026-0124",
+  "summary": "Vínculo sintético (empleado/a): Rodrigo Salcedo Borbón — Distribuidora Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000671"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

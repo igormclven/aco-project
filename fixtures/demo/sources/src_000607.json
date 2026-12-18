@@ -1,0 +1,16 @@
+{
+  "id": "src_000607",
+  "type": "audit",
+  "tier": "A",
+  "title": "Informe final de examen especial — src_000607",
+  "publisher": "Contraloría Sintética",
+  "url": "https://example.invalid/audit/src_000607",
+  "publishedAt": "2018-12-04",
+  "notes": "Fuente sintética de demostración; no referencia hechos reales.",
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rel_003273",
+  "fromId": "per_000887",
+  "toId": "per_000562",
+  "type": "co_defendant",
+  "status": "active",
+  "startDate": "2025-02-11",
+  "caseId": "ACO-XX-2026-0130",
+  "summary": "Vínculo sintético (coimputado/a): Luis Zárate Urbina — Manuela Alcázar Romo. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000190",
+    "src_000216",
+    "src_000263"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

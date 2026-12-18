@@ -1,0 +1,18 @@
+{
+  "id": "rel_004263",
+  "fromId": "per_000997",
+  "toId": "org_002",
+  "type": "other",
+  "status": "active",
+  "startDate": "2017-10-09",
+  "summary": "Vínculo sintético (vínculo documentado): Ramón Baquero Olivares — Inversora Llano Grande de XX-S. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000488"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}

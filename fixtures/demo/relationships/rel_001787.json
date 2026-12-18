@@ -1,0 +1,20 @@
+{
+  "id": "rel_001787",
+  "fromId": "per_000683",
+  "toId": "org_033",
+  "type": "employee",
+  "status": "active",
+  "startDate": "2012-08-04",
+  "summary": "Vínculo sintético (empleado/a): Eva Cifuentes Castañeda — Distribuidora Robledal S.C.. Documentado solo para la demostración.",
+  "sourceIds": [
+    "src_000124",
+    "src_000447",
+    "src_000672"
+  ],
+  "editorial": {
+    "reviewedBy": "synthetic-generator",
+    "reviewedAt": "2026-12-18",
+    "method": "synthetic",
+    "adultsOnlyConfirmed": true
+  }
+}
