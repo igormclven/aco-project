@@ -68,6 +68,9 @@ async function startPreviewServer(port: number): Promise<ChildProcess> {
       "--port",
       String(port),
       "--strictPort",
+      // Permite convivir con un `vite preview` local ya abierto en otro puerto
+      // (el lock de Vite 8 es por proyecto, no por puerto).
+      "--bypass-lock",
     ],
     {
       cwd: REPO_ROOT,
