@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.artifacts/
+.turbo/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+!.env.example
+apps/web/public/artifacts/
+apps/web/src/generated/
