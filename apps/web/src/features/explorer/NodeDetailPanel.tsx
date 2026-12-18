@@ -23,6 +23,8 @@ export interface NodeDetailPanelProps {
   focusMode: boolean;
   onClose: () => void;
   onToggleFocus: () => void;
+  /** Vista activa; adapta las pistas del estado vacío y documenta el botón de foco. */
+  view?: "graph" | "directory";
   className?: string;
 }
 
@@ -53,9 +55,16 @@ export function NodeDetailPanel({
   focusMode,
   onClose,
   onToggleFocus,
+  view = "graph",
   className,
 }: NodeDetailPanelProps) {
   if (node === null) {
+    const emptyDescription =
+      view === "directory"
+        ? explorerCopy.panel.emptyDirectoryDescription
+        : explorerCopy.panel.emptyDescription;
+    const emptyTips =
+      view === "directory" ? explorerCopy.panel.emptyDirectoryTips : explorerCopy.panel.emptyTips;
     return (
       <aside
         aria-label={explorerCopy.panel.label}
@@ -73,13 +82,11 @@ export function NodeDetailPanel({
               <h2 className="font-display text-xl font-medium tracking-tight text-ink">
                 {explorerCopy.panel.emptyTitle}
               </h2>
-              <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">
-                {explorerCopy.panel.emptyDescription}
-              </p>
+              <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">{emptyDescription}</p>
             </div>
           </div>
           <ul className="grid gap-2 border-t border-rule pt-4 text-xs leading-relaxed text-ink-muted sm:grid-cols-3 lg:flex-1 lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
-            {explorerCopy.panel.emptyTips.map((tip, index) => (
+            {emptyTips.map((tip, index) => (
               <li key={tip} className="flex gap-2">
                 <span
                   aria-hidden="true"
