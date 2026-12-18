@@ -77,6 +77,9 @@ async function startPreviewServer(port: number): Promise<ChildProcess> {
       stdio: ["ignore", "pipe", "pipe"],
       env: process.env,
       shell: process.platform === "win32",
+      // Grupo de procesos propio para poder terminar también al hijo de pnpm
+      // (vite preview) y no dejar handles abiertos que cuelguen el script en CI.
+      detached: process.platform !== "win32",
     },
   );
   let logs = "";
@@ -102,17 +105,39 @@ async function startPreviewServer(port: number): Promise<ChildProcess> {
     }
     await delay(150);
   }
-  child.kill("SIGTERM");
+  signalPreviewProcess(child, "SIGTERM");
   throw new Error(`vite preview no respondió en ${url} a tiempo:\n${logs}`);
 }
 
-async function stopPreviewServer(child: ChildProcess | null): Promise<void> {
-  if (child === null || child.exitCode !== null) return;
-  child.kill("SIGTERM");
-  for (let attempt = 0; attempt < 30 && child.exitCode === null; attempt += 1) {
-    await delay(100);
+function signalPreviewProcess(child: ChildProcess, signal: NodeJS.Signals): void {
+  if (process.platform !== "win32" && child.pid !== undefined) {
+    try {
+      process.kill(-child.pid, signal);
+      return;
+    } catch {
+      // El grupo ya terminó; se intenta con el proceso directo.
+    }
   }
-  if (child.exitCode === null) child.kill("SIGKILL");
+  try {
+    child.kill(signal);
+  } catch {
+    // El proceso ya terminó.
+  }
+}
+
+async function stopPreviewServer(child: ChildProcess | null): Promise<void> {
+  if (child === null) return;
+  if (child.exitCode === null) {
+    signalPreviewProcess(child, "SIGTERM");
+    for (let attempt = 0; attempt < 30 && child.exitCode === null; attempt += 1) {
+      await delay(100);
+    }
+    if (child.exitCode === null) signalPreviewProcess(child, "SIGKILL");
+  }
+  // Libera los pipes aunque quede algún nieto vivo y no bloquee el event loop.
+  child.stdout?.destroy();
+  child.stderr?.destroy();
+  child.unref();
 }
 
 function attachDiagnostics(
@@ -447,10 +472,31 @@ async function main(): Promise<void> {
   await verifyCsp(distDir);
 }
 
-main().catch((error: unknown) => {
-  console.error("");
-  console.error(
-    `Fallo de la verificación CSP: ${error instanceof Error ? error.message : String(error)}`,
-  );
-  process.exitCode = 1;
-});
+function flushStream(stream: NodeJS.WriteStream): Promise<void> {
+  return new Promise((resolve) => {
+    try {
+      stream.write("", () => resolve());
+    } catch {
+      resolve();
+    }
+  });
+}
+
+async function run(): Promise<void> {
+  try {
+    await main();
+    process.exitCode = 0;
+  } catch (error: unknown) {
+    console.error("");
+    console.error(
+      `Fallo de la verificación CSP: ${error instanceof Error ? error.message : String(error)}`,
+    );
+    process.exitCode = 1;
+  }
+  // En CI, un handle residual de un proceso hijo no debe dejar el step colgado
+  // después de haber verificado (o fallado) la CSP. Se vacían los logs y se sale.
+  await Promise.all([flushStream(process.stdout), flushStream(process.stderr)]);
+  process.exit(process.exitCode ?? 0);
+}
+
+void run();
