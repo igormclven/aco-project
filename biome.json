@@ -7,6 +7,8 @@
       "!**/dist",
       "!**/.artifacts",
       "!**/.turbo",
+      "!**/dist-offline",
+      "!**/release",
       "!**/LICENSE",
       "!**/DATA-LICENSE.md",
       "!**/coverage",

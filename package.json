@@ -18,6 +18,7 @@
     "release:prepare": "pnpm build && tsx tools/offline/build-offline.ts && tsx tools/offline/package-release.ts",
     "test:offline": "tsx tools/offline/smoke.ts",
     "test:csp": "tsx tools/offline/check-csp.ts",
+    "test:e2e": "playwright test",
     "lint": "biome check .",
     "format": "biome check --write .",
     "typecheck": "turbo run typecheck",

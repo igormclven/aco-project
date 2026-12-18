@@ -12,7 +12,7 @@ Observatorio ciudadano de corrupción con enfoque de datos abiertos: un grafo na
 - **Fichas:** personas con dos ejes separados (`conducta propia` y `exposición de entorno`), casos, vínculos, señalamientos no verificados y fuentes; fichas de organización, caso y fuente.
 - **Contenido editorial:** portada, páginas de Metodología y Datos, y banner persistente de datos sintéticos.
 - **Distribución offline (Ola 3):** HTML único con todos los artefactos embebidos, ZIP estático de la web, `SHA256SUMS`, `release-manifest.json` y LEEME; publicación en GitHub Pages y GitHub Releases.
-- **Calidad y seguridad:** CI con lint, tipos, tests y build; CodeQL, Dependabot, CODEOWNERS y política de reporte de vulnerabilidades.
+- **Calidad y seguridad:** CI con lint, tipos, tests, build, E2E (Playwright), accesibilidad (axe) y presupuestos de rendimiento; CodeQL, Dependabot, CODEOWNERS y política de reporte de vulnerabilidades.
 - **Gobernanza:** política editorial, modelo de amenazas, guía de contribución de datos y contratos versionados.
 
 ## Principios
@@ -36,6 +36,7 @@ pnpm build           # datos + visor de producción en apps/web/dist
 pnpm lint            # Biome: lint y formato
 pnpm typecheck       # TypeScript en todo el monorepo
 pnpm test            # Vitest: schema, scoring, data-kit y web
+pnpm test:e2e        # Playwright: flujos E2E, axe, responsive y rendimiento (51 tests)
 ```
 
 Empaquetado y publicación (Ola 3):
@@ -44,9 +45,10 @@ Empaquetado y publicación (Ola 3):
 pnpm build:offline   # HTML único offline con artefactos embebidos
 pnpm release:prepare # empaqueta HTML offline, ZIP estático, SHA256SUMS, manifest y LEEME en release/
 pnpm test:offline    # pruebas del export offline
+pnpm test:csp        # verifica la CSP estricta sobre el build de producción
 ```
 
-La guía operativa de despliegue, releases y verificación de artefactos está en [docs/deployment.md](docs/deployment.md) (se integra al cerrar la Ola 3).
+La guía operativa de despliegue, releases y verificación de artefactos está en [docs/deployment.md](docs/deployment.md). Los resultados de QA, accesibilidad y rendimiento están en [docs/qa.md](docs/qa.md).
 
 ## Estructura del monorepo
 
@@ -76,6 +78,7 @@ El fixture demo actual contiene 1.000 personas, 150 organizaciones, 250 casos, 5
 - [Política de seguridad](SECURITY.md)
 - [Despliegue y releases](docs/deployment.md)
 - [Sistema de diseño](docs/design-system.md)
+- [QA, accesibilidad y rendimiento](docs/qa.md)
 - ADRs: [estático primero](docs/adr/0001-static-first.md), [scoring de dos ejes](docs/adr/0002-two-axis-scoring.md), [separación demo sintética](docs/adr/0003-synthetic-demo-separation.md)
 
 ## Estado del proyecto y alcance del MVP
