@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^sig_[a-z0-9_]+$"
+    },
+    "targetId": {
+      "type": "string",
+      "pattern": "^(per|org)_[a-z0-9_]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 200
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1000
+    },
+    "sourceIds": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^src_[a-z0-9_]+$"
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string",
+          "enum": ["human", "synthetic"]
+        },
+        "adultsOnlyConfirmed": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        }
+      },
+      "required": ["reviewedBy", "reviewedAt", "method", "adultsOnlyConfirmed"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["id", "targetId", "title", "description", "sourceIds", "editorial"],
+  "additionalProperties": false
+}

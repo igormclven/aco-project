@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "type": "number",
+      "const": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 160
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1000
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "jurisdiction": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,3}(-[A-Z0-9]{1,6})?$"
+    },
+    "asOf": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "slug",
+    "title",
+    "description",
+    "synthetic",
+    "jurisdiction",
+    "asOf"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ACO-[A-Z]{2}-\\d{4}-\\d{4}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 200
+    },
+    "caseType": {
+      "type": "string",
+      "enum": ["criminal", "administrative", "audit", "disciplinary", "other"]
+    },
+    "jurisdiction": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,3}(-[A-Z0-9]{1,6})?$"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "investigation",
+        "charges",
+        "trial",
+        "final_conviction",
+        "final_sanction",
+        "final_acquittal",
+        "dismissed",
+        "revoked"
+      ]
+    },
+    "statusDate": {
+      "type": "string"
+    },
+    "openedAt": {
+      "type": "string"
+    },
+    "actType": {
+      "type": "string",
+      "enum": [
+        "bribery",
+        "embezzlement",
+        "public_procurement_fraud",
+        "influence_peddling",
+        "money_laundering",
+        "nepotism",
+        "conflict_of_interest",
+        "asset_concealment",
+        "abuse_of_function",
+        "other"
+      ]
+    },
+    "severity": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1600
+    },
+    "sourceIds": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^src_[a-z0-9_]+$"
+      }
+    },
+    "involvements": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "personId": {
+            "type": "string",
+            "pattern": "^per_[a-z0-9_]+$"
+          },
+          "role": {
+            "type": "string",
+            "enum": ["organizer", "perpetrator", "collaborator", "beneficiary"]
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "investigation",
+              "charges",
+              "trial",
+              "final_conviction",
+              "final_sanction",
+              "final_acquittal",
+              "dismissed",
+              "revoked"
+            ]
+          },
+          "statusDate": {
+            "type": "string"
+          },
+          "sourceIds": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^src_[a-z0-9_]+$"
+            }
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 800
+          }
+        },
+        "required": ["personId", "role", "status", "statusDate", "sourceIds"],
+        "additionalProperties": false
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string",
+          "enum": ["human", "synthetic"]
+        },
+        "adultsOnlyConfirmed": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        }
+      },
+      "required": ["reviewedBy", "reviewedAt", "method", "adultsOnlyConfirmed"],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "caseType",
+    "jurisdiction",
+    "status",
+    "statusDate",
+    "actType",
+    "severity",
+    "summary",
+    "sourceIds",
+    "involvements",
+    "editorial"
+  ],
+  "additionalProperties": false
+}

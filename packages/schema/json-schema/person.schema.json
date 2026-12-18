@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^per_[a-z0-9_]+$"
+    },
+    "fullName": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 160
+    },
+    "aliases": {
+      "default": [],
+      "maxItems": 20,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 120
+      }
+    },
+    "jurisdiction": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,3}(-[A-Z0-9]{1,6})?$"
+    },
+    "publicRoles": {
+      "default": [],
+      "maxItems": 30,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 160
+          },
+          "organizationId": {
+            "type": "string",
+            "pattern": "^org_[a-z0-9_]+$"
+          },
+          "organizationName": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 160
+          },
+          "startYear": {
+            "type": "integer",
+            "minimum": 1900,
+            "maximum": 2100
+          },
+          "endYear": {
+            "type": "integer",
+            "minimum": 1900,
+            "maximum": 2100
+          }
+        },
+        "required": ["title"],
+        "additionalProperties": false
+      }
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1200
+    },
+    "sourceIds": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^src_[a-z0-9_]+$"
+      }
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string",
+          "enum": ["human", "synthetic"]
+        },
+        "adultsOnlyConfirmed": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        }
+      },
+      "required": ["reviewedBy", "reviewedAt", "method", "adultsOnlyConfirmed"],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "fullName",
+    "aliases",
+    "jurisdiction",
+    "publicRoles",
+    "summary",
+    "sourceIds",
+    "editorial"
+  ],
+  "additionalProperties": false
+}
