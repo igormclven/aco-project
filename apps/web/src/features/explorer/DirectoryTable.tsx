@@ -1,18 +1,14 @@
-import type { GraphNodeKind } from "@aco/schema";
-import { ArrowDown, ArrowUp, ArrowUpDown, ArrowUpRight, Building2, User } from "lucide-react";
+import type { GraphNodeKind, OwnBand } from "@aco/schema";
+import { ArrowDown, ArrowUp, ArrowUpDown, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { paths } from "../../app/paths";
 import { Badge } from "../../components/ui/Badge";
 import { cn } from "../../lib/cn";
 import { EXPOSURE_BAND_LABELS, OWN_BAND_LABELS, OWN_BAND_SHORT_LABELS } from "../../lib/labels";
+import { BandGlyph, OrganizationGlyph } from "../graph/GraphGlyphs";
 import { explorerCopy } from "./copy";
 import type { DirectoryRow, DirectorySort, DirectorySortKey } from "./directoryModel";
 import { formatNumber } from "./format";
-
-const KIND_ICONS: Record<GraphNodeKind, typeof User> = {
-  person: User,
-  organization: Building2,
-};
 
 function getKindLabel(kind: GraphNodeKind): string {
   return kind === "person" ? explorerCopy.panel.typePerson : explorerCopy.panel.typeOrganization;
@@ -22,11 +18,14 @@ function getFichaPath(row: DirectoryRow): string {
   return row.kind === "person" ? paths.person(row.id) : paths.organization(row.id);
 }
 
-function KindValue({ kind }: { kind: GraphNodeKind }) {
-  const Icon = KIND_ICONS[kind];
+function KindValue({ kind, band }: { kind: GraphNodeKind; band?: OwnBand | null }) {
   return (
     <span className="inline-flex items-center gap-1.5 text-xs font-medium text-ink">
-      <Icon aria-hidden="true" className="size-3.5 shrink-0 text-ink-muted" strokeWidth={1.75} />
+      {kind === "person" ? (
+        <BandGlyph band={band ?? "all"} size={14} />
+      ) : (
+        <OrganizationGlyph size={14} />
+      )}
       {getKindLabel(kind)}
     </span>
   );
@@ -59,7 +58,7 @@ function OwnAxisValue({ row, short = false }: { row: DirectoryRow; short?: boole
         </span>
       </span>
       <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-xs leading-snug text-ink-muted">
-        <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-accent" />
+        <BandGlyph band={row.own.band} size={13} />
         {bandLabels[row.own.band]}
       </span>
     </span>
@@ -261,7 +260,7 @@ export function DirectoryTable({
                   </div>
                 </td>
                 <td className="px-2.5 py-1.5">
-                  <KindValue kind={row.kind} />
+                  <KindValue kind={row.kind} band={row.own?.band ?? null} />
                 </td>
                 <td className="px-2.5 py-1.5">
                   <span className="font-mono text-xs text-ink">{row.jurisdiction}</span>
@@ -334,7 +333,7 @@ export function DirectoryCards({ rows, selectedNodeId, onSelectNode }: Directory
                   {isSelected ? <SelectedBadge /> : null}
                 </div>
                 <p className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-ink-muted">
-                  <KindValue kind={row.kind} />
+                  <KindValue kind={row.kind} band={row.own?.band ?? null} />
                   <span aria-hidden="true">·</span>
                   <span>
                     {columns.jurisdiction}:{" "}

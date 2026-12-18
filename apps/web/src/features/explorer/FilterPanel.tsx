@@ -9,7 +9,8 @@ import { useId } from "react";
 import { Button } from "../../components/ui/Button";
 import { cn } from "../../lib/cn";
 import { OWN_BAND_LABELS, RELATIONSHIP_FAMILY_LABELS } from "../../lib/labels";
-import { FAMILY_COLORS, OWN_BAND_COLORS } from "../graph/palette";
+import { BandGlyph, EdgeLineGlyph } from "../graph/GraphGlyphs";
+import { FAMILY_COLORS } from "../graph/palette";
 import { explorerCopy } from "./copy";
 import {
   type ExplorerFilters,
@@ -38,10 +39,12 @@ export interface FilterPanelProps {
 const legendClass =
   "mb-1.5 p-0 font-sans text-eyebrow font-semibold uppercase tracking-label text-ink-muted";
 const optionRowClass =
-  "flex min-h-11 cursor-pointer items-center gap-2.5 rounded-md px-2 py-1 text-sm text-ink transition-colors hover:bg-paper-sunk";
+  "flex min-h-11 cursor-pointer items-center gap-2.5 rounded-md px-2 py-1 text-sm text-ink transition-colors hover:bg-paper-sunk/75 focus-within:bg-paper-sunk/75 has-[:checked]:bg-accent-soft/45";
 const compactRowClass =
-  "flex min-h-11 cursor-pointer items-center gap-2 rounded-md px-1.5 py-1 text-xs leading-snug text-ink transition-colors hover:bg-paper-sunk";
+  "flex min-h-11 cursor-pointer items-center gap-2.5 rounded-md px-2 py-1 text-xs leading-snug text-ink transition-colors hover:bg-paper-sunk/75 focus-within:bg-paper-sunk/75 has-[:checked]:bg-accent-soft/45";
 const checkboxClass = "size-4 shrink-0 accent-accent";
+const fieldsetClass =
+  "m-0 min-w-0 border-0 p-0 border-t border-rule pt-3 first:border-t-0 first:pt-0";
 
 /** Filtros controlados del grafo (tipos, familias, banda de conducta y aislados). */
 export function FilterPanel({
@@ -88,7 +91,7 @@ export function FilterPanel({
         role="status"
         aria-live="polite"
         aria-label={explorerCopy.filters.counterLabel}
-        className="mt-2 rounded-md border border-rule bg-paper-sunk px-3 py-2"
+        className="mt-2 rounded-card border border-rule bg-paper-sunk/70 px-3 py-2"
       >
         <span className="block text-sm font-medium text-ink">
           {explorerCopy.filters.counts(displayedNodeCount, displayedEdgeCount)}
@@ -100,8 +103,8 @@ export function FilterPanel({
         </span>
       </p>
 
-      <div className="mt-3 space-y-4">
-        <fieldset className="m-0 min-w-0 border-0 p-0">
+      <div className="mt-4 space-y-4">
+        <fieldset className={fieldsetClass}>
           <legend className={legendClass}>{explorerCopy.filters.kindsLegend}</legend>
           <div className="-mx-2 grid grid-cols-2 gap-x-2">
             <label className={optionRowClass}>
@@ -125,7 +128,7 @@ export function FilterPanel({
           </div>
         </fieldset>
 
-        <fieldset className="m-0 min-w-0 border-0 p-0">
+        <fieldset className={fieldsetClass}>
           <legend className={legendClass}>{explorerCopy.filters.familiesLegend}</legend>
           <div className="-mx-2 grid grid-cols-2 gap-x-2">
             {RELATIONSHIP_FAMILIES.map((family) => (
@@ -136,10 +139,12 @@ export function FilterPanel({
                   checked={filters.families[family]}
                   onChange={() => onToggleFamily(family)}
                 />
-                <span
-                  aria-hidden="true"
-                  className="h-0.5 w-3.5 shrink-0 rounded-full"
-                  style={{ backgroundColor: FAMILY_COLORS[family] }}
+                <EdgeLineGlyph
+                  color={FAMILY_COLORS[family]}
+                  length={18}
+                  height={10}
+                  strokeWidth={1.8}
+                  className="text-ink-muted opacity-90"
                 />
                 <span>{RELATIONSHIP_FAMILY_LABELS[family]}</span>
               </label>
@@ -152,9 +157,9 @@ export function FilterPanel({
           ) : null}
         </fieldset>
 
-        <fieldset className="m-0 min-w-0 border-0 p-0">
+        <fieldset className={fieldsetClass}>
           <legend className={legendClass}>{explorerCopy.filters.bandLegend}</legend>
-          <div className="-mx-2 grid grid-cols-2 gap-x-1.5 gap-y-0.5">
+          <div className="-mx-2 space-y-0.5">
             <label className={compactRowClass}>
               <input
                 type="radio"
@@ -163,10 +168,7 @@ export function FilterPanel({
                 checked={filters.ownBand === "all"}
                 onChange={() => onBandChange("all")}
               />
-              <span
-                aria-hidden="true"
-                className="size-2.5 shrink-0 rounded-full border border-dashed border-rule-strong"
-              />
+              <BandGlyph band="all" size={15} />
               <span>{explorerCopy.filters.bandAll}</span>
             </label>
             {OWN_BANDS.map((band: OwnBand) => (
@@ -178,11 +180,7 @@ export function FilterPanel({
                   checked={filters.ownBand === band}
                   onChange={() => onBandChange(band)}
                 />
-                <span
-                  aria-hidden="true"
-                  className="size-2.5 shrink-0 rounded-full border border-rule-strong/50"
-                  style={{ backgroundColor: OWN_BAND_COLORS[band] }}
-                />
+                <BandGlyph band={band} size={15} />
                 <span>{OWN_BAND_LABELS[band]}</span>
               </label>
             ))}
@@ -194,8 +192,8 @@ export function FilterPanel({
           ) : null}
         </fieldset>
 
-        <div className="-mx-2">
-          <label htmlFor="explorer-hide-isolated" className={cn(optionRowClass)}>
+        <div className={cn(fieldsetClass, "-mx-2")}>
+          <label htmlFor="explorer-hide-isolated" className={cn(optionRowClass, "mx-2")}>
             <input
               id="explorer-hide-isolated"
               type="checkbox"

@@ -9,13 +9,27 @@ import type {
   SourceTier,
 } from "@aco/schema";
 import { MultiUndirectedGraph } from "graphology";
-import { FAMILY_COLORS, getNodeSize, getOwnBandColor, ORGANIZATION_COLOR } from "./palette";
+import {
+  FAMILY_COLORS,
+  getEdgeDashPattern,
+  getNodeSize,
+  getOwnBandColor,
+  isDashedRelationship,
+  ORGANIZATION_COLOR,
+} from "./palette";
+
+/** Código numérico de tipo de nodo que leen las capas GLSL. */
+export const NODE_KIND_CODE = {
+  person: 0,
+  organization: 1,
+} as const;
 
 export interface GraphNodeAttributes {
   x: number;
   y: number;
   label: string;
   kind: GraphNodeKind;
+  kindCode: number;
   degree: number;
   jurisdiction: string;
   color: string;
@@ -30,6 +44,11 @@ export interface GraphEdgeAttributes {
   status: RelationshipStatus;
   type: RelationshipType;
   sourceTier: SourceTier;
+  /** Discontinuidad derivada del estado (ended/disputed). */
+  dashed: boolean;
+  /** Patrón en píxeles de pantalla; 0/0 = línea continua. */
+  dashSize: number;
+  gapSize: number;
   caseId?: string;
 }
 
@@ -104,6 +123,7 @@ export function buildGraphologyGraph(
       y: position.y,
       label: node.label,
       kind: node.kind,
+      kindCode: NODE_KIND_CODE[node.kind],
       degree: node.degree,
       jurisdiction: node.jurisdiction,
       color: node.kind === "person" ? getOwnBandColor(ownBand) : ORGANIZATION_COLOR,
@@ -116,12 +136,16 @@ export function buildGraphologyGraph(
   for (const edge of graph.edges) {
     if (instance.hasEdge(edge.id)) continue;
     if (!instance.hasNode(edge.source) || !instance.hasNode(edge.target)) continue;
+    const dash = getEdgeDashPattern(edge.status);
     const attributes: GraphEdgeAttributes = {
       color: FAMILY_COLORS[edge.family],
       family: edge.family,
       status: edge.status,
       type: edge.type,
       sourceTier: edge.sourceTier,
+      dashed: isDashedRelationship(edge.status),
+      dashSize: dash.dashSize,
+      gapSize: dash.gapSize,
     };
     if (edge.caseId !== undefined) attributes.caseId = edge.caseId;
     instance.addEdgeWithKey(edge.id, edge.source, edge.target, attributes);

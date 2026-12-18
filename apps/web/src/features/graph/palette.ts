@@ -55,6 +55,9 @@ export const GRAPH_CANVAS_COLORS = {
   highlight: "#8a5a12",
   highlightSoft: "#f6e9d2",
   labelBackdrop: "#fffdf8",
+  /** Borde fino y sombra suave de las etiquetas-ficha. */
+  labelRule: "#d8d0bf",
+  labelShadow: "rgba(27, 25, 22, 0.16)",
 } as const;
 
 /** Los vínculos finalizados o disputados se dibujan discontinuos. */
@@ -64,9 +67,31 @@ export function isDashedRelationship(status: RelationshipStatus): boolean {
   return DASHED_RELATIONSHIP_STATUSES.includes(status);
 }
 
+/** Patrón discontinuo de aristas en píxeles de pantalla (dash + gap). */
+export const EDGE_DASH_PATTERN = {
+  dashPx: 4.5,
+  gapPx: 3.5,
+} as const;
+
+export interface EdgeDashPattern {
+  dashSize: number;
+  gapSize: number;
+}
+
+/**
+ * Atributos `dashSize`/`gapSize` que consume la capa GLSL de aristas. Los
+ * vínculos activos llevan 0 (la capa dibuja línea continua); los finalizados
+ * o disputados reciben el patrón discontinuo.
+ */
+export function getEdgeDashPattern(status: RelationshipStatus): EdgeDashPattern {
+  return isDashedRelationship(status)
+    ? { dashSize: EDGE_DASH_PATTERN.dashPx, gapSize: EDGE_DASH_PATTERN.gapPx }
+    : { dashSize: 0, gapSize: 0 };
+}
+
 export const NODE_SIZE_RANGE = {
-  min: 3.2,
-  max: 10,
+  min: 6.5,
+  max: 15,
 } as const;
 
 /** Escala acotada por raíz cuadrada del grado para que los hubs no tapen el grafo. */
@@ -85,7 +110,34 @@ export function getNodeColor(kind: GraphNodeKind, band: OwnBand | null | undefin
   return kind === "person" ? getOwnBandColor(band) : ORGANIZATION_COLORS.stroke;
 }
 
-/** Opacidad base de aristas (el canvas v2 puede afinarla en sus reducers). */
+/** Opacidad base de aristas en el canvas v2. */
 export function getEdgeOpacity(status: RelationshipStatus): number {
-  return status === "active" ? 0.24 : 0.1;
+  return status === "active" ? 0.42 : 0.32;
 }
+
+/** Tamaño base de aristas (px de pantalla) y refuerzos de hover/foco. */
+export const EDGE_SIZE = {
+  active: 1.5,
+  dashed: 1.25,
+  hover: 2.3,
+  focus: 2.1,
+  attenuated: 1,
+} as const;
+
+/** Grosor y radios del glifo de persona / ficha de organización (GLSL). */
+export const NODE_GLYPH = {
+  ringWidthPx: 2.6,
+  ringWidthMinUV: 0.14,
+  ringWidthMaxUV: 0.34,
+  dotRadiusPx: 2.1,
+  dotRadiusMinUV: 0.19,
+  dotRadiusMaxUV: 0.34,
+  organizationBorderPx: 2.4,
+  organizationBorderMinUV: 0.12,
+  organizationBorderMaxUV: 0.3,
+  organizationCardRadius: 0.24,
+  organizationRuleHalfLength: 0.34,
+  organizationRuleHalfThicknessPx: 1.1,
+  organizationRuleMinUV: 0.075,
+  organizationRuleMaxUV: 0.13,
+} as const;

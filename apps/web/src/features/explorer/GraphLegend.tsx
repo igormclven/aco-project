@@ -3,18 +3,22 @@ import { ChevronDown, Info } from "lucide-react";
 import { useId, useState } from "react";
 import { cn } from "../../lib/cn";
 import { OWN_BAND_LABELS, RELATIONSHIP_FAMILY_LABELS } from "../../lib/labels";
-import { FAMILY_COLORS, ORGANIZATION_COLOR, OWN_BAND_COLORS } from "../graph/palette";
+import { BandGlyph, EdgeLineGlyph, OrganizationGlyph, PersonGlyph } from "../graph/GraphGlyphs";
+import { FAMILY_COLORS, OWN_BAND_COLORS } from "../graph/palette";
 import { explorerCopy } from "./copy";
 
 export interface GraphLegendProps {
   className?: string;
 }
 
-/** Leyenda del grafo: tipos de nodo, escala de conducta propia y familias de vínculos. */
+const headingClass = "font-sans text-eyebrow font-semibold uppercase tracking-label text-ink-muted";
+
+/** Leyenda del grafo: gramática visual v2 con muestras reales. */
 export function GraphLegend({ className }: GraphLegendProps) {
   const [open, setOpen] = useState(false);
   const headingId = useId();
   const contentId = useId();
+  const linkSampleColor = FAMILY_COLORS.business;
 
   return (
     <section
@@ -22,10 +26,7 @@ export function GraphLegend({ className }: GraphLegendProps) {
       className={cn("rounded-panel border border-rule bg-paper-raised shadow-card", className)}
     >
       <div className="flex items-center justify-between gap-3 px-4 py-2.5 sm:px-5">
-        <h2
-          id={headingId}
-          className="font-sans text-eyebrow font-semibold uppercase tracking-label text-ink-muted"
-        >
+        <h2 id={headingId} className={headingClass}>
           {explorerCopy.legend.heading}
         </h2>
         <button
@@ -52,27 +53,17 @@ export function GraphLegend({ className }: GraphLegendProps) {
           "lg:block",
         )}
       >
-        <div className="grid gap-x-6 gap-y-5 md:grid-cols-2 xl:grid-cols-[minmax(0,1fr)_minmax(0,1.55fr)_minmax(0,1.15fr)]">
+        <div className="grid gap-x-7 gap-y-5 md:grid-cols-2 xl:grid-cols-[minmax(0,1.05fr)_minmax(0,1.2fr)_minmax(0,1fr)_minmax(0,1.05fr)]">
           <div>
-            <h3 className="font-sans text-eyebrow font-semibold uppercase tracking-label text-ink-muted">
-              {explorerCopy.legend.nodesGroup}
-            </h3>
-            <ul className="mt-3 space-y-2 text-sm text-ink">
+            <h3 className={headingClass}>{explorerCopy.legend.nodesGroup}</h3>
+            <ul className="mt-3 space-y-2.5 text-sm text-ink">
               <li className="flex items-center gap-2.5">
-                <span
-                  aria-hidden="true"
-                  className="size-3 shrink-0 rounded-full"
-                  style={{ backgroundColor: OWN_BAND_COLORS.medium }}
-                />
-                {explorerCopy.legend.person}
+                <PersonGlyph color={OWN_BAND_COLORS.medium} size={20} />
+                <span className="leading-snug">{explorerCopy.legend.person}</span>
               </li>
               <li className="flex items-center gap-2.5">
-                <span
-                  aria-hidden="true"
-                  className="size-3 shrink-0 rounded-[2px]"
-                  style={{ backgroundColor: ORGANIZATION_COLOR }}
-                />
-                {explorerCopy.legend.organization}
+                <OrganizationGlyph size={20} />
+                <span className="leading-snug">{explorerCopy.legend.organization}</span>
               </li>
             </ul>
             <p className="mt-3 text-xs leading-relaxed text-ink-muted">
@@ -81,42 +72,64 @@ export function GraphLegend({ className }: GraphLegendProps) {
           </div>
 
           <div>
-            <h3 className="font-sans text-eyebrow font-semibold uppercase tracking-label text-ink-muted">
-              {explorerCopy.legend.bandsGroup}
-            </h3>
-            <ul className="mt-3 grid w-fit grid-flow-col grid-rows-3 gap-x-5 gap-y-1.5 text-xs text-ink">
+            <h3 className={headingClass}>{explorerCopy.legend.linksGroup}</h3>
+            <ul className="mt-3 space-y-2.5 text-sm text-ink">
+              <li className="flex items-center gap-2.5">
+                <span className="flex w-8 shrink-0 items-center justify-center">
+                  <EdgeLineGlyph
+                    color={linkSampleColor}
+                    length={28}
+                    height={12}
+                    strokeWidth={1.8}
+                  />
+                </span>
+                <span className="leading-snug">{explorerCopy.legend.activeLink}</span>
+              </li>
+              <li className="flex items-center gap-2.5">
+                <span className="flex w-8 shrink-0 items-center justify-center">
+                  <EdgeLineGlyph
+                    color={linkSampleColor}
+                    dashed
+                    length={28}
+                    height={12}
+                    strokeWidth={1.8}
+                  />
+                </span>
+                <span className="leading-snug">{explorerCopy.legend.inactiveLink}</span>
+              </li>
+            </ul>
+            <p className="mt-3 text-xs leading-relaxed text-ink-muted">
+              {explorerCopy.legend.statusNote}
+            </p>
+          </div>
+
+          <div>
+            <h3 className={headingClass}>{explorerCopy.legend.bandsGroup}</h3>
+            <ul className="mt-3 space-y-1.5 text-xs text-ink">
               {OWN_BANDS.map((band) => (
                 <li key={band} className="flex items-center gap-2">
-                  <span
-                    aria-hidden="true"
-                    className="size-2.5 shrink-0 rounded-full border border-rule-strong/50"
-                    style={{ backgroundColor: OWN_BAND_COLORS[band] }}
-                  />
-                  {OWN_BAND_LABELS[band]}
+                  <BandGlyph band={band} size={14} />
+                  <span className="leading-snug">{OWN_BAND_LABELS[band]}</span>
                 </li>
               ))}
             </ul>
           </div>
 
           <div>
-            <h3 className="font-sans text-eyebrow font-semibold uppercase tracking-label text-ink-muted">
-              {explorerCopy.legend.familiesGroup}
-            </h3>
-            <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-1.5 text-xs text-ink">
+            <h3 className={headingClass}>{explorerCopy.legend.familiesGroup}</h3>
+            <ul className="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-xs text-ink">
               {RELATIONSHIP_FAMILIES.map((family) => (
                 <li key={family} className="flex items-center gap-2">
-                  <span
-                    aria-hidden="true"
-                    className="h-0.5 w-4 shrink-0 rounded-full"
-                    style={{ backgroundColor: FAMILY_COLORS[family] }}
+                  <EdgeLineGlyph
+                    color={FAMILY_COLORS[family]}
+                    length={20}
+                    height={10}
+                    strokeWidth={1.7}
                   />
-                  {RELATIONSHIP_FAMILY_LABELS[family]}
+                  <span className="leading-snug">{RELATIONSHIP_FAMILY_LABELS[family]}</span>
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-xs leading-relaxed text-ink-muted">
-              {explorerCopy.legend.statusNote}
-            </p>
           </div>
         </div>
 

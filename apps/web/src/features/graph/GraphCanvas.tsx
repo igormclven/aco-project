@@ -3,7 +3,6 @@ import { AlertTriangle, RotateCcw } from "lucide-react";
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import type { Camera } from "sigma";
 import Sigma, { easings } from "sigma";
-import { sdfCircle, sdfSquare } from "sigma/rendering";
 import type {
   CameraState,
   CoordinateConversionOverride,
@@ -17,25 +16,37 @@ import {
   RELATIONSHIP_FAMILY_LABELS,
   RELATIONSHIP_STATUS_LABELS,
   RELATIONSHIP_TYPE_LABELS,
+  SOURCE_TIER_SHORT_LABELS,
 } from "../../lib/labels";
 import { explorerCopy } from "../explorer/copy";
 import { buildGraphologyGraph, type ExplorerGraphology } from "./buildGraphology";
-import { GRAPH_CANVAS_COLORS, getEdgeOpacity } from "./palette";
+import { GraphBackdrop } from "./GraphBackdrop";
+import { EdgeLineGlyph, OrganizationGlyph, PersonGlyph } from "./GraphGlyphs";
+import { GRAPH_PRIMITIVES } from "./graphPrimitives";
+import { EDGE_SIZE, GRAPH_CANVAS_COLORS, getEdgeOpacity } from "./palette";
+import {
+  computeViewState,
+  FOCUS_NODE_RATIO,
+  type GraphBounds,
+  type GraphViewState,
+  LABEL_FONT_SIZE,
+  LABEL_MAX_LENGTH,
+  STAGE_PADDING,
+  truncateLabel,
+  type ViewportSize,
+} from "./viewState";
 
 const MIN_CAMERA_RATIO = 0.07;
 const MAX_CAMERA_RATIO = 3.5;
 const CAMERA_ANIMATION_MS = 450;
-const FOCUS_NODE_RATIO = 0.42;
-const HUB_LABEL_COUNT = 4;
-const HUB_LABEL_MIN_SPACING_RATIO = 0.42;
-const NEIGHBOR_LABEL_COUNT = 5;
-const NEIGHBOR_LABEL_MIN_SPACING_RATIO = 0.28;
-const FORCED_NEIGHBOR_LABEL_LIMIT = 8;
-const TOOLTIP_WIDTH = 248;
-const TOOLTIP_HEIGHT = 74;
+const TOOLTIP_WIDTH = 276;
+const TOOLTIP_HEIGHT = 104;
 /** Ancho reservado por el panel flotante derecho en escritorio (22rem + margen y etiquetas). */
 const DESKTOP_PANEL_RESERVED_PX = 420;
-const LABEL_MAX_LENGTH = 26;
+const DEFAULT_VIEWPORT: ViewportSize = { width: 880, height: 560 };
+
+const LABEL_FONT = '500 "Inter Variable", Inter, sans-serif';
+const LABEL_FONT_STRONG = '600 "Inter Variable", Inter, sans-serif';
 
 export interface GraphCanvasProps {
   graph: GraphArtifact;
@@ -52,23 +63,14 @@ export interface GraphCanvasProps {
   className?: string;
 }
 
-interface GraphViewState {
-  visibleNodeIds: ReadonlySet<string>;
-  visibleEdgeIds: ReadonlySet<string>;
-  selectedId: string | null;
-  neighborIds: ReadonlySet<string>;
-  incidentEdgeIds: ReadonlySet<string>;
-  labelNodeIds: ReadonlySet<string>;
-  focusMode: boolean;
-}
-
 interface TooltipState {
   x: number;
   y: number;
   title: string;
   meta: string;
+  kind: "person" | "organization" | "edge";
   color: string;
-  shape: "circle" | "square" | "line";
+  dashed?: boolean;
 }
 
 type FailureKind = "unsupported" | "error";
@@ -79,134 +81,17 @@ interface RendererHandle {
   resize(force?: boolean): unknown;
   getCamera(): Camera;
   graphToFramedGraph(coords: Coordinates): Coordinates;
+  framedGraphToViewport(coords: Coordinates, override?: CoordinateConversionOverride): Coordinates;
   viewportToFramedGraph(coords: Coordinates, override?: CoordinateConversionOverride): Coordinates;
   getDimensions(): Dimensions;
+  getNodeDisplayData(key: string): { size?: number } | undefined;
+  getRenderParams(): { correctionRatio: number; sizeRatio: number };
 }
 
 interface LatestProps {
   selectedNodeId: string | null;
   focusMode: boolean;
   visibleNodes: readonly GraphNode[];
-}
-
-function pickSpreadNodes(
-  candidatesInput: readonly GraphNode[],
-  nodesForExtent: readonly GraphNode[],
-  count: number,
-  spacingRatio: number,
-): Set<string> {
-  const candidates = [...candidatesInput].sort((a, b) => {
-    if (b.degree !== a.degree) return b.degree - a.degree;
-    return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
-  });
-  const picked: GraphNode[] = [];
-  const result = new Set<string>();
-  if (candidates.length === 0 || nodesForExtent.length === 0) return result;
-
-  let minX = Number.POSITIVE_INFINITY;
-  let maxX = Number.NEGATIVE_INFINITY;
-  let minY = Number.POSITIVE_INFINITY;
-  let maxY = Number.NEGATIVE_INFINITY;
-  for (const node of nodesForExtent) {
-    if (node.x < minX) minX = node.x;
-    if (node.x > maxX) maxX = node.x;
-    if (node.y < minY) minY = node.y;
-    if (node.y > maxY) maxY = node.y;
-  }
-  const minDistance = Math.max(maxX - minX, maxY - minY) * spacingRatio;
-
-  for (const candidate of candidates) {
-    const tooClose = picked.some((other) => {
-      const dx = other.x - candidate.x;
-      const dy = other.y - candidate.y;
-      return Math.hypot(dx, dy) < minDistance;
-    });
-    if (tooClose) continue;
-    picked.push(candidate);
-    result.add(candidate.id);
-    if (picked.length >= count) break;
-  }
-
-  return result;
-}
-
-function computeViewState(
-  visibleNodes: readonly GraphNode[],
-  visibleEdges: readonly GraphEdge[],
-  selectedNodeId: string | null,
-  focusMode: boolean,
-  compactLabels: boolean,
-): GraphViewState {
-  const visibleNodeIds = new Set<string>();
-  const nodeById = new Map<string, GraphNode>();
-  for (const node of visibleNodes) {
-    visibleNodeIds.add(node.id);
-    nodeById.set(node.id, node);
-  }
-  const visibleEdgeIds = new Set<string>();
-  for (const edge of visibleEdges) visibleEdgeIds.add(edge.id);
-
-  const selectedId =
-    selectedNodeId !== null && visibleNodeIds.has(selectedNodeId) ? selectedNodeId : null;
-  const neighborIds = new Set<string>();
-  const incidentEdgeIds = new Set<string>();
-
-  if (selectedId !== null) {
-    for (const edge of visibleEdges) {
-      if (edge.source === selectedId) {
-        neighborIds.add(edge.target);
-        incidentEdgeIds.add(edge.id);
-      } else if (edge.target === selectedId) {
-        neighborIds.add(edge.source);
-        incidentEdgeIds.add(edge.id);
-      }
-    }
-    neighborIds.delete(selectedId);
-  }
-
-  let labelNodeIds: Set<string>;
-  if (selectedId !== null) {
-    labelNodeIds = new Set<string>([selectedId]);
-    const neighborNodes: GraphNode[] = [];
-    for (const id of neighborIds) {
-      const node = nodeById.get(id);
-      if (node !== undefined) neighborNodes.push(node);
-    }
-    if (neighborNodes.length <= FORCED_NEIGHBOR_LABEL_LIMIT) {
-      for (const node of neighborNodes) labelNodeIds.add(node.id);
-    } else {
-      const spread = pickSpreadNodes(
-        neighborNodes,
-        neighborNodes,
-        compactLabels ? 3 : NEIGHBOR_LABEL_COUNT,
-        NEIGHBOR_LABEL_MIN_SPACING_RATIO,
-      );
-      for (const id of spread) labelNodeIds.add(id);
-    }
-  } else {
-    const connectedVisible = visibleNodes.filter((node) => node.degree > 0);
-    labelNodeIds = pickSpreadNodes(
-      connectedVisible,
-      connectedVisible,
-      compactLabels ? 2 : HUB_LABEL_COUNT,
-      HUB_LABEL_MIN_SPACING_RATIO,
-    );
-  }
-
-  return {
-    visibleNodeIds,
-    visibleEdgeIds,
-    selectedId,
-    neighborIds,
-    incidentEdgeIds,
-    labelNodeIds,
-    focusMode,
-  };
-}
-
-function truncateLabel(label: string): string {
-  if (label.length <= LABEL_MAX_LENGTH) return label;
-  return `${label.slice(0, LABEL_MAX_LENGTH - 1).trimEnd()}…`;
 }
 
 function prefersReducedMotion(): boolean {
@@ -335,6 +220,21 @@ function clampTooltipPosition(
   };
 }
 
+function computeGraphBounds(graphology: ExplorerGraphology): GraphBounds {
+  let minX = Number.POSITIVE_INFINITY;
+  let maxX = Number.NEGATIVE_INFINITY;
+  let minY = Number.POSITIVE_INFINITY;
+  let maxY = Number.NEGATIVE_INFINITY;
+  graphology.forEachNode((_node, attrs) => {
+    if (attrs.x < minX) minX = attrs.x;
+    if (attrs.x > maxX) maxX = attrs.x;
+    if (attrs.y < minY) minY = attrs.y;
+    if (attrs.y > maxY) maxY = attrs.y;
+  });
+  if (!Number.isFinite(minX)) return { minX: -1, maxX: 1, minY: -1, maxY: 1 };
+  return { minX, maxX, minY, maxY };
+}
+
 /**
  * Renderer WebGL (Sigma 4 + graphology) del explorador. Mantiene una única
  * instancia de Sigma y aplica filtros, foco, selección y atenuación mediante
@@ -353,20 +253,55 @@ export function GraphCanvas({
   className,
 }: GraphCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const haloRef = useRef<HTMLDivElement>(null);
   const rendererRef = useRef<RendererHandle | null>(null);
   const descriptionId = useId();
 
   const [ready, setReady] = useState(false);
-  const [compactLabels, setCompactLabels] = useState(false);
+  const [viewport, setViewport] = useState<ViewportSize>(DEFAULT_VIEWPORT);
+  const [focusedNodeId, setFocusedNodeId] = useState<string | null>(null);
   const [failure, setFailure] = useState<FailureKind | null>(null);
   const [retryNonce, setRetryNonce] = useState(0);
   const [tooltip, setTooltip] = useState<TooltipState | null>(null);
 
   const graphologyGraph = useMemo(() => buildGraphologyGraph(graph, profiles), [graph, profiles]);
+  const bounds = useMemo(() => computeGraphBounds(graphologyGraph), [graphologyGraph]);
+  const maxDegree = useMemo(() => {
+    let max = 0;
+    graphologyGraph.forEachNode((_node, attrs) => {
+      if (attrs.degree > max) max = attrs.degree;
+    });
+    return max;
+  }, [graphologyGraph]);
+  const compactLabels = viewport.width < 520;
+  const reserveRightPx = selectedNodeId !== null ? desktopPanelOffset() : 0;
 
   const viewState = useMemo(
-    () => computeViewState(visibleNodes, visibleEdges, selectedNodeId, focusMode, compactLabels),
-    [visibleNodes, visibleEdges, selectedNodeId, focusMode, compactLabels],
+    () =>
+      computeViewState({
+        visibleNodes,
+        visibleEdges,
+        selectedNodeId,
+        focusMode,
+        compactLabels,
+        viewport,
+        bounds,
+        reserveRightPx,
+        maxDegree,
+        cameraFocused: focusedNodeId !== null && focusedNodeId === selectedNodeId,
+      }),
+    [
+      visibleNodes,
+      visibleEdges,
+      selectedNodeId,
+      focusMode,
+      compactLabels,
+      viewport,
+      bounds,
+      reserveRightPx,
+      maxDegree,
+      focusedNodeId,
+    ],
   );
 
   const viewRef = useRef<GraphViewState>(viewState);
@@ -388,6 +323,13 @@ export function GraphCanvas({
     rendererRef.current?.refresh();
   }, [viewState]);
 
+  // Si la selección cambia sin un nuevo enfoque de cámara, deja de considerarse enfocada.
+  useEffect(() => {
+    if (focusedNodeId !== null && selectedNodeId !== focusedNodeId) {
+      setFocusedNodeId(null);
+    }
+  }, [selectedNodeId, focusedNodeId]);
+
   // Crea (y destruye) el renderer WebGL una sola vez por grafo base.
   // biome-ignore lint/correctness/useExhaustiveDependencies: retryNonce fuerza la recreación del renderer tras un fallo
   useEffect(() => {
@@ -400,13 +342,10 @@ export function GraphCanvas({
     let resizeObserver: ResizeObserver | null = null;
     try {
       const activeRenderer = new Sigma(graphologyGraph, container, {
-        primitives: {
-          nodes: {
-            shapes: [sdfCircle(), sdfSquare({ cornerRadius: 0.16 })],
-          },
-        },
+        primitives: GRAPH_PRIMITIVES,
         styles: {
-          stage: { background: GRAPH_CANVAS_COLORS.background },
+          // El lienzo WebGL es transparente para dejar ver la retícula editorial DOM.
+          stage: { background: "transparent" },
         },
         settings: {
           labelDensity: 0.6,
@@ -418,7 +357,7 @@ export function GraphCanvas({
           enableEdgeEvents: true,
           enableCameraRotation: false,
           enableCameraMouseRotation: false,
-          stagePadding: 44,
+          stagePadding: STAGE_PADDING,
           autoRescale: true,
           allowInvalidContainer: true,
           hideEdgesOnMove: true,
@@ -433,26 +372,34 @@ export function GraphCanvas({
           }
 
           const baseShape = attrs.shape;
+          const baseColor = attrs.color;
+          const baseSize = attrs.size * view.nodeScale;
           const hovered = state.isHovered;
 
           if (view.selectedId !== null) {
             if (node === view.selectedId) {
               return {
                 shape: baseShape,
-                color: attrs.color,
-                size: attrs.size * 1.35,
+                color: baseColor,
+                size: baseSize * 1.32,
                 opacity: 1,
                 visibility: "visible",
                 labelVisibility: "visible",
+                label: truncateLabel(attrs.label, LABEL_MAX_LENGTH.selected),
+                labelFont: LABEL_FONT_STRONG,
                 labelColor: GRAPH_CANVAS_COLORS.ink,
-                labelSize: 14,
+                labelSize: LABEL_FONT_SIZE.selected,
                 zIndex: 30,
+                depth: "topNodes",
+                labelDepth: "topNodes",
                 backdropVisibility: "visible",
                 backdropColor: GRAPH_CANVAS_COLORS.labelBackdrop,
-                backdropShadowColor: "transparent",
-                backdropShadowBlur: 0,
-                backdropPadding: 3,
-                backdropCornerRadius: 3,
+                backdropBorderColor: GRAPH_CANVAS_COLORS.accent,
+                backdropBorderWidth: 1,
+                backdropShadowColor: GRAPH_CANVAS_COLORS.labelShadow,
+                backdropShadowBlur: 8,
+                backdropPadding: 4,
+                backdropCornerRadius: 4,
                 backdropArea: "label",
               };
             }
@@ -460,22 +407,30 @@ export function GraphCanvas({
               const showLabel = view.labelNodeIds.has(node) || hovered;
               return {
                 shape: baseShape,
-                color: attrs.color,
-                size: hovered ? attrs.size * 1.25 : attrs.size,
+                color: baseColor,
+                size: hovered ? baseSize * 1.16 : baseSize,
                 opacity: 1,
                 visibility: "visible",
                 labelVisibility: showLabel ? "visible" : "hidden",
-                label: hovered ? attrs.label : truncateLabel(attrs.label),
+                label: hovered
+                  ? truncateLabel(attrs.label, LABEL_MAX_LENGTH.selected)
+                  : truncateLabel(attrs.label, LABEL_MAX_LENGTH.neighbor),
+                labelFont: hovered ? LABEL_FONT_STRONG : LABEL_FONT,
                 labelColor: GRAPH_CANVAS_COLORS.ink,
-                labelSize: 11.5,
-                zIndex: 10,
+                labelSize: hovered ? 12.5 : LABEL_FONT_SIZE.neighbor,
+                zIndex: hovered ? 26 : 10,
+                ...(hovered ? { depth: "topNodes" as const, labelDepth: "topNodes" as const } : {}),
                 ...(showLabel
                   ? {
                       backdropVisibility: "visible" as const,
                       backdropColor: GRAPH_CANVAS_COLORS.labelBackdrop,
-                      backdropShadowColor: "transparent",
-                      backdropShadowBlur: 0,
-                      backdropPadding: hovered ? 3 : 2,
+                      backdropBorderColor: hovered
+                        ? GRAPH_CANVAS_COLORS.accent
+                        : GRAPH_CANVAS_COLORS.labelRule,
+                      backdropBorderWidth: 1,
+                      backdropShadowColor: GRAPH_CANVAS_COLORS.labelShadow,
+                      backdropShadowBlur: hovered ? 7 : 5,
+                      backdropPadding: hovered ? 4 : 3,
                       backdropCornerRadius: 3,
                       backdropArea: "label" as const,
                     }
@@ -484,19 +439,25 @@ export function GraphCanvas({
             }
             return {
               shape: baseShape,
-              color: attrs.color,
-              size: hovered ? attrs.size * 1.2 : attrs.size,
-              opacity: hovered ? 0.9 : 0.2,
+              color: baseColor,
+              size: hovered ? baseSize * 1.14 : baseSize,
+              opacity: hovered ? 0.94 : 0.24,
               visibility: "visible",
               labelVisibility: hovered ? "visible" : "hidden",
-              labelColor: GRAPH_CANVAS_COLORS.inkMuted,
-              labelSize: 11,
+              label: hovered ? attrs.label : undefined,
+              labelFont: hovered ? LABEL_FONT_STRONG : LABEL_FONT,
+              labelColor: GRAPH_CANVAS_COLORS.ink,
+              labelSize: 12,
+              zIndex: hovered ? 24 : 0,
+              ...(hovered ? { depth: "topNodes" as const, labelDepth: "topNodes" as const } : {}),
               ...(hovered
                 ? {
                     backdropVisibility: "visible" as const,
                     backdropColor: GRAPH_CANVAS_COLORS.labelBackdrop,
-                    backdropShadowColor: "transparent",
-                    backdropShadowBlur: 0,
+                    backdropBorderColor: GRAPH_CANVAS_COLORS.accent,
+                    backdropBorderWidth: 1,
+                    backdropShadowColor: GRAPH_CANVAS_COLORS.labelShadow,
+                    backdropShadowBlur: 6,
                     backdropPadding: 3,
                     backdropCornerRadius: 3,
                     backdropArea: "label" as const,
@@ -508,19 +469,24 @@ export function GraphCanvas({
           if (hovered) {
             return {
               shape: baseShape,
-              color: attrs.color,
+              color: baseColor,
+              size: baseSize * 1.2,
               opacity: 1,
               visibility: "visible",
               labelVisibility: "visible",
               label: attrs.label,
+              labelFont: LABEL_FONT_STRONG,
               labelColor: GRAPH_CANVAS_COLORS.ink,
               labelSize: 12.5,
-              zIndex: 20,
+              zIndex: 25,
               depth: "topNodes",
+              labelDepth: "topNodes",
               backdropVisibility: "visible",
               backdropColor: GRAPH_CANVAS_COLORS.labelBackdrop,
-              backdropShadowColor: "transparent",
-              backdropShadowBlur: 0,
+              backdropBorderColor: GRAPH_CANVAS_COLORS.accent,
+              backdropBorderWidth: 1,
+              backdropShadowColor: GRAPH_CANVAS_COLORS.labelShadow,
+              backdropShadowBlur: 7,
               backdropPadding: 4,
               backdropCornerRadius: 4,
               backdropArea: "label",
@@ -530,19 +496,22 @@ export function GraphCanvas({
           if (view.labelNodeIds.has(node)) {
             return {
               shape: baseShape,
-              color: attrs.color,
+              color: baseColor,
               opacity: 1,
               visibility: "visible",
               labelVisibility: "visible",
-              label: truncateLabel(attrs.label),
+              label: truncateLabel(attrs.label, LABEL_MAX_LENGTH.resting),
+              labelFont: LABEL_FONT,
               labelColor: GRAPH_CANVAS_COLORS.ink,
-              labelSize: 12,
+              labelSize: LABEL_FONT_SIZE.resting,
               zIndex: 5,
               backdropVisibility: "visible",
               backdropColor: GRAPH_CANVAS_COLORS.labelBackdrop,
-              backdropShadowColor: "transparent",
-              backdropShadowBlur: 0,
-              backdropPadding: 2,
+              backdropBorderColor: GRAPH_CANVAS_COLORS.labelRule,
+              backdropBorderWidth: 1,
+              backdropShadowColor: GRAPH_CANVAS_COLORS.labelShadow,
+              backdropShadowBlur: 4,
+              backdropPadding: 3,
               backdropCornerRadius: 3,
               backdropArea: "label",
             };
@@ -550,7 +519,7 @@ export function GraphCanvas({
 
           return {
             shape: baseShape,
-            color: attrs.color,
+            color: baseColor,
             opacity: 1,
             visibility: "visible",
             labelVisibility: "hidden",
@@ -569,14 +538,18 @@ export function GraphCanvas({
           }
 
           const hovered = state.isHovered;
+          const baseSize = attrs.dashed ? EDGE_SIZE.dashed : EDGE_SIZE.active;
+          // Las aristas activas se dibujan por encima de las discontinuas.
+          const baseZ = attrs.dashed ? 0 : 1;
+
           if (view.selectedId !== null) {
             if (view.incidentEdgeIds.has(edge)) {
               return {
                 visibility: "visible",
                 color: attrs.color,
-                opacity: hovered ? 0.95 : 0.85,
-                size: hovered ? 2.2 : 1.8,
-                zIndex: 10,
+                opacity: hovered ? 1 : 0.94,
+                size: hovered ? EDGE_SIZE.hover : EDGE_SIZE.focus,
+                zIndex: hovered ? 22 : 10 + baseZ,
                 depth: "topEdges",
               };
             }
@@ -584,24 +557,28 @@ export function GraphCanvas({
               return {
                 visibility: "visible",
                 color: attrs.color,
-                opacity: hovered ? 0.8 : 0.45,
-                size: hovered ? 1.8 : 1.2,
+                opacity: hovered ? 0.9 : 0.5,
+                size: hovered ? EDGE_SIZE.hover : baseSize,
+                zIndex: hovered ? 21 : baseZ,
               };
             }
             return {
               visibility: "visible",
               color: attrs.color,
-              opacity: hovered ? 0.35 : 0.05,
-              size: 1,
+              opacity: hovered ? 0.86 : 0.05,
+              size: hovered ? EDGE_SIZE.hover : EDGE_SIZE.attenuated,
+              zIndex: hovered ? 21 : 0,
+              ...(hovered ? { depth: "topEdges" as const } : {}),
             };
           }
 
           return {
             visibility: "visible",
             color: attrs.color,
-            opacity: hovered ? 0.85 : getEdgeOpacity(attrs.status),
-            size: hovered ? 2 : 1.1,
-            ...(hovered ? { zIndex: 20, depth: "topEdges" as const } : {}),
+            opacity: hovered ? 0.95 : getEdgeOpacity(attrs.status),
+            size: hovered ? EDGE_SIZE.hover : baseSize,
+            zIndex: hovered ? 20 : baseZ,
+            ...(hovered ? { depth: "topEdges" as const } : {}),
           };
         },
       });
@@ -612,9 +589,13 @@ export function GraphCanvas({
         resize: (force?: boolean) => activeRenderer.resize(force),
         getCamera: () => activeRenderer.getCamera(),
         graphToFramedGraph: (coords) => activeRenderer.graphToFramedGraph(coords),
+        framedGraphToViewport: (coords, override) =>
+          activeRenderer.framedGraphToViewport(coords, override),
         viewportToFramedGraph: (coords, override) =>
           activeRenderer.viewportToFramedGraph(coords, override),
         getDimensions: () => activeRenderer.getDimensions(),
+        getNodeDisplayData: (key) => activeRenderer.getNodeDisplayData(key),
+        getRenderParams: () => activeRenderer.getRenderParams(),
       };
       handle = activeHandle;
 
@@ -639,8 +620,8 @@ export function GraphCanvas({
                   degreeLabel,
                 )
               : explorerCopy.tooltip.organizationMeta(degreeLabel),
+          kind: attrs.kind,
           color: attrs.color,
-          shape: attrs.shape,
         });
       });
       activeRenderer.on("leaveNode", () => {
@@ -655,11 +636,14 @@ export function GraphCanvas({
           ...position,
           title: RELATIONSHIP_TYPE_LABELS[attrs.type],
           meta: explorerCopy.tooltip.edgeMeta(
+            attrs.dashed ? explorerCopy.tooltip.edgeDashed : explorerCopy.tooltip.edgeActive,
             RELATIONSHIP_FAMILY_LABELS[attrs.family],
             RELATIONSHIP_STATUS_LABELS[attrs.status],
+            SOURCE_TIER_SHORT_LABELS[attrs.sourceTier],
           ),
+          kind: "edge",
           color: attrs.color,
-          shape: "line",
+          dashed: attrs.dashed,
         });
       });
       activeRenderer.on("leaveEdge", () => {
@@ -671,15 +655,53 @@ export function GraphCanvas({
         setFailure("error");
       });
 
-      const updateCompactLabels = () => {
-        setCompactLabels(activeRenderer.getDimensions().width < 520);
+      // Halo de selección: overlay DOM fino alrededor del nodo seleccionado.
+      const updateHalo = () => {
+        const halo = haloRef.current;
+        if (!halo) return;
+        const selectedId = viewRef.current.selectedId;
+        if (selectedId === null || !graphologyGraph.hasNode(selectedId)) {
+          halo.style.opacity = "0";
+          return;
+        }
+        const attrs = graphologyGraph.getNodeAttributes(selectedId);
+        const framed = activeRenderer.graphToFramedGraph({ x: attrs.x, y: attrs.y });
+        const point = activeRenderer.framedGraphToViewport(framed);
+        const displayData = activeRenderer.getNodeDisplayData(selectedId);
+        const displaySize = displayData?.size ?? attrs.size * 1.32;
+        const renderParams = activeRenderer.getRenderParams();
+        const nextPoint = activeRenderer.framedGraphToViewport({ x: framed.x + 1, y: framed.y });
+        const pixelsPerFramedUnit = Math.hypot(nextPoint.x - point.x, nextPoint.y - point.y);
+        const radius =
+          displaySize *
+          (renderParams.correctionRatio / renderParams.sizeRatio) *
+          2 *
+          pixelsPerFramedUnit;
+        const diameter = (radius + 5) * 2;
+        halo.style.width = `${diameter}px`;
+        halo.style.height = `${diameter}px`;
+        halo.style.transform = `translate(${point.x - diameter / 2}px, ${point.y - diameter / 2}px)`;
+        halo.style.borderRadius = attrs.kind === "person" ? "9999px" : "22%";
+        halo.style.borderColor = attrs.color;
+        halo.style.opacity = "1";
       };
-      updateCompactLabels();
+      activeRenderer.on("afterRender", updateHalo);
+      updateHalo();
+
+      const syncDimensions = () => {
+        const dimensions = activeRenderer.getDimensions();
+        setViewport((previous) =>
+          previous.width === dimensions.width && previous.height === dimensions.height
+            ? previous
+            : { width: dimensions.width, height: dimensions.height },
+        );
+      };
+      syncDimensions();
 
       if (typeof ResizeObserver !== "undefined") {
         resizeObserver = new ResizeObserver(() => {
           activeRenderer.resize();
-          updateCompactLabels();
+          syncDimensions();
         });
         resizeObserver.observe(container);
       }
@@ -692,6 +714,7 @@ export function GraphCanvas({
       const initialNodeId = latestRef.current.selectedNodeId;
       if (initialNodeId !== null && viewRef.current.visibleNodeIds.has(initialNodeId)) {
         focusNodeCamera(activeHandle, graphologyGraph, initialNodeId, true);
+        setFocusedNodeId(initialNodeId);
       }
     } catch (error) {
       container.replaceChildren();
@@ -721,6 +744,7 @@ export function GraphCanvas({
     const nodeId = cameraFocusRequest.nodeId;
     if (!viewRef.current.visibleNodeIds.has(nodeId)) return;
     focusNodeCamera(handle, graphologyGraph, nodeId, true);
+    setFocusedNodeId(nodeId);
   }, [cameraFocusRequest, graphologyGraph]);
 
   // Reencuadre manual: respeta el modo foco.
@@ -736,6 +760,7 @@ export function GraphCanvas({
     } else {
       resetCamera(handle, reservePanel);
     }
+    setFocusedNodeId(null);
   }, [recenterNonce, graphologyGraph]);
 
   // Al entrar o salir del foco, encuadra el ego-network o vuelve a la vista completa.
@@ -752,6 +777,7 @@ export function GraphCanvas({
     } else if (wasFocus) {
       resetCamera(handle, reservePanel);
     }
+    if (wasFocus !== focusMode) setFocusedNodeId(null);
   }, [focusMode, visibleNodes, graphologyGraph]);
 
   const failureCopy =
@@ -768,14 +794,24 @@ export function GraphCanvas({
       <p id={descriptionId} className="sr-only">
         {explorerCopy.graph.regionDescription}
       </p>
+      <GraphBackdrop
+        caption={explorerCopy.graph.canvasCaption}
+        northLabel={explorerCopy.graph.canvasNorth}
+      />
+      <div
+        ref={haloRef}
+        aria-hidden="true"
+        data-graph-halo
+        className="pointer-events-none absolute left-0 top-0 z-[3] border-[1.5px] border-transparent opacity-0 transition-opacity duration-150 motion-reduce:transition-none"
+      />
       <div
         ref={containerRef}
         aria-hidden="true"
-        className={cn("absolute inset-0", (failure !== null || !ready) && "invisible")}
+        className={cn("absolute inset-0 z-[1]", (failure !== null || !ready) && "invisible")}
       />
       {!ready && failure === null ? (
         <div
-          className="absolute inset-0 flex items-center justify-center bg-paper-raised/85"
+          className="absolute inset-0 z-10 flex items-center justify-center bg-paper-raised/85"
           aria-live="polite"
         >
           <p className="text-sm text-ink-muted">{explorerCopy.graph.loading}</p>
@@ -784,7 +820,7 @@ export function GraphCanvas({
       {failure !== null ? (
         <div
           className={cn(
-            "absolute inset-0 flex items-center justify-center p-4 sm:p-6",
+            "absolute inset-0 z-10 flex items-center justify-center p-4 sm:p-6",
             selectedNodeId !== null && "xl:pr-[23rem]",
           )}
         >
@@ -818,29 +854,31 @@ export function GraphCanvas({
       {tooltip !== null && failure === null ? (
         <div
           role="tooltip"
-          className="pointer-events-none absolute z-10 max-w-64 rounded-md border border-rule bg-paper-raised px-3 py-2 shadow-panel"
+          data-graph-tooltip
+          className="pointer-events-none absolute z-20 w-max max-w-[17.25rem] rounded-card border border-rule bg-paper-raised/95 px-3 py-2.5 shadow-panel backdrop-blur-[2px]"
           style={{ left: tooltip.x, top: tooltip.y }}
         >
-          <div className="flex items-center gap-2">
-            {tooltip.shape === "line" ? (
-              <span
-                aria-hidden="true"
-                className="h-0.5 w-3 shrink-0 rounded-full"
-                style={{ backgroundColor: tooltip.color }}
-              />
-            ) : (
-              <span
-                aria-hidden="true"
-                className={cn(
-                  "size-2.5 shrink-0",
-                  tooltip.shape === "circle" ? "rounded-full" : "rounded-[2px]",
-                )}
-                style={{ backgroundColor: tooltip.color }}
-              />
-            )}
-            <p className="text-sm font-medium leading-snug text-ink">{tooltip.title}</p>
+          <div className="flex items-start gap-2.5">
+            <span className="mt-0.5 flex shrink-0 items-center justify-center">
+              {tooltip.kind === "person" ? (
+                <PersonGlyph color={tooltip.color} size={18} />
+              ) : tooltip.kind === "organization" ? (
+                <OrganizationGlyph size={18} />
+              ) : (
+                <EdgeLineGlyph
+                  color={tooltip.color}
+                  dashed={tooltip.dashed}
+                  length={26}
+                  height={12}
+                  strokeWidth={2}
+                />
+              )}
+            </span>
+            <div className="min-w-0">
+              <p className="text-sm font-medium leading-snug text-ink">{tooltip.title}</p>
+              <p className="mt-1 text-xs leading-relaxed text-ink-muted">{tooltip.meta}</p>
+            </div>
           </div>
-          <p className="mt-1 text-xs leading-snug text-ink-muted">{tooltip.meta}</p>
         </div>
       ) : null}
     </section>
