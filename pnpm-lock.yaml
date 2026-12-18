@@ -221,6 +221,9 @@ importers:
       fuse.js:
         specifier: ^7.5.0
         version: 7.5.0
+      graphology:
+        specifier: ^0.26.0
+        version: 0.26.0(graphology-types@0.24.8)
       lucide-react:
         specifier: ^1.94.0
         version: 1.94.0(@types/react@19.3.4)(react@19.3.1)
@@ -233,6 +236,9 @@ importers:
       react-router-dom:
         specifier: ^7.18.8
         version: 7.18.8(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      sigma:
+        specifier: ^4.1.2
+        version: 4.1.2(graphology-types@0.24.8)
     devDependencies:
       '@tailwindcss/vite':
         specifier: ^4.3.5
@@ -1354,6 +1360,9 @@ packages:
   set-cookie-parser@2.7.3:
     resolution: {integrity: sha512-irZHtTqurLna57KQG/s+fzOwv/J6XSH4cs8M/vsrY3uCaQ3S6+QJguAH0WdN47SXlk82voMZ4naWMQf8fdEoIg==}
 
+  sigma@4.1.2:
+    resolution: {integrity: sha512-yxY1QLYJkMarrOwRM9TTciNqtjvTQSm/QiotzxlcZMbzKuSrWo2mhCDN+IBlosEHVUJkXP2gcaJtybvD4DJI1A==}
+
   source-map-js@1.3.0:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
     engines: {node: '>=6.0.0'}
@@ -2295,6 +2304,13 @@ snapshots:
   scheduler@0.28.0: {}
 
   set-cookie-parser@2.7.3: {}
+
+  sigma@4.1.2(graphology-types@0.24.8):
+    dependencies:
+      events: 3.3.0
+      graphology-utils: 2.5.2(graphology-types@0.24.8)
+    transitivePeerDependencies:
+      - graphology-types
 
   source-map-js@1.3.0: {}
 
