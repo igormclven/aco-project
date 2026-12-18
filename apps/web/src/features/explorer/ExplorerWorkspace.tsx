@@ -71,8 +71,8 @@ function tabButtonClass(active: boolean): string {
   return cn(
     "inline-flex min-h-11 items-center gap-2 rounded-md px-3.5 py-1.5 text-sm font-medium transition-colors duration-150",
     active
-      ? "bg-paper-raised text-accent-strong shadow-card ring-1 ring-rule"
-      : "text-ink-muted hover:bg-paper-raised/60 hover:text-ink",
+      ? "bg-paper-raised text-accent-strong shadow-card ring-1 ring-rule-strong/40"
+      : "text-ink-muted hover:bg-paper-raised/70 hover:text-ink",
   );
 }
 
@@ -325,8 +325,8 @@ export function ExplorerWorkspace({ bootstrap, engine }: ExplorerWorkspaceProps)
 
   return (
     <div className="mt-6">
-      <div className="flex flex-col gap-2 border-y border-rule py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-6">
-        <p className="font-display text-xl font-medium tracking-tight text-ink sm:text-2xl">
+      <div className="flex flex-col gap-2 border-y border-rule py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-8">
+        <p className="shrink-0 font-display text-xl font-medium tracking-tight text-ink sm:text-2xl">
           {explorerCopy.counts.summary(manifest.counts)}
         </p>
         <p className="flex max-w-xl items-start gap-2 text-xs leading-relaxed text-ink-muted sm:text-sm">
@@ -397,7 +397,7 @@ export function ExplorerWorkspace({ bootstrap, engine }: ExplorerWorkspaceProps)
           <div
             role="tablist"
             aria-label={explorerCopy.view.label}
-            className="inline-flex rounded-md border border-rule bg-paper-sunk p-1"
+            className="inline-flex rounded-md border border-rule bg-paper-sunk/80 p-1"
           >
             <button
               ref={(element) => {
@@ -467,12 +467,25 @@ export function ExplorerWorkspace({ bootstrap, engine }: ExplorerWorkspaceProps)
               <>
                 <div className="overflow-hidden rounded-panel border border-rule bg-paper-raised shadow-card">
                   <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule bg-paper-raised px-3 py-2 sm:px-4">
-                    <p className="min-w-0 truncate text-xs font-medium text-ink-muted">
-                      {focusActive
-                        ? explorerCopy.graph.toolbarFocus
-                        : selectedNode !== null
-                          ? explorerCopy.graph.toolbarSelected
-                          : explorerCopy.graph.toolbarIdle}
+                    <p className="flex min-w-0 items-center gap-2 text-xs font-medium text-ink-muted">
+                      <span
+                        aria-hidden="true"
+                        className={cn(
+                          "size-1.5 shrink-0 rounded-full",
+                          focusActive
+                            ? "bg-accent"
+                            : selectedNode !== null
+                              ? "bg-highlight"
+                              : "bg-rule-strong/70",
+                        )}
+                      />
+                      <span className="truncate">
+                        {focusActive
+                          ? explorerCopy.graph.toolbarFocus
+                          : selectedNode !== null
+                            ? explorerCopy.graph.toolbarSelected
+                            : explorerCopy.graph.toolbarIdle}
+                      </span>
                     </p>
                     <div className="flex shrink-0 items-center gap-1.5">
                       <Button
@@ -501,7 +514,7 @@ export function ExplorerWorkspace({ bootstrap, engine }: ExplorerWorkspaceProps)
                     </div>
                   </div>
 
-                  <div className="relative h-[60vh] min-h-[380px] max-h-[560px] lg:h-[min(68vh,680px)] lg:min-h-[580px] lg:max-h-[680px]">
+                  <div className="relative h-[60vh] min-h-[380px] max-h-[560px] bg-paper-raised lg:h-[min(68vh,680px)] lg:min-h-[580px] lg:max-h-[680px]">
                     <div className="absolute inset-0">
                       <Suspense
                         fallback={

@@ -13,7 +13,7 @@ export const explorerCopy = {
     eyebrow: appCopy.explorer.eyebrow,
     title: appCopy.explorer.title,
     description:
-      "Sigue los vínculos documentados entre personas y organizaciones. El color de cada persona indica únicamente su banda de conducta propia; la exposición de entorno se muestra solo en el panel de detalle.",
+      "Sigue los vínculos documentados entre personas y organizaciones. Cada persona es un círculo con anillo y punto según su banda de conducta propia; las organizaciones, fichas ocres. Los vínculos activos son continuos y los finalizados o disputados, discontinuos; la exposición de entorno solo se detalla en el panel.",
   },
   counts: {
     summary: (counts: ArtifactCounts) =>
@@ -51,7 +51,7 @@ export const explorerCopy = {
   search: {
     heading: "Búsqueda",
     label: "Buscar persona, organización o caso",
-    placeholder: "Buscar persona, organización o caso…",
+    placeholder: "Buscar nombre, alias o caso…",
     clear: "Limpiar búsqueda",
     help: "Busca por nombre, alias, cargo o código de caso.",
     resultsLabel: "Resultados de búsqueda",
@@ -161,7 +161,9 @@ export const explorerCopy = {
   graph: {
     regionLabel: "Grafo interactivo de vínculos",
     regionDescription:
-      "Grafo de personas y organizaciones conectadas por vínculos documentados. El buscador y la lista de resultados permiten seleccionar cualquier nodo sin usar el ratón.",
+      "Grafo de personas y organizaciones conectadas por vínculos documentados. Cada persona es un círculo con anillo y punto según su banda de conducta propia; las organizaciones son fichas ocres; los vínculos activos son líneas continuas y los finalizados o disputados, discontinuos. El buscador y la lista de resultados permiten seleccionar cualquier nodo sin usar el ratón.",
+    canvasCaption: "Plano de vínculos",
+    canvasNorth: "N",
     toolbarIdle: "Arrastra, acerca y selecciona un nodo",
     toolbarSelected: "Nodo seleccionado",
     toolbarFocus: "Foco de 1 salto activo",
@@ -186,7 +188,10 @@ export const explorerCopy = {
   tooltip: {
     personMeta: (bandLabel: string, degree: string) => `Persona · ${bandLabel} · ${degree}`,
     organizationMeta: (degree: string) => `Organización · ${degree}`,
-    edgeMeta: (familyLabel: string, statusLabel: string) => `${familyLabel} · ${statusLabel}`,
+    edgeActive: "Línea continua",
+    edgeDashed: "Línea discontinua",
+    edgeMeta: (lineLabel: string, familyLabel: string, statusLabel: string, tierLabel: string) =>
+      `${lineLabel} · ${familyLabel} · ${statusLabel} · ${tierLabel}`,
   },
   panel: {
     label: "Detalle del nodo",
@@ -195,9 +200,9 @@ export const explorerCopy = {
     emptyDescription:
       "Haz clic en un nodo del grafo o usa el buscador para ver su grado, sus vínculos y el enlace a su ficha completa.",
     emptyTips: [
-      "El color indica la banda de conducta propia; la exposición de entorno no se colorea.",
-      "Las organizaciones son cuadrados ocres y no tienen índice propio en esta versión.",
-      "«Enfocar red» muestra solo el nodo seleccionado y sus vecinos directos.",
+      "El anillo y el punto de cada persona indican su banda de conducta propia; la exposición de entorno no cambia color ni tamaño.",
+      "Las organizaciones son fichas ocres y no tienen índice propio en esta versión.",
+      "Los vínculos continuos están activos; los discontinuos, finalizados o disputados. «Enfocar red» aísla el nodo y sus vecinos.",
     ],
     emptyDirectoryDescription:
       "Selecciona una fila del directorio o usa el buscador para ver su grado, sus vínculos y el enlace a su ficha completa.",
@@ -240,12 +245,16 @@ export const explorerCopy = {
     show: "Mostrar leyenda",
     hide: "Ocultar leyenda",
     nodesGroup: "Nodos",
-    person: "Persona (círculo)",
-    organization: "Organización (cuadrado)",
+    person: "Persona",
+    organization: "Organización",
     sizeNote: "El tamaño del nodo crece con su grado (nº de vínculos).",
-    bandsGroup: "Conducta propia (personas)",
+    linksGroup: "Vínculos",
+    activeLink: "Vínculo activo",
+    inactiveLink: "Vínculo finalizado o disputado",
+    bandsGroup: "Conducta propia",
     familiesGroup: "Familias de vínculos",
-    statusNote: "Los vínculos finalizados o disputados se dibujan más tenues.",
+    statusNote:
+      "Los vínculos finalizados o disputados se dibujan discontinuos; los activos, continuos.",
     exposureNote: "La exposición de entorno no cambia color ni tamaño de los nodos.",
   },
 } as const;

@@ -127,7 +127,8 @@ export function DirectoryView({
       className="overflow-hidden rounded-panel border border-rule bg-paper-raised shadow-card"
     >
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule bg-paper-raised px-3 py-2.5 sm:px-4">
-        <p className="min-w-0 text-xs font-medium text-ink-muted">
+        <p className="flex min-w-0 items-center gap-2 text-xs font-medium text-ink-muted">
+          <span aria-hidden="true" className="size-1.5 shrink-0 rounded-full bg-accent/80" />
           {explorerCopy.directory.summary(
             rows.length,
             explorerCopy.directory.sortLabels[sort.key],

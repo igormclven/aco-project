@@ -246,7 +246,7 @@ describe("ExplorerPage: búsqueda y navegación", () => {
     await renderReady(repository);
 
     const searchbox = getSearchbox();
-    expect(searchbox).toHaveAttribute("placeholder", "Buscar persona, organización o caso…");
+    expect(searchbox).toHaveAttribute("placeholder", "Buscar nombre, alias o caso…");
     expect(
       screen.getByText("Busca por nombre, alias, cargo o código de caso."),
     ).toBeInTheDocument();
