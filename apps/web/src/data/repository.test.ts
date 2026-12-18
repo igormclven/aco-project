@@ -342,4 +342,26 @@ describe("ArtifactDatasetRepository", () => {
     await defaultRepo.loadSources();
     expect(defaulted.calls[0]).toBe(new URL("artifacts/sources.json", document.baseURI).href);
   });
+
+  it("rechaza IDs inválidos antes de construir rutas de artefactos", async () => {
+    let calls = 0;
+    const repo = createArtifactRepository({
+      baseUrl: "https://example.test/",
+      fetcher: (async () => {
+        calls += 1;
+        return jsonResponse({});
+      }) as unknown as typeof fetch,
+    });
+
+    for (const id of ["../manifest", "per_ana/../../manifest", "per_ana?x=1", "", "per_ana.json"]) {
+      await expect(repo.loadPersonDetail(id)).rejects.toThrow(/ID de persona inválido/);
+    }
+    for (const id of ["../x", "org_001/../x", "org_001?x=1", ""]) {
+      await expect(repo.loadOrganizationDetail(id)).rejects.toThrow(/ID de organización inválido/);
+    }
+    for (const id of ["aco-xx-2026-0001", "ACO-XX-2026-0001/../x", "ACO-XX-2026-0001?x=1"]) {
+      await expect(repo.loadCaseDetail(id)).rejects.toThrow(/ID de caso inválido/);
+    }
+    expect(calls).toBe(0);
+  });
 });

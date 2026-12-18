@@ -4,6 +4,7 @@ import {
   type CaseDetail,
   type EmbeddedArtifacts,
   type GraphArtifact,
+  ID_PATTERNS,
   type OrganizationDetail,
   type PersonDetail,
   type ProfilesArtifact,
@@ -103,14 +104,23 @@ export class ArtifactDatasetRepository implements DatasetRepository {
   }
 
   loadPersonDetail(id: string): Promise<PersonDetail> {
+    if (!ID_PATTERNS.person.test(id)) {
+      return Promise.reject(new Error(`ID de persona inválido: "${id}"`));
+    }
     return this.loadDetail<PersonDetail>(ARTIFACT_FILES.personDetail(id));
   }
 
   loadOrganizationDetail(id: string): Promise<OrganizationDetail> {
+    if (!ID_PATTERNS.organization.test(id)) {
+      return Promise.reject(new Error(`ID de organización inválido: "${id}"`));
+    }
     return this.loadDetail<OrganizationDetail>(ARTIFACT_FILES.organizationDetail(id));
   }
 
   loadCaseDetail(id: string): Promise<CaseDetail> {
+    if (!ID_PATTERNS.case.test(id)) {
+      return Promise.reject(new Error(`ID de caso inválido: "${id}"`));
+    }
     return this.loadDetail<CaseDetail>(ARTIFACT_FILES.caseDetail(id));
   }
 
