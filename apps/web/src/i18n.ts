@@ -114,11 +114,11 @@ export const messages = {
       },
       closing: {
         eyebrow: "Empieza a investigar",
-        title: "El grafo está en preparación. La metodología ya está abierta.",
+        title: "El poder se entiende mejor cuando se conecta.",
         description:
-          "El explorador de personas, organizaciones, casos y fuentes se incorporará en la siguiente ola de desarrollo. Mientras tanto, puedes revisar cómo separamos conducta, entorno y evidencia.",
-        primaryCta: "Ir al explorador",
-        secondaryCta: "Cómo leemos los datos",
+          "Explora el grafo de personas, organizaciones y vínculos documentados; abre cada ficha para ver los dos ejes, los casos y las fuentes que sostienen cada dato. Sin login, sin rastreo y también sin conexión.",
+        primaryCta: "Abrir el explorador",
+        secondaryCta: "Entender la metodología",
       },
     },
     explorer: {
