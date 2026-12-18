@@ -1,0 +1,14 @@
+# Propietario por defecto: cualquier cambio requiere revisión del maintainer.
+* @igormclven
+
+# Datos: el dataset público real (vacío en el MVP) y el fixture sintético.
+/data/ @igormclven
+/fixtures/demo/ @igormclven
+
+# Contratos, scoring y documentación de gobernanza.
+/packages/schema/ @igormclven
+/packages/scoring/ @igormclven
+/docs/ @igormclven
+
+# Configuración de CI, seguridad y hardening del repositorio.
+/.github/ @igormclven
