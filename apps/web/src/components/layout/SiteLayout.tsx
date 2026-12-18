@@ -6,7 +6,7 @@ import { SkipLink } from "./SkipLink";
 
 export function SiteLayout() {
   return (
-    <div className="flex min-h-dvh flex-col">
+    <div className="flex min-h-dvh flex-col bg-paper text-ink">
       <SkipLink />
       <DemoBanner />
       <SiteHeader />

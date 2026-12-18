@@ -58,13 +58,17 @@ export const messages = {
         primaryCta: "Explorar el grafo",
         secondaryCta: "Leer la metodología",
         figureLabel: "Esquema del grafo",
+        figurePlate: "Lámina 01 · Lenguaje del grafo",
         figureCaption:
-          "Personas, organizaciones, casos y fuentes conectados por evidencia documentada.",
+          "Personas y organizaciones conectadas por vínculos documentados. Los casos, las fuentes y los dos ejes de análisis viven en cada ficha.",
+        motifLabel: "Ficha",
         legend: {
           person: "Persona",
           organization: "Organización",
-          case: "Caso",
-          source: "Fuente",
+          linkActive: "Vínculo activo",
+          linkEnded: "Vínculo finalizado o disputado",
+          familiesLabel: "Familias de vínculo",
+          note: "El color indica la familia del vínculo; la línea discontinua, un vínculo finalizado o disputado.",
         },
       },
       axes: {

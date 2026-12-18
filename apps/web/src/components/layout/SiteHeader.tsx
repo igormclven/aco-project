@@ -16,15 +16,17 @@ const navItems = [
 
 function desktopLinkClass({ isActive }: { isActive: boolean }): string {
   return cn(
-    "relative inline-flex items-center rounded-sm px-1 py-2 text-sm font-medium transition-colors",
-    "after:absolute after:inset-x-0 after:-bottom-0.5 after:h-0.5 after:origin-left after:bg-accent after:transition-transform after:duration-200",
-    isActive ? "text-ink after:scale-x-100" : "text-ink-muted after:scale-x-0 hover:text-ink",
+    "relative inline-flex items-center rounded-sm px-0.5 py-2 text-sm font-medium transition-colors duration-150",
+    "after:absolute after:inset-x-0 after:-bottom-0.5 after:h-[1.5px] after:origin-center after:rounded-full after:bg-accent after:transition-transform after:duration-200",
+    isActive
+      ? "text-ink after:scale-x-100"
+      : "text-ink-muted after:scale-x-0 hover:text-ink hover:after:scale-x-100 hover:after:bg-rule-strong",
   );
 }
 
 function mobileLinkClass({ isActive }: { isActive: boolean }): string {
   return cn(
-    "flex items-center justify-between rounded-md px-3 py-3 text-base font-medium transition-colors",
+    "flex items-center justify-between rounded-md px-3 py-2.5 text-sm font-medium transition-colors",
     isActive ? "bg-accent-soft text-accent-strong" : "text-ink hover:bg-paper-sunk",
   );
 }
@@ -88,7 +90,17 @@ export function SiteHeader() {
                         className={mobileLinkClass}
                         onClick={() => setMenuOpen(false)}
                       >
-                        {item.label}
+                        {({ isActive }) => (
+                          <>
+                            <span>{item.label}</span>
+                            {isActive ? (
+                              <span
+                                aria-hidden="true"
+                                className="size-1.5 shrink-0 rounded-full bg-accent"
+                              />
+                            ) : null}
+                          </>
+                        )}
                       </NavLink>
                     </li>
                   ))}
@@ -100,7 +112,7 @@ export function SiteHeader() {
           <button
             ref={menuButtonRef}
             type="button"
-            className="inline-flex size-11 items-center justify-center rounded-md border border-rule-strong bg-paper-raised text-ink transition-colors hover:bg-paper-sunk md:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-md border border-rule-strong bg-paper-raised text-ink transition duration-150 ease-out hover:border-ink-faint hover:bg-paper-sunk aria-expanded:border-accent/30 aria-expanded:bg-accent-soft aria-expanded:text-accent-strong md:hidden"
             aria-expanded={menuOpen}
             aria-controls={menuId}
             aria-label={menuOpen ? copy.nav.closeMenu : copy.nav.openMenu}
