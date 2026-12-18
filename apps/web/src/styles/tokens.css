@@ -1,0 +1,66 @@
+/* Tokens de diseño de ACO. Ver docs/design-system.md antes de añadir valores nuevos. */
+@theme {
+  /* Tipografía */
+  --font-display: "Newsreader Variable", "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans:
+    "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --text-display: clamp(2.5rem, 6.2vw, 4.75rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.025em;
+  --text-title: clamp(2rem, 4vw, 3.25rem);
+  --text-title--line-height: 1.08;
+  --text-title--letter-spacing: -0.02em;
+  --text-subtitle: clamp(1.75rem, 3vw, 2.5rem);
+  --text-subtitle--line-height: 1.12;
+  --text-subtitle--letter-spacing: -0.015em;
+  --text-heading: 1.5rem;
+  --text-heading--line-height: 1.25;
+  --text-eyebrow: 0.75rem;
+  --text-eyebrow--line-height: 1.4;
+  --text-eyebrow--letter-spacing: 0.14em;
+
+  --tracking-label: 0.12em;
+
+  /* Colores editoriales: papel cálido, tinta y acentos medidos */
+  --color-paper: #f6f2e8;
+  --color-paper-raised: #fffdf8;
+  --color-paper-sunk: #ece7da;
+  --color-ink: #1b1916;
+  --color-ink-muted: #57514a;
+  --color-ink-faint: #6f685d;
+  --color-rule: #d8d0bf;
+  --color-rule-strong: #8f8571;
+
+  --color-accent: #1e4e47;
+  --color-accent-strong: #143b36;
+  --color-accent-soft: #e1ece7;
+  --color-accent-contrast: #fffdf8;
+
+  --color-highlight: #8a5a12;
+  --color-highlight-strong: #6c450b;
+  --color-highlight-soft: #f6e9d2;
+
+  --color-danger: #8a352a;
+  --color-danger-strong: #6f281f;
+  --color-danger-soft: #f7e5e0;
+
+  --color-ok: #2f5f3a;
+  --color-ok-strong: #244c2e;
+  --color-ok-soft: #e4efe4;
+
+  --color-focus: #0b5c8a;
+
+  /* Espaciado y ritmo editorial (base 4px) */
+  --spacing: 0.25rem;
+  --spacing-gutter: 1.5rem;
+  --spacing-section: clamp(3.5rem, 7vw, 6rem);
+
+  /* Radios y sombras */
+  --radius-card: 0.75rem;
+  --radius-panel: 1rem;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 1px 2px rgb(27 25 22 / 0.04), 0 14px 32px -24px rgb(27 25 22 / 0.28);
+  --shadow-panel: 0 8px 24px -16px rgb(27 25 22 / 0.2);
+}
