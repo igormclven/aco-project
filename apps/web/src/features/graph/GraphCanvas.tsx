@@ -254,6 +254,8 @@ export function GraphCanvas({
 }: GraphCanvasProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const haloRef = useRef<HTMLDivElement>(null);
+  const selectedLabelRef = useRef<HTMLDivElement>(null);
+  const leaderRef = useRef<HTMLDivElement>(null);
   const rendererRef = useRef<RendererHandle | null>(null);
   const descriptionId = useId();
 
@@ -266,6 +268,13 @@ export function GraphCanvas({
 
   const graphologyGraph = useMemo(() => buildGraphologyGraph(graph, profiles), [graph, profiles]);
   const bounds = useMemo(() => computeGraphBounds(graphologyGraph), [graphologyGraph]);
+  const nodePositions = useMemo(() => {
+    const map = new Map<string, { x: number; y: number }>();
+    graphologyGraph.forEachNode((id, attrs) => {
+      map.set(id, { x: attrs.x, y: attrs.y });
+    });
+    return map;
+  }, [graphologyGraph]);
   const maxDegree = useMemo(() => {
     let max = 0;
     graphologyGraph.forEachNode((_node, attrs) => {
@@ -289,6 +298,7 @@ export function GraphCanvas({
         reserveRightPx,
         maxDegree,
         cameraFocused: focusedNodeId !== null && focusedNodeId === selectedNodeId,
+        positions: nodePositions,
       }),
     [
       visibleNodes,
@@ -301,8 +311,17 @@ export function GraphCanvas({
       reserveRightPx,
       maxDegree,
       focusedNodeId,
+      nodePositions,
     ],
   );
+
+  const selectedLabelText =
+    viewState.selectedId !== null && graphologyGraph.hasNode(viewState.selectedId)
+      ? truncateLabel(
+          graphologyGraph.getNodeAttributes(viewState.selectedId).label,
+          LABEL_MAX_LENGTH.selected,
+        )
+      : null;
 
   const viewRef = useRef<GraphViewState>(viewState);
   viewRef.current = viewState;
@@ -374,33 +393,35 @@ export function GraphCanvas({
           const baseShape = attrs.shape;
           const baseColor = attrs.color;
           const baseSize = attrs.size * view.nodeScale;
+          const labelPosition = view.labelPlacements.get(node) ?? "right";
+          const restingFontSize = view.compactLabels
+            ? LABEL_FONT_SIZE.restingCompact
+            : LABEL_FONT_SIZE.resting;
+          const restingMaxLength = view.compactLabels
+            ? LABEL_MAX_LENGTH.restingCompact
+            : LABEL_MAX_LENGTH.resting;
+          const neighborFontSize = view.compactLabels
+            ? LABEL_FONT_SIZE.neighborCompact
+            : LABEL_FONT_SIZE.neighbor;
+          const neighborMaxLength = view.compactLabels
+            ? LABEL_MAX_LENGTH.neighborCompact
+            : LABEL_MAX_LENGTH.neighbor;
           const hovered = state.isHovered;
 
           if (view.selectedId !== null) {
             if (node === view.selectedId) {
+              // La ficha del nodo seleccionado se dibuja en overlay DOM para
+              // poder separarla de sus vecinos sin tapar nodos cercanos.
               return {
                 shape: baseShape,
                 color: baseColor,
                 size: baseSize * 1.32,
                 opacity: 1,
                 visibility: "visible",
-                labelVisibility: "visible",
-                label: truncateLabel(attrs.label, LABEL_MAX_LENGTH.selected),
-                labelFont: LABEL_FONT_STRONG,
-                labelColor: GRAPH_CANVAS_COLORS.ink,
-                labelSize: LABEL_FONT_SIZE.selected,
+                labelVisibility: "hidden",
                 zIndex: 30,
                 depth: "topNodes",
                 labelDepth: "topNodes",
-                backdropVisibility: "visible",
-                backdropColor: GRAPH_CANVAS_COLORS.labelBackdrop,
-                backdropBorderColor: GRAPH_CANVAS_COLORS.accent,
-                backdropBorderWidth: 1,
-                backdropShadowColor: GRAPH_CANVAS_COLORS.labelShadow,
-                backdropShadowBlur: 8,
-                backdropPadding: 4,
-                backdropCornerRadius: 4,
-                backdropArea: "label",
               };
             }
             if (view.neighborIds.has(node)) {
@@ -412,12 +433,13 @@ export function GraphCanvas({
                 opacity: 1,
                 visibility: "visible",
                 labelVisibility: showLabel ? "visible" : "hidden",
+                labelPosition,
                 label: hovered
                   ? truncateLabel(attrs.label, LABEL_MAX_LENGTH.selected)
-                  : truncateLabel(attrs.label, LABEL_MAX_LENGTH.neighbor),
+                  : truncateLabel(attrs.label, neighborMaxLength),
                 labelFont: hovered ? LABEL_FONT_STRONG : LABEL_FONT,
                 labelColor: GRAPH_CANVAS_COLORS.ink,
-                labelSize: hovered ? 12.5 : LABEL_FONT_SIZE.neighbor,
+                labelSize: hovered ? 12.5 : neighborFontSize,
                 zIndex: hovered ? 26 : 10,
                 ...(hovered ? { depth: "topNodes" as const, labelDepth: "topNodes" as const } : {}),
                 ...(showLabel
@@ -444,6 +466,7 @@ export function GraphCanvas({
               opacity: hovered ? 0.94 : 0.24,
               visibility: "visible",
               labelVisibility: hovered ? "visible" : "hidden",
+              labelPosition,
               label: hovered ? attrs.label : undefined,
               labelFont: hovered ? LABEL_FONT_STRONG : LABEL_FONT,
               labelColor: GRAPH_CANVAS_COLORS.ink,
@@ -474,6 +497,7 @@ export function GraphCanvas({
               opacity: 1,
               visibility: "visible",
               labelVisibility: "visible",
+              labelPosition,
               label: attrs.label,
               labelFont: LABEL_FONT_STRONG,
               labelColor: GRAPH_CANVAS_COLORS.ink,
@@ -497,13 +521,15 @@ export function GraphCanvas({
             return {
               shape: baseShape,
               color: baseColor,
+              size: baseSize,
               opacity: 1,
               visibility: "visible",
               labelVisibility: "visible",
-              label: truncateLabel(attrs.label, LABEL_MAX_LENGTH.resting),
+              labelPosition,
+              label: truncateLabel(attrs.label, restingMaxLength),
               labelFont: LABEL_FONT,
               labelColor: GRAPH_CANVAS_COLORS.ink,
-              labelSize: LABEL_FONT_SIZE.resting,
+              labelSize: restingFontSize,
               zIndex: 5,
               backdropVisibility: "visible",
               backdropColor: GRAPH_CANVAS_COLORS.labelBackdrop,
@@ -520,6 +546,7 @@ export function GraphCanvas({
           return {
             shape: baseShape,
             color: baseColor,
+            size: baseSize,
             opacity: 1,
             visibility: "visible",
             labelVisibility: "hidden",
@@ -655,13 +682,21 @@ export function GraphCanvas({
         setFailure("error");
       });
 
-      // Halo de selección: overlay DOM fino alrededor del nodo seleccionado.
-      const updateHalo = () => {
+      // Overlay DOM de selección: halo fino, ficha del nodo y línea guía.
+      const updateOverlay = () => {
         const halo = haloRef.current;
+        const labelEl = selectedLabelRef.current;
+        const leaderEl = leaderRef.current;
         if (!halo) return;
-        const selectedId = viewRef.current.selectedId;
-        if (selectedId === null || !graphologyGraph.hasNode(selectedId)) {
+        const hideOverlays = () => {
           halo.style.opacity = "0";
+          if (labelEl) labelEl.style.opacity = "0";
+          if (leaderEl) leaderEl.style.opacity = "0";
+        };
+        const view = viewRef.current;
+        const selectedId = view.selectedId;
+        if (selectedId === null || !graphologyGraph.hasNode(selectedId)) {
+          hideOverlays();
           return;
         }
         const attrs = graphologyGraph.getNodeAttributes(selectedId);
@@ -684,9 +719,68 @@ export function GraphCanvas({
         halo.style.borderRadius = attrs.kind === "person" ? "9999px" : "22%";
         halo.style.borderColor = attrs.color;
         halo.style.opacity = "1";
+
+        const labelLayout = view.selectedLabel;
+        if (!labelEl || !leaderEl || labelLayout === null) {
+          if (labelEl) labelEl.style.opacity = "0";
+          if (leaderEl) leaderEl.style.opacity = "0";
+          return;
+        }
+        const width = labelEl.offsetWidth;
+        const height = labelEl.offsetHeight;
+        if (width <= 0 || height <= 0) {
+          labelEl.style.opacity = "0";
+          leaderEl.style.opacity = "0";
+          return;
+        }
+        let left = point.x - width / 2;
+        let top = point.y - height / 2;
+        let anchorX = point.x;
+        let anchorY = point.y;
+        switch (labelLayout.side) {
+          case "right":
+            left = point.x + radius + labelLayout.gap;
+            top = point.y - height / 2;
+            anchorX = left;
+            break;
+          case "left":
+            left = point.x - radius - labelLayout.gap - width;
+            top = point.y - height / 2;
+            anchorX = left + width;
+            break;
+          case "above":
+            left = point.x - width / 2;
+            top = point.y - radius - labelLayout.gap - height;
+            anchorY = top + height;
+            break;
+          case "below":
+            left = point.x - width / 2;
+            top = point.y + radius + labelLayout.gap;
+            anchorY = top;
+            break;
+        }
+        labelEl.style.transform = `translate(${left.toFixed(2)}px, ${top.toFixed(2)}px)`;
+        labelEl.style.opacity = "1";
+
+        const dx = anchorX - point.x;
+        const dy = anchorY - point.y;
+        const distance = Math.hypot(dx, dy);
+        const startDistance = radius + 5;
+        if (distance > startDistance + 14) {
+          const scale = startDistance / distance;
+          const sx = point.x + dx * scale;
+          const sy = point.y + dy * scale;
+          const length = distance - startDistance;
+          const angle = Math.atan2(dy, dx);
+          leaderEl.style.width = `${length.toFixed(2)}px`;
+          leaderEl.style.transform = `translate(${sx.toFixed(2)}px, ${sy.toFixed(2)}px) rotate(${angle.toFixed(4)}rad)`;
+          leaderEl.style.opacity = "1";
+        } else {
+          leaderEl.style.opacity = "0";
+        }
       };
-      activeRenderer.on("afterRender", updateHalo);
-      updateHalo();
+      activeRenderer.on("afterRender", updateOverlay);
+      updateOverlay();
 
       const syncDimensions = () => {
         const dimensions = activeRenderer.getDimensions();
@@ -799,11 +893,25 @@ export function GraphCanvas({
         northLabel={explorerCopy.graph.canvasNorth}
       />
       <div
+        ref={leaderRef}
+        aria-hidden="true"
+        data-selected-leader
+        className="pointer-events-none absolute left-0 top-0 z-[3] h-px origin-left bg-accent/60 opacity-0 transition-opacity duration-150 motion-reduce:transition-none"
+      />
+      <div
         ref={haloRef}
         aria-hidden="true"
         data-graph-halo
         className="pointer-events-none absolute left-0 top-0 z-[3] border-[1.5px] border-transparent opacity-0 transition-opacity duration-150 motion-reduce:transition-none"
       />
+      <div
+        ref={selectedLabelRef}
+        aria-hidden="true"
+        data-selected-label
+        className="pointer-events-none absolute left-0 top-0 z-[4] max-w-[13rem] truncate rounded-[4px] border border-accent bg-paper-raised px-2 py-1 text-[13px] font-semibold leading-[1.25] text-ink opacity-0 shadow-card"
+      >
+        {selectedLabelText}
+      </div>
       <div
         ref={containerRef}
         aria-hidden="true"

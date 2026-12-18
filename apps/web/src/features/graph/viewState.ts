@@ -5,6 +5,10 @@ import { getNodeSize } from "./palette";
 export const FOCUS_NODE_RATIO = 0.42;
 /** Padding de escena usado por Sigma para encuadrar el grafo. */
 export const STAGE_PADDING = 44;
+/** Escala de nodos en la vista general sin selección (evita la masa de círculos). */
+export const OVERVIEW_NODE_SCALE = 0.72;
+/** Escala compacta en lienzos estrechos (móvil). */
+export const COMPACT_NODE_SCALE = 0.82;
 
 export const LABEL_LIMITS = {
   resting: 3,
@@ -15,15 +19,43 @@ export const LABEL_LIMITS = {
 
 export const LABEL_FONT_SIZE = {
   resting: 11.5,
+  restingCompact: 11,
   neighbor: 11.5,
+  neighborCompact: 11,
   selected: 13,
 } as const;
 
 export const LABEL_MAX_LENGTH = {
   resting: 24,
+  restingCompact: 18,
   neighbor: 22,
+  neighborCompact: 20,
   selected: 24,
 } as const;
+
+/** Margen de las etiquetas Sigma (coincide con primitives.nodes.label.margin). */
+export const LABEL_MARGIN = 14;
+/** Margen seguro respecto al borde del canvas (el marco editorial está a 16 px). */
+export const FRAME_SAFE_MARGIN = 24;
+/** Separación mínima entre fichas de etiqueta. */
+export const LABEL_COLLISION_PADDING = 10;
+/** Separación mínima entre una ficha y cualquier círculo de nodo ajeno. */
+export const NODE_COLLISION_PADDING = 4;
+/** Factor conservador de ancho de texto (Inter) para las cajas de colisión Sigma. */
+const LABEL_CHAR_WIDTH_FACTOR = 0.62;
+/** Factor de ancho para la ficha DOM del nodo seleccionado. */
+const DOM_LABEL_CHAR_WIDTH_FACTOR = 0.58;
+const DOM_LABEL_PADDING_X = 8;
+const DOM_LABEL_PADDING_Y = 4;
+const DOM_LABEL_BORDER = 1;
+/** Distancias (px) desde el borde del nodo seleccionado hasta su ficha DOM. */
+export const SELECTED_LABEL_GAPS = [
+  14, 26, 38, 50, 62, 74, 86, 98, 110, 122, 134, 146, 158, 170, 182, 194, 206, 218,
+] as const;
+
+export type LabelPlacement = "right" | "left" | "above" | "below";
+
+export const LABEL_PLACEMENT_ORDER: readonly LabelPlacement[] = ["right", "left", "above", "below"];
 
 export interface ViewportSize {
   width: number;
@@ -37,6 +69,27 @@ export interface GraphBounds {
   maxY: number;
 }
 
+export interface LabelRect {
+  left: number;
+  right: number;
+  top: number;
+  bottom: number;
+}
+
+export interface SelectedLabelLayout {
+  side: LabelPlacement;
+  gap: number;
+}
+
+export interface LabelLayout {
+  ids: Set<string>;
+  placements: Map<string, LabelPlacement>;
+  /** Solo en selección: lado y distancia de la ficha DOM del nodo seleccionado. */
+  selectedLabel?: SelectedLabelLayout;
+  /** Caja estimada de la ficha DOM del seleccionado (para tests y depuración). */
+  selectedLabelRect?: LabelRect;
+}
+
 export interface GraphViewState {
   visibleNodeIds: ReadonlySet<string>;
   visibleEdgeIds: ReadonlySet<string>;
@@ -44,10 +97,15 @@ export interface GraphViewState {
   neighborIds: ReadonlySet<string>;
   incidentEdgeIds: ReadonlySet<string>;
   labelNodeIds: ReadonlySet<string>;
+  labelPlacements: ReadonlyMap<string, LabelPlacement>;
+  selectedLabel: SelectedLabelLayout | null;
   focusMode: boolean;
-  /** Escala de tamaño de nodo (algo menor en lienzos compactos). */
+  compactLabels: boolean;
+  /** Escala de tamaño de nodo aplicada en el reducer (incluye overview/compacto). */
   nodeScale: number;
 }
+
+export type NodePositionMap = ReadonlyMap<string, { x: number; y: number }>;
 
 export interface LabelLayoutOptions {
   visibleNodes: readonly GraphNode[];
@@ -63,13 +121,42 @@ export interface LabelLayoutOptions {
   maxDegree: number;
   /** La cámara está enfocada en el nodo seleccionado (deep link, búsqueda o foco). */
   cameraFocused?: boolean;
+  /** Posiciones reales de graphology (incluye aislados recolocados en el anillo). */
+  positions?: NodePositionMap;
 }
 
-export interface LabelRect {
-  left: number;
-  right: number;
-  top: number;
-  bottom: number;
+interface NodeObstacle {
+  id: string;
+  x: number;
+  y: number;
+  radius: number;
+}
+
+interface LabelRectOptions {
+  fontSize: number;
+  maxLength: number;
+  maxDegree: number;
+  placement?: LabelPlacement;
+  padding?: number;
+  nodeScale?: number;
+  cameraRatio?: number;
+  /** Multiplicador del tamaño del propio nodo (p. ej. 1.32 si está seleccionado). */
+  sizeFactor?: number;
+}
+
+type PositionedNode = Pick<GraphNode, "id" | "x" | "y">;
+
+function sortCandidates(nodes: readonly GraphNode[]): GraphNode[] {
+  return [...nodes].sort((a, b) => {
+    if (b.degree !== a.degree) return b.degree - a.degree;
+    return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
+  });
+}
+
+/** Escala base de los nodos según el ancho del lienzo y si hay selección activa. */
+export function getNodeScale(compactLabels: boolean, hasSelection: boolean): number {
+  const compact = compactLabels ? COMPACT_NODE_SCALE : 1;
+  return compact * (hasSelection ? 1 : OVERVIEW_NODE_SCALE);
 }
 
 export function truncateLabel(label: string, maxLength: number = LABEL_MAX_LENGTH.resting): string {
@@ -94,6 +181,31 @@ export function normalizeNodeCoordinates(
   };
 }
 
+/**
+ * Píxeles CSS por unidad framed con la cámara de Sigma: replica
+ * `matrixFromCamera` + `getCorrectionRatio` (el factor de corrección depende
+ * del aspecto del grafo y del viewport, p. ej. ~1.046 en el explorador).
+ */
+export function getFramedGraphScale(
+  bounds: GraphBounds,
+  viewport: ViewportSize,
+  cameraRatio = 1,
+): number {
+  const span = Math.max(1, Math.min(viewport.width, viewport.height) - 2 * STAGE_PADDING);
+  const viewportRatio = viewport.height / viewport.width;
+  const graphWidth = Math.max(bounds.maxX - bounds.minX, 1e-6);
+  const graphHeight = Math.max(bounds.maxY - bounds.minY, 1e-6);
+  const graphRatio = graphHeight / graphWidth;
+  let correction = 1;
+  if (!((viewportRatio < 1 && graphRatio > 1) || (viewportRatio > 1 && graphRatio < 1))) {
+    correction = Math.min(
+      Math.max(graphRatio, 1 / graphRatio),
+      Math.max(1 / viewportRatio, viewportRatio),
+    );
+  }
+  return (span * correction) / Math.max(0.01, cameraRatio);
+}
+
 /** Proyecta un nodo al viewport con la cámara inicial (ratio 1, centrada). */
 export function projectNodeToViewport(
   node: Pick<GraphNode, "x" | "y">,
@@ -102,45 +214,151 @@ export function projectNodeToViewport(
   cameraRatio = 1,
 ): { x: number; y: number } {
   const framed = normalizeNodeCoordinates(node.x, node.y, bounds);
-  const span = Math.max(1, Math.min(viewport.width, viewport.height) - 2 * STAGE_PADDING);
+  const scale = getFramedGraphScale(bounds, viewport, cameraRatio);
   return {
-    x: viewport.width / 2 + ((framed.x - 0.5) * span) / cameraRatio,
-    y: viewport.height / 2 - ((framed.y - 0.5) * span) / cameraRatio,
+    x: viewport.width / 2 + (framed.x - 0.5) * scale,
+    y: viewport.height / 2 - (framed.y - 0.5) * scale,
   };
 }
 
 /**
- * Radio aproximado del nodo en pantalla (px CSS) para la cámara inicial.
- * Sigma dibuja el radio como `2 * size / sqrt(cameraRatio)` con
- * `itemSizesReference: "screen"`.
+ * Radio aproximado del nodo en pantalla (px CSS). Con
+ * `itemSizesReference: "screen"` Sigma dibuja `displaySize / sqrt(cameraRatio)`.
  */
-export function estimateNodeRadiusPx(size: number, cameraRatio = 1): number {
-  return (2 * size) / Math.sqrt(cameraRatio);
+export function estimateNodeRadiusPx(
+  degree: number,
+  maxDegree: number,
+  options: { nodeScale?: number; cameraRatio?: number; sizeFactor?: number } = {},
+): number {
+  const displaySize =
+    getNodeSize(degree, maxDegree) * (options.nodeScale ?? 1) * (options.sizeFactor ?? 1);
+  return displaySize / Math.sqrt(Math.max(0.01, options.cameraRatio ?? 1));
 }
 
 function estimateLabelTextWidth(label: string, fontSize: number): number {
-  return Math.min(label.length * fontSize * 0.6, 280);
+  return Math.min(label.length * fontSize * LABEL_CHAR_WIDTH_FACTOR, 300);
 }
 
-/** Caja aproximada de la etiqueta-ficha (colocada a la derecha del nodo). */
+/**
+ * Caja estimada (conservadora) de la etiqueta-ficha Sigma para una posición
+ * del nodo y un lado de colocación (`right`/`left`/`above`/`below`).
+ * Reproduce la geometría de Sigma: el texto empieza a `radio + margen` y el
+ * fondo añade `padding` alrededor de la línea de texto.
+ */
 export function estimateLabelRect(
   node: Pick<GraphNode, "label" | "degree">,
   position: { x: number; y: number },
-  options: { fontSize: number; maxLength: number; maxDegree: number; cameraRatio?: number },
+  options: LabelRectOptions,
 ): LabelRect {
-  const text = truncateLabel(node.label, options.maxLength);
+  const placement = options.placement ?? "right";
   const fontSize = options.fontSize;
+  const text = truncateLabel(node.label, options.maxLength);
   const textWidth = estimateLabelTextWidth(text, fontSize);
-  const height = fontSize * 1.3 + 10;
-  const radius = estimateNodeRadiusPx(
-    getNodeSize(node.degree, options.maxDegree),
-    options.cameraRatio ?? 1,
-  );
-  const left = position.x + radius + 6;
-  const right = left + textWidth + 14;
-  const top = position.y - height / 2;
-  const bottom = position.y + height / 2;
-  return { left, right, top, bottom };
+  const padding = options.padding ?? 3;
+  const nodeRadius = estimateNodeRadiusPx(node.degree, options.maxDegree, {
+    nodeScale: options.nodeScale,
+    cameraRatio: options.cameraRatio,
+    sizeFactor: options.sizeFactor,
+  });
+  const start = nodeRadius + LABEL_MARGIN;
+  const halfWidth = textWidth / 2 + padding;
+  const halfHeight = (fontSize * 1.25) / 2 + padding;
+  const glyphHalf = fontSize * 0.42;
+
+  let centerX = position.x;
+  let centerY = position.y;
+  switch (placement) {
+    case "right":
+      centerX = position.x + start + halfWidth;
+      break;
+    case "left":
+      centerX = position.x - start - halfWidth;
+      break;
+    case "above":
+      centerY = position.y - start - glyphHalf;
+      break;
+    case "below":
+      centerY = position.y + start + glyphHalf;
+      break;
+  }
+
+  // Margen extra para borde, redondeo y sombra.
+  const safety = 2;
+  return {
+    left: centerX - halfWidth - safety,
+    right: centerX + halfWidth + safety,
+    top: centerY - halfHeight - safety,
+    bottom: centerY + halfHeight + safety,
+  };
+}
+
+/** Tamaño estimado (conservador) de la ficha DOM del nodo seleccionado. */
+export function estimateSelectedLabelSize(
+  label: string,
+  options: { fontSize: number; maxLength: number },
+): { width: number; height: number } {
+  const text = truncateLabel(label, options.maxLength);
+  const textWidth = text.length * options.fontSize * DOM_LABEL_CHAR_WIDTH_FACTOR;
+  return {
+    width: textWidth + 2 * DOM_LABEL_PADDING_X + 2 * DOM_LABEL_BORDER + 2,
+    height: options.fontSize * 1.25 + 2 * DOM_LABEL_PADDING_Y + 2 * DOM_LABEL_BORDER + 2,
+  };
+}
+
+/**
+ * Caja de la ficha DOM del seleccionado: `gap` es la distancia desde el borde
+ * del nodo (incluido su halo visual) hasta la caja.
+ */
+export function estimateSelectedLabelRect(
+  node: Pick<GraphNode, "label" | "degree">,
+  position: { x: number; y: number },
+  options: {
+    fontSize: number;
+    maxLength: number;
+    maxDegree: number;
+    nodeScale: number;
+    cameraRatio: number;
+    sizeFactor: number;
+    side: LabelPlacement;
+    gap: number;
+  },
+): LabelRect {
+  const { width, height } = estimateSelectedLabelSize(node.label, options);
+  const nodeRadius = estimateNodeRadiusPx(node.degree, options.maxDegree, {
+    nodeScale: options.nodeScale,
+    cameraRatio: options.cameraRatio,
+    sizeFactor: options.sizeFactor,
+  });
+  let left = position.x - width / 2;
+  let top = position.y - height / 2;
+  switch (options.side) {
+    case "right":
+      left = position.x + nodeRadius + options.gap;
+      top = position.y - height / 2;
+      break;
+    case "left":
+      left = position.x - nodeRadius - options.gap - width;
+      top = position.y - height / 2;
+      break;
+    case "above":
+      left = position.x - width / 2;
+      top = position.y - nodeRadius - options.gap - height;
+      break;
+    case "below":
+      left = position.x - width / 2;
+      top = position.y + nodeRadius + options.gap;
+      break;
+  }
+  return { left, top, right: left + width, bottom: top + height };
+}
+
+/** Límite derecho seguro para etiquetas cuando el panel flotante está abierto. */
+export function getPanelSafeRight(viewport: ViewportSize, reserveRightPx: number): number {
+  const frameRight = viewport.width - FRAME_SAFE_MARGIN;
+  if (reserveRightPx <= 0) return frameRight;
+  // La cámara reserva 420 px, pero el panel (22rem + margen) ocupa ~364 px.
+  const panelLeft = viewport.width - reserveRightPx + 56;
+  return Math.min(frameRight, panelLeft - 8);
 }
 
 export function rectsOverlap(a: LabelRect, b: LabelRect, padding = 0): boolean {
@@ -152,32 +370,89 @@ export function rectsOverlap(a: LabelRect, b: LabelRect, padding = 0): boolean {
   );
 }
 
-function rectInsideViewport(
-  rect: LabelRect,
-  viewport: ViewportSize,
-  margin = 8,
-  maxRight?: number,
-): boolean {
-  const rightLimit = maxRight === undefined ? viewport.width - margin : maxRight;
+function circleHitsRect(obstacle: NodeObstacle, rect: LabelRect, padding = 0): boolean {
+  const radius = obstacle.radius + padding;
+  if (
+    obstacle.x + radius <= rect.left ||
+    obstacle.x - radius >= rect.right ||
+    obstacle.y + radius <= rect.top ||
+    obstacle.y - radius >= rect.bottom
+  ) {
+    return false;
+  }
+  const nearestX = Math.max(rect.left, Math.min(obstacle.x, rect.right));
+  const nearestY = Math.max(rect.top, Math.min(obstacle.y, rect.bottom));
+  const dx = obstacle.x - nearestX;
+  const dy = obstacle.y - nearestY;
+  return dx * dx + dy * dy < radius * radius;
+}
+
+function rectInsideFrame(rect: LabelRect, viewport: ViewportSize, maxRight?: number): boolean {
+  const rightLimit = Math.min(viewport.width - FRAME_SAFE_MARGIN, maxRight ?? Infinity);
   return (
-    rect.left >= margin &&
+    rect.left >= FRAME_SAFE_MARGIN &&
+    rect.top >= FRAME_SAFE_MARGIN &&
     rect.right <= rightLimit &&
-    rect.top >= margin &&
-    rect.bottom <= viewport.height - margin
+    rect.bottom <= viewport.height - FRAME_SAFE_MARGIN
   );
 }
 
-function sortCandidates(nodes: readonly GraphNode[]): GraphNode[] {
-  return [...nodes].sort((a, b) => {
-    if (b.degree !== a.degree) return b.degree - a.degree;
-    return a.id < b.id ? -1 : a.id > b.id ? 1 : 0;
-  });
+/** Zonas de los rótulos de esquina del lienzo (solo visibles desde `sm`). */
+function captionObstacles(viewport: ViewportSize): LabelRect[] {
+  if (viewport.width < 640) return [];
+  return [
+    { left: 16, top: 16, right: 200, bottom: 42 },
+    {
+      left: viewport.width - 100,
+      top: viewport.height - 44,
+      right: viewport.width - 16,
+      bottom: viewport.height - 16,
+    },
+  ];
+}
+
+function rectHitsCaption(rect: LabelRect, viewport: ViewportSize): boolean {
+  return captionObstacles(viewport).some((caption) => rectsOverlap(rect, caption, 2));
+}
+
+function buildNodeObstacles(
+  nodes: readonly GraphNode[],
+  project: (node: PositionedNode) => { x: number; y: number },
+  options: {
+    maxDegree: number;
+    nodeScale: number;
+    cameraRatio: number;
+    selectedId: string | null;
+  },
+): NodeObstacle[] {
+  const obstacles: NodeObstacle[] = [];
+  for (const node of nodes) {
+    const position = project(node);
+    const isSelected = node.id === options.selectedId;
+    const radius = estimateNodeRadiusPx(node.degree, options.maxDegree, {
+      nodeScale: options.nodeScale,
+      cameraRatio: options.cameraRatio,
+      sizeFactor: isSelected ? 1.32 : 1,
+    });
+    // Las organizaciones son cuadrados: su círculo envolvente es algo mayor.
+    const collisionRadius = node.kind === "organization" ? radius * 1.15 : radius;
+    obstacles.push({ id: node.id, x: position.x, y: position.y, radius: collisionRadius });
+  }
+  return obstacles;
+}
+
+function coordinatesResolver(positions: NodePositionMap | undefined) {
+  return (node: PositionedNode): { x: number; y: number } => {
+    const mapped = positions?.get(node.id);
+    return mapped ?? { x: node.x, y: node.y };
+  };
 }
 
 /**
- * Elige 2-3 etiquetas en reposo sin solaparse en la vista inicial: parte de
- * los nodos más conectados y descarta candidatos cuya ficha estimada choque
- * con otra ficha ya elegida o se salga del lienzo.
+ * Elige las etiquetas en reposo: parte de los nodos más conectados y solo
+ * acepta una ficha si cabe dentro del marco (sin invadir rótulos de esquina),
+ * no choca con otra ficha y no pisa ningún círculo de nodo. Si no caben 3,
+ * devuelve las que quepan (2 o menos).
  */
 export function pickRestingLabels(
   visibleNodes: readonly GraphNode[],
@@ -185,39 +460,67 @@ export function pickRestingLabels(
   viewport: ViewportSize,
   compactLabels: boolean,
   maxDegree: number,
-): Set<string> {
+  positions?: NodePositionMap,
+): LabelLayout {
   const limit = compactLabels ? LABEL_LIMITS.restingCompact : LABEL_LIMITS.resting;
+  const fontSize = compactLabels ? LABEL_FONT_SIZE.restingCompact : LABEL_FONT_SIZE.resting;
+  const maxLength = compactLabels ? LABEL_MAX_LENGTH.restingCompact : LABEL_MAX_LENGTH.resting;
+  const layout: LabelLayout = { ids: new Set(), placements: new Map() };
+  const nodeScale = getNodeScale(compactLabels, false);
+  const coords = coordinatesResolver(positions);
+  const project = (node: PositionedNode) =>
+    projectNodeToViewport(coords(node), bounds, viewport, 1);
+  const obstacles = buildNodeObstacles(visibleNodes, project, {
+    maxDegree,
+    nodeScale,
+    cameraRatio: 1,
+    selectedId: null,
+  });
   const pickedRects: LabelRect[] = [];
-  const result = new Set<string>();
   const candidates = sortCandidates(visibleNodes.filter((node) => node.degree > 0));
 
   for (const node of candidates) {
-    if (result.size >= limit) break;
-    const position = projectNodeToViewport(node, bounds, viewport);
-    const rect = estimateLabelRect(node, position, {
-      fontSize: LABEL_FONT_SIZE.resting,
-      maxLength: LABEL_MAX_LENGTH.resting,
-      maxDegree,
-    });
-    if (!rectInsideViewport(rect, viewport, 16)) continue;
-    if (pickedRects.some((other) => rectsOverlap(rect, other, 14))) continue;
-    pickedRects.push(rect);
-    result.add(node.id);
+    if (layout.ids.size >= limit) break;
+    const position = project(node);
+    for (const placement of LABEL_PLACEMENT_ORDER) {
+      const rect = estimateLabelRect(node, position, {
+        fontSize,
+        maxLength,
+        maxDegree,
+        nodeScale,
+        cameraRatio: 1,
+        placement,
+        padding: 3,
+      });
+      if (!rectInsideFrame(rect, viewport)) continue;
+      if (rectHitsCaption(rect, viewport)) continue;
+      if (pickedRects.some((other) => rectsOverlap(rect, other, LABEL_COLLISION_PADDING))) {
+        continue;
+      }
+      if (
+        obstacles.some(
+          (obstacle) =>
+            obstacle.id !== node.id && circleHitsRect(obstacle, rect, NODE_COLLISION_PADDING),
+        )
+      ) {
+        continue;
+      }
+      pickedRects.push(rect);
+      layout.ids.add(node.id);
+      layout.placements.set(node.id, placement);
+      break;
+    }
   }
 
-  return result;
+  return layout;
 }
 
 interface Scene {
-  project: (node: Pick<GraphNode, "x" | "y">) => { x: number; y: number };
+  project: (node: PositionedNode) => { x: number; y: number };
+  cameraRatio: number;
 }
 
-interface SceneState {
-  scene: Scene;
-  pickedRects: LabelRect[];
-}
-
-function buildSelectionScenes(
+function buildSelectionScene(
   selected: GraphNode,
   visibleNodes: readonly GraphNode[],
   bounds: GraphBounds,
@@ -225,10 +528,10 @@ function buildSelectionScenes(
   reserveRightPx: number,
   focusMode: boolean,
   cameraFocused: boolean,
-): Scene[] {
-  const spanPx = Math.max(1, Math.min(viewport.width, viewport.height) - 2 * STAGE_PADDING);
+  coords: (node: PositionedNode) => { x: number; y: number },
+): Scene {
   const freeWidth = Math.max(120, viewport.width - reserveRightPx);
-  const selectedFramed = normalizeNodeCoordinates(selected.x, selected.y, bounds);
+  const selectedFramed = normalizeNodeCoordinates(coords(selected).x, coords(selected).y, bounds);
 
   if (focusMode && visibleNodes.length > 0) {
     // La cámara de foco encuadra el ego-network completo (ver frameNodesCamera).
@@ -237,60 +540,76 @@ function buildSelectionScenes(
     let minY = Number.POSITIVE_INFINITY;
     let maxY = Number.NEGATIVE_INFINITY;
     for (const node of visibleNodes) {
-      const framed = normalizeNodeCoordinates(node.x, node.y, bounds);
+      const point = coords(node);
+      const framed = normalizeNodeCoordinates(point.x, point.y, bounds);
       if (framed.x < minX) minX = framed.x;
       if (framed.x > maxX) maxX = framed.x;
       if (framed.y < minY) minY = framed.y;
       if (framed.y > maxY) maxY = framed.y;
     }
-    if (!Number.isFinite(minX)) return [];
-    const spanX = maxX - minX;
-    const spanY = maxY - minY;
-    const ratio = Math.max(0.22, Math.max(spanX, spanY) * 1.5 + 0.12);
-    const centerX = (minX + maxX) / 2;
-    const centerY = (minY + maxY) / 2;
-    return [
-      {
+    if (Number.isFinite(minX)) {
+      const spanX = maxX - minX;
+      const spanY = maxY - minY;
+      const ratio = Math.max(0.22, Math.max(spanX, spanY) * 1.5 + 0.12);
+      const centerX = (minX + maxX) / 2;
+      const centerY = (minY + maxY) / 2;
+      const scale = getFramedGraphScale(bounds, viewport, ratio);
+      return {
+        cameraRatio: ratio,
         project: (node) => {
-          const framed = normalizeNodeCoordinates(node.x, node.y, bounds);
+          const point = coords(node);
+          const framed = normalizeNodeCoordinates(point.x, point.y, bounds);
           return {
-            x: freeWidth / 2 + ((framed.x - centerX) * spanPx) / ratio,
-            y: viewport.height / 2 - ((framed.y - centerY) * spanPx) / ratio,
+            x: freeWidth / 2 + (framed.x - centerX) * scale,
+            y: viewport.height / 2 - (framed.y - centerY) * scale,
           };
         },
-      },
-    ];
+      };
+    }
   }
 
   if (cameraFocused) {
-    // Vista inicial tras deep link / búsqueda: el nodo seleccionado queda centrado
-    // en el área libre con la cámara de enfoque (ratio FOCUS_NODE_RATIO).
-    const focusScale = spanPx / FOCUS_NODE_RATIO;
-    return [
-      {
-        project: (node) => {
-          const framed = normalizeNodeCoordinates(node.x, node.y, bounds);
-          return {
-            x: freeWidth / 2 + (framed.x - selectedFramed.x) * focusScale,
-            y: viewport.height / 2 - (framed.y - selectedFramed.y) * focusScale,
-          };
-        },
+    // Vista inicial tras deep link / búsqueda: nodo centrado en el área libre.
+    const focusScale = getFramedGraphScale(bounds, viewport, FOCUS_NODE_RATIO);
+    return {
+      cameraRatio: FOCUS_NODE_RATIO,
+      project: (node) => {
+        const point = coords(node);
+        const framed = normalizeNodeCoordinates(point.x, point.y, bounds);
+        return {
+          x: freeWidth / 2 + (framed.x - selectedFramed.x) * focusScale,
+          y: viewport.height / 2 - (framed.y - selectedFramed.y) * focusScale,
+        };
       },
-    ];
+    };
   }
 
   // Selección por clic sin mover cámara: encuadre inicial (ratio 1, centrado).
-  return [
-    {
-      project: (node) => projectNodeToViewport(node, bounds, viewport),
-    },
-  ];
+  return {
+    cameraRatio: 1,
+    project: (node) => projectNodeToViewport(coords(node), bounds, viewport, 1),
+  };
+}
+
+function countNodeCollisions(
+  rect: LabelRect,
+  obstacles: readonly NodeObstacle[],
+  excludedId: string | null,
+): number {
+  let count = 0;
+  for (const obstacle of obstacles) {
+    if (obstacle.id === excludedId) continue;
+    if (circleHitsRect(obstacle, rect, NODE_COLLISION_PADDING)) count += 1;
+  }
+  return count;
 }
 
 /**
- * Elige las etiquetas de vecinos al seleccionar un nodo. Comprueba colisiones
- * en las proyecciones relevantes (enfoque, encuadre inicial o foco de red) y
- * evita invadir el borde reservado al panel flotante derecho.
+ * Elige las etiquetas de selección/foco. La ficha del nodo seleccionado se
+ * dibuja en overlay DOM: busca lado y distancia sin colisiones con los nodos
+ * vecinos, el marco y el panel (si no hay hueco cerca, se aleja lo justo con
+ * una línea guía). Después coloca las etiquetas Sigma de los vecinos con
+ * margen respecto al seleccionado, al resto de nodos nítidos y a las fichas.
  */
 export function pickSelectionLabels(
   selected: GraphNode,
@@ -304,18 +623,23 @@ export function pickSelectionLabels(
     focusMode: boolean;
     visibleNodes: readonly GraphNode[];
     cameraFocused: boolean;
+    positions?: NodePositionMap;
   } = {
     focusMode: false,
     visibleNodes: [],
     cameraFocused: false,
   },
-): Set<string> {
-  const result = new Set<string>([selected.id]);
+): LabelLayout {
+  const layout: LabelLayout = { ids: new Set(), placements: new Map() };
   const limit = compactLabels ? LABEL_LIMITS.neighborsCompact : LABEL_LIMITS.neighbors;
-  if (neighbors.length === 0) return result;
-
-  const maxRight = reserveRightPx > 0 ? viewport.width - reserveRightPx + 8 : undefined;
-  const scenes = buildSelectionScenes(
+  const neighborFontSize = compactLabels
+    ? LABEL_FONT_SIZE.neighborCompact
+    : LABEL_FONT_SIZE.neighbor;
+  const neighborMaxLength = compactLabels
+    ? LABEL_MAX_LENGTH.neighborCompact
+    : LABEL_MAX_LENGTH.neighbor;
+  const coords = coordinatesResolver(options.positions);
+  const scene = buildSelectionScene(
     selected,
     options.visibleNodes,
     bounds,
@@ -323,54 +647,105 @@ export function pickSelectionLabels(
     reserveRightPx,
     options.focusMode,
     options.cameraFocused,
+    coords,
   );
-  const selectedRadius =
-    estimateNodeRadiusPx(getNodeSize(selected.degree, maxDegree) * 1.32) * 0.75;
-  const sceneStates: SceneState[] = scenes.map((scene) => {
-    const selectedPosition = scene.project(selected);
-    const selectedRect = estimateLabelRect(selected, selectedPosition, {
+  const nodeScale = getNodeScale(compactLabels, true);
+  const obstacleNodes = [selected, ...neighbors];
+  const obstacles = buildNodeObstacles(obstacleNodes, scene.project, {
+    maxDegree,
+    nodeScale,
+    cameraRatio: scene.cameraRatio,
+    selectedId: selected.id,
+  });
+  const maxRight = getPanelSafeRight(viewport, reserveRightPx);
+  const pickedRects: LabelRect[] = [];
+
+  // 1) Ficha DOM del seleccionado: menor distancia libre; si no hay hueco
+  //    totalmente libre, la de menos colisiones.
+  const selectedPosition = scene.project(selected);
+  let bestSelected: {
+    side: LabelPlacement;
+    gap: number;
+    rect: LabelRect;
+    score: number;
+  } | null = null;
+  for (let sideIndex = 0; sideIndex < LABEL_PLACEMENT_ORDER.length; sideIndex += 1) {
+    const side = LABEL_PLACEMENT_ORDER[sideIndex];
+    for (const gap of SELECTED_LABEL_GAPS) {
+      const rect = estimateSelectedLabelRect(selected, selectedPosition, {
+        fontSize: LABEL_FONT_SIZE.selected,
+        maxLength: LABEL_MAX_LENGTH.selected,
+        maxDegree,
+        nodeScale,
+        cameraRatio: scene.cameraRatio,
+        sizeFactor: 1.32,
+        side,
+        gap,
+      });
+      if (!rectInsideFrame(rect, viewport, maxRight)) continue;
+      if (rectHitsCaption(rect, viewport)) continue;
+      const collisions = countNodeCollisions(rect, obstacles, selected.id);
+      const score = collisions * 10000 + gap * 10 + sideIndex;
+      if (bestSelected === null || score < bestSelected.score) {
+        bestSelected = { side, gap, rect, score };
+      }
+    }
+  }
+  if (bestSelected === null) {
+    const fallbackGap = SELECTED_LABEL_GAPS[0];
+    const rect = estimateSelectedLabelRect(selected, selectedPosition, {
       fontSize: LABEL_FONT_SIZE.selected,
       maxLength: LABEL_MAX_LENGTH.selected,
       maxDegree,
+      nodeScale,
+      cameraRatio: scene.cameraRatio,
+      sizeFactor: 1.32,
+      side: "right",
+      gap: fallbackGap,
     });
-    // El glifo del nodo seleccionado (y su halo) también es un obstáculo para las fichas vecinas.
-    const selectedObstacle: LabelRect = {
-      left: selectedPosition.x - selectedRadius - 7,
-      right: selectedPosition.x + selectedRadius + 7,
-      top: selectedPosition.y - selectedRadius - 7,
-      bottom: selectedPosition.y + selectedRadius + 7,
-    };
-    return { scene, pickedRects: [selectedRect, selectedObstacle] };
-  });
+    bestSelected = { side: "right", gap: fallbackGap, rect, score: 0 };
+  }
+  layout.ids.add(selected.id);
+  layout.placements.set(selected.id, bestSelected.side);
+  layout.selectedLabel = { side: bestSelected.side, gap: bestSelected.gap };
+  layout.selectedLabelRect = bestSelected.rect;
+  pickedRects.push(bestSelected.rect);
 
+  // 2) Etiquetas Sigma de vecinos: solo se aceptan si caben sin colisiones.
   for (const neighbor of sortCandidates(neighbors)) {
-    if (result.size > limit) break;
-    let accepted = sceneStates.length > 0;
-    const neighborRects: LabelRect[] = [];
-    for (const state of sceneStates) {
-      const rect = estimateLabelRect(neighbor, state.scene.project(neighbor), {
-        fontSize: LABEL_FONT_SIZE.neighbor,
-        maxLength: LABEL_MAX_LENGTH.neighbor,
+    if (layout.ids.size - 1 >= limit) break;
+    const position = scene.project(neighbor);
+    for (const placement of LABEL_PLACEMENT_ORDER) {
+      const rect = estimateLabelRect(neighbor, position, {
+        fontSize: neighborFontSize,
+        maxLength: neighborMaxLength,
         maxDegree,
+        nodeScale,
+        cameraRatio: scene.cameraRatio,
+        placement,
+        padding: 3,
       });
-      if (!rectInsideViewport(rect, viewport, 20, maxRight)) {
-        accepted = false;
-        break;
+      if (!rectInsideFrame(rect, viewport, maxRight)) continue;
+      if (rectHitsCaption(rect, viewport)) continue;
+      if (pickedRects.some((other) => rectsOverlap(rect, other, LABEL_COLLISION_PADDING))) {
+        continue;
       }
-      if (state.pickedRects.some((other) => rectsOverlap(rect, other, 8))) {
-        accepted = false;
-        break;
+      if (
+        obstacles.some(
+          (obstacle) =>
+            obstacle.id !== neighbor.id && circleHitsRect(obstacle, rect, NODE_COLLISION_PADDING),
+        )
+      ) {
+        continue;
       }
-      neighborRects.push(rect);
+      pickedRects.push(rect);
+      layout.ids.add(neighbor.id);
+      layout.placements.set(neighbor.id, placement);
+      break;
     }
-    if (!accepted) continue;
-    sceneStates.forEach((state, index) => {
-      state.pickedRects.push(neighborRects[index]);
-    });
-    result.add(neighbor.id);
   }
 
-  return result;
+  return layout;
 }
 
 export function computeViewState({
@@ -384,6 +759,7 @@ export function computeViewState({
   reserveRightPx = 0,
   maxDegree,
   cameraFocused = false,
+  positions,
 }: LabelLayoutOptions): GraphViewState {
   const visibleNodeIds = new Set<string>();
   const nodeById = new Map<string, GraphNode>();
@@ -412,7 +788,7 @@ export function computeViewState({
     neighborIds.delete(selectedId);
   }
 
-  let labelNodeIds: Set<string>;
+  let layout: LabelLayout;
   if (selectedId !== null) {
     const selected = nodeById.get(selectedId);
     const neighbors: GraphNode[] = [];
@@ -421,9 +797,13 @@ export function computeViewState({
       if (node !== undefined) neighbors.push(node);
     }
     if (selected === undefined) {
-      labelNodeIds = new Set([selectedId]);
+      layout = {
+        ids: new Set([selectedId]),
+        placements: new Map([[selectedId, "right"]]),
+        selectedLabel: { side: "right", gap: SELECTED_LABEL_GAPS[0] },
+      };
     } else {
-      labelNodeIds = pickSelectionLabels(
+      layout = pickSelectionLabels(
         selected,
         neighbors,
         bounds,
@@ -431,11 +811,11 @@ export function computeViewState({
         compactLabels,
         reserveRightPx,
         maxDegree,
-        { focusMode, visibleNodes, cameraFocused },
+        { focusMode, visibleNodes, cameraFocused, positions },
       );
     }
   } else {
-    labelNodeIds = pickRestingLabels(visibleNodes, bounds, viewport, compactLabels, maxDegree);
+    layout = pickRestingLabels(visibleNodes, bounds, viewport, compactLabels, maxDegree, positions);
   }
 
   return {
@@ -444,8 +824,11 @@ export function computeViewState({
     selectedId,
     neighborIds,
     incidentEdgeIds,
-    labelNodeIds,
+    labelNodeIds: layout.ids,
+    labelPlacements: layout.placements,
+    selectedLabel: selectedId !== null ? (layout.selectedLabel ?? null) : null,
     focusMode,
-    nodeScale: compactLabels ? 0.82 : 1,
+    compactLabels,
+    nodeScale: getNodeScale(compactLabels, selectedId !== null),
   };
 }

@@ -1,6 +1,7 @@
 import type { EdgeLayer, FragmentLayer, SDFShape } from "sigma/rendering";
 import { sdfCircle, sdfSquare } from "sigma/rendering";
 import { GRAPH_CANVAS_COLORS, NODE_GLYPH, ORGANIZATION_COLORS } from "./palette";
+import { LABEL_MARGIN } from "./viewState";
 
 /** Constantes WebGL usadas al declarar atributos de capa (evitan tocar WebGL en tests). */
 const GL_FLOAT = 0x1406;
@@ -156,6 +157,9 @@ export const GRAPH_PRIMITIVES = {
     shapes: GRAPH_NODE_SHAPES,
     variables: {
       kindCode: { type: "number" as const, default: 0 },
+    },
+    label: {
+      margin: LABEL_MARGIN,
     },
     layers: [buildPaperBaseLayer(), buildGlyphLayer()],
   },

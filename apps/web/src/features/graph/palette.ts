@@ -112,7 +112,7 @@ export function getNodeColor(kind: GraphNodeKind, band: OwnBand | null | undefin
 
 /** Opacidad base de aristas en el canvas v2. */
 export function getEdgeOpacity(status: RelationshipStatus): number {
-  return status === "active" ? 0.42 : 0.32;
+  return status === "active" ? 0.48 : 0.36;
 }
 
 /** Tamaño base de aristas (px de pantalla) y refuerzos de hover/foco. */
