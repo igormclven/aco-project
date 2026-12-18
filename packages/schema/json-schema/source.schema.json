@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^src_[a-z0-9_]+$"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "court",
+        "prosecution",
+        "audit",
+        "sanction_registry",
+        "official_gazette",
+        "legislature",
+        "media_investigation",
+        "media",
+        "social_media",
+        "other"
+      ]
+    },
+    "tier": {
+      "type": "string",
+      "enum": ["A", "B", "C"]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 240
+    },
+    "publisher": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "url": {
+      "type": "string"
+    },
+    "publishedAt": {
+      "type": "string"
+    },
+    "retrievedAt": {
+      "type": "string"
+    },
+    "jurisdiction": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,3}(-[A-Z0-9]{1,6})?$"
+    },
+    "notes": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "editorial": {
+      "type": "object",
+      "properties": {
+        "reviewedBy": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "reviewedAt": {
+          "type": "string"
+        },
+        "method": {
+          "type": "string",
+          "enum": ["human", "synthetic"]
+        },
+        "adultsOnlyConfirmed": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000
+        }
+      },
+      "required": ["reviewedBy", "reviewedAt", "method", "adultsOnlyConfirmed"],
+      "additionalProperties": false
+    }
+  },
+  "required": ["id", "type", "tier", "title", "publisher", "url", "publishedAt", "editorial"],
+  "additionalProperties": false
+}
