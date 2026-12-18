@@ -92,7 +92,6 @@ function TocList({ onJump }: { onJump: (id: string) => void }) {
           <button
             type="button"
             onClick={() => onJump(item.id)}
-            aria-label={copy.jumpAriaLabel(item.label)}
             className="flex w-full items-baseline gap-2 rounded-sm px-2 py-1.5 text-left text-sm text-ink-muted transition-colors hover:bg-paper-sunk hover:text-ink"
           >
             <span aria-hidden="true" className="font-mono text-[0.6875rem] text-ink-faint">

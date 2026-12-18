@@ -1,5 +1,5 @@
-import { act, fireEvent, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { act, fireEvent, screen, within } from "@testing-library/react";
+import { describe, expect, it, vi } from "vitest";
 import { entitiesCopy } from "./copy";
 import { PersonPage } from "./pages/PersonPage";
 import {
@@ -165,6 +165,33 @@ describe("PersonPage", () => {
     expect(screen.getByText(entitiesCopy.axes.own.contextNotice)).toBeInTheDocument();
     expect(linkHrefs("Ana Pérez")).toContain(`/persona/${ENTITY_TEST_IDS.personAna}`);
     expect(screen.getByText(entitiesCopy.person.cases.empty)).toBeInTheDocument();
+  });
+
+  it("ofrece un índice interno que desplaza a cada sección sin cambiar la ruta hash", async () => {
+    const artifacts = createEntityTestArtifacts();
+    const repository = createFakeRepository(artifacts);
+    const scrollIntoView = vi.fn();
+    const originalScrollIntoView = Element.prototype.scrollIntoView;
+    Element.prototype.scrollIntoView = scrollIntoView;
+    try {
+      renderPerson(ENTITY_TEST_IDS.personAna, repository);
+      await screen.findByRole("heading", { level: 1, name: "Ana Pérez" });
+
+      const nav = screen.getByRole("navigation", { name: entitiesCopy.person.sectionNav.label });
+      fireEvent.click(
+        within(nav).getByRole("button", { name: entitiesCopy.person.sectionNav.sources }),
+      );
+      expect(scrollIntoView).toHaveBeenCalled();
+      expect(document.getElementById("ficha-fuentes")).not.toBeNull();
+      expect(scrollIntoView.mock.contexts[0]).toBe(document.getElementById("ficha-fuentes"));
+
+      fireEvent.click(
+        within(nav).getByRole("button", { name: entitiesCopy.person.sectionNav.summary }),
+      );
+      expect(scrollIntoView.mock.contexts[1]).toBe(document.getElementById("ficha-resumen"));
+    } finally {
+      Element.prototype.scrollIntoView = originalScrollIntoView;
+    }
   });
 
   it("muestra la insignia de señalamientos cuando solo hay señalamientos no verificados", async () => {
