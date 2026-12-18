@@ -1,0 +1,114 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag existente a publicar (p. ej. v0.1.0-demo). Obligatorio si no lanzas el workflow desde un tag."
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: Empaquetar, verificar y publicar release
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Resolver y validar tag
+        id: tag
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+          REF_TYPE: ${{ github.ref_type }}
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if [ -n "$INPUT_TAG" ]; then
+            TAG="$INPUT_TAG"
+          elif [ "$REF_TYPE" = "tag" ]; then
+            TAG="$REF_NAME"
+          else
+            echo "::error::Indica un tag existente en el input 'tag' o ejecuta el workflow desde un tag v*." >&2
+            exit 1
+          fi
+          case "$TAG" in
+            v*) ;;
+            *)
+              echo "::error::El tag '$TAG' debe empezar por 'v' (p. ej. v0.1.0-demo)." >&2
+              exit 1
+              ;;
+          esac
+          if ! git rev-parse -q --verify "refs/tags/$TAG" >/dev/null; then
+            echo "::error::El tag '$TAG' no existe en el repositorio. Créalo y publícalo con: git tag $TAG && git push origin $TAG" >&2
+            exit 1
+          fi
+          git checkout --detach "refs/tags/$TAG"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "Publicando release desde el tag $TAG ($(git rev-parse --short HEAD))"
+
+      - name: Configurar pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Configurar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+
+      - name: Instalar dependencias
+        run: pnpm install --frozen-lockfile
+
+      - name: Instalar Chromium para Playwright
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Preparar release (datos + web + offline + checksums)
+        env:
+          RELEASE_TAG: ${{ steps.tag.outputs.tag }}
+        run: pnpm release:prepare
+
+      - name: Verificar checksums y ZIP
+        run: |
+          set -euo pipefail
+          (cd release && sha256sum -c SHA256SUMS)
+          unzip -tq release/observatorio-static.zip >/dev/null
+
+      - name: Verificar CSP del build de producción
+        run: pnpm test:csp
+
+      - name: Smoke test del export offline
+        env:
+          RELEASE_TAG: ${{ steps.tag.outputs.tag }}
+        run: pnpm test:offline
+
+      - name: Publicar GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.tag.outputs.tag }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "La release $TAG ya existe; se actualizarán los adjuntos."
+          else
+            gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TAG" --generate-notes --verify-tag
+          fi
+          gh release upload "$TAG" \
+            release/observatorio-offline.html \
+            release/observatorio-static.zip \
+            release/SHA256SUMS \
+            release/release-manifest.json \
+            release/LEEME.txt \
+            --repo "$GITHUB_REPOSITORY" \
+            --clobber
