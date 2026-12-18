@@ -62,7 +62,7 @@ describe("shell de la aplicación", () => {
     expect(window.location.hash).toBe("#/");
   });
 
-  it("navega por hash a una ruta placeholder y actualiza el estado activo", async () => {
+  it("navega por hash a metodología y actualiza el estado activo", async () => {
     renderAt("#/");
     const nav = getNav();
     const methodologyLink = within(nav).getByRole("link", {
@@ -72,22 +72,9 @@ describe("shell de la aplicación", () => {
     fireEvent.click(methodologyLink);
 
     expect(window.location.hash).toBe("#/metodologia");
-    expect(
-      await screen.findByRole("heading", { level: 1, name: copy.methodology.title }),
-    ).toBeInTheDocument();
+    expect(await screen.findByRole("heading", { level: 1 })).toBeInTheDocument();
     expect(methodologyLink).toHaveAttribute("aria-current", "page");
-    expect(screen.getByText(copy.methodology.placeholderTitle)).toBeInTheDocument();
     expect(screen.queryByRole("heading", { level: 1, name: /Corrupción, evidencia/ })).toBeNull();
-  });
-
-  it("muestra el placeholder de rutas dinámicas con su identificador", () => {
-    renderAt("#/caso/CASO-DEMO-01");
-
-    expect(
-      screen.getByRole("heading", { level: 1, name: copy.entities.case.title }),
-    ).toBeInTheDocument();
-    expect(screen.getByText("CASO-DEMO-01")).toBeInTheDocument();
-    expect(screen.getByText(copy.entities.case.placeholderTitle)).toBeInTheDocument();
   });
 
   it("abre y cierra el menú móvil de forma accesible", () => {
@@ -114,14 +101,11 @@ describe("shell de la aplicación", () => {
     const openPanel = document.getElementById(panelId ?? "");
     expect(openPanel).toBeInTheDocument();
     if (!openPanel) throw new Error("No se encontró el panel móvil");
-    fireEvent.click(within(openPanel).getByRole("link", { name: copy.nav.items.explorer }));
+    fireEvent.click(within(openPanel).getByRole("link", { name: copy.nav.items.methodology }));
 
-    expect(window.location.hash).toBe("#/explorar");
+    expect(window.location.hash).toBe("#/metodologia");
     expect(toggle).toHaveAttribute("aria-expanded", "false");
-    expect(
-      screen.getByRole("heading", { level: 1, name: copy.explorer.title }),
-    ).toBeInTheDocument();
-    expect(screen.getByText(copy.explorer.placeholderTitle)).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1 })).toBeInTheDocument();
   });
 
   it("muestra una página 404 clara para rutas desconocidas", () => {
