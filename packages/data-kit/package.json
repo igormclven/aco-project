@@ -1,0 +1,22 @@
+{
+  "name": "@aco/data-kit",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --passWithNoTests",
+    "validate:demo": "tsx src/cli.ts validate --dataset fixtures/demo",
+    "build:demo": "tsx src/cli.ts build --dataset fixtures/demo --out apps/web/public/artifacts",
+    "generate:demo": "tsx src/cli.ts generate --out fixtures/demo"
+  },
+  "dependencies": {
+    "@aco/schema": "workspace:*",
+    "@aco/scoring": "workspace:*",
+    "graphology": "^0.26.0",
+    "graphology-layout-forceatlas2": "^0.10.1"
+  }
+}
