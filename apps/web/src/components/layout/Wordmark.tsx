@@ -14,9 +14,9 @@ export function Wordmark({ className, onClick }: WordmarkProps) {
     <Link
       to={paths.home}
       onClick={onClick}
-      className={cn("inline-flex min-w-0 items-baseline gap-2.5 rounded-sm py-1", className)}
+      className={cn("group inline-flex min-w-0 items-baseline gap-2.5 rounded-sm py-1", className)}
     >
-      <span className="font-display text-2xl font-semibold leading-none tracking-tight text-ink">
+      <span className="font-display text-2xl font-semibold leading-none tracking-tight text-ink transition-colors group-hover:text-accent">
         {copy.app.name}
       </span>
       <span className="max-w-[7.5rem] text-[0.6875rem] font-medium uppercase leading-tight tracking-label text-ink-muted sm:max-w-none sm:text-xs">

@@ -63,4 +63,5 @@
 
   --shadow-card: 0 1px 2px rgb(27 25 22 / 0.04), 0 14px 32px -24px rgb(27 25 22 / 0.28);
   --shadow-panel: 0 8px 24px -16px rgb(27 25 22 / 0.2);
+  --shadow-button: 0 1px 2px rgb(27 25 22 / 0.14), 0 10px 20px -14px rgb(27 25 22 / 0.32);
 }

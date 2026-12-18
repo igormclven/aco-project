@@ -1,7 +1,9 @@
+import { RELATIONSHIP_FAMILIES } from "@aco/schema";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import { App } from "../app/App";
 import { copy } from "../i18n";
+import { RELATIONSHIP_FAMILY_LABELS } from "../lib/labels";
 
 function renderHome() {
   window.history.replaceState(null, "", "/#/");
@@ -42,15 +44,32 @@ describe("página de inicio", () => {
     expect(screen.getByText(copy.home.axes.disclaimer)).toBeInTheDocument();
   });
 
-  it("enumera los tres principios y muestra la leyenda del esquema del grafo", () => {
+  it("enumera los tres principios y muestra la leyenda v2 del esquema del grafo", () => {
     renderHome();
 
     for (const principle of copy.home.principles.items) {
       expect(screen.getByRole("heading", { level: 3, name: principle.title })).toBeInTheDocument();
     }
+    expect(screen.getByText(copy.home.hero.figureLabel)).toBeInTheDocument();
     expect(screen.getByText(copy.home.hero.figureCaption)).toBeInTheDocument();
-    for (const label of Object.values(copy.home.hero.legend)) {
+    expect(screen.getByText(copy.home.hero.figurePlate)).toBeInTheDocument();
+    for (const label of [
+      copy.home.hero.legend.person,
+      copy.home.hero.legend.organization,
+      copy.home.hero.legend.linkActive,
+      copy.home.hero.legend.linkEnded,
+    ]) {
       expect(screen.getByText(label)).toBeInTheDocument();
     }
+    expect(screen.getByText(copy.home.hero.legend.familiesLabel)).toBeInTheDocument();
+    for (const family of RELATIONSHIP_FAMILIES) {
+      expect(screen.getByText(RELATIONSHIP_FAMILY_LABELS[family])).toBeInTheDocument();
+    }
+    expect(screen.getByText(copy.home.hero.legend.note)).toBeInTheDocument();
+
+    const figure = screen.getByRole("figure");
+    expect(figure).toContainElement(screen.getByText(copy.home.hero.figureCaption));
+    expect(figure.querySelector("svg[aria-hidden='true']")).not.toBeNull();
+    expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
   });
 });

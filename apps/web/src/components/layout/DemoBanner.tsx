@@ -11,9 +11,9 @@ export function DemoBanner() {
     <aside
       aria-label={copy.demoBanner.label}
       data-testid="demo-banner"
-      className="border-b border-highlight/30 bg-highlight-soft text-highlight-strong"
+      className="border-b border-highlight/25 bg-highlight-soft text-highlight-strong"
     >
-      <Container className="flex items-center justify-center gap-2 py-2 sm:gap-2.5">
+      <Container className="flex items-center justify-center gap-2 py-2.5 sm:gap-2.5">
         <FlaskConical aria-hidden="true" className="size-4 shrink-0" strokeWidth={1.75} />
         <p className="text-center text-xs font-medium leading-snug sm:text-sm">
           <strong className="font-semibold">{copy.demoBanner.title}</strong>

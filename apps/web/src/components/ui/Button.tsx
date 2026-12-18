@@ -12,13 +12,15 @@ export interface ButtonStyleOptions {
 }
 
 const baseClasses =
-  "inline-flex items-center justify-center gap-2 rounded-md font-sans font-medium transition-colors duration-150 disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50";
+  "inline-flex items-center justify-center gap-2 rounded-md font-sans font-medium transition duration-150 ease-out disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50";
 
 const variantClasses: Record<ButtonVariant, string> = {
-  primary: "bg-accent text-accent-contrast hover:bg-accent-strong active:bg-accent-strong",
-  secondary: "border border-rule-strong bg-paper-raised text-ink hover:bg-paper-sunk",
+  primary:
+    "bg-accent text-accent-contrast shadow-button hover:bg-accent-strong active:bg-accent-strong",
+  secondary:
+    "border border-rule-strong bg-paper-raised text-ink hover:border-ink-faint hover:bg-paper-sunk",
   ghost: "text-ink hover:bg-paper-sunk",
-  inverse: "bg-paper text-ink hover:bg-highlight-soft",
+  inverse: "bg-paper text-ink shadow-button hover:bg-highlight-soft",
 };
 
 const sizeClasses: Record<ButtonSize, string> = {
