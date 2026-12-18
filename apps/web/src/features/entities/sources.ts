@@ -28,6 +28,29 @@ export function caseStatusTone(status: CaseStatus): StatusTone {
   return "neutral";
 }
 
+/** Riel visual de estado para tarjetas de caso (siempre acompañado de texto). */
+export function caseStatusRailClass(status: CaseStatus): string {
+  if (isExoneratingStatus(status)) return "bg-ok";
+  if (status === "investigation" || status === "charges" || status === "trial") return "bg-accent";
+  return "bg-ink";
+}
+
+/** Superficie y texto por nivel de fuente para sellos y paneles de confianza. */
+export const SOURCE_TIER_SURFACE_CLASSES: Record<SourceTier, { surface: string; seal: string }> = {
+  A: {
+    surface: "border-ok/25 bg-ok-soft text-ok-strong",
+    seal: "border-ok/30 bg-ok-soft text-ok-strong",
+  },
+  B: {
+    surface: "border-accent/25 bg-accent-soft text-accent-strong",
+    seal: "border-accent/30 bg-accent-soft text-accent-strong",
+  },
+  C: {
+    surface: "border-highlight/30 bg-highlight-soft text-highlight-strong",
+    seal: "border-highlight/35 bg-highlight-soft text-highlight-strong",
+  },
+};
+
 function tierRank(tier: SourceTier): number {
   return tier === "A" ? 0 : tier === "B" ? 1 : 2;
 }

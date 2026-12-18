@@ -1,8 +1,10 @@
 import {
   CASE_STATUSES,
   EXPOSURE_BANDS,
+  type ExposureBand,
   INVOLVEMENT_ROLES,
   OWN_BANDS,
+  type OwnBand,
   RELATIONSHIP_STATUSES,
   RELATIONSHIP_TYPES,
   SOURCE_TIERS,
@@ -28,7 +30,7 @@ import {
   SOURCE_TIER_FACTORS,
 } from "@aco/scoring";
 import { ArrowRight, ExternalLink, Info } from "lucide-react";
-import type { ReactNode } from "react";
+import { type ReactNode, useEffect, useState } from "react";
 import { paths } from "../../app/paths";
 import { usePageTitle } from "../../app/usePageTitle";
 import { Badge } from "../../components/ui/Badge";
@@ -52,10 +54,19 @@ import {
   SOURCE_TIER_LABELS,
 } from "../../lib/labels";
 import { formatBandRange, formatDecimal, formatWeight } from "../entities/formatters";
+import { OWN_BAND_COLORS } from "../graph/palette";
 import { contentCopy } from "./copy";
 import { BulletList, CodeBlock, DataTable, Prose } from "./primitives";
 
 const METHODOLOGY_DOC_URL = `${REPO_URL}/blob/main/docs/methodology.md`;
+const METHODOLOGY_TOC = contentCopy.methodology.toc;
+
+const EXPOSURE_BAND_SWATCH: Record<ExposureBand, string> = {
+  none: "bg-rule",
+  low: "bg-highlight/35",
+  medium: "bg-highlight/60",
+  high: "bg-highlight",
+};
 
 function MethodSection({
   id,
@@ -69,46 +80,146 @@ function MethodSection({
   children: ReactNode;
 }) {
   return (
-    <section id={id} aria-labelledby={`${id}-heading`} className="scroll-mt-24">
-      <p className="text-eyebrow font-semibold uppercase text-accent">{number}</p>
-      <h2 id={`${id}-heading`} className="mt-2 font-display text-subtitle font-medium text-ink">
-        {title}
-      </h2>
+    <section
+      id={id}
+      aria-labelledby={`${id}-heading`}
+      className="scroll-mt-24 border-t border-rule pt-8 first:border-t-0 first:pt-0"
+    >
+      <div className="flex items-baseline gap-3">
+        <span
+          aria-hidden="true"
+          className="font-mono text-xs font-medium tracking-wide text-accent"
+        >
+          {number}
+        </span>
+        <h2 id={`${id}-heading`} className="font-display text-subtitle font-medium text-ink">
+          {title}
+        </h2>
+      </div>
       <div className="mt-5 space-y-5">{children}</div>
     </section>
   );
 }
 
 function SubHeading({ children }: { children: ReactNode }) {
-  return <h3 className="font-display text-2xl font-medium text-ink">{children}</h3>;
+  return <h3 className="pt-1 font-display text-xl font-medium text-ink sm:text-2xl">{children}</h3>;
 }
 
-function TocList({ onJump }: { onJump: (id: string) => void }) {
+function TocList({ onJump, activeId }: { onJump: (id: string) => void; activeId: string }) {
   const copy = contentCopy.methodology;
   return (
-    <ol className="space-y-1">
-      {copy.toc.map((item, index) => (
-        <li key={item.id}>
-          <button
-            type="button"
-            onClick={() => onJump(item.id)}
-            className="flex w-full items-baseline gap-2 rounded-sm px-2 py-1.5 text-left text-sm text-ink-muted transition-colors hover:bg-paper-sunk hover:text-ink"
-          >
-            <span aria-hidden="true" className="font-mono text-[0.6875rem] text-ink-faint">
-              {String(index + 1).padStart(2, "0")}
-            </span>
-            <span className="underline decoration-rule underline-offset-4">{item.label}</span>
-          </button>
-        </li>
-      ))}
+    <ol className="space-y-0.5">
+      {copy.toc.map((item, index) => {
+        const active = item.id === activeId;
+        return (
+          <li key={item.id}>
+            <button
+              type="button"
+              aria-current={active ? "location" : undefined}
+              onClick={() => onJump(item.id)}
+              className={cn(
+                "flex w-full items-baseline gap-2.5 rounded-md px-2 py-2 text-left text-sm transition-colors",
+                active
+                  ? "bg-accent-soft text-accent-strong"
+                  : "text-ink-muted hover:bg-paper-sunk hover:text-ink",
+              )}
+            >
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "font-mono text-[0.625rem] font-medium",
+                  active ? "text-accent" : "text-ink-faint",
+                )}
+              >
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <span
+                className={cn(
+                  active ? "font-medium" : "underline decoration-rule underline-offset-4",
+                )}
+              >
+                {item.label}
+              </span>
+            </button>
+          </li>
+        );
+      })}
     </ol>
+  );
+}
+
+function ownBandCell(band: OwnBand) {
+  return (
+    <span className="inline-flex items-center gap-2">
+      <span
+        aria-hidden="true"
+        className="size-2.5 shrink-0 rounded-full border border-ink/10"
+        style={{ backgroundColor: OWN_BAND_COLORS[band] }}
+      />
+      <span className="whitespace-nowrap">{OWN_BAND_LABELS[band]}</span>
+    </span>
+  );
+}
+
+function exposureBandCell(band: ExposureBand) {
+  return (
+    <span className="inline-flex items-center gap-2">
+      <span
+        aria-hidden="true"
+        className={cn(
+          "size-2.5 shrink-0 rounded-full border border-highlight/20",
+          EXPOSURE_BAND_SWATCH[band],
+        )}
+      />
+      <span className="whitespace-nowrap">{EXPOSURE_BAND_LABELS[band]}</span>
+    </span>
   );
 }
 
 export function MethodologyPage() {
   const copy = contentCopy.methodology;
   const sections = copy.sections;
+  const readingGuide = sections.readingGuide;
+  const [activeId, setActiveId] = useState<string>(METHODOLOGY_TOC[0]?.id ?? "");
   usePageTitle(copy.pageTitle);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    let frame = 0;
+
+    function updateActive() {
+      frame = 0;
+      const threshold = 180;
+      let current: string = METHODOLOGY_TOC[0]?.id ?? "";
+      for (const item of METHODOLOGY_TOC) {
+        const element = document.getElementById(item.id);
+        if (element === null) continue;
+        if (element.getBoundingClientRect().top <= threshold) {
+          current = item.id;
+        }
+      }
+      if (current !== "") {
+        setActiveId((previous) => (previous === current ? previous : current));
+      }
+    }
+
+    function handleScroll() {
+      if (frame !== 0) return;
+      if (typeof window.requestAnimationFrame === "function") {
+        frame = window.requestAnimationFrame(updateActive);
+      } else {
+        updateActive();
+      }
+    }
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      if (frame !== 0 && typeof window.cancelAnimationFrame === "function") {
+        window.cancelAnimationFrame(frame);
+      }
+    };
+  }, []);
 
   const ownCap = formatDecimal(OWN_WEIGHT_CAP, 2);
   const networkCap = formatDecimal(NETWORK_WEIGHT_CAP, 2);
@@ -121,6 +232,7 @@ export function MethodologyPage() {
   const handleJump = (id: string) => {
     const element = document.getElementById(id);
     if (element && typeof element.scrollIntoView === "function") {
+      setActiveId(id);
       element.scrollIntoView();
     }
   };
@@ -143,12 +255,12 @@ export function MethodologyPage() {
   ]);
   const nowrap = (value: string) => <span className="whitespace-nowrap">{value}</span>;
   const ownBandRows = OWN_BANDS.map((band) => [
-    OWN_BAND_LABELS[band],
+    ownBandCell(band),
     nowrap(formatBandRange(OWN_BAND_RANGES[band].min, OWN_BAND_RANGES[band].max)),
     OWN_BAND_DESCRIPTIONS[band],
   ]);
   const exposureBandRows = EXPOSURE_BANDS.map((band) => [
-    EXPOSURE_BAND_LABELS[band],
+    exposureBandCell(band),
     nowrap(formatBandRange(EXPOSURE_BAND_RANGES[band].min, EXPOSURE_BAND_RANGES[band].max)),
     EXPOSURE_BAND_DESCRIPTIONS[band],
   ]);
@@ -311,11 +423,12 @@ export function MethodologyPage() {
             title={copy.title}
             description={copy.lede(METHODOLOGY_VERSION)}
           />
-          <Panel tone="accent" padding="md" className="mt-8 max-w-4xl">
+          <Panel tone="accent" padding="md" className="relative mt-8 max-w-4xl overflow-hidden">
+            <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-accent" />
             <p className="font-display text-lg italic leading-relaxed text-accent-strong sm:text-xl">
               {copy.introQuote}
             </p>
-            <div className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1.5 border-t border-accent/20 pt-3 text-xs leading-relaxed text-accent-strong">
+            <div className="mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1.5 border-t border-accent/20 pt-3 text-xs leading-relaxed text-accent-strong">
               <Badge tone="accent">{copy.versionBadge(METHODOLOGY_VERSION)}</Badge>
               <span>{copy.frozenNote(METHODOLOGY_VERSION)}</span>
             </div>
@@ -324,23 +437,23 @@ export function MethodologyPage() {
       </section>
 
       <Container className="py-10 sm:py-14">
-        <div className="grid gap-10 lg:grid-cols-12">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <div className="lg:col-span-3">
-            <details className="rounded-card border border-rule bg-paper-raised p-4 lg:hidden">
+            <details className="rounded-card border border-rule bg-paper-raised p-4 shadow-card lg:hidden">
               <summary className="cursor-pointer rounded-sm text-sm font-medium text-ink">
                 {copy.tocTitle}
               </summary>
               <nav aria-label={copy.tocLabel} className="mt-3">
-                <TocList onJump={handleJump} />
+                <TocList onJump={handleJump} activeId={activeId} />
               </nav>
             </details>
 
             <nav aria-label={copy.tocLabel} className="hidden lg:sticky lg:top-24 lg:block">
-              <p className="px-2 text-xs font-semibold uppercase tracking-label text-ink-faint">
+              <p className="px-2 text-[0.6875rem] font-semibold uppercase tracking-label text-ink-faint">
                 {copy.tocTitle}
               </p>
               <div className="mt-2">
-                <TocList onJump={handleJump} />
+                <TocList onJump={handleJump} activeId={activeId} />
               </div>
               <p className="mt-4 border-t border-rule px-2 pt-3 text-xs text-ink-faint">
                 {copy.tocFooterVersion(METHODOLOGY_VERSION)}
@@ -418,24 +531,28 @@ export function MethodologyPage() {
                   headers={sections.conductaPropia.statusTableHeaders}
                   rows={statusRows}
                   size="sm"
+                  numericColumns={[1]}
                 />
                 <DataTable
                   caption={sections.conductaPropia.rolesTableCaption}
                   headers={sections.conductaPropia.rolesTableHeaders}
                   rows={roleRows}
                   size="sm"
+                  numericColumns={[1]}
                 />
                 <DataTable
                   caption={sections.conductaPropia.severityTableCaption}
                   headers={sections.conductaPropia.severityTableHeaders}
                   rows={severityRows}
                   size="sm"
+                  numericColumns={[1]}
                 />
                 <DataTable
                   caption={sections.conductaPropia.sourceTableCaption}
                   headers={sections.conductaPropia.sourceTableHeaders}
                   rows={sourceRows}
                   size="sm"
+                  numericColumns={[1]}
                 />
               </div>
               <Prose className="text-sm">{sections.conductaPropia.sourceNote}</Prose>
@@ -503,6 +620,7 @@ export function MethodologyPage() {
                 headers={sections.conductaPropia.examplesHeaders}
                 rows={exampleRows}
                 size="lg"
+                numericColumns={[2, 3]}
               />
             </MethodSection>
 
@@ -530,12 +648,14 @@ export function MethodologyPage() {
                   headers={sections.exposicion.typeTableHeaders}
                   rows={relationshipTypeRows}
                   size="sm"
+                  numericColumns={[1]}
                 />
                 <DataTable
                   caption={sections.exposicion.statusTableCaption}
                   headers={sections.exposicion.statusTableHeaders}
                   rows={relationshipStatusRows}
                   size="sm"
+                  numericColumns={[1]}
                 />
               </div>
 
@@ -549,7 +669,8 @@ export function MethodologyPage() {
                 size="md"
               />
 
-              <Panel tone="highlight" padding="md">
+              <Panel tone="highlight" padding="md" className="relative overflow-hidden">
+                <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-highlight" />
                 <h3 className="font-display text-xl font-medium text-ink">
                   {sections.exposicion.exampleTitle}
                 </h3>
@@ -616,6 +737,38 @@ export function MethodologyPage() {
                 </p>
               </Card>
             </MethodSection>
+
+            <section aria-labelledby="guia-lectura-heading" className="border-t border-rule pt-8">
+              <p className="text-eyebrow font-semibold uppercase text-accent">
+                {readingGuide.eyebrow}
+              </p>
+              <h2
+                id="guia-lectura-heading"
+                className="mt-2 font-display text-subtitle font-medium text-ink"
+              >
+                {readingGuide.title}
+              </h2>
+              <p className="mt-4 max-w-prose text-base leading-relaxed text-ink-muted">
+                {readingGuide.description}
+              </p>
+              <ol className="mt-6 grid gap-4 sm:grid-cols-2">
+                {readingGuide.steps.map((step, index) => (
+                  <li
+                    key={step.title}
+                    className="rounded-card border border-rule bg-paper-raised p-4 shadow-card"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="font-mono text-[0.6875rem] font-semibold text-accent"
+                    >
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
+                    <h3 className="mt-2 font-display text-lg font-medium text-ink">{step.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-ink-muted">{step.text}</p>
+                  </li>
+                ))}
+              </ol>
+            </section>
 
             <Card as="section" padding="lg" className="relative overflow-hidden">
               <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-accent" />

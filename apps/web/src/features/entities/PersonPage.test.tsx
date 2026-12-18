@@ -178,17 +178,23 @@ describe("PersonPage", () => {
       await screen.findByRole("heading", { level: 1, name: "Ana Pérez" });
 
       const nav = screen.getByRole("navigation", { name: entitiesCopy.person.sectionNav.label });
-      fireEvent.click(
-        within(nav).getByRole("button", { name: entitiesCopy.person.sectionNav.sources }),
-      );
+      const sourcesButton = within(nav).getByRole("button", {
+        name: entitiesCopy.person.sectionNav.sources,
+      });
+      expect(sourcesButton).not.toHaveAttribute("aria-current");
+      fireEvent.click(sourcesButton);
       expect(scrollIntoView).toHaveBeenCalled();
       expect(document.getElementById("ficha-fuentes")).not.toBeNull();
       expect(scrollIntoView.mock.contexts[0]).toBe(document.getElementById("ficha-fuentes"));
+      expect(sourcesButton).toHaveAttribute("aria-current", "location");
 
-      fireEvent.click(
-        within(nav).getByRole("button", { name: entitiesCopy.person.sectionNav.summary }),
-      );
+      const summaryButton = within(nav).getByRole("button", {
+        name: entitiesCopy.person.sectionNav.summary,
+      });
+      fireEvent.click(summaryButton);
       expect(scrollIntoView.mock.contexts[1]).toBe(document.getElementById("ficha-resumen"));
+      expect(summaryButton).toHaveAttribute("aria-current", "location");
+      expect(sourcesButton).not.toHaveAttribute("aria-current");
     } finally {
       Element.prototype.scrollIntoView = originalScrollIntoView;
     }

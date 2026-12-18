@@ -1,6 +1,6 @@
-import { render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, within } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { REPO_URL } from "../../config";
 import { EXPOSURE_BAND_LABELS, OWN_BAND_LABELS } from "../../lib/labels";
 import { contentCopy } from "./copy";
@@ -65,6 +65,25 @@ describe("MethodologyPage", () => {
     expect(screen.getByText(/rawWeight = 0,80 × 0,85 × 1,00 × 1,00 = 0,68/)).toBeInTheDocument();
     expect(screen.getAllByText(/85/).length).toBeGreaterThan(0);
     expect(screen.getAllByText(/10/).length).toBeGreaterThan(0);
+  });
+
+  it("el índice resalta la sección activa y desplaza al pulsar un botón", () => {
+    const scrollIntoView = vi.fn();
+    const originalScrollIntoView = Element.prototype.scrollIntoView;
+    Element.prototype.scrollIntoView = scrollIntoView;
+    try {
+      renderMethodology();
+      const limitsButtons = screen.getAllByRole("button", { name: "Límites" });
+      expect(limitsButtons.length).toBeGreaterThan(0);
+      const limitsButton = limitsButtons[0];
+      if (limitsButton === undefined) throw new Error("Falta el botón Límites en el índice");
+      fireEvent.click(limitsButton);
+      expect(scrollIntoView).toHaveBeenCalled();
+      expect(scrollIntoView.mock.contexts[0]).toBe(document.getElementById("limites"));
+      expect(limitsButton).toHaveAttribute("aria-current", "location");
+    } finally {
+      Element.prototype.scrollIntoView = originalScrollIntoView;
+    }
   });
 
   it("incluye enlaces a datos, explorador y el documento fuente en GitHub", () => {

@@ -1,5 +1,5 @@
 import type { CaseDetail, CaseInvolvementItem, SourcesArtifact } from "@aco/schema";
-import { ShieldCheck } from "lucide-react";
+import { FileText, ShieldCheck } from "lucide-react";
 import { useId } from "react";
 import { Link, useParams } from "react-router-dom";
 import { paths } from "../../../app/paths";
@@ -12,6 +12,7 @@ import { Panel } from "../../../components/ui/Panel";
 import { SectionHeading } from "../../../components/ui/SectionHeading";
 import type { AsyncResource } from "../../../data";
 import { useBootstrap, useCaseDetail, useSources } from "../../../data";
+import { cn } from "../../../lib/cn";
 import {
   ACT_TYPE_LABELS,
   CASE_STATUS_SHORT_DESCRIPTIONS,
@@ -19,13 +20,9 @@ import {
   INVOLVEMENT_ROLE_LABELS,
   OWN_BAND_LABELS,
 } from "../../../lib/labels";
-import {
-  CaseStatusPill,
-  FactList,
-  FormatDate,
-  MetaRow,
-  SeverityMeter,
-} from "../components/Indicators";
+import { OWN_BAND_COLORS } from "../../graph/palette";
+import { IdentityCard } from "../components/IdentityCard";
+import { CaseStatusPill, FormatDate, MetaRow, SeverityMeter } from "../components/Indicators";
 import {
   Breadcrumbs,
   EntityErrorState,
@@ -36,7 +33,7 @@ import { SourceReferences, SourcesSection } from "../components/SourceReferences
 import { strongLinkClass } from "../components/styles";
 import { entitiesCopy } from "../copy";
 import { formatIsoDate } from "../formatters";
-import { isExoneratingStatus } from "../sources";
+import { caseStatusRailClass, isExoneratingStatus } from "../sources";
 
 export function CasePage() {
   const { codigo } = useParams<"codigo">();
@@ -93,6 +90,7 @@ function CaseView({ code }: { code: string }) {
       : undefined;
   const asOf =
     bootstrapResource.status === "ready" ? bootstrapResource.data.manifest.dataset.asOf : undefined;
+  const asOfFormatted = asOf ? formatIsoDate(asOf) : undefined;
 
   return (
     <>
@@ -105,93 +103,144 @@ function CaseView({ code }: { code: string }) {
               { label: entitiesCopy.common.case },
             ]}
           />
-          <header className="mt-6 max-w-4xl">
-            <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
-              <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
-              {copy.eyebrow}
-            </p>
-            <p className="mt-4">
-              <Badge tone="neutral" className="font-mono text-xs tracking-wide">
-                {caseItem.id}
-              </Badge>
-            </p>
-            <h1 className="mt-3 font-display text-title font-medium text-ink">{caseItem.title}</h1>
+          <header className="mt-6">
+            <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
+              <div className="min-w-0 lg:col-span-8">
+                <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
+                  <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
+                  {copy.eyebrow}
+                </p>
+                <p className="mt-4">
+                  <Badge
+                    tone="neutral"
+                    className="border-rule-strong/60 bg-paper-raised px-3 py-1 font-mono text-xs tracking-wide text-ink"
+                  >
+                    {caseItem.id}
+                  </Badge>
+                </p>
+                <h1 className="mt-3 font-display text-title font-medium text-ink">
+                  {caseItem.title}
+                </h1>
 
-            <div className="mt-5 flex flex-wrap items-start gap-3">
-              <div className="flex shrink-0 flex-col items-start gap-1">
-                <span className="text-xs text-ink-faint">{copy.globalStatusLabel}</span>
-                <CaseStatusPill status={caseItem.status} />
+                <div className="mt-5 flex flex-wrap items-start gap-3">
+                  <div className="flex shrink-0 flex-col items-start gap-1">
+                    <span className="text-[0.6875rem] font-semibold uppercase tracking-wide text-ink-faint">
+                      {copy.globalStatusLabel}
+                    </span>
+                    <CaseStatusPill status={caseItem.status} />
+                  </div>
+                  <p className="min-w-0 flex-1 basis-64 text-sm leading-relaxed text-ink-muted">
+                    {CASE_STATUS_SHORT_DESCRIPTIONS[caseItem.status]}
+                  </p>
+                </div>
+
+                <p className="mt-5 max-w-prose text-base leading-relaxed text-ink-muted sm:text-lg">
+                  {caseItem.summary}
+                </p>
+
+                <div className="mt-5 flex flex-wrap gap-2">
+                  <span className="inline-flex items-center gap-1.5 rounded-pill border border-rule bg-paper-raised px-2.5 py-1 text-xs text-ink">
+                    <span className="text-[0.625rem] font-medium uppercase tracking-wide text-ink-faint">
+                      {copy.actTypeLabel}
+                    </span>
+                    {ACT_TYPE_LABELS[caseItem.actType]}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 rounded-pill border border-rule bg-paper-raised px-2.5 py-1 text-xs text-ink">
+                    <span className="text-[0.625rem] font-medium uppercase tracking-wide text-ink-faint">
+                      {copy.caseTypeLabel}
+                    </span>
+                    {CASE_TYPE_LABELS[caseItem.caseType]}
+                  </span>
+                  <span className="inline-flex items-center gap-1.5 rounded-pill border border-rule bg-paper-raised px-2.5 py-1 text-xs text-ink">
+                    <span className="text-[0.625rem] font-medium uppercase tracking-wide text-ink-faint">
+                      {copy.jurisdictionLabel}
+                    </span>
+                    {caseItem.jurisdiction}
+                  </span>
+                </div>
               </div>
-              <p className="min-w-0 flex-1 basis-64 text-sm leading-relaxed text-ink-muted">
-                {CASE_STATUS_SHORT_DESCRIPTIONS[caseItem.status]}
-              </p>
+
+              <div className="min-w-0 lg:col-span-4">
+                <IdentityCard
+                  eyebrow={copy.dossierTitle}
+                  glyph={<FileText aria-hidden="true" className="size-5" strokeWidth={1.75} />}
+                  facts={[
+                    {
+                      label: copy.severityLabel,
+                      value: <SeverityMeter severity={caseItem.severity} />,
+                    },
+                    ...(asOf && asOfFormatted
+                      ? [
+                          {
+                            label: entitiesCopy.person.dataAsOfLabel,
+                            value: <time dateTime={asOf}>{asOfFormatted}</time>,
+                          },
+                        ]
+                      : []),
+                    ...(methodologyVersion
+                      ? [
+                          {
+                            label: entitiesCopy.person.methodologyLabel,
+                            value: `v${methodologyVersion}`,
+                          },
+                        ]
+                      : []),
+                  ]}
+                >
+                  <div className="mt-4 border-t border-rule pt-3">
+                    <ol className="relative space-y-3 border-l border-rule pl-4">
+                      <li className="relative">
+                        <span
+                          aria-hidden="true"
+                          className="absolute -left-[1.22rem] top-1 size-2 rounded-full border border-accent bg-accent"
+                        />
+                        <p className="text-[0.6875rem] font-medium uppercase tracking-wide text-ink-faint">
+                          {copy.openedAtLabel}
+                        </p>
+                        <p className="mt-0.5 text-sm font-medium text-ink">
+                          {caseItem.openedAt ? (
+                            <FormatDate value={caseItem.openedAt} />
+                          ) : (
+                            copy.openedAtMissing
+                          )}
+                        </p>
+                      </li>
+                      <li className="relative">
+                        <span
+                          aria-hidden="true"
+                          className="absolute -left-[1.22rem] top-1 size-2 rounded-full border border-ink bg-ink"
+                        />
+                        <p className="text-[0.6875rem] font-medium uppercase tracking-wide text-ink-faint">
+                          {copy.statusDateLabel}
+                        </p>
+                        <p className="mt-0.5 text-sm font-medium text-ink">
+                          <FormatDate value={caseItem.statusDate} />
+                        </p>
+                      </li>
+                    </ol>
+                  </div>
+                </IdentityCard>
+              </div>
             </div>
-
-            <p className="mt-5 max-w-prose text-base leading-relaxed text-ink-muted sm:text-lg">
-              {caseItem.summary}
-            </p>
-
-            <Card padding="md" className="mt-6">
-              <FactList
-                items={[
-                  {
-                    label: copy.actTypeLabel,
-                    value: ACT_TYPE_LABELS[caseItem.actType],
-                  },
-                  {
-                    label: copy.caseTypeLabel,
-                    value: CASE_TYPE_LABELS[caseItem.caseType],
-                  },
-                  {
-                    label: copy.jurisdictionLabel,
-                    value: caseItem.jurisdiction,
-                  },
-                  {
-                    label: copy.openedAtLabel,
-                    value: caseItem.openedAt ? (
-                      <FormatDate value={caseItem.openedAt} />
-                    ) : (
-                      copy.openedAtMissing
-                    ),
-                  },
-                  {
-                    label: copy.statusDateLabel,
-                    value: <FormatDate value={caseItem.statusDate} />,
-                  },
-                  {
-                    label: copy.severityLabel,
-                    value: <SeverityMeter severity={caseItem.severity} />,
-                  },
-                  ...(asOf
-                    ? [
-                        {
-                          label: entitiesCopy.person.dataAsOfLabel,
-                          value: <time dateTime={asOf}>{formatIsoDate(asOf)}</time>,
-                        },
-                      ]
-                    : []),
-                  ...(methodologyVersion
-                    ? [
-                        {
-                          label: entitiesCopy.person.methodologyLabel,
-                          value: `v${methodologyVersion}`,
-                        },
-                      ]
-                    : []),
-                ]}
-              />
-            </Card>
           </header>
         </Container>
       </section>
 
-      <Container className="py-10 sm:py-12">
-        <div className="max-w-4xl space-y-10">
-          <ParticipationsSection detail={detail} sourcesResource={sourcesResource} />
+      <Container className="py-10 sm:py-12 lg:py-14">
+        <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
+          <div className="min-w-0 lg:col-span-8 lg:col-start-1 lg:row-start-1">
+            <ParticipationsSection detail={detail} sourcesResource={sourcesResource} />
+          </div>
 
-          <ContributionPanel />
+          <aside className="min-w-0 lg:col-span-4 lg:col-start-9 lg:row-span-2 lg:row-start-1 lg:self-stretch">
+            <div className="lg:sticky lg:top-24">
+              <ContributionPanel />
+            </div>
+          </aside>
 
-          <SourcesSection sourceIds={detail.sourceIds} sourcesResource={sourcesResource} />
+          <div className="min-w-0 lg:col-span-8 lg:col-start-1 lg:row-start-2">
+            <SourcesSection sourceIds={detail.sourceIds} sourcesResource={sourcesResource} />
+          </div>
         </div>
       </Container>
     </>
@@ -252,67 +301,94 @@ function ParticipationCard({
   const differs = involvement.status !== globalStatus;
 
   return (
-    <Card as="li" padding="md">
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div className="min-w-0">
-          <h3 className="font-display text-xl font-medium leading-snug text-ink">
-            <Link to={paths.person(involvement.personId)} className={strongLinkClass}>
-              {involvement.personName}
-            </Link>
-          </h3>
-          <p className="mt-1 text-xs text-ink-muted">{involvement.personJurisdiction}</p>
+    <Card
+      as="li"
+      padding="none"
+      className={cn("relative overflow-hidden", exonerating && "border-ok/30")}
+    >
+      <span
+        aria-hidden="true"
+        className={cn("absolute inset-y-0 left-0 w-1", caseStatusRailClass(involvement.status))}
+      />
+      <div className="p-4 pl-5 sm:p-5 sm:pl-6">
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div className="min-w-0">
+            <h3 className="font-display text-xl font-medium leading-snug text-ink">
+              <Link to={paths.person(involvement.personId)} className={strongLinkClass}>
+                {involvement.personName}
+              </Link>
+            </h3>
+            <p className="mt-1 text-xs text-ink-muted">{involvement.personJurisdiction}</p>
+          </div>
+          <div className="shrink-0">
+            {involvement.ownScore !== undefined && involvement.ownBand !== undefined ? (
+              <span className="inline-flex items-center gap-1.5">
+                <span
+                  aria-hidden="true"
+                  className="size-1.5 shrink-0 rounded-full"
+                  style={{ backgroundColor: OWN_BAND_COLORS[involvement.ownBand] }}
+                />
+                <Badge tone="accent">
+                  {copy.ownScoreLabel(involvement.ownScore, OWN_BAND_LABELS[involvement.ownBand])}
+                </Badge>
+              </span>
+            ) : (
+              <Badge tone="neutral">{copy.ownScoreNone}</Badge>
+            )}
+          </div>
         </div>
-        <div className="shrink-0">
-          {involvement.ownScore !== undefined && involvement.ownBand !== undefined ? (
-            <Badge tone="accent">
-              {copy.ownScoreLabel(involvement.ownScore, OWN_BAND_LABELS[involvement.ownBand])}
-            </Badge>
-          ) : (
-            <Badge tone="neutral">{copy.ownScoreNone}</Badge>
-          )}
+
+        <div className="mt-3 rounded-md border border-rule bg-paper p-3.5 sm:p-4">
+          <MetaRow
+            items={[
+              { label: copy.roleLabel, value: INVOLVEMENT_ROLE_LABELS[involvement.role] },
+              {
+                label: copy.statusLabel,
+                value: (
+                  <CaseStatusPill
+                    status={involvement.status}
+                    className="px-2.5 py-0.5 text-[0.6875rem]"
+                  />
+                ),
+              },
+              {
+                label: copy.statusDateLabel,
+                value: <FormatDate value={involvement.statusDate} />,
+              },
+            ]}
+          />
+
+          {differs ? (
+            <p className="mt-3 rounded-md border border-highlight/30 bg-highlight-soft px-3 py-2 text-xs leading-relaxed text-highlight-strong">
+              {copy.differsNotice}
+            </p>
+          ) : null}
+
+          {exonerating ? (
+            <p className="mt-3 flex items-start gap-2 rounded-md border border-ok/25 bg-ok-soft px-3 py-2 text-sm font-medium leading-relaxed text-ok-strong">
+              <ShieldCheck
+                aria-hidden="true"
+                className="mt-0.5 size-4 shrink-0"
+                strokeWidth={1.75}
+              />
+              <span>{copy.exoneratingNotice}</span>
+            </p>
+          ) : null}
+
+          {involvement.notes ? (
+            <p className="mt-3 text-sm leading-relaxed text-ink-muted">
+              <span className="font-medium text-ink">{copy.notesLabel}:</span> {involvement.notes}
+            </p>
+          ) : null}
+
+          <SourceReferences
+            sourceIds={involvement.sourceIds}
+            sourcesResource={sourcesResource}
+            label={copy.sourcesLabel}
+            className="mt-3"
+          />
         </div>
       </div>
-
-      <MetaRow
-        className="mt-3"
-        items={[
-          { label: copy.roleLabel, value: INVOLVEMENT_ROLE_LABELS[involvement.role] },
-          {
-            label: copy.statusLabel,
-            value: <CaseStatusPill status={involvement.status} />,
-          },
-          {
-            label: copy.statusDateLabel,
-            value: <FormatDate value={involvement.statusDate} />,
-          },
-        ]}
-      />
-
-      {differs ? (
-        <p className="mt-3 rounded-md border border-highlight/30 bg-highlight-soft px-3 py-2 text-xs leading-relaxed text-highlight-strong">
-          {copy.differsNotice}
-        </p>
-      ) : null}
-
-      {exonerating ? (
-        <p className="mt-3 flex items-start gap-2 rounded-md border border-ok/25 bg-ok-soft px-3 py-2 text-sm font-medium leading-relaxed text-ok-strong">
-          <ShieldCheck aria-hidden="true" className="mt-0.5 size-4 shrink-0" strokeWidth={1.75} />
-          <span>{copy.exoneratingNotice}</span>
-        </p>
-      ) : null}
-
-      {involvement.notes ? (
-        <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-          <span className="font-medium text-ink">{copy.notesLabel}:</span> {involvement.notes}
-        </p>
-      ) : null}
-
-      <SourceReferences
-        sourceIds={involvement.sourceIds}
-        sourcesResource={sourcesResource}
-        label={copy.sourcesLabel}
-        className="mt-3"
-      />
     </Card>
   );
 }
@@ -322,15 +398,29 @@ function ContributionPanel() {
   const copy = entitiesCopy.case;
 
   return (
-    <Panel as="section" tone="accent" padding="lg" aria-labelledby={headingId}>
+    <Panel
+      as="section"
+      tone="accent"
+      padding="lg"
+      aria-labelledby={headingId}
+      className="relative overflow-hidden"
+    >
+      <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-accent" />
       <p className="text-eyebrow font-semibold uppercase">{copy.contributionEyebrow}</p>
       <h2 id={headingId} className="mt-2 font-display text-2xl font-medium">
         {copy.contributionTitle}
       </h2>
       <p className="mt-3 max-w-prose text-sm leading-relaxed">{copy.contributionText}</p>
-      <LinkButton to={paths.methodology} variant="secondary" size="sm" className="mt-5">
-        {copy.contributionLink}
-      </LinkButton>
+      <div className="mt-4 border-t border-accent/20 pt-4">
+        <LinkButton
+          to={paths.methodology}
+          variant="secondary"
+          size="sm"
+          className="w-full justify-center"
+        >
+          {copy.contributionLink}
+        </LinkButton>
+      </div>
     </Panel>
   );
 }
