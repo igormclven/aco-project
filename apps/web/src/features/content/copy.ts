@@ -26,7 +26,6 @@ export const contentCopy = {
       { id: "fuentes", label: "Fuentes y verificación" },
       { id: "limites", label: "Límites" },
     ],
-    jumpAriaLabel: (label: string) => `Ir a la sección ${label}`,
     tocFooterVersion: (version: string) => `v${version} · congelada`,
     tocFooterDataCta: "Datos abiertos",
     tocFooterExplorerCta: "Explorar el grafo",

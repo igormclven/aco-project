@@ -84,6 +84,30 @@ function PersonView({ id }: { id: string }) {
   const citation = entitiesCopy.common.citation(profile.methodologyVersion, asOfFormatted);
   const ownScore = profile.ownConduct.score;
   const signalsOnly = detail.cases.length === 0 && detail.signals.length > 0;
+  const navCopy = entitiesCopy.person.sectionNav;
+  const sectionLinks = [
+    { id: "ficha-resumen", label: navCopy.summary },
+    { id: "ficha-casos", label: navCopy.cases },
+    { id: "ficha-vinculos", label: navCopy.relationships },
+    ...(detail.signals.length > 0 ? [{ id: "ficha-senalamientos", label: navCopy.signals }] : []),
+    { id: "ficha-fuentes", label: navCopy.sources },
+  ];
+  function handleJumpToSection(sectionId: string) {
+    const element = document.getElementById(sectionId);
+    if (element === null) return;
+    const reducedMotion =
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (typeof element.scrollIntoView === "function") {
+      element.scrollIntoView({
+        behavior: reducedMotion ? "auto" : "smooth",
+        block: "start",
+      });
+    }
+    if (typeof (element as HTMLElement).focus === "function") {
+      (element as HTMLElement).focus({ preventScroll: true });
+    }
+  }
 
   return (
     <>
@@ -185,46 +209,83 @@ function PersonView({ id }: { id: string }) {
       <Container className="py-10 sm:py-12 lg:py-14">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <div className="min-w-0 space-y-10 lg:col-span-8">
-            {ownScore === 0 ? (
-              <Panel
-                tone={signalsOnly ? "highlight" : "accent"}
-                padding="sm"
-                className="flex flex-col gap-2 text-sm leading-relaxed sm:flex-row sm:items-center sm:gap-x-3"
-              >
-                <Badge
-                  tone={signalsOnly ? "highlight" : "accent"}
-                  className="self-start sm:self-auto"
-                >
-                  {signalsOnly
-                    ? entitiesCopy.axes.own.signalsOnlyBadge
-                    : entitiesCopy.axes.own.contextBadge}
-                </Badge>
-                <p className="min-w-0 flex-1">
-                  {signalsOnly
-                    ? entitiesCopy.axes.own.signalsOnlyNotice
-                    : profile.networkExposure.score > 0
-                      ? entitiesCopy.axes.own.contextNotice
-                      : entitiesCopy.axes.own.noIndiciosNotice}
-                </p>
-              </Panel>
-            ) : null}
+            <nav
+              aria-label={navCopy.label}
+              className="sticky top-16 z-20 -mx-1 rounded-panel border border-rule bg-paper/95 px-2 py-2 shadow-card backdrop-blur-sm sm:top-[4.5rem]"
+            >
+              <div className="flex flex-wrap items-center gap-1.5">
+                <span className="hidden px-2 text-[0.6875rem] font-semibold uppercase tracking-label text-ink-faint sm:inline">
+                  {navCopy.title}
+                </span>
+                {sectionLinks.map((section) => (
+                  <button
+                    key={section.id}
+                    type="button"
+                    onClick={() => handleJumpToSection(section.id)}
+                    className="inline-flex min-h-9 items-center rounded-md px-2.5 py-1 text-xs font-medium text-ink-muted transition-colors hover:bg-paper-sunk hover:text-ink"
+                  >
+                    {section.label}
+                  </button>
+                ))}
+              </div>
+            </nav>
 
-            <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-              <OwnConductCard detail={detail} />
-              <NetworkExposureCard detail={detail} />
+            <div
+              id="ficha-resumen"
+              tabIndex={-1}
+              className="scroll-mt-36 space-y-10 sm:scroll-mt-32"
+            >
+              {ownScore === 0 ? (
+                <Panel
+                  tone={signalsOnly ? "highlight" : "accent"}
+                  padding="sm"
+                  className="flex flex-col gap-2 text-sm leading-relaxed sm:flex-row sm:items-center sm:gap-x-3"
+                >
+                  <Badge
+                    tone={signalsOnly ? "highlight" : "accent"}
+                    className="self-start sm:self-auto"
+                  >
+                    {signalsOnly
+                      ? entitiesCopy.axes.own.signalsOnlyBadge
+                      : entitiesCopy.axes.own.contextBadge}
+                  </Badge>
+                  <p className="min-w-0 flex-1">
+                    {signalsOnly
+                      ? entitiesCopy.axes.own.signalsOnlyNotice
+                      : profile.networkExposure.score > 0
+                        ? entitiesCopy.axes.own.contextNotice
+                        : entitiesCopy.axes.own.noIndiciosNotice}
+                  </p>
+                </Panel>
+              ) : null}
+
+              <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+                <OwnConductCard detail={detail} />
+                <NetworkExposureCard detail={detail} />
+              </div>
             </div>
 
-            <PersonCasesSection detail={detail} sourcesResource={sourcesResource} />
+            <div id="ficha-casos" tabIndex={-1} className="scroll-mt-36 sm:scroll-mt-32">
+              <PersonCasesSection detail={detail} sourcesResource={sourcesResource} />
+            </div>
 
-            <RelationshipsSection
-              items={detail.relationships}
-              sourcesResource={sourcesResource}
-              showFootnote
-            />
+            <div id="ficha-vinculos" tabIndex={-1} className="scroll-mt-36 sm:scroll-mt-32">
+              <RelationshipsSection
+                items={detail.relationships}
+                sourcesResource={sourcesResource}
+                showFootnote
+              />
+            </div>
 
-            <SignalsPanel signals={detail.signals} sourcesResource={sourcesResource} />
+            {detail.signals.length > 0 ? (
+              <div id="ficha-senalamientos" tabIndex={-1} className="scroll-mt-36 sm:scroll-mt-32">
+                <SignalsPanel signals={detail.signals} sourcesResource={sourcesResource} />
+              </div>
+            ) : null}
 
-            <SourcesSection sourceIds={detail.sourceIds} sourcesResource={sourcesResource} />
+            <div id="ficha-fuentes" tabIndex={-1} className="scroll-mt-36 sm:scroll-mt-32">
+              <SourcesSection sourceIds={detail.sourceIds} sourcesResource={sourcesResource} />
+            </div>
           </div>
 
           <aside aria-label={entitiesCopy.person.sidebarLabel} className="lg:col-span-4">
