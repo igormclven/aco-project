@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ACO">
+  <rect width="64" height="64" rx="12" fill="#1e4e47" />
+  <path
+    d="M14 45 23 19h6l9 26h-6l-2-6H22l-2 6h-6Zm9.5-11h5L26 26l-2.5 8Z"
+    fill="#fffdf8"
+  />
+  <circle cx="45" cy="24" r="6.5" fill="none" stroke="#f6e9d2" stroke-width="3" />
+  <path d="M38 45h14" stroke="#f6e9d2" stroke-width="3" stroke-linecap="round" />
+</svg>
