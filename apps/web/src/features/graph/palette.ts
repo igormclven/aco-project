@@ -1,40 +1,68 @@
 import type { GraphNodeKind, OwnBand, RelationshipFamily, RelationshipStatus } from "@aco/schema";
 
 /**
- * Paleta de codificación visual del grafo (WebGL + leyenda + filtros).
+ * Lenguaje visual del grafo (v2) — fuente única para el canvas WebGL, la
+ * leyenda, los filtros, el panel de nodo, el esquema de portada y la
+ * documentación (`docs/design-system.md`, sección 7).
  *
- * No son tokens de interfaz de Tailwind: viven aquí como fuente única para que
- * el canvas, la leyenda y los controles compartan exactamente los mismos
- * valores. El fondo y la tinta replican los tokens `paper-raised` e `ink`.
+ * Gramática:
+ * - Persona: círculo de papel con anillo y punto interior en el color de su
+ *   banda de conducta propia (escala petróleo de una sola gama).
+ * - Organización: tarjeta cuadrada redondeada en ocre (`highlight`), con
+ *   relleno `highlight-soft`, borde `highlight` y una marca interior.
+ * - Vínculo activo: línea continua fina del color de su familia.
+ * - Vínculo finalizado o disputado: línea discontinua del color de su familia.
+ * - La exposición de entorno nunca se codifica como color ni tamaño.
  */
+
+/** Escala secuencial petróleo para la conducta propia (anillo + punto de persona). */
 export const OWN_BAND_COLORS: Record<OwnBand, string> = {
-  none: "#b8c2b9",
-  low: "#8aaea2",
-  medium: "#5a9083",
-  high: "#2b685d",
+  none: "#8d998f",
+  low: "#7fa396",
+  medium: "#538d80",
+  high: "#28645a",
   critical: "#123f39",
 };
 
-/** Las organizaciones usan ocre cálido y forma cuadrada; no compiten con la escala de conducta. */
-export const ORGANIZATION_COLOR = "#a57626";
+/** Organizaciones: tarjeta ocre con borde, relleno y marca interior. */
+export const ORGANIZATION_COLORS = {
+  stroke: "#8a5a12",
+  fill: "#f6e9d2",
+  tick: "#8a5a12",
+} as const;
+
+/** Alias histórico del borde de organización; se mantiene para la leyenda actual. */
+export const ORGANIZATION_COLOR = ORGANIZATION_COLORS.stroke;
 
 /** Colores desaturados para familias de relación, distintos de nodos y organización. */
 export const FAMILY_COLORS: Record<RelationshipFamily, string> = {
-  family: "#a05a56",
-  business: "#55758a",
-  political: "#74639a",
-  legal: "#7d7462",
+  family: "#9b5b50",
+  business: "#3f6b7a",
+  political: "#77608f",
+  legal: "#7c7464",
 };
 
+/** Tinta y papel del lienzo, alineados con los tokens de `styles/tokens.css`. */
 export const GRAPH_CANVAS_COLORS = {
-  /** `--color-paper-raised` */
   background: "#fffdf8",
-  /** `--color-ink` */
+  paper: "#f6f2e8",
   ink: "#1b1916",
-  /** `--color-ink-muted` */
   inkMuted: "#57514a",
+  rule: "#d8d0bf",
+  ruleStrong: "#8f8571",
+  accent: "#1e4e47",
+  accentSoft: "#e1ece7",
+  highlight: "#8a5a12",
+  highlightSoft: "#f6e9d2",
   labelBackdrop: "#fffdf8",
 } as const;
+
+/** Los vínculos finalizados o disputados se dibujan discontinuos. */
+export const DASHED_RELATIONSHIP_STATUSES: readonly RelationshipStatus[] = ["ended", "disputed"];
+
+export function isDashedRelationship(status: RelationshipStatus): boolean {
+  return DASHED_RELATIONSHIP_STATUSES.includes(status);
+}
 
 export const NODE_SIZE_RANGE = {
   min: 3.2,
@@ -54,11 +82,10 @@ export function getOwnBandColor(band: OwnBand | null | undefined): string {
 }
 
 export function getNodeColor(kind: GraphNodeKind, band: OwnBand | null | undefined): string {
-  return kind === "person" ? getOwnBandColor(band) : ORGANIZATION_COLOR;
+  return kind === "person" ? getOwnBandColor(band) : ORGANIZATION_COLORS.stroke;
 }
 
-/** Los vínculos finalizados o disputados se dibujan más tenues que los activos. */
+/** Opacidad base de aristas (el canvas v2 puede afinarla en sus reducers). */
 export function getEdgeOpacity(status: RelationshipStatus): number {
-  if (status === "active") return 0.24;
-  return 0.1;
+  return status === "active" ? 0.24 : 0.1;
 }

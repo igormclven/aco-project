@@ -238,3 +238,37 @@ pnpm exec biome check apps/web docs/design-system.md
 ```
 
 - Revisa que `dist/index.html` use rutas relativas (`./assets/...`) y que no haya URLs externas de fuentes, scripts, estilos ni imágenes.
+
+## 7. Lenguaje visual del grafo (v2)
+
+El esquema de portada y el grafo del explorador deben contar **la misma historia visual**. La fuente de verdad en código es `apps/web/src/features/graph/palette.ts`; el esquema SVG de la portada puede importar esos valores (o duplicar exactamente los mismos hexadecimales si se mantiene la referencia) y la leyenda del explorador debe describir la misma gramática.
+
+### Gramática
+
+| Elemento | Forma y tratamiento |
+|---|---|
+| **Persona** | Círculo con relleno papel (`#fffdf8`), **anillo** y **punto interior** en el color de su banda de conducta propia. Escala petróleo secuencial: `none #8d998f`, `low #7fa396`, `medium #538d80`, `high #28645a`, `critical #123f39`. El tamaño crece con el grado (escala acotada). |
+| **Organización** | Cuadrado redondeado tipo ficha editorial: relleno ocre claro (`#f6e9d2`), borde ocre (`#8a5a12`) y una pequeña marca/regla interior ocre. No compite con la escala petróleo de las personas. |
+| **Vínculo activo** | Línea continua fina y algo translúcida del color de su familia: familia `#9b5b50`, negocios `#3f6b7a`, política `#77608f`, legal `#7c7464`. |
+| **Vínculo finalizado o disputado** | Línea **discontinua** del color de su familia. La discontinuidad es la misma señal que aparece en el esquema de portada y en la leyenda. |
+| **Selección / foco** | El nodo seleccionado crece ligeramente y muestra etiqueta tipo ficha; sus aristas incidentes se refuerzan (opacidad y grosor) y el resto se atenúa. Los vecinos directos se mantienen nítidos. |
+| **Exposición de entorno** | Nunca se codifica con color, tamaño ni calor en el grafo. Solo se muestra con su explicación en el panel de nodo y en la ficha. |
+
+### Lienzo y etiquetas
+
+- Fondo papel elevado (`#fffdf8`) con retícula editorial muy sutil, marcas de registro en las esquinas o elementos equivalentes muy contenidos; nada de estética hacker ni neones.
+- Etiquetas con tipografía sans pequeña sobre una ficha de papel (`#fffdf8`) con borde/regla fina y, como máximo, una sombra muy suave. Evita saturar: en reposo solo unos pocos nodos destacados; al seleccionar o pasar el cursor, el nodo y sus vecinos relevantes.
+- Los tooltips de nodo y arista siguen el mismo lenguaje: nombre, tipo, banda/estado, grado o familia/estado del vínculo; para aristas, muestra la muestra de línea (continua o discontinua) y su color.
+- Todo el texto de leyenda debe ser explícito: "Persona", "Organización", "Vínculo activo", "Vínculo finalizado o disputado" y las cuatro familias. No debe quedar ninguna línea punteada sin explicación.
+
+### Portada (`HeroGraphMotif`)
+
+- El esquema de la portada es una **miniatura editorial del mismo grafo**, no un diagrama con tipos de nodo que el explorador no tiene: solo personas (anillo + punto), organizaciones (ficha ocre) y vínculos (continua = activa; discontinua = finalizada o disputada). Los casos y las fuentes se explican en el texto como contenido de las fichas, no como nodos del grafo.
+- La leyenda de la figura debe coincidir con la del explorador. Está prohibido mostrar un rombo de "caso" o un anillo de "fuente" como si fueran nodos del grafo si el explorador no los dibuja.
+- Mantén la retícula, las marcas de esquina, la órbita punteada y la jerarquía editorial; el motivo debe verse como un plano preciso y cuidado, coherente con el canvas real.
+
+### Reglas de implementación
+
+- El canvas WebGL puede usar primitivas personalizadas de Sigma 4 (formas SDF y capas de arista, p. ej. `layerDashed` de `sigma/rendering`) o una capa de superposición, siempre que se preserven hover, clic, selección, rendimiento con 1.150 nodos / 5.000 aristas y accesibilidad (la lista/directorio y la búsqueda siguen siendo la vía accesible).
+- No cambies el significado de los datos ni los contratos: los filtros, el panel y la leyenda deben seguir usando `@aco/schema` y `src/lib/labels.ts`.
+- Respeta `prefers-reduced-motion`; sin animaciones esenciales ni parpadeos.
