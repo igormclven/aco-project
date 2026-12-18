@@ -38,7 +38,7 @@ export function SeverityMeter({ severity, className }: { severity: number; class
         {[1, 2, 3, 4, 5].map((level) => (
           <span
             key={level}
-            className={cn("h-3 w-1.5 rounded-sm", level <= clamped ? "bg-ink" : "bg-rule")}
+            className={cn("h-3.5 w-1 rounded-full", level <= clamped ? "bg-ink" : "bg-rule")}
           />
         ))}
       </span>
@@ -63,7 +63,7 @@ export function FactList({
     <dl className={cn("grid gap-x-6 gap-y-4 text-sm sm:grid-cols-2", className)}>
       {items.map((item) => (
         <div key={item.label} className="min-w-0">
-          <dt className="text-xs font-medium uppercase tracking-wide text-ink-faint">
+          <dt className="text-[0.6875rem] font-semibold uppercase tracking-label text-ink-faint">
             {item.label}
           </dt>
           <dd className="mt-1 break-words text-ink">{item.value}</dd>
@@ -90,7 +90,7 @@ export function MetaRow({ items, className }: MetaRowProps) {
       {items.map((item) => (
         <div key={item.label} className="inline-flex flex-wrap items-baseline gap-1">
           <dt className="font-medium text-ink-faint">{item.label}:</dt>
-          <dd className="text-ink">{item.value}</dd>
+          <dd className="min-w-0 text-ink">{item.value}</dd>
         </div>
       ))}
     </dl>

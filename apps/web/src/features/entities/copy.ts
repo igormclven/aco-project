@@ -72,6 +72,7 @@ export const entitiesCopy = {
   },
   signals: {
     eyebrow: "No verificados",
+    badge: "No verificado",
     title: "Señalamientos no verificados",
     warning:
       "No son casos, no puntúan y no crean vínculos en el grafo. Provienen de fuentes de nivel C o no verificadas.",
@@ -99,6 +100,7 @@ export const entitiesCopy = {
   axes: {
     own: {
       eyebrow: "Eje 01 · Conducta propia",
+      axisTag: "Eje 01",
       title: "Conducta propia",
       scoreSuffix: "/ 100",
       dominantStatusLabel: "Estado dominante",
@@ -136,6 +138,7 @@ export const entitiesCopy = {
     },
     exposure: {
       eyebrow: "Eje 02 · Exposición de entorno",
+      axisTag: "Eje 02",
       title: "Exposición de entorno",
       scoreSuffix: "/ 100",
       disclaimer:
@@ -182,6 +185,12 @@ export const entitiesCopy = {
       sources: "Fuentes",
     },
     metadataTitle: "Metadatos de la ficha",
+    identityTitle: "Ficha de identidad",
+    quickFactsTitle: "En cifras",
+    quickCases: "Casos",
+    quickRelationships: "Vínculos",
+    quickSources: "Fuentes",
+    quickSignals: "Señalamientos",
     methodologyVersionLabel: "Versión de metodología",
     sourcesCountLabel: "Fuentes citadas",
     citationTitle: "Cita y actualización",
@@ -212,6 +221,16 @@ export const entitiesCopy = {
     eyebrow: "Organización · ficha ACO",
     kindLabel: "Tipo de organización",
     jurisdictionLabel: "Jurisdicción",
+    identityTitle: "Ficha de identidad",
+    quickFactsTitle: "En cifras",
+    quickCases: "Casos",
+    quickRelationships: "Vínculos",
+    quickSources: "Fuentes",
+    quickSignals: "Señalamientos",
+    referenceTitle: "Referencia y metodología",
+    sidebarLabel: "Referencia y cifras de la organización",
+    referenceText: (version: string, asOf?: string) =>
+      asOf ? `Metodología v${version} · datos al ${asOf}` : `Metodología v${version}`,
     noIndexNote:
       "Las organizaciones no tienen índice de conducta propio en esta versión; se muestran los casos y vínculos documentados.",
     cases: {
@@ -241,6 +260,7 @@ export const entitiesCopy = {
     statusDateLabel: "Fecha de estado",
     severityLabel: "Gravedad",
     summaryLabel: "Resumen",
+    dossierTitle: "Carátula del expediente",
     participations: {
       eyebrow: "Personas implicadas",
       title: "Participaciones",
@@ -271,6 +291,7 @@ export const entitiesCopy = {
     notFoundDescription:
       "No hay ninguna fuente con ese identificador en el dataset actual. Puede que el enlace esté mal escrito o que la fuente no forme parte de esta versión.",
     metadataTitle: "Datos de la fuente",
+    registryTitle: "Registro de fuente",
     publisherLabel: "Emisor",
     typeLabel: "Tipo de fuente",
     tierLabel: "Nivel de la fuente",

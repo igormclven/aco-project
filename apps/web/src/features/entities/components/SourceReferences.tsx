@@ -15,7 +15,12 @@ import {
 } from "../../../lib/labels";
 import { entitiesCopy } from "../copy";
 import { formatIsoDate } from "../formatters";
-import { sortSourcesByTier, sourceTierBadgeTone, uniqueIds } from "../sources";
+import {
+  SOURCE_TIER_SURFACE_CLASSES,
+  sortSourcesByTier,
+  sourceTierBadgeTone,
+  uniqueIds,
+} from "../sources";
 import { inlineLinkClass, strongLinkClass } from "./styles";
 
 export interface SourceReferencesProps {
@@ -40,12 +45,14 @@ export function SourceReferences({
   if (ids.length === 0) return null;
 
   return (
-    <div className={cn("text-sm leading-relaxed", className)}>
-      {label ? <span className="mr-2 text-xs text-ink-muted">{label}:</span> : null}
+    <div className={cn("text-xs leading-relaxed", className)}>
+      {label ? (
+        <span className="mr-1.5 text-[0.6875rem] font-medium text-ink-faint">{label}:</span>
+      ) : null}
       {sourcesResource.status === "loading" ? (
-        <span className="text-xs text-ink-muted">{entitiesCopy.sources.loading}</span>
+        <span className="text-[0.6875rem] text-ink-muted">{entitiesCopy.sources.loading}</span>
       ) : sourcesResource.status === "error" ? (
-        <ul className="inline-flex flex-wrap items-center gap-x-3 gap-y-1 align-middle">
+        <ul className="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 align-middle">
           {ids.map((id) => (
             <li key={id} className="inline-flex items-center gap-1">
               <Link to={paths.source(id)} className={cn(inlineLinkClass, "text-xs")}>
@@ -55,23 +62,27 @@ export function SourceReferences({
           ))}
         </ul>
       ) : (
-        <ul className="inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 align-middle">
+        <ul className="inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 align-middle">
           {ids.map((id) => {
             const source = sourcesResource.data[id];
             return (
-              <li key={id} className="inline-flex flex-wrap items-center gap-1.5">
-                <Link to={paths.source(id)} className={cn(inlineLinkClass, "text-sm")}>
+              <li key={id} className="inline-flex flex-wrap items-center gap-1 align-middle">
+                <Link to={paths.source(id)} className={cn(inlineLinkClass, "text-xs")}>
                   {source?.title ?? id}
                 </Link>
                 {source ? (
                   <Badge
                     tone={sourceTierBadgeTone(source.tier)}
-                    className="px-2 py-0 text-[0.6875rem] leading-4"
+                    title={SOURCE_TIER_LABELS[source.tier]}
+                    className="px-1.5 py-0 text-[0.625rem] font-semibold leading-4"
                   >
                     {SOURCE_TIER_SHORT_LABELS[source.tier]}
                   </Badge>
                 ) : (
-                  <Badge tone="neutral" className="px-2 py-0 text-[0.6875rem] leading-4">
+                  <Badge
+                    tone="neutral"
+                    className="px-1.5 py-0 text-[0.625rem] font-semibold leading-4"
+                  >
                     {entitiesCopy.sources.missing}
                   </Badge>
                 )}
@@ -112,15 +123,12 @@ export function SourcesSection({ sourceIds, sourcesResource, className }: Source
             <p className="text-sm font-medium text-ink-muted">{entitiesCopy.sources.loading}</p>
             <div
               aria-hidden="true"
-              className="overflow-hidden rounded-card border border-rule bg-paper-raised"
+              className="grid gap-x-6 rounded-card border border-rule bg-paper-raised p-4 shadow-card sm:grid-cols-2"
             >
-              {[0, 1, 2].map((row) => (
-                <div
-                  key={row}
-                  className="space-y-2 border-b border-rule p-4 last:border-b-0 sm:p-5"
-                >
-                  <div className="h-4 w-2/3 max-w-sm rounded bg-paper-sunk" />
-                  <div className="h-3 w-1/2 max-w-xs rounded bg-paper-sunk" />
+              {[0, 1, 2, 3, 4, 5].map((row) => (
+                <div key={row} className="space-y-2 border-b border-rule/70 py-3">
+                  <div className="h-3.5 w-4/5 rounded bg-paper-sunk" />
+                  <div className="h-2.5 w-3/5 rounded bg-paper-sunk" />
                 </div>
               ))}
             </div>
@@ -181,48 +189,56 @@ function ResolvedSourceList({
   return (
     <div>
       {sorted.length > 0 ? (
-        <p className="text-xs text-ink-faint">
+        <p className="text-[0.6875rem] font-medium tracking-wide text-ink-muted">
           {entitiesCopy.sources.countByTier(tierCounts.A, tierCounts.B, tierCounts.C)}
         </p>
       ) : null}
-      <ol className="mt-3 divide-y divide-rule overflow-hidden rounded-card border border-rule bg-paper-raised shadow-card">
+      <ol className="mt-2 grid gap-x-6 border-t border-rule sm:grid-cols-2">
         {sorted.map((source) => (
           <li
             key={source.id}
-            className="flex flex-col gap-2 p-4 sm:flex-row sm:items-start sm:justify-between sm:gap-4 sm:p-5"
+            className="flex min-w-0 items-start gap-2.5 border-b border-rule/80 py-2.5"
           >
+            <span
+              title={SOURCE_TIER_LABELS[source.tier]}
+              className={cn(
+                "mt-0.5 inline-flex size-5 shrink-0 items-center justify-center rounded-md border font-mono text-[0.625rem] font-semibold leading-none",
+                SOURCE_TIER_SURFACE_CLASSES[source.tier].seal,
+              )}
+            >
+              <span aria-hidden="true">{source.tier}</span>
+              <span className="sr-only">{SOURCE_TIER_SHORT_LABELS[source.tier]}</span>
+            </span>
             <div className="min-w-0">
-              <Link to={paths.source(source.id)} className={cn(strongLinkClass, "text-base")}>
+              <Link to={paths.source(source.id)} className={cn(strongLinkClass, "text-sm")}>
                 {source.title}
               </Link>
-              <p className="mt-1 text-xs leading-relaxed text-ink-muted sm:text-sm">
+              <p className="mt-0.5 text-[0.6875rem] leading-relaxed text-ink-muted">
                 {source.publisher} · {SOURCE_TYPE_LABELS[source.type]} ·{" "}
                 <time dateTime={source.publishedAt}>{formatIsoDate(source.publishedAt)}</time>
               </p>
             </div>
-            <Badge
-              tone={sourceTierBadgeTone(source.tier)}
-              title={SOURCE_TIER_LABELS[source.tier]}
-              className="shrink-0 self-start"
-            >
-              {SOURCE_TIER_SHORT_LABELS[source.tier]}
-            </Badge>
           </li>
         ))}
         {missingIds.map((id) => (
-          <li
-            key={id}
-            className="flex flex-col gap-2 p-4 sm:flex-row sm:items-start sm:justify-between sm:gap-4 sm:p-5"
-          >
-            <Link
-              to={paths.source(id)}
-              className={cn(strongLinkClass, "break-all font-mono text-sm")}
-            >
-              {id}
-            </Link>
-            <Badge tone="neutral" className="shrink-0 self-start">
-              {entitiesCopy.sources.missing}
-            </Badge>
+          <li key={id} className="flex min-w-0 items-start gap-2.5 border-b border-rule/80 py-2.5">
+            <span
+              aria-hidden="true"
+              className="mt-0.5 size-5 shrink-0 rounded-md border border-rule bg-paper-sunk"
+            />
+            <div className="min-w-0">
+              <Link
+                to={paths.source(id)}
+                className={cn(strongLinkClass, "break-all font-mono text-sm")}
+              >
+                {id}
+              </Link>
+              <p className="mt-0.5">
+                <Badge tone="neutral" className="px-2 py-0 text-[0.6875rem]">
+                  {entitiesCopy.sources.missing}
+                </Badge>
+              </p>
+            </div>
           </li>
         ))}
       </ol>

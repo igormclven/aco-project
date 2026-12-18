@@ -30,7 +30,7 @@ export function Breadcrumbs({
         {items.map((item, index) => (
           <li key={item.label} className="inline-flex items-center gap-2">
             {index > 0 ? (
-              <span aria-hidden="true" className="text-ink-faint">
+              <span aria-hidden="true" className="text-rule-strong">
                 /
               </span>
             ) : null}
@@ -65,26 +65,49 @@ export function EntityLoadingState({ eyebrow, label }: EntityLoadingStateProps) 
       <div role="status" aria-live="polite" className="space-y-8">
         <div>
           <p className="text-eyebrow font-semibold uppercase text-ink-muted">{eyebrow}</p>
-          <p className="mt-3 text-base font-medium text-ink-muted">{label}</p>
+          <p className="mt-2 text-sm font-medium text-ink-muted">{label}</p>
         </div>
-        <div aria-hidden="true" className="space-y-4">
-          <div className="h-4 w-48 max-w-full rounded bg-paper-sunk" />
-          <div className="h-12 w-2/3 max-w-xl rounded bg-paper-sunk" />
-          <div className="h-4 w-full max-w-2xl rounded bg-paper-sunk" />
-          <div className="h-4 w-5/6 max-w-xl rounded bg-paper-sunk" />
-        </div>
-        <div aria-hidden="true" className="grid gap-5 md:grid-cols-2">
-          {[0, 1].map((item) => (
-            <div
-              key={item}
-              className="rounded-card border border-rule bg-paper-raised p-6 shadow-card"
-            >
+        <div aria-hidden="true" className="space-y-6">
+          <div className="flex items-center gap-2">
+            <div className="h-3 w-14 rounded bg-paper-sunk" />
+            <div className="h-3 w-16 rounded bg-paper-sunk" />
+            <div className="h-3 w-14 rounded bg-paper-sunk" />
+          </div>
+          <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
+            <div className="space-y-4 lg:col-span-8">
               <div className="h-3 w-32 rounded bg-paper-sunk" />
-              <div className="mt-5 h-10 w-36 rounded bg-paper-sunk" />
-              <div className="mt-4 h-3 w-full rounded bg-paper-sunk" />
-              <div className="mt-2 h-3 w-4/5 rounded bg-paper-sunk" />
+              <div className="h-12 w-2/3 max-w-xl rounded bg-paper-sunk" />
+              <div className="h-4 w-full max-w-2xl rounded bg-paper-sunk" />
+              <div className="h-4 w-5/6 max-w-xl rounded bg-paper-sunk" />
+              <div className="h-4 w-3/5 max-w-md rounded bg-paper-sunk" />
             </div>
-          ))}
+            <div className="rounded-panel border border-rule bg-paper-raised p-5 shadow-card lg:col-span-4">
+              <div className="h-3 w-28 rounded bg-paper-sunk" />
+              <div className="mt-4 space-y-4">
+                {[0, 1, 2, 3].map((row) => (
+                  <div key={row} className="flex items-center justify-between gap-4">
+                    <div className="h-3 w-20 rounded bg-paper-sunk" />
+                    <div className="h-3 w-24 rounded bg-paper-sunk" />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+          <div className="grid gap-5 md:grid-cols-2">
+            {[0, 1].map((item) => (
+              <div
+                key={item}
+                className="rounded-card border border-rule bg-paper-raised p-5 shadow-card sm:p-6"
+              >
+                <div className="h-3 w-24 rounded bg-paper-sunk" />
+                <div className="mt-4 h-5 w-44 rounded bg-paper-sunk" />
+                <div className="mt-5 h-12 w-32 rounded bg-paper-sunk" />
+                <div className="mt-5 h-2 w-full rounded-pill bg-paper-sunk" />
+                <div className="mt-4 h-3 w-full rounded bg-paper-sunk" />
+                <div className="mt-2 h-3 w-4/5 rounded bg-paper-sunk" />
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </Container>
@@ -111,7 +134,8 @@ export function EntityErrorState({
 }: EntityErrorStateProps) {
   return (
     <Container size="narrow" className="py-12 sm:py-16">
-      <div className="rounded-panel border border-rule bg-paper-raised p-6 shadow-card sm:p-10">
+      <div className="relative overflow-hidden rounded-panel border border-rule bg-paper-raised p-6 shadow-card sm:p-10">
+        <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-accent" />
         <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
           <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
           {eyebrow}
@@ -119,7 +143,7 @@ export function EntityErrorState({
         <div role="alert" className="mt-4">
           <span
             aria-hidden="true"
-            className="inline-flex size-10 items-center justify-center rounded-full border border-rule bg-paper text-accent"
+            className="inline-flex size-11 items-center justify-center rounded-full border border-rule bg-paper text-accent"
           >
             <CircleAlert className="size-5" strokeWidth={1.75} />
           </span>
@@ -167,14 +191,15 @@ export function EntityNotFoundState({
 }: EntityNotFoundStateProps) {
   return (
     <Container size="narrow" className="py-12 sm:py-16">
-      <div className="rounded-panel border border-rule bg-paper-raised p-6 shadow-card sm:p-10">
+      <div className="relative overflow-hidden rounded-panel border border-rule bg-paper-raised p-6 shadow-card sm:p-10">
+        <span aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-accent" />
         <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
           <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
           {eyebrow}
         </p>
         <span
           aria-hidden="true"
-          className="mt-4 inline-flex size-10 items-center justify-center rounded-full border border-rule bg-paper text-accent"
+          className="mt-4 inline-flex size-11 items-center justify-center rounded-full border border-rule bg-paper text-accent"
         >
           <SearchX className="size-5" strokeWidth={1.75} />
         </span>

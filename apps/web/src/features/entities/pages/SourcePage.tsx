@@ -1,5 +1,5 @@
 import type { Source } from "@aco/schema";
-import { ExternalLink } from "lucide-react";
+import { BookOpen, ExternalLink } from "lucide-react";
 import { useId } from "react";
 import { useParams } from "react-router-dom";
 import { paths } from "../../../app/paths";
@@ -12,11 +12,14 @@ import { Panel } from "../../../components/ui/Panel";
 import { SectionHeading } from "../../../components/ui/SectionHeading";
 import { useBootstrap, useSources } from "../../../data";
 import { copy as shellCopy } from "../../../i18n";
+import { cn } from "../../../lib/cn";
 import {
   SOURCE_TIER_EXPLANATIONS,
   SOURCE_TIER_LABELS,
+  SOURCE_TIER_SHORT_LABELS,
   SOURCE_TYPE_LABELS,
 } from "../../../lib/labels";
+import { IdentityCard } from "../components/IdentityCard";
 import { FactList, FormatDate } from "../components/Indicators";
 import {
   Breadcrumbs,
@@ -25,7 +28,7 @@ import {
   EntityNotFoundState,
 } from "../components/PageChrome";
 import { entitiesCopy } from "../copy";
-import { sourceTierBadgeTone } from "../sources";
+import { SOURCE_TIER_SURFACE_CLASSES, sourceTierBadgeTone } from "../sources";
 
 export function SourcePage() {
   const { id } = useParams<"id">();
@@ -128,26 +131,62 @@ function SourceContent({ source, synthetic }: { source: Source; synthetic: boole
               { label: entitiesCopy.common.source },
             ]}
           />
-          <header className="mt-6 max-w-4xl">
-            <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
-              <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
-              {copy.eyebrow}
-            </p>
-            <h1 className="mt-3 font-display text-title font-medium text-ink">{source.title}</h1>
-            <div className="mt-4 flex flex-wrap items-center gap-2">
-              <Badge tone={sourceTierBadgeTone(source.tier)}>
-                {SOURCE_TIER_LABELS[source.tier]}
-              </Badge>
-              <Badge tone="neutral">{SOURCE_TYPE_LABELS[source.type]}</Badge>
-              <Badge tone={synthetic ? "highlight" : "neutral"}>
-                {synthetic ? copy.datasetBadgeSynthetic : copy.datasetBadgeProduction}
-              </Badge>
+          <header className="mt-6">
+            <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
+              <div className="min-w-0 lg:col-span-8">
+                <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
+                  <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
+                  {copy.eyebrow}
+                </p>
+                <h1 className="mt-3 max-w-4xl font-display text-title font-medium text-ink">
+                  {source.title}
+                </h1>
+                <div className="mt-4 flex flex-wrap items-center gap-2">
+                  <Badge tone={sourceTierBadgeTone(source.tier)}>
+                    {SOURCE_TIER_LABELS[source.tier]}
+                  </Badge>
+                  <Badge tone="neutral">{SOURCE_TYPE_LABELS[source.type]}</Badge>
+                  <Badge tone={synthetic ? "highlight" : "neutral"}>
+                    {synthetic ? copy.datasetBadgeSynthetic : copy.datasetBadgeProduction}
+                  </Badge>
+                </div>
+                <p className="mt-5 max-w-prose text-sm leading-relaxed text-ink-muted sm:text-base">
+                  {synthetic ? copy.syntheticDatasetNote : copy.productionDatasetNote}
+                </p>
+              </div>
+
+              <div className="min-w-0 lg:col-span-4">
+                <IdentityCard
+                  eyebrow={copy.registryTitle}
+                  glyph={<BookOpen aria-hidden="true" className="size-5" strokeWidth={1.75} />}
+                  tone={source.tier === "C" ? "highlight" : "accent"}
+                  facts={[
+                    { label: entitiesCopy.person.idLabel, value: source.id, mono: true },
+                    { label: copy.tierLabel, value: SOURCE_TIER_SHORT_LABELS[source.tier] },
+                    {
+                      label: copy.publishedAtLabel,
+                      value: <FormatDate value={source.publishedAt} />,
+                    },
+                    {
+                      label: copy.retrievedAtLabel,
+                      value: source.retrievedAt ? (
+                        <FormatDate value={source.retrievedAt} />
+                      ) : (
+                        copy.retrievedAtMissing
+                      ),
+                    },
+                    ...(source.jurisdiction
+                      ? [{ label: copy.jurisdictionLabel, value: source.jurisdiction }]
+                      : []),
+                  ]}
+                />
+              </div>
             </div>
           </header>
         </Container>
       </section>
 
-      <Container className="py-10 sm:py-12">
+      <Container className="py-10 sm:py-12 lg:py-14">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <div className="min-w-0 space-y-8 lg:col-span-8">
             <Panel
@@ -155,14 +194,33 @@ function SourceContent({ source, synthetic }: { source: Source; synthetic: boole
               tone={source.tier === "C" ? "highlight" : "accent"}
               padding="md"
               aria-labelledby={tierHeadingId}
+              className="relative overflow-hidden"
             >
-              <p className="text-eyebrow font-semibold uppercase">{copy.tierExplanationTitle}</p>
-              <h2 id={tierHeadingId} className="mt-2 font-display text-2xl font-medium">
-                {SOURCE_TIER_LABELS[source.tier]}
-              </h2>
-              <p className="mt-2 max-w-prose text-sm leading-relaxed">
-                {SOURCE_TIER_EXPLANATIONS[source.tier]}
-              </p>
+              <div className="flex items-start gap-4">
+                <span
+                  aria-hidden="true"
+                  className={cn(
+                    "inline-flex size-14 shrink-0 items-center justify-center rounded-panel border font-display text-3xl font-medium leading-none",
+                    SOURCE_TIER_SURFACE_CLASSES[source.tier].seal,
+                  )}
+                >
+                  {source.tier}
+                </span>
+                <div className="min-w-0">
+                  <p className="text-eyebrow font-semibold uppercase">
+                    {copy.tierExplanationTitle}
+                  </p>
+                  <h2
+                    id={tierHeadingId}
+                    className="mt-2 font-display text-2xl font-medium text-ink"
+                  >
+                    {SOURCE_TIER_LABELS[source.tier]}
+                  </h2>
+                  <p className="mt-2 max-w-prose text-sm leading-relaxed">
+                    {SOURCE_TIER_EXPLANATIONS[source.tier]}
+                  </p>
+                </div>
+              </div>
             </Panel>
 
             <Card as="section" padding="md" aria-labelledby={metadataId}>
@@ -200,11 +258,18 @@ function SourceContent({ source, synthetic }: { source: Source; synthetic: boole
             </Card>
 
             {synthetic ? (
-              <Panel as="section" tone="highlight" padding="md" aria-labelledby={urlHeadingId}>
+              <Panel
+                as="section"
+                tone="highlight"
+                padding="md"
+                aria-labelledby={urlHeadingId}
+                className="relative overflow-hidden"
+              >
+                <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-highlight" />
                 <h2 id={urlHeadingId} className="font-display text-xl font-medium">
                   {copy.urlTitle}
                 </h2>
-                <code className="mt-3 block break-all rounded-md border border-highlight/25 bg-paper-raised px-3 py-2 font-mono text-xs text-ink">
+                <code className="mt-3 block break-all rounded-md border border-highlight/25 bg-paper-raised px-3 py-2.5 font-mono text-xs text-ink">
                   {source.url}
                 </code>
                 <p className="mt-2 text-sm leading-relaxed">{copy.syntheticUrlNote}</p>
@@ -266,7 +331,7 @@ function SourceContent({ source, synthetic }: { source: Source; synthetic: boole
             </section>
           </div>
 
-          <aside aria-label={copy.exploreTitle} className="lg:col-span-4">
+          <aside aria-label={copy.exploreTitle} className="lg:col-span-4 lg:self-stretch">
             <div className="lg:sticky lg:top-24">
               <Card padding="md">
                 <h2 className="font-display text-xl font-medium text-ink">{copy.exploreTitle}</h2>

@@ -1,10 +1,10 @@
 import type { EntitySummary, Relationship, SourcesArtifact } from "@aco/schema";
+import { ownBandForScore } from "@aco/scoring";
 import { Info } from "lucide-react";
 import { useId } from "react";
 import { Link } from "react-router-dom";
 import { paths } from "../../../app/paths";
 import { Badge } from "../../../components/ui/Badge";
-import { Card } from "../../../components/ui/Card";
 import { Panel } from "../../../components/ui/Panel";
 import { SectionHeading } from "../../../components/ui/SectionHeading";
 import { StatusPill } from "../../../components/ui/StatusPill";
@@ -13,11 +13,14 @@ import {
   OWN_BAND_LABELS,
   RELATIONSHIP_STATUS_LABELS,
   RELATIONSHIP_TYPE_LABELS,
+  SOURCE_TIER_LABELS,
   SOURCE_TIER_SHORT_LABELS,
 } from "../../../lib/labels";
+import { OWN_BAND_COLORS } from "../../graph/palette";
 import { entitiesCopy } from "../copy";
 import { formatIsoDate } from "../formatters";
 import { bestTierForSourceIds, sourceTierBadgeTone } from "../sources";
+import { EntityGlyph } from "./EntityGlyphs";
 import { SourceReferences } from "./SourceReferences";
 import { inlineLinkClass, strongLinkClass } from "./styles";
 
@@ -65,7 +68,7 @@ export function RelationshipsSection({
       {items.length === 0 ? (
         <p className="mt-5 text-sm text-ink-muted">{entitiesCopy.relationships.empty}</p>
       ) : (
-        <ul className="mt-5 space-y-4">
+        <ul className="mt-5 grid gap-3 md:grid-cols-2">
           {items.map(({ relationship, other }) => {
             const otherHref =
               other.kind === "person" ? paths.person(other.id) : paths.organization(other.id);
@@ -77,48 +80,79 @@ export function RelationshipsSection({
             const otherIsPerson = other.kind === "person";
             const otherBandLabel =
               other.ownBand !== undefined ? OWN_BAND_LABELS[other.ownBand] : null;
+            const otherBand =
+              other.ownBand ??
+              (other.ownScore !== undefined ? ownBandForScore(other.ownScore) : undefined);
 
             return (
-              <Card as="li" key={relationship.id} padding="md">
-                <div className="flex flex-wrap items-start justify-between gap-3">
-                  <h3 className="min-w-0 font-display text-lg font-medium leading-snug text-ink">
-                    <span>{RELATIONSHIP_TYPE_LABELS[relationship.type]}</span>
-                    <span aria-hidden="true" className="text-ink-faint">
-                      {" · "}
-                    </span>
-                    <Link to={otherHref} className={strongLinkClass}>
-                      {other.label}
-                    </Link>
-                  </h3>
-                  <div className="flex shrink-0 flex-wrap items-center gap-2">
-                    <StatusPill tone={relationship.status === "active" ? "info" : "neutral"}>
-                      {RELATIONSHIP_STATUS_LABELS[relationship.status]}
-                    </StatusPill>
-                    {bestTier ? (
-                      <Badge tone={sourceTierBadgeTone(bestTier)}>
-                        {SOURCE_TIER_SHORT_LABELS[bestTier]}
+              <li
+                key={relationship.id}
+                className="h-full min-w-0 rounded-card border border-rule bg-paper-raised p-3.5 transition-colors hover:border-rule-strong"
+              >
+                <div className="flex items-start gap-3">
+                  <span
+                    aria-hidden="true"
+                    className="mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-full border border-rule bg-paper"
+                  >
+                    <EntityGlyph kind={other.kind} band={other.ownBand} className="size-4" />
+                  </span>
+                  <div className="min-w-0 flex-1">
+                    <h3 className="font-display text-base font-medium leading-snug text-ink">
+                      <Link to={otherHref} className={strongLinkClass}>
+                        {other.label}
+                      </Link>
+                    </h3>
+                    <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                      <Badge tone="neutral" className="px-2 py-0.5 text-[0.6875rem]">
+                        {RELATIONSHIP_TYPE_LABELS[relationship.type]}
                       </Badge>
-                    ) : null}
+                      <StatusPill
+                        tone={relationship.status === "active" ? "info" : "neutral"}
+                        className="gap-1.5 px-2 py-0.5 text-[0.6875rem]"
+                      >
+                        {RELATIONSHIP_STATUS_LABELS[relationship.status]}
+                      </StatusPill>
+                      {bestTier ? (
+                        <Badge
+                          tone={sourceTierBadgeTone(bestTier)}
+                          title={SOURCE_TIER_LABELS[bestTier]}
+                          className="px-2 py-0.5 text-[0.6875rem]"
+                        >
+                          {SOURCE_TIER_SHORT_LABELS[bestTier]}
+                        </Badge>
+                      ) : null}
+                    </div>
                   </div>
                 </div>
 
-                <div className="mt-3 flex flex-wrap items-center gap-2">
+                <div className="mt-2.5 flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-xs text-ink-muted">
                   {otherIsPerson ? (
                     other.ownScore !== undefined && otherBandLabel !== null ? (
-                      <Badge tone="accent">
+                      <span className="inline-flex items-center gap-1.5 rounded-pill border border-accent/20 bg-accent-soft px-2 py-0.5 text-[0.6875rem] font-medium text-accent-strong">
+                        {otherBand ? (
+                          <span
+                            aria-hidden="true"
+                            className="size-1.5 shrink-0 rounded-full"
+                            style={{ backgroundColor: OWN_BAND_COLORS[otherBand] }}
+                          />
+                        ) : null}
                         {entitiesCopy.relationships.otherPersonBand(other.ownScore, otherBandLabel)}
-                      </Badge>
+                      </span>
                     ) : (
-                      <Badge tone="neutral">{entitiesCopy.relationships.otherPersonNoBand}</Badge>
+                      <Badge tone="neutral" className="px-2 py-0.5 text-[0.6875rem]">
+                        {entitiesCopy.relationships.otherPersonNoBand}
+                      </Badge>
                     )
                   ) : (
-                    <Badge tone="neutral">{entitiesCopy.relationships.organizationNote}</Badge>
+                    <span className="text-[0.6875rem] leading-relaxed text-ink-muted">
+                      {entitiesCopy.relationships.organizationNote}
+                    </span>
                   )}
-                  {dates ? <span className="text-xs text-ink-muted">{dates}</span> : null}
+                  {dates ? <span className="text-[0.6875rem] text-ink-muted">{dates}</span> : null}
                 </div>
 
                 {relationship.caseId ? (
-                  <p className="mt-3 text-sm">
+                  <p className="mt-2 text-xs">
                     <Link to={paths.case(relationship.caseId)} className={inlineLinkClass}>
                       {entitiesCopy.relationships.relatedCase(relationship.caseId)}
                     </Link>
@@ -126,7 +160,7 @@ export function RelationshipsSection({
                 ) : null}
 
                 {relationship.summary ? (
-                  <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+                  <p className="mt-2 text-xs leading-relaxed text-ink-muted">
                     {relationship.summary}
                   </p>
                 ) : null}
@@ -135,9 +169,9 @@ export function RelationshipsSection({
                   sourceIds={relationship.sourceIds}
                   sourcesResource={sourcesResource}
                   label={entitiesCopy.relationships.sourcesLabel}
-                  className="mt-3"
+                  className="mt-2.5"
                 />
-              </Card>
+              </li>
             );
           })}
         </ul>

@@ -14,6 +14,7 @@ export interface DataTableProps {
   headers: readonly string[];
   rows: readonly (readonly ReactNode[])[];
   size?: TableSize;
+  numericColumns?: readonly number[];
   className?: string;
 }
 
@@ -32,45 +33,64 @@ function rowKey(row: readonly ReactNode[]): string {
 }
 
 /** Tabla editorial con `<caption>`, cabecera de fila y scroll horizontal accesible. */
-export function DataTable({ caption, headers, rows, size = "md", className }: DataTableProps) {
+export function DataTable({
+  caption,
+  headers,
+  rows,
+  size = "md",
+  numericColumns = [],
+  className,
+}: DataTableProps) {
   return (
     <section
       aria-label={caption}
       // biome-ignore lint/a11y/noNoninteractiveTabindex: el contenedor con scroll horizontal debe recibir foco para desplazarse con teclado
       tabIndex={0}
       className={cn(
-        "overflow-x-auto rounded-card border border-rule bg-paper-raised shadow-card",
+        "min-w-0 overflow-x-auto rounded-card border border-rule bg-paper-raised shadow-card",
         className,
       )}
     >
       <table className={cn("w-full border-collapse text-left text-sm", tableMinWidth[size])}>
-        <caption className="border-b border-rule bg-paper-sunk px-4 py-3 text-left text-xs font-medium text-ink-muted">
+        <caption className="border-b border-rule bg-paper-sunk px-4 py-2.5 text-left text-xs font-semibold text-ink-muted">
           {caption}
         </caption>
         <thead>
           <tr className="border-b border-rule">
-            {headers.map((header) => (
+            {headers.map((header, index) => (
               <th
                 key={header}
                 scope="col"
-                className="whitespace-nowrap px-4 py-3 text-xs font-semibold uppercase tracking-wide text-ink-muted"
+                className={cn(
+                  "whitespace-nowrap px-4 py-2.5 text-[0.6875rem] font-semibold uppercase tracking-label text-ink-faint",
+                  numericColumns.includes(index) && "text-right",
+                )}
               >
                 {header}
               </th>
             ))}
           </tr>
         </thead>
-        <tbody className="divide-y divide-rule">
+        <tbody className="divide-y divide-rule/80">
           {rows.map((row) => (
-            <tr key={rowKey(row)}>
-              <th scope="row" className="px-4 py-3 align-top font-medium text-ink">
+            <tr key={rowKey(row)} className="even:bg-paper/45">
+              <th scope="row" className="px-4 py-2.5 align-top font-medium text-ink">
                 {row[0]}
               </th>
-              {row.slice(1).map((cell) => (
-                <td key={cellText(cell)} className="px-4 py-3 align-top text-ink-muted">
-                  {cell}
-                </td>
-              ))}
+              {row.slice(1).map((cell, offset) => {
+                const columnIndex = offset + 1;
+                return (
+                  <td
+                    key={cellText(cell)}
+                    className={cn(
+                      "px-4 py-2.5 align-top text-ink-muted",
+                      numericColumns.includes(columnIndex) && "text-right tabular-nums",
+                    )}
+                  >
+                    {cell}
+                  </td>
+                );
+              })}
             </tr>
           ))}
         </tbody>
@@ -83,19 +103,52 @@ export interface CodeBlockProps {
   label: string;
   code: string;
   wrap?: boolean;
+  variant?: "formula" | "terminal";
   className?: string;
 }
 
-/** Bloque de código o fórmulas sobre tinta, legible y desplazable en móvil. */
-export function CodeBlock({ label, code, wrap = false, className }: CodeBlockProps) {
+/** Bloque de fórmula editorial o de comandos de terminal, legible y accesible. */
+export function CodeBlock({
+  label,
+  code,
+  wrap = false,
+  variant = "formula",
+  className,
+}: CodeBlockProps) {
+  if (variant === "terminal") {
+    return (
+      <section
+        aria-label={label}
+        className={cn(
+          "surface-dark relative overflow-hidden rounded-card bg-ink p-4 text-paper shadow-card sm:p-5",
+          className,
+        )}
+      >
+        <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-highlight" />
+        <pre
+          className={cn(
+            "font-mono text-xs leading-relaxed sm:text-sm",
+            wrap ? "whitespace-pre-wrap break-words" : "overflow-x-auto",
+          )}
+        >
+          <code>{code}</code>
+        </pre>
+      </section>
+    );
+  }
+
   return (
     <section
       aria-label={label}
-      className={cn("surface-dark rounded-card bg-ink p-4 text-paper", className)}
+      className={cn(
+        "relative overflow-hidden rounded-card border border-rule bg-paper-raised shadow-card",
+        className,
+      )}
     >
+      <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-accent/70" />
       <pre
         className={cn(
-          "font-mono text-xs leading-relaxed sm:text-sm",
+          "px-4 py-3.5 pl-5 font-mono text-xs leading-relaxed text-ink sm:text-sm",
           wrap ? "whitespace-pre-wrap break-words" : "overflow-x-auto",
         )}
       >

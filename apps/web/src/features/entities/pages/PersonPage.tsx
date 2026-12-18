@@ -15,6 +15,8 @@ import { useBootstrap, usePersonDetail, useSources } from "../../../data";
 import { cn } from "../../../lib/cn";
 import { ACT_TYPE_LABELS, CASE_TYPE_LABELS, INVOLVEMENT_ROLE_LABELS } from "../../../lib/labels";
 import { NetworkExposureCard, OwnConductCard } from "../components/AxisCards";
+import { PersonGlyph } from "../components/EntityGlyphs";
+import { IdentityCard } from "../components/IdentityCard";
 import { CaseStatusPill, FormatDate, MetaRow, SeverityMeter } from "../components/Indicators";
 import {
   Breadcrumbs,
@@ -22,13 +24,14 @@ import {
   EntityLoadingState,
   EntityNotFoundState,
 } from "../components/PageChrome";
+import { PersonSectionNav } from "../components/PersonSectionNav";
 import { RelationshipsSection } from "../components/RelationshipsSection";
 import { SignalsPanel } from "../components/SignalsPanel";
 import { SourceReferences, SourcesSection } from "../components/SourceReferences";
 import { inlineLinkClass, strongLinkClass } from "../components/styles";
 import { entitiesCopy } from "../copy";
 import { formatIsoDate } from "../formatters";
-import { isExoneratingStatus } from "../sources";
+import { caseStatusRailClass, isExoneratingStatus } from "../sources";
 
 export function PersonPage() {
   const { id } = useParams<"id">();
@@ -92,22 +95,6 @@ function PersonView({ id }: { id: string }) {
     ...(detail.signals.length > 0 ? [{ id: "ficha-senalamientos", label: navCopy.signals }] : []),
     { id: "ficha-fuentes", label: navCopy.sources },
   ];
-  function handleJumpToSection(sectionId: string) {
-    const element = document.getElementById(sectionId);
-    if (element === null) return;
-    const reducedMotion =
-      typeof window.matchMedia === "function" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (typeof element.scrollIntoView === "function") {
-      element.scrollIntoView({
-        behavior: reducedMotion ? "auto" : "smooth",
-        block: "start",
-      });
-    }
-    if (typeof (element as HTMLElement).focus === "function") {
-      (element as HTMLElement).focus({ preventScroll: true });
-    }
-  }
 
   return (
     <>
@@ -120,88 +107,92 @@ function PersonView({ id }: { id: string }) {
               { label: entitiesCopy.common.person },
             ]}
           />
-          <header className="mt-6 max-w-4xl">
-            <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
-              <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
-              {entitiesCopy.person.eyebrow}
-            </p>
-            <h1 className="mt-3 font-display text-title font-medium text-ink">{person.fullName}</h1>
-            {person.aliases.length > 0 ? (
-              <p className="mt-2 text-base text-ink-muted">
-                <span className="font-medium text-ink">{entitiesCopy.person.aliasesLabel}:</span>{" "}
-                {person.aliases.join(", ")}.
-              </p>
-            ) : null}
-            <p className="mt-5 max-w-prose text-base leading-relaxed text-ink-muted sm:text-lg">
-              {person.summary}
-            </p>
-
-            {person.publicRoles.length > 0 ? (
-              <div className="mt-5 max-w-prose">
-                <p className="text-xs font-semibold uppercase tracking-label text-ink-faint">
-                  {entitiesCopy.person.publicRolesLabel}
+          <header className="mt-6">
+            <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
+              <div className="min-w-0 lg:col-span-8">
+                <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
+                  <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
+                  {entitiesCopy.person.eyebrow}
                 </p>
-                <ul className="mt-2 space-y-1.5 text-sm leading-relaxed text-ink-muted">
-                  {person.publicRoles.map((role, index) => {
-                    const years = entitiesCopy.common.roleYears(role.startYear, role.endYear);
-                    return (
-                      <li
-                        key={`${role.title}-${role.organizationId ?? role.organizationName ?? index}`}
-                      >
-                        <span className="font-medium text-ink">{role.title}</span>
-                        {role.organizationName ? (
-                          <>
-                            {" · "}
-                            {role.organizationId ? (
-                              <Link
-                                to={paths.organization(role.organizationId)}
-                                className={inlineLinkClass}
-                              >
-                                {role.organizationName}
-                              </Link>
-                            ) : (
-                              role.organizationName
-                            )}
-                          </>
-                        ) : null}
-                        {years ? <span className="text-ink-muted"> ({years})</span> : null}
-                      </li>
-                    );
-                  })}
-                </ul>
-              </div>
-            ) : null}
+                <h1 className="mt-3 font-display text-title font-medium text-ink">
+                  {person.fullName}
+                </h1>
+                {person.aliases.length > 0 ? (
+                  <p className="mt-2 text-sm text-ink-muted">
+                    <span className="font-medium text-ink">
+                      {entitiesCopy.person.aliasesLabel}:
+                    </span>{" "}
+                    {person.aliases.join(", ")}.
+                  </p>
+                ) : null}
+                <p className="mt-5 max-w-prose text-base leading-relaxed text-ink-muted sm:text-lg">
+                  {person.summary}
+                </p>
 
-            <dl className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-rule pt-4 text-xs text-ink-muted">
-              <div className="inline-flex items-baseline gap-1.5">
-                <dt className="font-medium text-ink-faint">{entitiesCopy.person.idLabel}:</dt>
-                <dd>
-                  <code className="font-mono text-ink">{person.id}</code>
-                </dd>
+                {person.publicRoles.length > 0 ? (
+                  <div className="mt-6 max-w-prose border-t border-rule pt-4">
+                    <p className="text-[0.6875rem] font-semibold uppercase tracking-label text-ink-faint">
+                      {entitiesCopy.person.publicRolesLabel}
+                    </p>
+                    <ul className="mt-2 space-y-1.5 text-sm leading-relaxed text-ink-muted">
+                      {person.publicRoles.map((role, index) => {
+                        const years = entitiesCopy.common.roleYears(role.startYear, role.endYear);
+                        return (
+                          <li
+                            key={`${role.title}-${role.organizationId ?? role.organizationName ?? index}`}
+                          >
+                            <span className="font-medium text-ink">{role.title}</span>
+                            {role.organizationName ? (
+                              <>
+                                {" · "}
+                                {role.organizationId ? (
+                                  <Link
+                                    to={paths.organization(role.organizationId)}
+                                    className={inlineLinkClass}
+                                  >
+                                    {role.organizationName}
+                                  </Link>
+                                ) : (
+                                  role.organizationName
+                                )}
+                              </>
+                            ) : null}
+                            {years ? <span className="text-ink-muted"> ({years})</span> : null}
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                ) : null}
               </div>
-              <div className="inline-flex items-baseline gap-1.5">
-                <dt className="font-medium text-ink-faint">
-                  {entitiesCopy.person.jurisdictionLabel}:
-                </dt>
-                <dd className="text-ink">{person.jurisdiction}</dd>
+
+              <div className="min-w-0 lg:col-span-4">
+                <IdentityCard
+                  eyebrow={entitiesCopy.person.identityTitle}
+                  glyph={<PersonGlyph band={profile.ownConduct.band} className="size-5" />}
+                  facts={[
+                    { label: entitiesCopy.person.idLabel, value: person.id, mono: true },
+                    { label: entitiesCopy.person.jurisdictionLabel, value: person.jurisdiction },
+                    {
+                      label: entitiesCopy.person.methodologyLabel,
+                      value: `v${profile.methodologyVersion}`,
+                    },
+                    ...(asOf && asOfFormatted
+                      ? [
+                          {
+                            label: entitiesCopy.person.dataAsOfLabel,
+                            value: <time dateTime={asOf}>{asOfFormatted}</time>,
+                          },
+                        ]
+                      : []),
+                    {
+                      label: entitiesCopy.person.sourcesCountLabel,
+                      value: detail.sourceIds.length,
+                    },
+                  ]}
+                />
               </div>
-              <div className="inline-flex items-baseline gap-1.5">
-                <dt className="font-medium text-ink-faint">
-                  {entitiesCopy.person.methodologyLabel}:
-                </dt>
-                <dd className="text-ink">v{profile.methodologyVersion}</dd>
-              </div>
-              {asOfFormatted ? (
-                <div className="inline-flex items-baseline gap-1.5">
-                  <dt className="font-medium text-ink-faint">
-                    {entitiesCopy.person.dataAsOfLabel}:
-                  </dt>
-                  <dd className="text-ink">
-                    <time dateTime={asOf}>{asOfFormatted}</time>
-                  </dd>
-                </div>
-              ) : null}
-            </dl>
+            </div>
           </header>
         </Container>
       </section>
@@ -209,31 +200,12 @@ function PersonView({ id }: { id: string }) {
       <Container className="py-10 sm:py-12 lg:py-14">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <div className="min-w-0 space-y-10 lg:col-span-8">
-            <nav
-              aria-label={navCopy.label}
-              className="sticky top-16 z-20 -mx-1 rounded-panel border border-rule bg-paper/95 px-2 py-2 shadow-card backdrop-blur-sm sm:top-[4.5rem]"
-            >
-              <div className="flex flex-wrap items-center gap-1.5">
-                <span className="hidden px-2 text-[0.6875rem] font-semibold uppercase tracking-label text-ink-faint sm:inline">
-                  {navCopy.title}
-                </span>
-                {sectionLinks.map((section) => (
-                  <button
-                    key={section.id}
-                    type="button"
-                    onClick={() => handleJumpToSection(section.id)}
-                    className="inline-flex min-h-9 items-center rounded-md px-2.5 py-1 text-xs font-medium text-ink-muted transition-colors hover:bg-paper-sunk hover:text-ink"
-                  >
-                    {section.label}
-                  </button>
-                ))}
-              </div>
-            </nav>
+            <PersonSectionNav sections={sectionLinks} />
 
             <div
               id="ficha-resumen"
               tabIndex={-1}
-              className="scroll-mt-36 space-y-10 sm:scroll-mt-32"
+              className="scroll-mt-40 space-y-6 sm:scroll-mt-36"
             >
               {ownScore === 0 ? (
                 <Panel
@@ -259,17 +231,17 @@ function PersonView({ id }: { id: string }) {
                 </Panel>
               ) : null}
 
-              <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+              <div className="grid items-start gap-5 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
                 <OwnConductCard detail={detail} />
                 <NetworkExposureCard detail={detail} />
               </div>
             </div>
 
-            <div id="ficha-casos" tabIndex={-1} className="scroll-mt-36 sm:scroll-mt-32">
+            <div id="ficha-casos" tabIndex={-1} className="scroll-mt-40 sm:scroll-mt-36">
               <PersonCasesSection detail={detail} sourcesResource={sourcesResource} />
             </div>
 
-            <div id="ficha-vinculos" tabIndex={-1} className="scroll-mt-36 sm:scroll-mt-32">
+            <div id="ficha-vinculos" tabIndex={-1} className="scroll-mt-40 sm:scroll-mt-36">
               <RelationshipsSection
                 items={detail.relationships}
                 sourcesResource={sourcesResource}
@@ -278,61 +250,23 @@ function PersonView({ id }: { id: string }) {
             </div>
 
             {detail.signals.length > 0 ? (
-              <div id="ficha-senalamientos" tabIndex={-1} className="scroll-mt-36 sm:scroll-mt-32">
+              <div id="ficha-senalamientos" tabIndex={-1} className="scroll-mt-40 sm:scroll-mt-36">
                 <SignalsPanel signals={detail.signals} sourcesResource={sourcesResource} />
               </div>
             ) : null}
 
-            <div id="ficha-fuentes" tabIndex={-1} className="scroll-mt-36 sm:scroll-mt-32">
+            <div id="ficha-fuentes" tabIndex={-1} className="scroll-mt-40 sm:scroll-mt-36">
               <SourcesSection sourceIds={detail.sourceIds} sourcesResource={sourcesResource} />
             </div>
           </div>
 
-          <aside aria-label={entitiesCopy.person.sidebarLabel} className="lg:col-span-4">
-            <div className="space-y-5 lg:sticky lg:top-24">
-              <Card padding="md">
-                <h2 className="font-display text-xl font-medium text-ink">
-                  {entitiesCopy.person.metadataTitle}
-                </h2>
-                <dl className="mt-4 space-y-3 text-sm">
-                  <div>
-                    <dt className="text-xs font-medium uppercase tracking-wide text-ink-faint">
-                      {entitiesCopy.person.idLabel}
-                    </dt>
-                    <dd className="mt-0.5 break-all font-mono text-xs text-ink">{person.id}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-xs font-medium uppercase tracking-wide text-ink-faint">
-                      {entitiesCopy.person.jurisdictionLabel}
-                    </dt>
-                    <dd className="mt-0.5 text-ink">{person.jurisdiction}</dd>
-                  </div>
-                  <div>
-                    <dt className="text-xs font-medium uppercase tracking-wide text-ink-faint">
-                      {entitiesCopy.person.methodologyVersionLabel}
-                    </dt>
-                    <dd className="mt-0.5 text-ink">v{profile.methodologyVersion}</dd>
-                  </div>
-                  {asOfFormatted ? (
-                    <div>
-                      <dt className="text-xs font-medium uppercase tracking-wide text-ink-faint">
-                        {entitiesCopy.person.dataAsOfLabel}
-                      </dt>
-                      <dd className="mt-0.5 text-ink">
-                        <time dateTime={asOf}>{asOfFormatted}</time>
-                      </dd>
-                    </div>
-                  ) : null}
-                  <div>
-                    <dt className="text-xs font-medium uppercase tracking-wide text-ink-faint">
-                      {entitiesCopy.person.sourcesCountLabel}
-                    </dt>
-                    <dd className="mt-0.5 text-ink">{detail.sourceIds.length}</dd>
-                  </div>
-                </dl>
-              </Card>
-
-              <Panel as="section" tone="accent" padding="md">
+          <aside
+            aria-label={entitiesCopy.person.sidebarLabel}
+            className="lg:col-span-4 lg:self-stretch"
+          >
+            <div className="space-y-4 lg:sticky lg:top-24">
+              <Panel tone="accent" padding="md" className="relative overflow-hidden">
+                <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-accent" />
                 <h2 className="font-display text-xl font-medium">
                   {entitiesCopy.person.citationTitle}
                 </h2>
@@ -341,6 +275,46 @@ function PersonView({ id }: { id: string }) {
                   {entitiesCopy.common.methodologyLink}
                 </LinkButton>
               </Panel>
+
+              <Card padding="md">
+                <h2 className="font-display text-xl font-medium text-ink">
+                  {entitiesCopy.person.quickFactsTitle}
+                </h2>
+                <dl className="mt-3 grid grid-cols-2 gap-x-4 gap-y-4 border-t border-rule pt-3">
+                  <div>
+                    <dt className="text-[0.6875rem] font-medium uppercase tracking-wide text-ink-faint">
+                      {entitiesCopy.person.quickCases}
+                    </dt>
+                    <dd className="mt-0.5 font-display text-2xl font-medium leading-none text-ink">
+                      {detail.cases.length}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-[0.6875rem] font-medium uppercase tracking-wide text-ink-faint">
+                      {entitiesCopy.person.quickRelationships}
+                    </dt>
+                    <dd className="mt-0.5 font-display text-2xl font-medium leading-none text-ink">
+                      {detail.relationships.length}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-[0.6875rem] font-medium uppercase tracking-wide text-ink-faint">
+                      {entitiesCopy.person.quickSources}
+                    </dt>
+                    <dd className="mt-0.5 font-display text-2xl font-medium leading-none text-ink">
+                      {detail.sourceIds.length}
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-[0.6875rem] font-medium uppercase tracking-wide text-ink-faint">
+                      {entitiesCopy.person.quickSignals}
+                    </dt>
+                    <dd className="mt-0.5 font-display text-2xl font-medium leading-none text-ink">
+                      {detail.signals.length}
+                    </dd>
+                  </div>
+                </dl>
+              </Card>
             </div>
           </aside>
         </div>
@@ -373,7 +347,7 @@ function PersonCasesSection({
       {detail.cases.length === 0 ? (
         <p className="mt-5 text-sm text-ink-muted">{copy.empty}</p>
       ) : (
-        <ul className="mt-5 space-y-5">
+        <ul className="mt-5 space-y-4">
           {detail.cases.map((item) => (
             <PersonCaseCard key={item.caseId} item={item} sourcesResource={sourcesResource} />
           ))}
@@ -395,90 +369,114 @@ function PersonCaseCard({
   const differs = item.involvement.status !== item.status;
 
   return (
-    <Card as="li" padding="md">
-      <div className="flex flex-wrap items-start justify-between gap-3">
-        <div className="min-w-0">
-          <p className="font-mono text-xs text-ink-faint">
-            <Link to={paths.case(item.caseId)} className={cn(inlineLinkClass, "font-mono text-xs")}>
-              {item.caseId}
-            </Link>
-          </p>
-          <h3 className="mt-1 font-display text-xl font-medium leading-snug text-ink">
-            <Link to={paths.case(item.caseId)} className={strongLinkClass}>
-              {item.title}
-            </Link>
-          </h3>
-        </div>
-        <div className="flex shrink-0 flex-col items-start gap-1 sm:items-end">
-          <span className="text-xs text-ink-faint">{copy.globalStatusLabel}</span>
-          <CaseStatusPill status={item.status} />
-        </div>
-      </div>
-
-      <MetaRow
-        className="mt-3"
-        items={[
-          { label: copy.actTypeLabel, value: ACT_TYPE_LABELS[item.actType] },
-          { label: copy.caseTypeLabel, value: CASE_TYPE_LABELS[item.caseType] },
-          { label: copy.jurisdictionLabel, value: item.jurisdiction },
-          {
-            label: copy.statusDateLabel,
-            value: <FormatDate value={item.statusDate} />,
-          },
-        ]}
+    <Card
+      as="li"
+      padding="none"
+      className={cn("relative overflow-hidden", exonerating && "border-ok/30")}
+    >
+      <span
+        aria-hidden="true"
+        className={cn("absolute inset-y-0 left-0 w-1", caseStatusRailClass(item.status))}
       />
-      <div className="mt-2">
-        <SeverityMeter severity={item.severity} />
-      </div>
+      <div className="p-4 pl-5 sm:p-5 sm:pl-6">
+        <div className="flex flex-wrap items-start justify-between gap-3">
+          <div className="min-w-0 flex-1 basis-64">
+            <p>
+              <Link
+                to={paths.case(item.caseId)}
+                className="inline-flex items-center rounded-sm border border-rule bg-paper-sunk px-2 py-0.5 font-mono text-[0.6875rem] text-ink-muted transition-colors hover:border-rule-strong hover:text-ink"
+              >
+                {item.caseId}
+              </Link>
+            </p>
+            <h3 className="mt-2 font-display text-xl font-medium leading-snug text-ink">
+              <Link to={paths.case(item.caseId)} className={strongLinkClass}>
+                {item.title}
+              </Link>
+            </h3>
+          </div>
+          <div className="flex shrink-0 flex-col items-start gap-1 sm:items-end">
+            <span className="text-[0.6875rem] font-medium uppercase tracking-wide text-ink-faint">
+              {copy.globalStatusLabel}
+            </span>
+            <CaseStatusPill status={item.status} className="px-2.5 py-0.5 text-[0.6875rem]" />
+          </div>
+        </div>
 
-      <p className="mt-3 text-sm leading-relaxed text-ink-muted">{item.summary}</p>
-
-      <div className="mt-4 rounded-card border border-rule bg-paper p-3 sm:p-4">
         <MetaRow
+          className="mt-3"
           items={[
+            { label: copy.actTypeLabel, value: ACT_TYPE_LABELS[item.actType] },
+            { label: copy.caseTypeLabel, value: CASE_TYPE_LABELS[item.caseType] },
+            { label: copy.jurisdictionLabel, value: item.jurisdiction },
             {
-              label: copy.roleLabel,
-              value: INVOLVEMENT_ROLE_LABELS[item.involvement.role],
-            },
-            {
-              label: copy.involvementStatusLabel,
-              value: <CaseStatusPill status={item.involvement.status} />,
-            },
-            {
-              label: copy.involvementDateLabel,
-              value: <FormatDate value={item.involvement.statusDate} />,
+              label: copy.statusDateLabel,
+              value: <FormatDate value={item.statusDate} />,
             },
           ]}
         />
+        <div className="mt-2">
+          <SeverityMeter severity={item.severity} />
+        </div>
 
-        {differs ? (
-          <p className="mt-3 rounded-md border border-highlight/30 bg-highlight-soft px-3 py-2 text-xs leading-relaxed text-highlight-strong">
-            {copy.differsNotice}
-          </p>
-        ) : null}
+        <p className="mt-3 max-w-prose text-sm leading-relaxed text-ink-muted">{item.summary}</p>
 
-        {exonerating ? (
-          <p className="mt-3 flex items-start gap-2 rounded-md border border-ok/25 bg-ok-soft px-3 py-2 text-sm font-medium leading-relaxed text-ok-strong">
-            <ShieldCheck aria-hidden="true" className="mt-0.5 size-4 shrink-0" strokeWidth={1.75} />
-            <span>{copy.exoneratingNotice}</span>
-          </p>
-        ) : null}
+        <div className="mt-4 rounded-md border border-rule bg-paper p-3.5 sm:p-4">
+          <MetaRow
+            items={[
+              {
+                label: copy.roleLabel,
+                value: INVOLVEMENT_ROLE_LABELS[item.involvement.role],
+              },
+              {
+                label: copy.involvementStatusLabel,
+                value: (
+                  <CaseStatusPill
+                    status={item.involvement.status}
+                    className="px-2.5 py-0.5 text-[0.6875rem]"
+                  />
+                ),
+              },
+              {
+                label: copy.involvementDateLabel,
+                value: <FormatDate value={item.involvement.statusDate} />,
+              },
+            ]}
+          />
 
-        {item.involvement.notes ? (
-          <p className="mt-3 text-sm leading-relaxed text-ink-muted">
-            <span className="font-medium text-ink">
-              {entitiesCopy.case.participations.notesLabel}:
-            </span>{" "}
-            {item.involvement.notes}
-          </p>
-        ) : null}
+          {differs ? (
+            <p className="mt-3 rounded-md border border-highlight/30 bg-highlight-soft px-3 py-2 text-xs leading-relaxed text-highlight-strong">
+              {copy.differsNotice}
+            </p>
+          ) : null}
 
-        <SourceReferences
-          sourceIds={item.involvement.sourceIds}
-          sourcesResource={sourcesResource}
-          label={copy.involvementSourcesLabel}
-          className="mt-3"
-        />
+          {exonerating ? (
+            <p className="mt-3 flex items-start gap-2 rounded-md border border-ok/25 bg-ok-soft px-3 py-2 text-sm font-medium leading-relaxed text-ok-strong">
+              <ShieldCheck
+                aria-hidden="true"
+                className="mt-0.5 size-4 shrink-0"
+                strokeWidth={1.75}
+              />
+              <span>{copy.exoneratingNotice}</span>
+            </p>
+          ) : null}
+
+          {item.involvement.notes ? (
+            <p className="mt-3 text-sm leading-relaxed text-ink-muted">
+              <span className="font-medium text-ink">
+                {entitiesCopy.case.participations.notesLabel}:
+              </span>{" "}
+              {item.involvement.notes}
+            </p>
+          ) : null}
+
+          <SourceReferences
+            sourceIds={item.involvement.sourceIds}
+            sourcesResource={sourcesResource}
+            label={copy.involvementSourcesLabel}
+            className="mt-3"
+          />
+        </div>
       </div>
     </Card>
   );

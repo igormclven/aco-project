@@ -234,6 +234,30 @@ export const contentCopy = {
         versionText: (version: string) =>
           `Versión de metodología ${version} (METHODOLOGY_VERSION en @aco/scoring). La implementación es una función pura y determinista: no usa reloj, red, aleatoriedad ni estado global. La fecha de referencia es dataset.json → asOf y un build repetido con el mismo dataset produce exactamente los mismos puntajes.`,
       },
+      readingGuide: {
+        eyebrow: "Guía de lectura",
+        title: "Cómo leer una ficha",
+        description:
+          "Cuatro pasos para interpretar cualquier ficha del observatorio sin confundir ejes, estados ni niveles de evidencia.",
+        steps: [
+          {
+            title: "Lee los dos ejes por separado",
+            text: "Conducta propia (petróleo) y exposición de entorno (ocre) son índices independientes. Nunca se suman ni se presentan como una probabilidad.",
+          },
+          {
+            title: "Revisa las contribuciones",
+            text: "Cada aporte enlaza su caso o vínculo, muestra el peso aplicado y permite abrir el desglose de factores. Los aportes se combinan con saturación, no se suman linealmente.",
+          },
+          {
+            title: "Distingue estado global y participación",
+            text: "El estado de un caso puede diferir del estado o rol de cada persona. Absoluciones firmes, archivos y revocatorias no suman al eje de conducta propia.",
+          },
+          {
+            title: "Comprueba las fuentes",
+            text: "Solo las fuentes de nivel A y B computan. Las fuentes C y los señalamientos no verificados no puntúan, no crean vínculos en el grafo y se muestran en un bloque separado.",
+          },
+        ],
+      },
       closing: {
         eyebrow: "Seguir leyendo",
         title: "Metodología abierta, código auditable.",
@@ -250,6 +274,12 @@ export const contentCopy = {
     eyebrow: "Datos abiertos",
     title: "Dataset, metodología y releases offline",
     lede: "El observatorio publica sus datos como JSON versionados y artefactos estáticos reproducibles. Esta página resume el build publicado, cómo reconstruirlo y bajo qué licencias se distribuye.",
+    heroFactsTitle: "Ficha técnica",
+    heroFacts: [
+      { label: "Formato", value: "JSON versionados" },
+      { label: "Distribución", value: "Sitio estático y offline" },
+      { label: "Licencia de datos", value: "CC BY-SA 4.0" },
+    ],
     summary: {
       eyebrow: "Resumen del build",
       title: "Estado del dataset",
@@ -266,7 +296,9 @@ export const contentCopy = {
       methodologyLabel: "Metodología",
       buildIdLabel: "buildId (SHA-256)",
       buildIdTitle: (full: string) => `buildId completo: ${full}`,
-      schemaLabel: "schemaVersion",
+      schemaLabel: "Versión del esquema",
+      schemaKeyLabel: "Esquema del manifest",
+      schemaTechnicalLabel: (version: number) => `schemaVersion: ${version}`,
       countsLabel: "Conteos del dataset",
       descriptionLabel: "Descripción del dataset",
       counts: [
@@ -281,6 +313,8 @@ export const contentCopy = {
     structure: {
       eyebrow: "Estructura",
       title: "Datos canónicos y artefactos derivados",
+      canonicalTitle: "Dataset canónico",
+      derivedTitle: "Artefactos derivados",
       p1: "El dataset se publica como JSON canónicos: un archivo por registro en dataset.json, persons/, organizations/, cases/, relationships/, sources/ y signals/. Cada registro es un objeto estricto validado contra su esquema.",
       p2: "El build de artefactos deriva manifest.json, graph.json, profiles.json, search-index.json, sources.json y las fichas de details/. El visor web consume exclusivamente esos artefactos estáticos: no importa el dataset canónico ni ejecuta scoring en runtime.",
       repoLinkSynthetic: "Ver dataset de demostración en GitHub",
