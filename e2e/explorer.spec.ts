@@ -26,6 +26,62 @@ test.describe("Explorador: grafo, búsqueda, filtros y foco", () => {
     expect(canvasCount).toBeGreaterThan(0);
   });
 
+  test("la cabecera, la leyenda visible y el lienzo editorial describen el lenguaje visual v2", async ({
+    page,
+  }) => {
+    await gotoHash(page, "/explorar");
+    await waitForExplorerCanvas(page);
+
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+      "Grafo de personas, organizaciones y vínculos",
+    );
+    const description = page.getByText(
+      "Cada persona es un círculo con anillo y punto según su banda de conducta propia; las organizaciones, una ficha ocre; los vínculos activos, continuos, y los finalizados o disputados, discontinuos.",
+      { exact: true },
+    );
+    await expect(description).toBeVisible();
+    await expect(description).toContainText("continuos");
+    await expect(description).toContainText("discontinuos");
+    await expect(searchBox(page)).toHaveAttribute("placeholder", "Buscar nombre, alias o caso…");
+
+    const backdrop = page.locator("[data-graph-backdrop]");
+    await expect(backdrop).toBeVisible();
+    await expect(backdrop.locator("p").filter({ hasText: "Plano de vínculos" })).toBeVisible();
+    await expect(backdrop.locator("p").filter({ hasText: /^N\b/ })).toBeVisible();
+
+    const legend = page.getByRole("region", { name: "Leyenda" });
+    await expect(legend).toBeVisible();
+    await expect(legend.getByRole("heading", { level: 3, name: "Nodos" })).toBeVisible();
+    await expect(legend.getByRole("heading", { level: 3, name: "Vínculos" })).toBeVisible();
+    await expect(legend.getByRole("heading", { level: 3, name: "Conducta propia" })).toBeVisible();
+    await expect(
+      legend.getByRole("heading", { level: 3, name: "Familias de vínculo" }),
+    ).toBeVisible();
+    await expect(legend.getByRole("listitem")).toHaveText([
+      "Persona",
+      "Organización",
+      "Vínculo activo",
+      "Vínculo finalizado o disputado",
+      "Sin indicios propios",
+      "Nivel bajo",
+      "Nivel medio",
+      "Nivel alto",
+      "Nivel crítico",
+      "Familia",
+      "Negocios",
+      "Política",
+      "Legal",
+    ]);
+    await expect(
+      legend.getByText(
+        "Los vínculos finalizados o disputados se dibujan discontinuos; los activos, continuos.",
+      ),
+    ).toBeVisible();
+    await expect(
+      legend.getByText("La exposición de entorno no cambia color ni tamaño de los nodos."),
+    ).toBeVisible();
+  });
+
   test("el deep link ?nodo= abre el panel con los dos ejes de la persona", async ({ page }) => {
     await gotoHash(page, "/explorar?nodo=per_000004");
     await waitForExplorerCanvas(page);

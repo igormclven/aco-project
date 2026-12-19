@@ -245,14 +245,14 @@ El esquema de portada y el grafo del explorador deben contar **la misma historia
 
 ### Gramática
 
-| Elemento | Forma y tratamiento |
-|---|---|
-| **Persona** | Círculo con relleno papel (`#fffdf8`), **anillo** y **punto interior** en el color de su banda de conducta propia. Escala petróleo secuencial: `none #8d998f`, `low #7fa396`, `medium #538d80`, `high #28645a`, `critical #123f39`. El tamaño crece con el grado (escala acotada). |
-| **Organización** | Cuadrado redondeado tipo ficha editorial: relleno ocre claro (`#f6e9d2`), borde ocre (`#8a5a12`) y una pequeña marca/regla interior ocre. No compite con la escala petróleo de las personas. |
-| **Vínculo activo** | Línea continua fina y algo translúcida del color de su familia: familia `#9b5b50`, negocios `#3f6b7a`, política `#77608f`, legal `#7c7464`. |
-| **Vínculo finalizado o disputado** | Línea **discontinua** del color de su familia. La discontinuidad es la misma señal que aparece en el esquema de portada y en la leyenda. |
-| **Selección / foco** | El nodo seleccionado crece ligeramente y muestra etiqueta tipo ficha; sus aristas incidentes se refuerzan (opacidad y grosor) y el resto se atenúa. Los vecinos directos se mantienen nítidos. |
-| **Exposición de entorno** | Nunca se codifica con color, tamaño ni calor en el grafo. Solo se muestra con su explicación en el panel de nodo y en la ficha. |
+| Elemento                           | Forma y tratamiento                                                                                                                                                                                                                                                                |
+| ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Persona**                        | Círculo con relleno papel (`#fffdf8`), **anillo** y **punto interior** en el color de su banda de conducta propia. Escala petróleo secuencial: `none #8d998f`, `low #7fa396`, `medium #538d80`, `high #28645a`, `critical #123f39`. El tamaño crece con el grado (escala acotada). |
+| **Organización**                   | Cuadrado redondeado tipo ficha editorial: relleno ocre claro (`#f6e9d2`), borde ocre (`#8a5a12`) y una pequeña marca/regla interior ocre. No compite con la escala petróleo de las personas.                                                                                       |
+| **Vínculo activo**                 | Línea continua fina y algo translúcida del color de su familia: familia `#9b5b50`, negocios `#3f6b7a`, política `#77608f`, legal `#7c7464`.                                                                                                                                        |
+| **Vínculo finalizado o disputado** | Línea **discontinua** del color de su familia. La discontinuidad es la misma señal que aparece en el esquema de portada y en la leyenda.                                                                                                                                           |
+| **Selección / foco**               | El nodo seleccionado crece ligeramente y muestra etiqueta tipo ficha; sus aristas incidentes se refuerzan (opacidad y grosor) y el resto se atenúa. Los vecinos directos se mantienen nítidos.                                                                                     |
+| **Exposición de entorno**          | Nunca se codifica con color, tamaño ni calor en el grafo. Solo se muestra con su explicación en el panel de nodo y en la ficha.                                                                                                                                                    |
 
 ### Lienzo y etiquetas
 
@@ -272,3 +272,9 @@ El esquema de portada y el grafo del explorador deben contar **la misma historia
 - El canvas WebGL puede usar primitivas personalizadas de Sigma 4 (formas SDF y capas de arista, p. ej. `layerDashed` de `sigma/rendering`) o una capa de superposición, siempre que se preserven hover, clic, selección, rendimiento con 1.150 nodos / 5.000 aristas y accesibilidad (la lista/directorio y la búsqueda siguen siendo la vía accesible).
 - No cambies el significado de los datos ni los contratos: los filtros, el panel y la leyenda deben seguir usando `@aco/schema` y `src/lib/labels.ts`.
 - Respeta `prefers-reduced-motion`; sin animaciones esenciales ni parpadeos.
+
+### Notas de integración (Ola de pulido · PR-QA)
+
+- **Cabecera del explorador:** se compactó en escritorio (`h1` en una línea, descripción de dos líneas y paddings reducidos) para que el canvas gane protagonismo en 1440×900. El `h1` pasa a «Grafo de personas, organizaciones y vínculos» para no sugerir que los casos o las fuentes sean nodos del grafo.
+- **Escala y etiquetas:** en reposo los nodos usan escala de overview ×0.72 (×0.82 en móvil) y las etiquetas-ficha solo se aceptan sin colisiones dentro del marco editorial; al seleccionar o enfocar, la ficha del nodo seleccionado se dibuja en DOM (con línea guía si se separa) y los vecinos se etiquetan con la misma lógica sin solape.
+- **Coherencia verificada:** la suite E2E comprueba que la leyenda de portada y la del explorador comparten exactamente las etiquetas clave y que el esquema de portada es decorativo (`aria-hidden`), sin presentar «Caso» ni «Fuente» como tipos de nodo.

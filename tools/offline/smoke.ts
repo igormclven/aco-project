@@ -316,7 +316,7 @@ async function runSmoke(filePath: string, screenshotPath: string): Promise<void>
 
     // 3. Búsqueda e interacción básica.
     console.log("3. Búsqueda e interacción");
-    const searchInput = explorerPage.getByPlaceholder("Buscar persona, organización o caso…");
+    const searchInput = explorerPage.getByPlaceholder("Buscar nombre, alias o caso…");
     await searchInput.waitFor({ state: "visible", timeout: 10000 });
     await searchInput.fill("Daniel Rivas");
     const results = explorerPage.locator('ul[aria-label="Resultados de búsqueda"]');

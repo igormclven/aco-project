@@ -7,6 +7,8 @@ test.describe("Fichas de persona", () => {
     await gotoHash(page, "/persona/per_000004");
     await expect(page.getByRole("heading", { level: 1, name: "Inés Rivas Gómez" })).toBeVisible();
     await expect(page).toHaveTitle("Inés Rivas Gómez · ACO");
+    await expect(page.getByText("Ficha de identidad", { exact: true })).toBeVisible();
+    await expect(page.getByText("per_000004", { exact: true })).toBeVisible();
 
     await expect(
       page.getByRole("heading", { level: 2, name: "Conducta propia", exact: true }),
@@ -224,6 +226,7 @@ test.describe("Contenido editorial", () => {
     await expect(
       page.getByRole("table", { name: "Bandas y rangos de conducta propia" }),
     ).toBeVisible();
+    await expect(page.getByRole("navigation", { name: "Índice de la metodología" })).toBeVisible();
     await page.getByRole("button", { name: "Límites", exact: true }).click();
     await expect(page.locator("#limites")).toBeInViewport();
   });
@@ -236,6 +239,7 @@ test.describe("Contenido editorial", () => {
     await expect(page.getByRole("heading", { name: "Estado del dataset" })).toBeVisible();
     await expect(page.getByText("Conteos del dataset")).toBeVisible();
 
+    await expect(page.getByText("Versión del esquema: 1", { exact: true })).toBeVisible();
     await expect(page.getByText("schemaVersion: 1", { exact: true })).toBeVisible();
     await expect(page.getByText("Metodología: v1.0.0", { exact: true })).toBeVisible();
 

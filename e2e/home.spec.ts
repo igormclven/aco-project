@@ -32,7 +32,7 @@ test.describe("Portada y shell", () => {
 
     await expect(page).toHaveURL(/#\/explorar$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText(
-      "Grafo de personas, organizaciones, casos y fuentes",
+      "Grafo de personas, organizaciones y vínculos",
     );
     await expect(
       page.getByText("1.000 personas · 150 organizaciones · 5.000 vínculos"),
@@ -56,6 +56,47 @@ test.describe("Portada y shell", () => {
     await expect(page).toHaveURL(/#\/metodologia$/);
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cómo leer la evidencia");
     await expect(page).toHaveTitle("Cómo leer la evidencia · ACO");
+  });
+
+  test("el esquema del grafo es decorativo y su leyenda v2 excluye casos y fuentes como nodos", async ({
+    page,
+  }) => {
+    await gotoHash(page, "/");
+    const figure = page.getByRole("figure");
+    await expect(figure).toBeVisible();
+    await expect(figure.getByText("Esquema del grafo")).toBeVisible();
+    await expect(figure.getByText("Lámina 01 · Lenguaje del grafo")).toBeVisible();
+    await expect(
+      figure.getByText(/Los casos, las fuentes y los dos ejes de análisis viven en cada ficha/),
+    ).toBeVisible();
+
+    const motif = figure.locator("svg[data-graph-motif]");
+    await expect(motif).toHaveCount(1);
+    await expect(motif).toHaveAttribute("aria-hidden", "true");
+    await expect(motif).toHaveAttribute("focusable", "false");
+    await expect(figure.getByRole("img")).toHaveCount(0);
+
+    const lists = figure.getByRole("list");
+    await expect(lists).toHaveCount(2);
+    await expect(lists.nth(0).getByRole("listitem")).toHaveText([
+      "Persona",
+      "Organización",
+      "Vínculo activo",
+      "Vínculo finalizado o disputado",
+    ]);
+    await expect(lists.nth(1).getByRole("listitem")).toHaveText([
+      "Familia",
+      "Negocios",
+      "Política",
+      "Legal",
+    ]);
+    await expect(figure.getByText("Familias de vínculo")).toBeVisible();
+    for (const excludedNodeType of ["Caso", "Fuente"]) {
+      await expect(
+        lists.nth(0).getByText(excludedNodeType, { exact: true }),
+        `La leyenda no debe presentar "${excludedNodeType}" como nodo del grafo`,
+      ).toHaveCount(0);
+    }
   });
 
   test("la navegación principal lleva a Datos y la página muestra el manifest", async ({

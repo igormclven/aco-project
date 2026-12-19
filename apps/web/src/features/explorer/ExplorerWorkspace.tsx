@@ -324,8 +324,8 @@ export function ExplorerWorkspace({ bootstrap, engine }: ExplorerWorkspaceProps)
   }, []);
 
   return (
-    <div className="mt-6">
-      <div className="flex flex-col gap-2 border-y border-rule py-4 sm:flex-row sm:items-center sm:justify-between sm:gap-8">
+    <div className="mt-4">
+      <div className="flex flex-col gap-2 border-y border-rule py-3 sm:flex-row sm:items-center sm:justify-between sm:gap-8">
         <p className="shrink-0 font-display text-xl font-medium tracking-tight text-ink sm:text-2xl">
           {explorerCopy.counts.summary(manifest.counts)}
         </p>
@@ -339,7 +339,7 @@ export function ExplorerWorkspace({ bootstrap, engine }: ExplorerWorkspaceProps)
         </p>
       </div>
 
-      <div className="mt-5 lg:hidden">
+      <div className="mt-4 lg:hidden">
         <Button
           type="button"
           variant="secondary"
@@ -363,7 +363,7 @@ export function ExplorerWorkspace({ bootstrap, engine }: ExplorerWorkspaceProps)
         </Button>
       </div>
 
-      <div className="mt-4 grid gap-5 lg:mt-6 lg:grid-cols-[19.5rem_minmax(0,1fr)] lg:items-start">
+      <div className="mt-4 grid gap-5 lg:mt-5 lg:grid-cols-[19.5rem_minmax(0,1fr)] lg:items-start">
         <aside
           id={sidebarId}
           aria-label={explorerCopy.controls.label}
