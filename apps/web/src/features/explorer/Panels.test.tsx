@@ -20,7 +20,7 @@ describe("GraphLegend v2", () => {
     expect(screen.getByText("Vínculo activo")).toBeInTheDocument();
     expect(screen.getByText("Vínculo finalizado o disputado")).toBeInTheDocument();
     expect(screen.getByText("Conducta propia")).toBeInTheDocument();
-    expect(screen.getByText("Familias de vínculos")).toBeInTheDocument();
+    expect(screen.getByText("Familias de vínculo")).toBeInTheDocument();
     expect(
       screen.getByText("La exposición de entorno no cambia color ni tamaño de los nodos."),
     ).toBeInTheDocument();

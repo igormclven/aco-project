@@ -8,7 +8,7 @@ Observatorio ciudadano de corrupción con enfoque de datos abiertos: un grafo na
 
 ## Qué incluye
 
-- **Explorador:** grafo WebGL (Sigma.js/Graphology) con búsqueda de personas, organizaciones y casos, filtros, foco de red, panel de nodo, deep links (`#/explorar?nodo=…`) y vista de directorio/lista accesible.
+- **Explorador:** grafo WebGL (Sigma.js/Graphology) con lenguaje visual v2 (personas como círculo con anillo y punto, organizaciones como ficha ocre, vínculos continuos o discontinuos según su estado), búsqueda de personas, organizaciones y casos, filtros, foco de red, panel de nodo, deep links (`#/explorar?nodo=…`) y vista de directorio/lista accesible.
 - **Fichas:** personas con dos ejes separados (`conducta propia` y `exposición de entorno`), casos, vínculos, señalamientos no verificados y fuentes; fichas de organización, caso y fuente.
 - **Contenido editorial:** portada, páginas de Metodología y Datos, y banner persistente de datos sintéticos.
 - **Distribución offline (Ola 3):** HTML único con todos los artefactos embebidos, ZIP estático de la web, `SHA256SUMS`, `release-manifest.json` y LEEME; publicación en GitHub Pages y GitHub Releases.
@@ -36,7 +36,7 @@ pnpm build           # datos + visor de producción en apps/web/dist
 pnpm lint            # Biome: lint y formato
 pnpm typecheck       # TypeScript en todo el monorepo
 pnpm test            # Vitest: schema, scoring, data-kit y web
-pnpm test:e2e        # Playwright: flujos E2E, axe, responsive y rendimiento (51 tests)
+pnpm test:e2e        # Playwright: flujos E2E, axe, responsive y rendimiento (56 tests)
 ```
 
 Empaquetado y publicación (Ola 3):

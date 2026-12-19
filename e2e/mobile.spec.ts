@@ -102,7 +102,9 @@ test.describe("Experiencia móvil (390×844)", () => {
     await expectNoPageHorizontalOverflow(page);
   });
 
-  test("la ficha de persona y la metodología no desbordan horizontalmente", async ({ page }) => {
+  test("la ficha de persona, la metodología y los datos no desbordan horizontalmente", async ({
+    page,
+  }) => {
     await gotoHash(page, "/persona/per_000004");
     await expect(page.getByRole("heading", { level: 1, name: "Inés Rivas Gómez" })).toBeVisible();
     await expect(explorerCounter(page)).toHaveCount(0);
@@ -110,6 +112,68 @@ test.describe("Experiencia móvil (390×844)", () => {
 
     await gotoHash(page, "/metodologia");
     await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cómo leer la evidencia");
+    const tocDetails = page.locator("details summary").filter({ hasText: "En esta página" });
+    await expect(tocDetails).toBeVisible();
+    await tocDetails.click();
+    const toc = page.getByRole("navigation", { name: "Índice de la metodología" });
+    await expect(toc).toBeVisible();
+    await toc.getByRole("button", { name: "Límites", exact: true }).click();
+    await expect(page.locator("#limites")).toBeInViewport();
     await expectNoPageHorizontalOverflow(page);
+
+    await gotoHash(page, "/datos");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText(
+      "Dataset, metodología y releases offline",
+    );
+    await expect(page.getByText("Versión del esquema: 1", { exact: true })).toBeVisible();
+    await expectNoPageHorizontalOverflow(page);
+  });
+
+  test("la leyenda móvil se abre con su botón, muestra la gramática v2 y tiene controles táctiles cómodos", async ({
+    page,
+  }) => {
+    await gotoHash(page, "/explorar");
+    await waitForExplorerCanvas(page);
+    await expectNoPageHorizontalOverflow(page);
+
+    const controls = page.getByRole("button", { name: "Filtros y búsqueda" });
+    await expect(controls).toBeVisible();
+    expect((await controls.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+
+    const legend = page.getByRole("region", { name: "Leyenda" });
+    const showButton = legend.getByRole("button", { name: "Mostrar leyenda" });
+    await expect(showButton).toBeVisible();
+    await expect(showButton).toHaveAttribute("aria-expanded", "false");
+    expect((await showButton.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+
+    const items = legend.getByRole("listitem");
+    await expect(items.first()).toBeHidden();
+    await showButton.click();
+    await expect(legend.getByRole("button", { name: "Ocultar leyenda" })).toHaveAttribute(
+      "aria-expanded",
+      "true",
+    );
+    await expect(items).toHaveText([
+      "Persona",
+      "Organización",
+      "Vínculo activo",
+      "Vínculo finalizado o disputado",
+      "Sin indicios propios",
+      "Nivel bajo",
+      "Nivel medio",
+      "Nivel alto",
+      "Nivel crítico",
+      "Familia",
+      "Negocios",
+      "Política",
+      "Legal",
+    ]);
+    await expect(legend.getByText("Vínculo finalizado o disputado")).toBeVisible();
+    await expect(legend.getByText("Conducta propia")).toBeVisible();
+    await expectNoPageHorizontalOverflow(page);
+
+    await legend.getByRole("button", { name: "Ocultar leyenda" }).click();
+    await expect(items.first()).toBeHidden();
+    await expect(showButton).toHaveAttribute("aria-expanded", "false");
   });
 });

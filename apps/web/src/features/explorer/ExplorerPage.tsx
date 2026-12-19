@@ -3,7 +3,6 @@ import { usePageTitle } from "../../app/usePageTitle";
 import { Button } from "../../components/ui/Button";
 import { Container } from "../../components/ui/Container";
 import { EmptyState } from "../../components/ui/EmptyState";
-import { SectionHeading } from "../../components/ui/SectionHeading";
 import { useSearchEngine } from "../../data";
 import { explorerCopy } from "./copy";
 import { ExplorerWorkspace } from "./ExplorerWorkspace";
@@ -50,14 +49,19 @@ export function ExplorerPage() {
   const resource = useSearchEngine();
 
   return (
-    <Container size="wide" className="py-8 sm:py-10 lg:py-12">
-      <SectionHeading
-        as="h1"
-        size="lg"
-        eyebrow={explorerCopy.header.eyebrow}
-        title={explorerCopy.header.title}
-        description={explorerCopy.header.description}
-      />
+    <Container size="wide" className="py-6 sm:py-7 lg:py-8">
+      <header>
+        <p className="flex items-center gap-2.5 text-eyebrow font-semibold uppercase text-accent">
+          <span aria-hidden="true" className="h-px w-6 shrink-0 bg-accent" />
+          {explorerCopy.header.eyebrow}
+        </p>
+        <h1 className="mt-2.5 font-display text-subtitle font-medium text-ink">
+          {explorerCopy.header.title}
+        </h1>
+        <p className="mt-3 max-w-4xl text-sm leading-relaxed text-ink-muted sm:text-base">
+          {explorerCopy.header.description}
+        </p>
+      </header>
 
       {resource.status === "loading" ? <ExplorerLoading /> : null}
 

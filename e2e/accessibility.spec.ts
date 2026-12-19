@@ -198,6 +198,34 @@ test.describe("Accesibilidad manual", () => {
       await expect(page.locator("h1"), `h1 único en ${route.path}`).toHaveCount(1);
     }
   });
+
+  test("los índices internos de persona y metodología se usan con teclado sin romper la ruta hash", async ({
+    page,
+  }) => {
+    await gotoHash(page, "/persona/per_000004");
+    await expect(page.getByRole("heading", { level: 1, name: "Inés Rivas Gómez" })).toBeVisible();
+
+    const personNav = page.getByRole("navigation", { name: "Índice de la ficha" });
+    await expect(personNav).toBeVisible();
+    await personNav.getByRole("button", { name: "Resumen", exact: true }).focus();
+    await page.keyboard.press("Tab");
+    await expect(personNav.getByRole("button", { name: "Casos", exact: true })).toBeFocused();
+
+    await personNav.getByRole("button", { name: "Fuentes", exact: true }).focus();
+    await page.keyboard.press("Enter");
+    await expect(page.locator("#ficha-fuentes")).toBeInViewport();
+    await expect(page.locator("#ficha-fuentes")).toBeFocused();
+    await expect(page).toHaveURL(/#\/persona\/per_000004$/);
+
+    await gotoHash(page, "/metodologia");
+    await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cómo leer la evidencia");
+    const toc = page.getByRole("navigation", { name: "Índice de la metodología" });
+    await expect(toc).toBeVisible();
+    await toc.getByRole("button", { name: "Límites", exact: true }).focus();
+    await page.keyboard.press("Space");
+    await expect(page.locator("#limites")).toBeInViewport();
+    await expect(page).toHaveURL(/#\/metodologia$/);
+  });
 });
 
 test.describe("Accesibilidad móvil", () => {

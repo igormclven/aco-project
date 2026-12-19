@@ -42,6 +42,15 @@ test.describe("Rendimiento percibido (referencia, umbrales muy holgados)", () =>
     metrics.selectNodePanelMs = elapsed(start);
 
     start = performance.now();
+    await page.getByRole("button", { name: "Enfocar red" }).first().click();
+    await expect(page.getByRole("button", { name: "Salir del foco" }).first()).toBeVisible();
+    await expect(explorerCounter(page)).toContainText("Foco de 1 salto");
+    metrics.focusNetworkMs = elapsed(start);
+
+    await page.getByRole("button", { name: "Salir del foco" }).first().click();
+    await expect(explorerCounter(page)).toContainText("1.150 nodos · 5.000 aristas");
+
+    start = performance.now();
     await page.getByRole("radio", { name: "Nivel crítico" }).check();
     await expect(explorerCounter(page)).toContainText("21 nodos · 0 aristas");
     metrics.bandFilterMs = elapsed(start);

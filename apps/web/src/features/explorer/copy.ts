@@ -13,7 +13,7 @@ export const explorerCopy = {
     eyebrow: appCopy.explorer.eyebrow,
     title: appCopy.explorer.title,
     description:
-      "Sigue los vínculos documentados entre personas y organizaciones. Cada persona es un círculo con anillo y punto según su banda de conducta propia; las organizaciones, fichas ocres. Los vínculos activos son continuos y los finalizados o disputados, discontinuos; la exposición de entorno solo se detalla en el panel.",
+      "Cada persona es un círculo con anillo y punto según su banda de conducta propia; las organizaciones, una ficha ocre; los vínculos activos, continuos, y los finalizados o disputados, discontinuos.",
   },
   counts: {
     summary: (counts: ArtifactCounts) =>
@@ -252,7 +252,7 @@ export const explorerCopy = {
     activeLink: "Vínculo activo",
     inactiveLink: "Vínculo finalizado o disputado",
     bandsGroup: "Conducta propia",
-    familiesGroup: "Familias de vínculos",
+    familiesGroup: "Familias de vínculo",
     statusNote:
       "Los vínculos finalizados o disputados se dibujan discontinuos; los activos, continuos.",
     exposureNote: "La exposición de entorno no cambia color ni tamaño de los nodos.",

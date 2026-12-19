@@ -127,7 +127,7 @@ export const messages = {
     },
     explorer: {
       eyebrow: "Explorador",
-      title: "Grafo de personas, organizaciones, casos y fuentes",
+      title: "Grafo de personas, organizaciones y vínculos",
       description:
         "Aquí vivirá el explorador del observatorio: un grafo navegable con filtros y búsqueda para seguir vínculos y evidencia. La conexión con el dataset se incorporará en una ola posterior.",
       placeholderTitle: "Explorador en preparación",

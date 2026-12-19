@@ -170,6 +170,7 @@ export function HeroGraphMotif({ className }: HeroGraphMotifProps) {
     <svg
       aria-hidden="true"
       focusable="false"
+      data-graph-motif=""
       viewBox={`0 0 ${VIEW_WIDTH} ${VIEW_HEIGHT}`}
       preserveAspectRatio="xMidYMid meet"
       className={cn("block h-auto w-full select-none", className)}
